@@ -1,0 +1,761 @@
+{
+  "id": "l32",
+  "number": 32,
+  "chapter": 6,
+  "title": "Relative, Demonstrative & Interrogative Pronouns",
+  "subtitle": "yo, so, ko in three genders · koci, kiñci · yattha / tattha / kattha …",
+  "tags": ["Pronouns", "Relative", "Demonstrative", "Interrogative", "Adverbs"],
+  "minutes": 40,
+  "published": false,
+  "revision": {
+    "title": "Quick Revision — Lesson XXXI",
+    "summaryHtml": "<strong>ahaṃ</strong> and <strong>tvaṃ</strong> have one set of forms for every gender: <em>maṃ, mayā, mama, mayi; taṃ, tayā, tava, tayi</em>; plural <em>amhe, amhehi, amhākaṃ, amhesu; tumhe, tumhehi, tumhākaṃ, tumhesu</em>. The short forms <em>me, te, no, vo</em> never come first.",
+    "connectionHtml": "<strong>Connection:</strong> The last pronouns are the <strong>relative</strong> <em>yo</em> “who”, the <strong>demonstrative</strong> <em>so</em> “he, that” and the <strong>interrogative</strong> <em>ko</em> “who?”. They have three genders and, together with the adverbs built from the same stems, tie two clauses together.",
+    "questions": [
+      {
+        "q": "“Our daughters will go to the monastery”?",
+        "a": "<strong>Amhākaṃ dhītaro vihāraṃ gamissanti.</strong>"
+      },
+      {
+        "q": "Which forms can never start a sentence?",
+        "a": "The short forms <strong>me, te, no, vo</strong>."
+      },
+      {
+        "q": "Accusative of <em>tvaṃ</em>?",
+        "a": "<strong>taṃ / tavaṃ / tuvaṃ</strong>."
+      }
+    ]
+  },
+  "teach": [
+    {
+      "id": "pronouns-2",
+      "title": "Relative, demonstrative and interrogative pronouns",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "eyebrow": "Grammar — Part A",
+          "html": "Three pronouns, three stems"
+        },
+        {
+          "type": "prose",
+          "html": "The <strong>relative</strong> pronoun <em>yo</em> (stem <em>ya-</em>), the <strong>demonstrative</strong> <em>so</em> (stem <em>ta-</em>) and the <strong>interrogative</strong> <em>ko</em> (stem <em>ka-</em>) have the same endings. They have all three genders, all cases except the vocative, and become <strong>adjectives</strong> when they qualify a noun: <em>yo puriso</em> “the man who”, <em>kā itthī</em> “which woman?”."
+        },
+        {
+          "type": "table",
+          "caption": "The three pronouns — masculine singular",
+          "head": ["Case", "Relative", "Demonstrative", "Interrogative"],
+          "rows": [
+            [
+              "Nom.",
+              "<span class=\"pali\">yo</span> he who",
+              "<span class=\"pali\">so</span> he, that",
+              "<span class=\"pali\">ko</span> who?"
+            ],
+            [
+              "Acc.",
+              "<span class=\"pali\">yaṃ</span>",
+              "<span class=\"pali\">taṃ</span>",
+              "<span class=\"pali\">kaṃ</span>"
+            ],
+            [
+              "Instr.",
+              "<span class=\"pali\">yena</span>",
+              "<span class=\"pali\">tena</span>",
+              "<span class=\"pali\">kena</span>"
+            ],
+            [
+              "Abl.",
+              "<span class=\"pali\">yamhā, yasmā</span>",
+              "<span class=\"pali\">tamhā, tasmā</span>",
+              "<span class=\"pali\">kasmā, kismā</span>"
+            ],
+            [
+              "Dat. / gen.",
+              "<span class=\"pali\">yassa</span>",
+              "<span class=\"pali\">tassa</span>",
+              "<span class=\"pali\">kassa, kissa</span>"
+            ],
+            [
+              "Loc.",
+              "<span class=\"pali\">yamhi, yasmiṃ</span>",
+              "<span class=\"pali\">tamhi, tasmiṃ</span>",
+              "<span class=\"pali\">kamhi, kasmiṃ, kimhi, kismiṃ</span>"
+            ]
+          ]
+        },
+        {
+          "type": "paradigm",
+          "word": "yo",
+          "gender": "m"
+        },
+        {
+          "type": "paradigm",
+          "word": "yo",
+          "gender": "f"
+        },
+        {
+          "type": "paradigm",
+          "word": "so",
+          "gender": "n"
+        },
+        {
+          "type": "paradigm",
+          "word": "ko",
+          "gender": "m"
+        },
+        {
+          "type": "callout",
+          "html": "<strong>The neuter</strong> is the same as the masculine except in the nominative and accusative: <em>yaṃ, taṃ, kiṃ</em>; plural <em>yāni / ye, tāni / te, kāni / ke</em>. <strong>The feminine</strong> has <em>yā, sā, kā</em> and <em>-ssā / -āya</em> in the dative, genitive and locative: <em>tassā, tāya, kassaṃ</em>."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "eyebrow": "Grammar — Part B",
+          "html": "How the clauses fit together"
+        },
+        {
+          "type": "prose",
+          "html": "A relative clause comes <strong>first</strong>, with <em>yo</em>; the main clause follows, with <em>so</em> (or <em>tvaṃ, taṃ …</em>). The two pronouns agree in <strong>gender and number</strong> with the noun they stand for, but each takes the <strong>case</strong> its own clause needs: <em>Yo dhanavā hoti, tena sīlavatā bhavitabbaṃ</em> “He who is rich should be virtuous”."
+        },
+        {
+          "type": "pairs",
+          "items": [
+            {
+              "pali": "Yo taṃ dīpaṃ pāleti so dhammiko bhūpati hoti.",
+              "english": "He who rules that island is a righteous king."
+            },
+            {
+              "pali": "Yā bhariyā sīlavatī hoti sā bhattuno piyāyati.",
+              "english": "The wife who is virtuous is dear to her husband."
+            },
+            {
+              "pali": "Yāni kammāni sukhaṃ āvahanti tāni puññāni honti.",
+              "english": "Those actions which bring happiness are meritorious."
+            },
+            {
+              "pali": "Yaṃ ahaṃ jānāmi tumhe pi taṃ jānātha.",
+              "english": "What I know, you too know."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "eyebrow": "Grammar — Part C",
+          "html": "The indefinite <em>-ci</em>"
+        },
+        {
+          "type": "prose",
+          "html": "Adding <strong>-ci</strong> to the interrogative gives “<strong>some, any, whoever</strong>”: <em>koci puriso</em> “some man”, <em>kenaci purisena</em> “by some man”, <em>kiñci phalaṃ</em> “some fruit” (<em>kiṃ + ci</em> → <em>kiñci</em>), <em>kāci itthī</em> “some woman”, <em>kāyaci itthiyā</em> “to some woman”."
+        },
+        {
+          "type": "paradigm",
+          "word": "koci",
+          "gender": "m"
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "eyebrow": "Grammar — Part D",
+          "html": "Pronominal adverbs"
+        },
+        {
+          "type": "table",
+          "caption": "Adverbs built on the same three stems",
+          "head": ["Relative", "Demonstrative", "Interrogative"],
+          "rows": [
+            [
+              "<span class=\"pali\">yattha, yatra</span> where",
+              "<span class=\"pali\">tattha, tatra</span> there",
+              "<span class=\"pali\">kattha, kutra</span> where?"
+            ],
+            [
+              "<span class=\"pali\">yato</span> whence, since",
+              "<span class=\"pali\">tato</span> thence, therefore",
+              "<span class=\"pali\">kuto</span> whence?"
+            ],
+            [
+              "<span class=\"pali\">yathā</span> as, in what manner",
+              "<span class=\"pali\">tathā</span> so, in that manner",
+              "<span class=\"pali\">kathaṃ</span> how?"
+            ],
+            [
+              "<span class=\"pali\">yasmā</span> because",
+              "<span class=\"pali\">tasmā</span> therefore",
+              "<span class=\"pali\">kasmā</span> why?"
+            ],
+            [
+              "<span class=\"pali\">yadā</span> when",
+              "<span class=\"pali\">tadā</span> then",
+              "<span class=\"pali\">kadā</span> when?"
+            ],
+            [
+              "<span class=\"pali\">yāva</span> as long as",
+              "<span class=\"pali\">tāva</span> so long",
+              ""
+            ]
+          ]
+        },
+        {
+          "type": "pairs",
+          "items": [
+            {
+              "pali": "Yattha bhūpatayo dhammikā honti tattha manussā sukhaṃ vindanti.",
+              "english": "Where kings are righteous, there men enjoy happiness."
+            },
+            {
+              "pali": "Yadā amhehi icchitaṃ patthitaṃ samijjhati tadā amhe modāma.",
+              "english": "When our wishes and aspirations are fulfilled, then we are happy."
+            },
+            {
+              "pali": "Yathā Bhagavā dhammaṃ deseti, tathā tumhehi kātabbaṃ.",
+              "english": "Just as the Blessed One preaches the doctrine, so should you act."
+            },
+            {
+              "pali": "Yasmā pitaro rukkhe ropesuṃ, tasmā mayaṃ phalāni bhuñjāma.",
+              "english": "Because fathers planted trees, therefore we enjoy fruits."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "html": "Common mistakes"
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Yā bhariyā sīlavatī hoti so bhattuno piyāyati.",
+              "right": "Yā bhariyā sīlavatī hoti sā bhattuno piyāyati.",
+              "why": "<em>so</em> must agree in gender with the wife: the feminine is <em>sā</em>."
+            },
+            {
+              "wrong": "Yo dhanavā hoti, so sīlavatā bhavitabbaṃ.",
+              "right": "Yo dhanavā hoti, tena sīlavatā bhavitabbaṃ.",
+              "why": "<em>bhavitabbaṃ</em> asks for the doer in the instrumental: <em>tena</em>, not <em>so</em>."
+            },
+            {
+              "wrong": "Kiṃ puriso āgato?",
+              "right": "Ko puriso āgato?",
+              "why": "Before a masculine noun the interrogative is masculine <em>ko</em>; <em>kiṃ</em> is neuter."
+            },
+            {
+              "wrong": "Kasmā tvaṃ gacchasi? (“Where do you go?”)",
+              "right": "Kattha tvaṃ gacchasi?",
+              "why": "<em>Kasmā</em> means “why?”; for “where?” use <em>kattha / kuhiṃ</em>."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "group": "Masculine nouns",
+      "pali": ["padesa"],
+      "english": ["region", "place"]
+    },
+    {
+      "group": "Adjectives",
+      "pali": ["nava"],
+      "english": ["new"]
+    },
+    {
+      "group": "Adjectives",
+      "pali": ["dhammika"],
+      "english": ["righteous"]
+    },
+    {
+      "group": "Verbs",
+      "pali": ["āvahati"],
+      "english": ["brings forth"]
+    },
+    {
+      "group": "Verbs",
+      "pali": ["piyāyati"],
+      "english": ["is dear"]
+    },
+    {
+      "group": "Indeclinables",
+      "pali": ["ajja"],
+      "english": ["today"]
+    },
+    {
+      "group": "Adverbs",
+      "pali": ["kattha"],
+      "english": ["where"]
+    },
+    {
+      "group": "Adverbs",
+      "pali": ["kadā"],
+      "english": ["when"]
+    },
+    {
+      "group": "Adverbs",
+      "pali": ["kasmā"],
+      "english": ["why"]
+    },
+    {
+      "group": "Adverbs",
+      "pali": ["kuto"],
+      "english": ["whence"]
+    },
+    {
+      "group": "Adverbs",
+      "pali": ["kutra"],
+      "english": ["where"]
+    },
+    {
+      "group": "Adverbs",
+      "pali": ["tato"],
+      "english": ["therefore"]
+    },
+    {
+      "group": "Adverbs",
+      "pali": ["tatra"],
+      "english": ["there"]
+    },
+    {
+      "group": "Adverbs",
+      "pali": ["tadā"],
+      "english": ["then"]
+    },
+    {
+      "group": "Adverbs",
+      "pali": ["tasmā"],
+      "english": ["therefore"]
+    },
+    {
+      "group": "Adverbs",
+      "pali": ["tāva"],
+      "english": ["so far", "until"]
+    },
+    {
+      "group": "Adverbs",
+      "pali": ["yato"],
+      "english": ["since"]
+    },
+    {
+      "group": "Adverbs",
+      "pali": ["yattha"],
+      "english": ["where"]
+    },
+    {
+      "group": "Adverbs",
+      "pali": ["yatra"],
+      "english": ["where"]
+    },
+    {
+      "group": "Adverbs",
+      "pali": ["yathā"],
+      "english": ["in which manner"]
+    },
+    {
+      "group": "Adverbs",
+      "pali": ["yadā"],
+      "english": ["when"]
+    },
+    {
+      "group": "Adverbs",
+      "pali": ["yasmā"],
+      "english": ["because"]
+    },
+    {
+      "group": "Adverbs",
+      "pali": ["yāva"],
+      "english": ["how far"]
+    },
+    {
+      "group": "Pronouns",
+      "pali": ["yo"],
+      "english": ["who", "which", "he who"]
+    },
+    {
+      "group": "Pronouns",
+      "pali": ["so"],
+      "english": ["he", "she", "it", "that"]
+    },
+    {
+      "group": "Pronouns",
+      "pali": ["ko"],
+      "english": ["who?", "which?", "what?"]
+    },
+    {
+      "group": "Pronouns",
+      "pali": ["koci"],
+      "english": ["someone", "anyone", "some", "any"]
+    }
+  ],
+  "examples": [
+    {
+      "pali": "Yo atthaññū hoti so kumāre anusāsituṃ āgacchatu.",
+      "english": "May he who is benevolent come to admonish the boys."
+    },
+    {
+      "pali": "Yaṃ ahaṃ ākaṅkhamāno ahosiṃ so āgato hoti.",
+      "english": "He whom I was expecting has come."
+    },
+    {
+      "pali": "Yena maggena so āgato tena gantuṃ ahaṃ icchāmi.",
+      "english": "By which road he came, I wish to go by the same."
+    },
+    {
+      "pali": "Yāni kammāni sukhaṃ āvahanti tāni puññāni honti.",
+      "english": "Those actions which bring happiness are meritorious."
+    },
+    {
+      "pali": "Yā bhariyā sīlavatī hoti sā bhattuno piyāyati.",
+      "english": "The wife who is virtuous is dear to the husband."
+    },
+    {
+      "pali": "Yattha bhūpatayo dhammikā honti tattha manussā sukhaṃ vindanti.",
+      "english": "Where kings are righteous, there the men enjoy happiness."
+    },
+    {
+      "pali": "Yathā Bhagavā dhammaṃ deseti, tathā tumhehi kātabbaṃ.",
+      "english": "Just as the Blessed One preaches the doctrine, so should you act."
+    },
+    {
+      "pali": "Yadā amhehi icchitaṃ patthitaṃ samijjhati tadā amhe modāma.",
+      "english": "When our wishes and aspirations are fulfilled, then we are happy."
+    },
+    {
+      "pali": "Ko tvaṃ asi? Ke tumhe hotha?",
+      "english": "Who are you (sg.)? Who are you (pl.)?"
+    },
+    {
+      "pali": "Kena dhenu aṭaviyā ānītā?",
+      "english": "By whom was the cow brought from the forest?"
+    },
+    {
+      "pali": "Kasmā amhehi saccaṃ bhāsitabbaṃ?",
+      "english": "Why should we speak the truth?"
+    },
+    {
+      "pali": "Kesaṃ nattāro tuyhaṃ ovāde ṭhassanti?",
+      "english": "Whose grandsons will stand by your advice?"
+    }
+  ],
+  "sentences": [
+    {
+      "type": "sentence",
+      "dir": "p2e",
+      "pali": ["Yo sīlavā so sappuriso hoti."],
+      "english": ["He who is virtuous is a good man.", "The one who is virtuous is a good man."]
+    },
+    {
+      "type": "sentence",
+      "dir": "p2e",
+      "pali": ["Ko tvaṃ asi?"],
+      "english": ["Who are you?", "Who might you be?"]
+    },
+    {
+      "type": "sentence",
+      "dir": "p2e",
+      "pali": ["Kattha tumhe vasatha?"],
+      "english": ["Where do you live?", "Where do you all live?"]
+    },
+    {
+      "type": "sentence",
+      "dir": "p2e",
+      "pali": ["Yadā so āgacchati tadā mayaṃ gacchāma."],
+      "english": ["When he comes, then we go.", "When he comes we shall leave."]
+    },
+    {
+      "type": "sentence",
+      "dir": "e2p",
+      "pali": ["Yā itthī gāyati sā mama bhaginī hoti."],
+      "english": ["The woman who sings is my sister."]
+    },
+    {
+      "type": "sentence",
+      "dir": "e2p",
+      "pali": ["Kasmā tvaṃ rodasi?"],
+      "english": ["Why are you crying?"]
+    },
+    {
+      "type": "sentence",
+      "dir": "e2p",
+      "pali": ["Kuto tumhe āgatā?", "Kuto tumhe āgacchatha?"],
+      "english": ["Where have you come from?"]
+    },
+    {
+      "type": "sentence",
+      "dir": "e2p",
+      "pali": ["Yattha dhammo tattha sukhaṃ.", "Yattha sīlaṃ tattha sukhaṃ."],
+      "english": ["Where there is dhamma, there is happiness."]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a",
+      "kind": "to_english",
+      "instruction": "Translate into English. Relative: yo, demonstrative: so, interrogative: ko.",
+      "items": [
+        {
+          "prompt": "Yassā so putto hoti sā mātā puññavatī hoti.",
+          "answer": "The mother whose son he is is a fortunate woman.",
+          "alts": ["She whose son he is, that mother is fortunate.", "The mother of whom he is the son is a meritorious woman."]
+        },
+        {
+          "prompt": "Yo taṃ dīpaṃ pāleti so dhammiko bhūpati hoti.",
+          "answer": "He who rules that island is a righteous king.",
+          "alts": ["The one who governs that island is a righteous king.", "Whoever rules that island is a just king."]
+        },
+        {
+          "prompt": "Kena ajja (today) navaṃ (new) jīvitamaggaṃ na pariyesitabbaṃ?",
+          "answer": "By whom should a new way of life not be sought today?",
+          "alts": ["Who should not look for a new way of life today?", "By whom is a new livelihood not to be sought today?"]
+        },
+        {
+          "prompt": "Sace tumhe asappurisā lokaṃ dūseyyātha (pollute) kattha puttadhītarehi saddhiṃ tumhe vasatha?",
+          "answer": "If you wicked men were to pollute the world, where would you live with your sons and daughters?",
+          "alts": ["If you bad men corrupt the world, where do you live with your sons and daughters?", "Wicked men, if you were to spoil the world, where will you stay with your children?"]
+        },
+        {
+          "prompt": "Yadā bhikkhavo sannipatitvā sālāyaṃ kilañjāsu nisīdiṃsu tadā Buddho pāvisi.",
+          "answer": "When the monks had assembled and sat on mats in the hall, then the Buddha entered.",
+          "alts": ["After the monks gathered and sat on the mats in the hall, the Buddha came in.", "The Buddha entered when the monks, having assembled, were seated on mats in the hall."]
+        },
+        {
+          "prompt": "Yasmiṃ padese Buddho viharati tattha gantuṃ ahaṃ icchāmi.",
+          "answer": "I wish to go to the place where the Buddha is staying.",
+          "alts": ["I want to go there, to the region in which the Buddha lives.", "In the region where the Buddha dwells, there I wish to go."]
+        },
+        {
+          "prompt": "Yāyaṃ guhāyaṃ sīhā vasanti taṃ pasavo na upasaṅkamanti.",
+          "answer": "The animals do not approach the cave in which lions live.",
+          "alts": ["Animals do not go near that cave where lions dwell.", "The beasts do not go to the cave in which the lions live."]
+        },
+        {
+          "prompt": "Yo dhanavā hoti, tena sīlavatā bhavitabbaṃ.",
+          "answer": "He who is rich should be virtuous.",
+          "alts": ["A rich man ought to be virtuous.", "One who has wealth must be a man of virtue."]
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "kind": "to_pali",
+      "instruction": "Translate into Pāli.",
+      "items": [
+        {
+          "prompt": "He who is virtuous will defeat the enemy.",
+          "answer": "Yo sīlavā so sattuṃ parājessati.",
+          "alts": ["Yo sīlavā so ariṃ parājessati."]
+        },
+        {
+          "prompt": "The girl who spoke at the meeting is not a relation of mine.",
+          "answer": "Yā kaññā sabhāyaṃ kathesi sā mama bandhu na hoti.",
+          "alts": ["Yā dārikā sabhāyaṃ kathesi sā mama bandhu na hoti."]
+        },
+        {
+          "prompt": "When the mother comes home the daughter will give the gems.",
+          "answer": "Yadā mātā gehaṃ āgacchati tadā dhītā maṇayo dassati.",
+          "alts": ["Yadā mātā gehaṃ āgacchati tadā dhītā maṇī dassati."]
+        },
+        {
+          "prompt": "The dog to whom I gave rice is my brother’s.",
+          "answer": "Yassa sunakhassa ahaṃ odanaṃ adāsiṃ so mama bhātuno hoti.",
+          "alts": ["Yassa sunakhassa ahaṃ odanaṃ adāsiṃ so mama bhātuno."]
+        },
+        {
+          "prompt": "Why did you not come home today to worship the monks?",
+          "answer": "Kasmā tvaṃ ajja bhikkhū vandituṃ gehaṃ na āgacchi?",
+          "alts": ["Kasmā tvaṃ ajja gehaṃ bhikkhū vandituṃ na āgacchi?"]
+        },
+        {
+          "prompt": "From where did you get the robes which you offered to the monks?",
+          "answer": "Yāni cīvarāni tvaṃ bhikkhūnaṃ adāsi tāni kuto labhi?",
+          "alts": ["Yāni cīvarāni tvaṃ bhikkhūnaṃ pūjesi tāni kuto labhi?"]
+        }
+      ]
+    },
+    {
+      "id": "c",
+      "kind": "to_english",
+      "optional": true,
+      "instruction": "More practice: translate into English.",
+      "items": [
+        {
+          "prompt": "Sace tumhe maṃ pañhaṃ pucchissatha ahaṃ vissajjetuṃ (to explain) ussahissāmi.",
+          "answer": "If you ask me a question, I will try to answer it.",
+          "alts": ["If you put a question to me, I shall make an effort to explain it.", "Should you ask me a question I will strive to answer."]
+        },
+        {
+          "prompt": "Yattha sīlavantā bhikkhavo vasanti tattha manussā sappurisā honti.",
+          "answer": "Where virtuous monks live, there people are good.",
+          "alts": ["In the place where virtuous monks dwell, the people are good men.", "Wherever virtuous monks live, the people there are good men."]
+        },
+        {
+          "prompt": "Kadā tvaṃ mātaraṃ passituṃ bhariyāya saddhiṃ gacchasi?",
+          "answer": "When will you go with your wife to see your mother?",
+          "alts": ["When do you go with the wife to see mother?", "When are you going with your wife to see your mother?"]
+        },
+        {
+          "prompt": "Yāhi rukkhā chinnā tāyo pucchituṃ kassako āgato hoti.",
+          "answer": "The farmer has come to ask those women by whom the trees were cut.",
+          "alts": ["The farmer has come to question those by whom the trees were cut down.", "To question the women who cut the trees, the farmer has come."]
+        },
+        {
+          "prompt": "Kathaṃ tumhe udadhiṃ tarituṃ ākaṅkhatha?",
+          "answer": "How do you wish to cross the ocean?",
+          "alts": ["In what way do you want to cross the sea?", "How do you all wish to cross the ocean?"]
+        },
+        {
+          "prompt": "Kuto tā itthiyo maṇayo āhariṃsu?",
+          "answer": "From where did those women bring the gems?",
+          "alts": ["Where did those women get the gems from?", "Whence did those women bring jewels?"]
+        },
+        {
+          "prompt": "Yāsu mañjūsāsu ahaṃ suvaṇṇaṃ nikkhipiṃ tā corā coresuṃ.",
+          "answer": "Thieves stole the boxes in which I put the gold.",
+          "alts": ["The thieves stole those boxes in which I had put gold.", "Thieves have stolen the boxes where I placed the gold."]
+        },
+        {
+          "prompt": "Yo ajja nagaraṃ gacchati so tarūsu ketavo passissati.",
+          "answer": "He who goes to the city today will see banners on the trees.",
+          "alts": ["Whoever goes to the city today will see flags on the trees.", "The one who goes to the town today will see banners hung on trees."]
+        },
+        {
+          "prompt": "Yassa mayā yāgu pūjitā so bhikkhu tava putto hoti.",
+          "answer": "The monk to whom I offered gruel is your son.",
+          "alts": ["The monk who was honoured by me with gruel is your son.", "He to whom gruel was offered by me, that monk is your son."]
+        },
+        {
+          "prompt": "Kuto ahaṃ dhammassa viññātāraṃ paññavantaṃ bhikkhuṃ labhissāmi?",
+          "answer": "From where shall I get a wise monk who knows the dhamma?",
+          "alts": ["Where will I find a wise monk who understands the dhamma?", "Where shall I obtain a wise monk, a knower of the dhamma?"]
+        },
+        {
+          "prompt": "Yasmā so bhikkhūsu pabbaji, tasmā sā pi pabbajituṃ icchati.",
+          "answer": "Because he went forth among the monks, she too wishes to be ordained.",
+          "alts": ["Since he became a monk, therefore she also wants to be ordained.", "As he was ordained among the monks, she too wants to go forth."]
+        },
+        {
+          "prompt": "Yaṃ ahaṃ jānāmi tumhe pi taṃ jānātha.",
+          "answer": "What I know, you also know.",
+          "alts": ["You too know what I know.", "That which I know, you also know."]
+        },
+        {
+          "prompt": "Yāsaṃ itthīnaṃ dhanaṃ so icchati tāhi taṃ labhituṃ so na sakkoti.",
+          "answer": "He is not able to get from those women whose wealth he desires.",
+          "alts": ["He cannot obtain that wealth from the women whose wealth he wants.", "He can't get it from the women whose money he desires."]
+        },
+        {
+          "prompt": "Yato amhākaṃ bhūpati arayo parājesi tasmā mayaṃ tarūsu ketavo bandhimha.",
+          "answer": "Since our king defeated the enemies, therefore we tied banners on the trees.",
+          "alts": ["Because our king defeated the foes, we tied flags to the trees.", "Because the king beat the enemies, for that reason we fastened banners on the trees."]
+        },
+        {
+          "prompt": "Kadā amhākaṃ patthanā (aspirations) samijjhanti?",
+          "answer": "When will our aspirations be fulfilled?",
+          "alts": ["When do our hopes come true?", "When will our wishes be realised?"]
+        },
+        {
+          "prompt": "Sabbe te sappurisā tesaṃ pañhe vissajjetuṃ vāyamantā sālāya nisinnā honti.",
+          "answer": "All those good men are sitting in the hall trying to answer their questions.",
+          "alts": ["All those good men sit in the hall, striving to explain their questions.", "All those virtuous men are seated in the hall making an effort to answer their questions."]
+        },
+        {
+          "prompt": "Sace tvaṃ dvāraṃ thakesi ahaṃ pavisituṃ na sakkomi.",
+          "answer": "If you shut the door, I cannot enter.",
+          "alts": ["If you close the door, I am not able to go in.", "When you have shut the door I cannot get in."]
+        },
+        {
+          "prompt": "Amhehi katāni kammāni chāyāyo viya amhe anubandhanti.",
+          "answer": "The deeds done by us follow us like shadows.",
+          "alts": ["Our deeds follow us as shadows do.", "The actions done by us pursue us like shadows."]
+        },
+        {
+          "prompt": "Susavo mātaraṃ rakkhanti.",
+          "answer": "The young ones protect the mother.",
+          "alts": ["Young ones look after their mother.", "The youngsters guard the mother."]
+        },
+        {
+          "prompt": "Ahaṃ sāminā saddhiṃ gehe viharantī modāmi.",
+          "answer": "Living in the house with my husband, I am happy.",
+          "alts": ["I am glad as I live in the house with my husband.", "I rejoice, dwelling in the house with my husband."]
+        },
+        {
+          "prompt": "Tumhākaṃ puttā ca dhītaro ca udadhiṃ taritvā bhaṇḍāni vikkiṇantā mūlaṃ pariyesituṃ icchanti.",
+          "answer": "Your sons and daughters wish to cross the ocean, sell goods and seek profit.",
+          "alts": ["Your sons and daughters want to cross the sea and look for capital by selling goods.", "Having crossed the ocean and sold goods, your sons and daughters wish to seek wealth."]
+        },
+        {
+          "prompt": "Tvaṃ suraṃ pivasi, tasmā sā tava kujjhati.",
+          "answer": "You drink liquor; therefore she is angry with you.",
+          "alts": ["You drink strong drink, so she is cross with you.", "You are drinking liquor, and for that reason she gets angry with you."]
+        }
+      ]
+    },
+    {
+      "id": "d",
+      "kind": "to_pali",
+      "optional": true,
+      "instruction": "More practice: translate into Pāli.",
+      "items": [
+        {
+          "prompt": "Whom did you give the gold which I gave you?",
+          "answer": "Yaṃ suvaṇṇaṃ ahaṃ tuyhaṃ adāsiṃ taṃ tvaṃ kassa adāsi?",
+          "alts": ["Yaṃ suvaṇṇaṃ ahaṃ tuyhaṃ adāsiṃ taṃ tvaṃ kassa dadāsi?"]
+        },
+        {
+          "prompt": "Eat what you like.",
+          "answer": "Yaṃ tvaṃ icchasi taṃ bhuñja.",
+          "alts": ["Yaṃ tumhe icchatha taṃ bhuñjatha."]
+        },
+        {
+          "prompt": "I will sit on the rock until you bathe in the river.",
+          "answer": "Yāva tvaṃ nadiyā nahāyasi tāva ahaṃ pāsāṇe nisīdissāmi.",
+          "alts": ["Yāva tvaṃ nadiyaṃ nahāyasi tāva ahaṃ pāsāṇe nisīdissāmi."]
+        },
+        {
+          "prompt": "Where intelligent people live there I wish to dwell.",
+          "answer": "Yattha buddhimantā manussā vasanti tattha ahaṃ vasituṃ icchāmi.",
+          "alts": ["Yatra buddhimantā manussā vasanti tatra ahaṃ vasituṃ icchāmi."]
+        }
+      ]
+    }
+  ],
+  "reference": [
+    {
+      "label": "Relative · yo, yā, yaṃ",
+      "ending": "yo · yaṃ · yena · yassa · yasmiṃ",
+      "example": "he who, whom, by whom, whose, in whom"
+    },
+    {
+      "label": "Demonstrative · so, sā, taṃ",
+      "ending": "so · taṃ · tena · tassa · tasmiṃ",
+      "example": "he, him, by him, his, in him"
+    },
+    {
+      "label": "Interrogative · ko, kā, kiṃ",
+      "ending": "ko · kaṃ · kena · kassa · kasmiṃ",
+      "example": "who, whom, by whom, whose, in whom"
+    },
+    {
+      "label": "Plural (m.)",
+      "ending": "ye · yehi · yesaṃ · yesu (te, ke alike)",
+      "example": "who, by whom, whose, in whom"
+    },
+    {
+      "label": "Feminine",
+      "ending": "yā · yāya · yassā · yāsaṃ (sā, kā alike)",
+      "example": "she who, by whom, whose"
+    },
+    {
+      "label": "Indefinite",
+      "ending": "koci, kiñci, kāci",
+      "example": "some, any"
+    },
+    {
+      "label": "Adverbs",
+      "ending": "yattha / tattha / kattha · yadā / tadā / kadā",
+      "example": "where / there / where? · when / then / when?"
+    }
+  ],
+  "summary": "yo / so / ko in three genders · relative clause first, then so · -ci = some, any · adverbs: yattha-tattha-kattha, yadā-tadā-kadā, yathā-tathā, yasmā-tasmā"
+}

@@ -1,0 +1,1019 @@
+{
+  "id": "l18",
+  "number": 18,
+  "chapter": 4,
+  "title": "Feminine Nouns in -ā",
+  "subtitle": "vanitā “woman” · -ā, -aṃ, -āya, -āyo, -āhi, -ānaṃ, -āsu · the first feminine nouns",
+  "tags": [
+    "Nouns",
+    "Feminine",
+    "Declension"
+  ],
+  "minutes": 25,
+  "published": false,
+  "revision": {
+    "title": "Quick Revision — Lesson XVII",
+    "summaryHtml": "The past tense (aorist) tells what happened: <em>(a)paci</em> “he cooked”, <em>(a)paciṃsu</em> “they cooked”, <em>(a)paciṃ</em> “I cooked”; a base in <em>-e</em> has <em>coresi / corayi</em>. The <em>a-</em> is an optional augment, not a negative.",
+    "connectionHtml": "<strong>Connection:</strong> Chapter 3 gave you every form of the verb. Chapter 4 returns to nouns with a new kind: the <strong>feminine</strong>. Until now every noun was masculine (<em>nara</em>) or neuter (<em>phala</em>); now come the women, girls, rivers and ships.",
+    "questions": [
+      {
+        "q": "“They went to the village” (gacchati)?",
+        "a": "<strong>Te gāmaṃ agamiṃsu / gamiṃsu / agacchiṃsu</strong>"
+      },
+      {
+        "q": "“We lit lamps” (jāleti)?",
+        "a": "<strong>Mayaṃ dīpe jālayimha / jālesimha</strong>"
+      },
+      {
+        "q": "Is the <em>a-</em> in <em>apaci</em> a negative?",
+        "a": "<strong>No</strong>: it is the optional augment of the past. “Not” is <em>na</em>."
+      }
+    ]
+  },
+  "teach": [
+    {
+      "id": "feminine-a",
+      "title": "Feminine nouns in -ā",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "eyebrow": "Grammar — Part A",
+          "html": "Declension of <em>vanitā</em> “woman”"
+        },
+        {
+          "type": "prose",
+          "html": "Nouns ending in <strong>-ā</strong> are almost always <strong>feminine</strong>. They follow one pattern, shown here by <em>vanitā</em> “woman”. The eight cases are the ones you know; only the endings are new."
+        },
+        {
+          "type": "paradigm",
+          "word": "vanitā"
+        },
+        {
+          "type": "callout",
+          "html": "<strong>Five cases look the same in the singular:</strong> <em>vanitāya</em> is instrumental, ablative, dative, genitive <em>and</em> locative. The sentence tells you which: <em>vanitāya kathaṃ sutvā</em> “having heard the woman’s talk” (genitive); <em>vanitāya saddhiṃ</em> “with the woman” (instrumental)."
+        },
+        {
+          "type": "callout",
+          "html": "<strong>Plural:</strong> nominative, accusative and vocative share <em>-ā / -āyo</em>; instrumental and ablative <em>-āhi</em>; dative and genitive <em>-ānaṃ</em>; locative <em>-āsu</em>."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "eyebrow": "Grammar — Part B",
+          "html": "Nouns declined like <em>vanitā</em>"
+        },
+        {
+          "type": "prose",
+          "html": "The book lists these. Learn the words as they come in the exercises; they all take the endings above."
+        },
+        {
+          "type": "table",
+          "caption": "Feminine nouns in -ā",
+          "head": [
+            "People",
+            "Places & things",
+            "Ideas & body"
+          ],
+          "rows": [
+            [
+              "<span class=\"pali\">kaññā / dārikā</span> girl",
+              "<span class=\"pali\">sālā</span> hall",
+              "<span class=\"pali\">paññā</span> wisdom"
+            ],
+            [
+              "<span class=\"pali\">ammā</span> mother",
+              "<span class=\"pali\">nāvā</span> ship",
+              "<span class=\"pali\">saddhā</span> faith"
+            ],
+            [
+              "<span class=\"pali\">bhariyā</span> wife",
+              "<span class=\"pali\">guhā</span> cave",
+              "<span class=\"pali\">kathā</span> speech"
+            ],
+            [
+              "<span class=\"pali\">devatā</span> deity",
+              "<span class=\"pali\">mañjūsā</span> box",
+              "<span class=\"pali\">gīvā</span> neck"
+            ],
+            [
+              "<span class=\"pali\">parisā</span> retinue",
+              "<span class=\"pali\">gaṅgā</span> the Ganges",
+              "<span class=\"pali\">jivhā</span> tongue"
+            ],
+            [
+              "<span class=\"pali\">sabhā</span> assembly",
+              "<span class=\"pali\">sākhā</span> branch · <span class=\"pali\">latā</span> creeper",
+              "<span class=\"pali\">pipāsā</span> thirst · <span class=\"pali\">khudā</span> hunger"
+            ],
+            [
+              "",
+              "<span class=\"pali\">mālā</span> garland · <span class=\"pali\">chāyā</span> shadow",
+              "<span class=\"pali\">surā</span> liquor · <span class=\"pali\">vālukā</span> sand"
+            ]
+          ]
+        },
+        {
+          "type": "pairs",
+          "items": [
+            {
+              "pali": "Vanit<span class=\"decl-ending\">ā</span> gehaṃ gacchati.",
+              "english": "The woman goes home."
+            },
+            {
+              "pali": "Dārik<span class=\"decl-ending\">āyo</span> sāl<span class=\"decl-ending\">āyaṃ</span> nisīdanti.",
+              "english": "The girls sit in the hall."
+            },
+            {
+              "pali": "Ahaṃ kañña<span class=\"decl-ending\">āya</span> pupphāni dadāmi.",
+              "english": "I give flowers to the girl."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "html": "Common mistakes"
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Vanitā-o gehaṃ gacchanti.",
+              "right": "Vanitā / vanitāyo gehaṃ gacchanti.",
+              "why": "The plural nominative is <em>-ā</em> or <em>-āyo</em>; <em>-ā + o</em> does not exist."
+            },
+            {
+              "wrong": "Ahaṃ vanitāṃ passāmi.",
+              "right": "Ahaṃ vanitaṃ passāmi.",
+              "why": "The accusative singular is a short <em>-aṃ</em>: <em>vanitaṃ</em>."
+            },
+            {
+              "wrong": "Vanitā, idha ehi.",
+              "right": "Vanite, idha ehi.",
+              "why": "The vocative singular is <em>-e</em>: <em>vanite</em>, “O woman”."
+            },
+            {
+              "wrong": "Vanitāya = “woman” (nominative)",
+              "right": "Vanitā = “woman” (nominative); vanitāya = “by, from, to, of, in the woman”",
+              "why": "<em>-āya</em> is never the subject of a sentence."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "group": "Feminine nouns",
+      "pali": [
+        "ammā"
+      ],
+      "english": [
+        "mother"
+      ]
+    },
+    {
+      "group": "Feminine nouns",
+      "pali": [
+        "kaññā"
+      ],
+      "english": [
+        "girl"
+      ]
+    },
+    {
+      "group": "Feminine nouns",
+      "pali": [
+        "kathā"
+      ],
+      "english": [
+        "speech"
+      ]
+    },
+    {
+      "group": "Feminine nouns",
+      "pali": [
+        "khudā"
+      ],
+      "english": [
+        "hunger"
+      ]
+    },
+    {
+      "group": "Feminine nouns",
+      "pali": [
+        "gaṅgā"
+      ],
+      "english": [
+        "Ganges river"
+      ]
+    },
+    {
+      "group": "Feminine nouns",
+      "pali": [
+        "gīvā"
+      ],
+      "english": [
+        "neck"
+      ]
+    },
+    {
+      "group": "Feminine nouns",
+      "pali": [
+        "guhā"
+      ],
+      "english": [
+        "cave"
+      ]
+    },
+    {
+      "group": "Feminine nouns",
+      "pali": [
+        "chāyā"
+      ],
+      "english": [
+        "shade",
+        "shadow"
+      ]
+    },
+    {
+      "group": "Feminine nouns",
+      "pali": [
+        "jivhā"
+      ],
+      "english": [
+        "tongue"
+      ]
+    },
+    {
+      "group": "Feminine nouns",
+      "pali": [
+        "devatā"
+      ],
+      "english": [
+        "deity"
+      ]
+    },
+    {
+      "group": "Feminine nouns",
+      "pali": [
+        "nāvā"
+      ],
+      "english": [
+        "ship"
+      ]
+    },
+    {
+      "group": "Feminine nouns",
+      "pali": [
+        "paññā"
+      ],
+      "english": [
+        "wisdom"
+      ]
+    },
+    {
+      "group": "Feminine nouns",
+      "pali": [
+        "parisā"
+      ],
+      "english": [
+        "retinue"
+      ]
+    },
+    {
+      "group": "Feminine nouns",
+      "pali": [
+        "pipāsā"
+      ],
+      "english": [
+        "thirst"
+      ]
+    },
+    {
+      "group": "Feminine nouns",
+      "pali": [
+        "bhariyā"
+      ],
+      "english": [
+        "wife"
+      ]
+    },
+    {
+      "group": "Feminine nouns",
+      "pali": [
+        "mañjūsā"
+      ],
+      "english": [
+        "box"
+      ]
+    },
+    {
+      "group": "Feminine nouns",
+      "pali": [
+        "mālā"
+      ],
+      "english": [
+        "garland"
+      ]
+    },
+    {
+      "group": "Feminine nouns",
+      "pali": [
+        "latā"
+      ],
+      "english": [
+        "creeper"
+      ]
+    },
+    {
+      "group": "Feminine nouns",
+      "pali": [
+        "vālukā"
+      ],
+      "english": [
+        "sand"
+      ]
+    },
+    {
+      "group": "Feminine nouns",
+      "pali": [
+        "saddhā"
+      ],
+      "english": [
+        "faith"
+      ]
+    },
+    {
+      "group": "Feminine nouns",
+      "pali": [
+        "sabhā"
+      ],
+      "english": [
+        "assembly"
+      ]
+    },
+    {
+      "group": "Feminine nouns",
+      "pali": [
+        "sākhā"
+      ],
+      "english": [
+        "branch"
+      ]
+    },
+    {
+      "group": "Feminine nouns",
+      "pali": [
+        "sālā"
+      ],
+      "english": [
+        "hall"
+      ]
+    },
+    {
+      "group": "Feminine nouns",
+      "pali": [
+        "surā"
+      ],
+      "english": [
+        "liquor"
+      ]
+    },
+    {
+      "group": "Feminine nouns",
+      "pali": [
+        "vanitā"
+      ],
+      "english": [
+        "woman"
+      ]
+    },
+    {
+      "group": "Feminine nouns",
+      "pali": [
+        "dārikā"
+      ],
+      "english": [
+        "girl"
+      ]
+    },
+    {
+      "group": "Verbs",
+      "pali": [
+        "anubandhati"
+      ],
+      "english": [
+        "follows",
+        "chases after"
+      ]
+    },
+    {
+      "group": "Verbs",
+      "pali": [
+        "kujjhati"
+      ],
+      "english": [
+        "gets angry"
+      ]
+    },
+    {
+      "group": "Verbs",
+      "pali": [
+        "namassati"
+      ],
+      "english": [
+        "worships",
+        "salutes"
+      ]
+    },
+    {
+      "group": "Verbs",
+      "pali": [
+        "nilīyati"
+      ],
+      "english": [
+        "hides"
+      ]
+    },
+    {
+      "group": "Verbs",
+      "pali": [
+        "nivāreti"
+      ],
+      "english": [
+        "prevents"
+      ]
+    },
+    {
+      "group": "Verbs",
+      "pali": [
+        "pakkhipati"
+      ],
+      "english": [
+        "puts",
+        "places",
+        "deposits"
+      ]
+    },
+    {
+      "group": "Verbs",
+      "pali": [
+        "paṭiyādeti"
+      ],
+      "english": [
+        "prepares"
+      ]
+    },
+    {
+      "group": "Verbs",
+      "pali": [
+        "parivāreti"
+      ],
+      "english": [
+        "accompanies"
+      ]
+    },
+    {
+      "group": "Verbs",
+      "pali": [
+        "poseti"
+      ],
+      "english": [
+        "nourishes",
+        "looks after"
+      ]
+    },
+    {
+      "group": "Verbs",
+      "pali": [
+        "modati"
+      ],
+      "english": [
+        "takes delight"
+      ]
+    },
+    {
+      "group": "Verbs",
+      "pali": [
+        "vāyamati"
+      ],
+      "english": [
+        "exerts",
+        "tries"
+      ]
+    },
+    {
+      "group": "Verbs",
+      "pali": [
+        "vindati"
+      ],
+      "english": [
+        "feels",
+        "experiences"
+      ]
+    },
+    {
+      "group": "Verbs",
+      "pali": [
+        "sakkoti"
+      ],
+      "english": [
+        "is able",
+        "can"
+      ]
+    },
+    {
+      "group": "Verbs",
+      "pali": [
+        "sallapati"
+      ],
+      "english": [
+        "converses"
+      ]
+    },
+    {
+      "group": "Adverbs",
+      "pali": [
+        "kathaṃ"
+      ],
+      "english": [
+        "how"
+      ]
+    },
+    {
+      "group": "Adverbs",
+      "pali": [
+        "dukkhaṃ"
+      ],
+      "english": [
+        "suffering"
+      ]
+    },
+    {
+      "group": "Adverbs",
+      "pali": [
+        "sukhaṃ"
+      ],
+      "english": [
+        "happily"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "pali": "Vanit<span class=\"decl-ending\">ā</span> gehaṃ gacchati.",
+      "english": "The woman goes home."
+    },
+    {
+      "pali": "Vanit<span class=\"decl-ending\">āyo</span> gehaṃ gacchanti.",
+      "english": "The women go home."
+    },
+    {
+      "pali": "Ahaṃ vanit<span class=\"decl-ending\">aṃ</span> passāmi.",
+      "english": "I see the woman."
+    },
+    {
+      "pali": "Ahaṃ vanit<span class=\"decl-ending\">āya</span> saddhiṃ gāmaṃ gacchāmi.",
+      "english": "I go to the village with the woman."
+    },
+    {
+      "pali": "Kassako bhariy<span class=\"decl-ending\">āya</span> pupphāni deti.",
+      "english": "The farmer gives flowers to his wife."
+    },
+    {
+      "pali": "Dārikā sāl<span class=\"decl-ending\">āyaṃ</span> mālāyo karonti.",
+      "english": "The girls make garlands in the hall."
+    },
+    {
+      "pali": "Kaññ<span class=\"decl-ending\">ānaṃ</span> dussāni dadāmi.",
+      "english": "I give cloths to the girls."
+    },
+    {
+      "pali": "Vanit<span class=\"decl-ending\">e</span>, vihāraṃ gaccha.",
+      "english": "Woman, go to the monastery."
+    }
+  ],
+  "sentences": [
+    {
+      "type": "sentence",
+      "dir": "p2e",
+      "pali": [
+        "Kaññā sālāyaṃ nisīdati."
+      ],
+      "english": [
+        "The girl sits in the hall.",
+        "A girl sits in the hall."
+      ]
+    },
+    {
+      "type": "sentence",
+      "dir": "p2e",
+      "pali": [
+        "Ammā dārikāya mālaṃ deti."
+      ],
+      "english": [
+        "The mother gives a garland to the girl.",
+        "The mother gives the girl a garland."
+      ]
+    },
+    {
+      "type": "sentence",
+      "dir": "p2e",
+      "pali": [
+        "Vanitāyo nāvāya gaṅgaṃ tarantu."
+      ],
+      "english": [
+        "Let the women cross the Ganges by ship.",
+        "May the women cross the Ganges by boat.",
+        "Let the women cross the Ganges in a ship."
+      ]
+    },
+    {
+      "type": "sentence",
+      "dir": "p2e",
+      "pali": [
+        "Bhariyā mañjūsāya suvaṇṇaṃ ṭhapesi."
+      ],
+      "english": [
+        "The wife put gold in the box.",
+        "The wife placed the gold in the box."
+      ]
+    },
+    {
+      "type": "sentence",
+      "dir": "p2e",
+      "pali": [
+        "Devatāyo manusse rakkhantu."
+      ],
+      "english": [
+        "May the deities protect the people.",
+        "Let the deities protect the people."
+      ]
+    },
+    {
+      "type": "sentence",
+      "dir": "e2p",
+      "pali": [
+        "Vanitā vihāraṃ gacchati."
+      ],
+      "english": [
+        "The woman goes to the monastery."
+      ]
+    },
+    {
+      "type": "sentence",
+      "dir": "e2p",
+      "pali": [
+        "Dārikāyo sālāyaṃ kīḷanti.",
+        "Dārikā sālāyaṃ kīḷanti."
+      ],
+      "english": [
+        "The girls play in the hall."
+      ]
+    },
+    {
+      "type": "sentence",
+      "dir": "e2p",
+      "pali": [
+        "Ahaṃ ammāya bhattaṃ dadāmi."
+      ],
+      "english": [
+        "I give rice to my mother."
+      ]
+    },
+    {
+      "type": "sentence",
+      "dir": "e2p",
+      "pali": [
+        "Kaññāyo mālāyo karonti.",
+        "Kaññā mālāyo karonti."
+      ],
+      "english": [
+        "The girls make garlands."
+      ]
+    },
+    {
+      "type": "sentence",
+      "dir": "e2p",
+      "pali": [
+        "Vanitāya saddhā atthi."
+      ],
+      "english": [
+        "The woman has faith."
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a",
+      "kind": "to_english",
+      "instruction": "Translate into English. Watch the feminine endings: -āya (five cases), -āyo, -āsu, -āyaṃ.",
+      "items": [
+        {
+          "prompt": "Sace sabhāyaṃ kaññāyo katheyyuṃ aham pi kathessāmi.",
+          "answer": "If the girls would speak in the assembly, I too will speak.",
+          "alts": [
+            "If the girls speak in the assembly I too will speak.",
+            "If the girls would speak in the assembly, I too would speak.",
+            "If the girls speak in the assembly, I will speak too."
+          ]
+        },
+        {
+          "prompt": "Dārikāyo pupphāni ocinitvā sālāyaṃ nisīditvā mālāyo kariṃsu.",
+          "answer": "The girls picked flowers, sat in the hall and made garlands.",
+          "alts": [
+            "Having picked flowers and sat in the hall, the girls made garlands.",
+            "The girls, having picked flowers and sat in the hall, made garlands.",
+            "The girls picked the flowers and, sitting in the hall, made garlands."
+          ]
+        },
+        {
+          "prompt": "Vanitā rukkhassa sākhāyo chinditvā ākaḍḍhi.",
+          "answer": "The woman cut the branches of the tree and dragged them.",
+          "alts": [
+            "Having cut the branches of the tree, the woman dragged them.",
+            "The woman cut the tree's branches and dragged them away.",
+            "The woman dragged the branches of the tree after cutting them."
+          ]
+        },
+        {
+          "prompt": "Bhariyā mañjūsāsu vatthāni ca suvaṇṇaṃ ca ṭhapesi.",
+          "answer": "The wife put clothes and gold into the boxes.",
+          "alts": [
+            "The wife placed the clothes and the gold in the boxes.",
+            "The wife put clothes and gold in boxes.",
+            "The wife kept clothes and gold in the boxes."
+          ]
+        },
+        {
+          "prompt": "Dārikā pāsādassa chāyāyaṃ nisīditvā vālukāya kīḷiṃsu.",
+          "answer": "The girls sat in the shade of the palace and played with sand.",
+          "alts": [
+            "Having sat in the shade of the palace, the girls played in the sand.",
+            "The girls sat in the shadow of the palace and played with the sand.",
+            "The girls sat in the shade of the palace and played in the sand."
+          ]
+        },
+        {
+          "prompt": "Bhariyāya kathaṃ sutvā pasīditvā kassako sappuriso abhavi.",
+          "answer": "Having heard his wife's speech and been pleased, the farmer became a good man.",
+          "alts": [
+            "Hearing the wife's words and being pleased, the farmer became a good man.",
+            "The farmer heard his wife's talk, was pleased and became a good man.",
+            "Having heard the wife's speech and become pleased, the farmer became a good man."
+          ]
+        },
+        {
+          "prompt": "Devatāyo puññāni karonte dhammena jīvante manusse rakkhantu.",
+          "answer": "May the deities protect the people who do meritorious deeds and live righteously.",
+          "alts": [
+            "Let the deities protect the people doing good deeds and living righteously.",
+            "May the gods protect the men who do meritorious deeds and live according to the dhamma.",
+            "Let the deities protect the people who perform meritorious deeds and live righteously."
+          ]
+        },
+        {
+          "prompt": "Pabbatasmiṃ guhāsu vasantā sīhā vālukāya kīḷante mige māresuṃ.",
+          "answer": "The lions living in the caves on the mountain killed the deer playing in the sand.",
+          "alts": [
+            "The lions who lived in the caves on the mountain killed deer that were playing in the sand.",
+            "Lions living in caves on the mountain killed the deer playing in the sand.",
+            "The lions dwelling in the mountain caves killed the deer playing on the sand."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "kind": "to_pali",
+      "instruction": "Translate into Pāli. Choose the right feminine ending for each case.",
+      "items": [
+        {
+          "prompt": "The man stood on the road asking my mother the way to go to the monastery.",
+          "answer": "Puriso vihāraṃ gantuṃ maggaṃ mama ammaṃ pucchanto magge aṭṭhāsi.",
+          "alts": [
+            "Puriso magge ṭhatvā vihāraṃ gantuṃ maggaṃ mama ammaṃ pucchi."
+          ]
+        },
+        {
+          "prompt": "Having prepared rice with faith for the monks, the woman took it to the monastery.",
+          "answer": "Vanitā samaṇānaṃ saddhāya bhattaṃ paṭiyādetvā vihāraṃ nesi.",
+          "alts": [
+            "Vanitā saddhāya samaṇānaṃ bhattaṃ paṭiyādetvā taṃ vihāraṃ nesi."
+          ]
+        },
+        {
+          "prompt": "You (sg.) can live righteously and seek wealth.",
+          "answer": "Tvaṃ dhammena jīvituṃ dhanaṃ ca pariyesituṃ sakkosi.",
+          "alts": [
+            "Tumhe dhammena jīvituṃ dhanaṃ ca pariyesituṃ sakkotha."
+          ]
+        },
+        {
+          "prompt": "Sitting in the shade of the house the girls cut branches from the creeper.",
+          "answer": "Gehassa chāyāyaṃ nisīditvā dārikā latāya sākhāyo chindiṃsu.",
+          "alts": [
+            "Gehassa chāyāyaṃ nisīditvā dārikāyo latāya sākhāyo chindiṃsu."
+          ]
+        },
+        {
+          "prompt": "Wicked men did not advise their sons who drink liquor.",
+          "answer": "Asappurisā suraṃ pivante putte na ovadiṃsu.",
+          "alts": []
+        },
+        {
+          "prompt": "Taking the basket and money the girl went to the market to buy corn.",
+          "answer": "Dārikā piṭakaṃ mūlaṃ ca gahetvā dhaññaṃ kiṇituṃ āpaṇaṃ agami.",
+          "alts": [
+            "Dārikā piṭakaṃ mūlaṃ ca gahetvā dhaññaṃ kiṇituṃ āpaṇaṃ gacchi."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c",
+      "kind": "to_english",
+      "optional": true,
+      "instruction": "More practice: translate into English.",
+      "items": [
+        {
+          "prompt": "Ammā dārikāya kujjhitvā hatthena pahari.",
+          "answer": "The mother got angry with the girl and struck her with her hand.",
+          "alts": [
+            "Being angry with the girl, the mother hit her with the hand.",
+            "The mother, having become angry with the girl, struck her with her hand."
+          ]
+        },
+        {
+          "prompt": "Vanitāyo saddhāya bhattaṃ pacitvā vihāraṃ netvā samaṇānaṃ pūjesuṃ",
+          "answer": "The women cooked rice with faith, took it to the monastery and offered it to the monks.",
+          "alts": [
+            "Having cooked rice with faith and taken it to the monastery, the women offered it to the monks.",
+            "The women, having cooked rice with devotion and carried it to the monastery, offered it to the monks."
+          ]
+        },
+        {
+          "prompt": "Tumhe mā suraṃ pivatha, mā gilānā (sick) bhavituṃ ussahatha.",
+          "answer": "Do not drink liquor; do not try to become sick.",
+          "alts": [
+            "Don't drink liquor, don't strive to become ill.",
+            "You, do not drink liquor and do not try to become sick."
+          ]
+        },
+        {
+          "prompt": "Dhammena dhanaṃ saṃharamānā paññāya putte posentā narā manussaloke sukhaṃ vindanti.",
+          "answer": "Men who gather wealth righteously and bring up their sons with wisdom experience happiness in the human world.",
+          "alts": [
+            "Men, collecting wealth righteously and bringing up their sons wisely, experience happiness in the human world.",
+            "The men who righteously gather wealth and nourish their sons with wisdom find happiness in the world of men."
+          ]
+        },
+        {
+          "prompt": "Sace tumhe nāvāya gaṅgaṃ tareyyātha dīpasmiṃ vasante tāpase disvā āgantuṃ sakkissatha.",
+          "answer": "If you cross the Ganges by ship, you will be able to come and see the hermits living on the island.",
+          "alts": [
+            "If you would cross the Ganges by boat, you will be able to see the hermits living on the island and come back.",
+            "If you cross the river Ganges by ship, you will be able to see the hermits living on the island and come."
+          ]
+        },
+        {
+          "prompt": "Parisaṃ parivāretvā pāsādamhā nikkhamantaṃ bhūpālaṃ disvā vanitāyo modanti.",
+          "answer": "Having accompanied the retinue and seen the king coming out of the palace, the women rejoice.",
+          "alts": [
+            "The women rejoice on seeing the king, accompanied by the retinue, coming out of the palace.",
+            "The women are happy to see the king coming out of the palace with his retinue."
+          ]
+        },
+        {
+          "prompt": "Kaññāyo sālāyaṃ sannipatitvā kumārehi saddhiṃ sallapiṃsu.",
+          "answer": "The girls assembled in the hall and talked with the boys.",
+          "alts": [
+            "Having assembled in the hall, the girls conversed with the boys.",
+            "The girls gathered in the hall and chatted with the boys."
+          ]
+        },
+        {
+          "prompt": "Khudāya pīḷentaṃ gilānaṃ yācakaṃ disvā ammā bhattaṃ adadi / adāsi.",
+          "answer": "Seeing a sick beggar tormented by hunger, the mother gave him rice.",
+          "alts": [
+            "The mother saw the beggar who was sick and oppressed by hunger and gave him rice.",
+            "Having seen a sick beggar suffering from hunger, the mother gave rice."
+          ]
+        },
+        {
+          "prompt": "Guhāyaṃ nilīyitvā suraṃ pivantā corā sīhaṃ passitvā bhāyiṃsu.",
+          "answer": "The thieves hiding in the cave and drinking liquor saw a lion and were frightened.",
+          "alts": [
+            "The thieves, having hidden in the cave and drinking liquor, saw a lion and were afraid.",
+            "Having hidden in the cave, the thieves who were drinking liquor saw a lion and became frightened."
+          ]
+        },
+        {
+          "prompt": "Varāhe māretvā jīvanto naro gilāno hutvā dukkhaṃ vindati.",
+          "answer": "The man who lives by killing boars becomes sick and experiences suffering.",
+          "alts": [
+            "A man living by killing pigs becomes ill and suffers.",
+            "Having killed boars and living so, the man falls sick and experiences suffering."
+          ]
+        },
+        {
+          "prompt": "Vāṇijassa āpaṇe mañjūsāyaṃ mūlaṃ (money) atthi.",
+          "answer": "There is money in the box in the merchant's shop.",
+          "alts": [
+            "In the merchant's shop there is money in the box.",
+            "The merchant has money in the box in his shop."
+          ]
+        },
+        {
+          "prompt": "Samaṇā manusse pāpā nivāretvā sappurise kātuṃ vāyamanti.",
+          "answer": "The monks keep people away from evil and try to make them good men.",
+          "alts": [
+            "The monks prevent people from evil and try to make them good.",
+            "Having prevented men from evil, the monks try to make them good men."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d",
+      "kind": "to_pali",
+      "optional": true,
+      "instruction": "More practice: translate into Pāli.",
+      "items": [
+        {
+          "prompt": "If you (pl.) light lamps the lay devotees will see the objects in the monastery.",
+          "answer": "Sace tumhe dīpe jāleyyātha, upāsakā vihāre rūpāni passeyyuṃ.",
+          "alts": [
+            "Sace tumhe dīpe jāleyyātha, upāsakā vihāre rūpāni passissanti."
+          ]
+        },
+        {
+          "prompt": "O good men, you learn the dhamma and try to live righteously.",
+          "answer": "Sappurisā, tumhe dhammaṃ uggaṇhātha, dhammena jīvituṃ vāyamatha.",
+          "alts": [
+            "Sappurisā, tumhe dhammaṃ uggaṇhitvā dhammena jīvituṃ vāyamatha."
+          ]
+        },
+        {
+          "prompt": "If you (sg.) try, you can avoid evil and do good.",
+          "answer": "Sace tvaṃ vāyameyyāsi, pāpaṃ parivajjetuṃ kusalaṃ ca kātuṃ sakkeyyāsi.",
+          "alts": [
+            "Sace tvaṃ vāyameyyāsi, pāpaṃ parivajjetuṃ kusalaṃ ca kātuṃ sakkosi."
+          ]
+        },
+        {
+          "prompt": "Having seen the lion sleeping in the cave the woman ran.",
+          "answer": "Vanitā guhāyaṃ sayantaṃ sīhaṃ disvā dhāvi.",
+          "alts": [
+            "Guhāyaṃ sayantaṃ sīhaṃ disvā vanitā dhāvi."
+          ]
+        }
+      ]
+    }
+  ],
+  "reference": [
+    {
+      "label": "Nominative sg.",
+      "ending": "-ā",
+      "example": "vanitā"
+    },
+    {
+      "label": "Vocative sg.",
+      "ending": "-e",
+      "example": "vanite"
+    },
+    {
+      "label": "Accusative sg.",
+      "ending": "-aṃ",
+      "example": "vanitaṃ"
+    },
+    {
+      "label": "Ins. / abl. / dat. / gen. / loc. sg.",
+      "ending": "-āya (loc. also -āyaṃ)",
+      "example": "vanitāya, vanitāyaṃ"
+    },
+    {
+      "label": "Nom. / acc. / voc. pl.",
+      "ending": "-ā / -āyo",
+      "example": "vanitā, vanitāyo"
+    },
+    {
+      "label": "Ins. / abl. pl.",
+      "ending": "-āhi",
+      "example": "vanitāhi"
+    },
+    {
+      "label": "Dat. / gen. pl.",
+      "ending": "-ānaṃ",
+      "example": "vanitānaṃ"
+    },
+    {
+      "label": "Locative pl.",
+      "ending": "-āsu",
+      "example": "vanitāsu"
+    }
+  ],
+  "summary": "Feminine nouns in -ā · vanitā · -āya serves five cases · vocative -e · plural -ā / -āyo, -āhi, -ānaṃ, -āsu"
+}

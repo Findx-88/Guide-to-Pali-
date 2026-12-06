@@ -1,0 +1,623 @@
+{
+  "id": "l21",
+  "number": 21,
+  "chapter": 4,
+  "title": "The Present Participle (continued)",
+  "subtitle": "corenta, kiṇanta · the feminine pacantī, pacamānā · declined like nadī and vanitā",
+  "tags": ["Participles", "Present participle", "Feminine"],
+  "minutes": 25,
+  "published": false,
+  "revision": {
+    "title": "Quick Revision — Lesson XX",
+    "summaryHtml": "Feminine nouns in <strong>-i</strong> and <strong>-ī</strong> share one pattern: <em>bhūmi, nadī</em>; singular <em>-iṃ, -iyā, -iyaṃ</em>, plural <em>-ī / -iyo, -īhi, -īnaṃ, -īsu</em>. Only the nominative and vocative singular differ (<em>bhūmi</em>, <em>nadī</em>).",
+    "connectionHtml": "<strong>Connection:</strong> This lesson finishes the present participle begun in Lesson 11. Its <strong>feminine</strong> form (<em>pacantī</em>, “a woman who is cooking”) is declined exactly like <em>nadī</em>, the pattern you have just learned.",
+    "questions": [
+      {
+        "q": "“By the river” / “in the river” (nadī)?",
+        "a": "<strong>nadiyā / nadiyaṃ</strong>"
+      },
+      {
+        "q": "“The women” as subject (itthī)?",
+        "a": "<strong>itthiyo / itthī</strong>"
+      },
+      {
+        "q": "What is the one difference between <em>bhūmi</em> and <em>nadī</em>?",
+        "a": "The nominative and vocative singular: short <em>-i</em> vs. long <em>-ī</em>."
+      }
+    ]
+  },
+  "teach": [
+    {
+      "id": "present-participle-2",
+      "title": "The present participle, feminine",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "eyebrow": "Grammar — Part A",
+          "html": "The participle on every base"
+        },
+        {
+          "type": "prose",
+          "html": "In Lesson 11 you added <strong>-nta</strong> or <strong>-māna</strong> to a base in <em>-a</em> (<em>pacanta, pacamāna</em>); both are declined like nouns in <em>-a</em> in the masculine and neuter. The other bases behave a little differently:"
+        },
+        {
+          "type": "table",
+          "caption": "The present participle, masculine and neuter",
+          "head": ["Base", "-nta", "-māna"],
+          "rows": [
+            [
+              "-a <span class=\"pali\">paca</span>",
+              "<span class=\"pali\">pacanta</span>",
+              "<span class=\"pali\">pacamāna</span>"
+            ],
+            [
+              "-e / -aya <span class=\"pali\">core, coraya</span>",
+              "<span class=\"pali\">corenta</span> (on the -e base)",
+              "<span class=\"pali\">corayamāna</span> (on the -aya base)"
+            ],
+            [
+              "-nā <span class=\"pali\">kiṇā, suṇā</span>",
+              "<span class=\"pali\">kiṇanta, suṇanta</span>",
+              "<span class=\"pali\">kiṇamāna, suṇamāna</span>"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "html": "A base in <em>-nā</em> shortens its vowel: <em>kiṇā → kiṇa-</em>. In the books <strong>-nta</strong> is the more common ending, <em>-māna</em> the rarer."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "eyebrow": "Grammar — Part B",
+          "html": "The feminine: -ntī and -mānā"
+        },
+        {
+          "type": "prose",
+          "html": "To describe a woman, a girl or any feminine noun, add <strong>-ntī</strong> or <strong>-mānā</strong> to the base: <em>pacantī</em> / <em>pacamānā</em> “(a woman) cooking”."
+        },
+        {
+          "type": "table",
+          "caption": "The present participle, feminine",
+          "head": ["Base", "-ntī", "-mānā"],
+          "rows": [
+            [
+              "-a <span class=\"pali\">paca</span>",
+              "<span class=\"pali\">pacantī</span>",
+              "<span class=\"pali\">pacamānā</span>"
+            ],
+            [
+              "-e / -aya <span class=\"pali\">core, coraya</span>",
+              "<span class=\"pali\">corentī</span>",
+              "<span class=\"pali\">corayamānā</span>"
+            ],
+            [
+              "-nā <span class=\"pali\">kiṇā</span>",
+              "<span class=\"pali\">kiṇantī</span>",
+              "<span class=\"pali\">kiṇamānā</span>"
+            ]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Which pattern?",
+          "formulas": ["<em>-ntī</em> is declined like the feminine nouns in <strong>-ī</strong> (<em>nadī</em>)", "<em>-mānā</em> is declined like the feminine nouns in <strong>-ā</strong> (<em>vanitā</em>)"]
+        },
+        {
+          "type": "paradigm",
+          "word": "pacanta",
+          "participle": true,
+          "gender": "f"
+        },
+        {
+          "type": "paradigm",
+          "word": "pacamāna",
+          "participle": true,
+          "gender": "f"
+        },
+        {
+          "type": "callout",
+          "html": "As always, the participle agrees with its noun in <strong>gender, number and case</strong>, whichever case the noun is in: <em>bhattaṃ pacantiyā ammāya</em> “to the mother cooking rice”."
+        },
+        {
+          "type": "pairs",
+          "items": [
+            {
+              "pali": "Ammā bhattaṃ pacant<span class=\"decl-ending\">ī</span> kaññāya saddhiṃ katheti.",
+              "english": "Cooking rice, the mother speaks with the girl."
+            },
+            {
+              "pali": "Kaññā bhattaṃ pacant<span class=\"decl-ending\">iṃ</span> ammaṃ passati.",
+              "english": "The girl sees the mother cooking rice."
+            },
+            {
+              "pali": "Kaññā bhattaṃ pacant<span class=\"decl-ending\">iyā</span> ammāya udakaṃ deti.",
+              "english": "The girl gives water to the mother cooking rice."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "html": "Common mistakes"
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Dārikā phalāni corento dhāvati.",
+              "right": "Dārikā phalāni corentī dhāvati.",
+              "why": "A feminine noun needs the feminine participle <em>-ntī</em>, not the masculine <em>-nto</em>."
+            },
+            {
+              "wrong": "Kaññā pacantaṃ ammaṃ passati.",
+              "right": "Kaññā pacantiṃ ammaṃ passati.",
+              "why": "<em>Ammā</em> is feminine, so the accusative participle is <em>pacantiṃ</em>."
+            },
+            {
+              "wrong": "Kiṇānta, suṇānta",
+              "right": "Kiṇanta, suṇanta",
+              "why": "The long <em>-ā</em> of a base in <em>-nā</em> is shortened before <em>-nta</em>."
+            },
+            {
+              "wrong": "Corayanta",
+              "right": "Corenta / corayamāna",
+              "why": "<em>-nta</em> goes on the <em>-e</em> base, <em>-māna</em> on the <em>-aya</em> base."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "group": "Masculine nouns",
+      "pali": ["ovaraka"],
+      "english": ["bed room"]
+    },
+    {
+      "group": "Masculine nouns",
+      "pali": ["pañjara"],
+      "english": ["cage"]
+    },
+    {
+      "group": "Masculine nouns",
+      "pali": ["niraya"],
+      "english": ["hell"]
+    },
+    {
+      "group": "Neuter nouns",
+      "pali": ["ghaṭa"],
+      "english": ["pot"]
+    },
+    {
+      "group": "Neuter nouns",
+      "pali": ["tela"],
+      "english": ["oil"]
+    },
+    {
+      "group": "Adverbs",
+      "pali": ["pabhāte"],
+      "english": ["early morning"]
+    },
+    {
+      "group": "Adjectives",
+      "pali": ["dakkha"],
+      "english": ["clever"]
+    },
+    {
+      "group": "Verbs",
+      "pali": ["pājeti"],
+      "english": ["drives"]
+    },
+    {
+      "group": "Numbers",
+      "pali": ["vīsati"],
+      "english": ["twenty"]
+    }
+  ],
+  "examples": [
+    {
+      "pali": "Ammā bhattaṃ pacant<span class=\"decl-ending\">ī</span> kaññāya saddhiṃ katheti.",
+      "english": "Cooking rice, the mother speaks with the girl."
+    },
+    {
+      "pali": "Kaññā bhattaṃ pacant<span class=\"decl-ending\">iṃ</span> ammaṃ passati.",
+      "english": "The girl sees the mother cooking rice."
+    },
+    {
+      "pali": "Kaññā bhattaṃ pacant<span class=\"decl-ending\">iyā</span> ammāya udakaṃ deti.",
+      "english": "The girl gives water to the mother cooking rice."
+    },
+    {
+      "pali": "Bhattaṃ pacant<span class=\"decl-ending\">iyo</span> ammāyo kaññāhi saddhiṃ kathenti.",
+      "english": "Cooking rice, mothers speak with girls."
+    },
+    {
+      "pali": "Kaññāyo bhattaṃ pacant<span class=\"decl-ending\">iyo</span> ammāyo passanti.",
+      "english": "Girls see mothers cooking rice."
+    },
+    {
+      "pali": "Kaññāyo bhattaṃ pacant<span class=\"decl-ending\">īnaṃ</span> ammānaṃ udakaṃ denti.",
+      "english": "Girls give water to mothers cooking rice."
+    }
+  ],
+  "sentences": [
+    {
+      "type": "sentence",
+      "dir": "p2e",
+      "pali": ["Dārikā gītaṃ gāyantī naccati."],
+      "english": ["The girl dances singing a song.", "The girl sings a song and dances.", "Singing a song, the girl dances."]
+    },
+    {
+      "type": "sentence",
+      "dir": "p2e",
+      "pali": ["Ahaṃ vatthāni dhovantiṃ bhaginiṃ passāmi."],
+      "english": ["I see my sister washing clothes.", "I see the sister who is washing clothes.", "I see the sister washing the clothes."]
+    },
+    {
+      "type": "sentence",
+      "dir": "p2e",
+      "pali": ["Rodantiyā dārikāya ammā khīraṃ deti."],
+      "english": ["The mother gives milk to the crying girl.", "The mother gives milk to the girl who is crying."]
+    },
+    {
+      "type": "sentence",
+      "dir": "p2e",
+      "pali": ["Nadiyā tīre ṭhitā nāriyo macche passanti."],
+      "english": ["The women standing on the bank of the river see fish.", "The women standing on the river bank see the fish."]
+    },
+    {
+      "type": "sentence",
+      "dir": "p2e",
+      "pali": ["Taruṇiyo hasamānā gehaṃ pavisiṃsu."],
+      "english": ["The young women entered the house laughing.", "Laughing, the young women entered the house."]
+    },
+    {
+      "type": "sentence",
+      "dir": "e2p",
+      "pali": ["Ammā bhattaṃ pacantī gāyati."],
+      "english": ["The mother sings while cooking rice."]
+    },
+    {
+      "type": "sentence",
+      "dir": "e2p",
+      "pali": ["Kumārī rodantī gehaṃ dhāvati.", "Kumārī rodamānā gehaṃ dhāvati."],
+      "english": ["The girl runs home crying."]
+    },
+    {
+      "type": "sentence",
+      "dir": "e2p",
+      "pali": ["Ahaṃ gāyantiyo dārikāyo passāmi."],
+      "english": ["I see the girls singing."]
+    },
+    {
+      "type": "sentence",
+      "dir": "e2p",
+      "pali": ["Sayantiyā bhaginiyā dussaṃ ṭhapesiṃ.", "Sayantiyā bhaginiyā dussaṃ ṭhapemi."],
+      "english": ["I put a cloth over my sleeping sister."]
+    },
+    {
+      "type": "sentence",
+      "dir": "e2p",
+      "pali": ["Nārī vāpiyaṃ nahāyantī gītaṃ gāyati.", "Itthī vāpiyaṃ nahāyantī gītaṃ gāyati."],
+      "english": ["The woman sings a song while bathing in the tank."]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a",
+      "kind": "to_english",
+      "instruction": "Translate into English. The feminine participle agrees with its noun: -ntī, -ntiṃ, -ntiyā, -ntiyo, -mānā.",
+      "items": [
+        {
+          "prompt": "Khette phalāni corentī dārikā kassakaṃ disvā bhāyitvā dhāvituṃ ārabhi.",
+          "answer": "The girl stealing fruits in the field saw the farmer, got frightened and started to run.",
+          "alts": ["The girl who was stealing fruits in the field, seeing the farmer, became frightened and began to run.", "Having seen the farmer, the girl stealing fruits in the field was frightened and began to run.", "The girl stealing fruit in the field saw the farmer and, frightened, started to run."]
+        },
+        {
+          "prompt": "Buddhassa sāvakena desitaṃ dhammaṃ sutvā yuvati saccaṃ adhigantuṃ icchantī ammāya saddhiṃ mantesi.",
+          "answer": "Having heard the dhamma preached by the Buddha's disciple, the young woman, wishing to realize the truth, consulted with her mother.",
+          "alts": ["The young woman, having heard the dhamma preached by a disciple of the Buddha and wishing to attain the truth, discussed with her mother.", "Hearing the dhamma taught by the Buddha's disciple, the maiden, wishing to understand the truth, talked with her mother."]
+        },
+        {
+          "prompt": "Sayantaṃ sunakhaṃ āmasantī kumārī gehadvāre nisinnā hoti.",
+          "answer": "The girl touching the sleeping dog is seated at the door of the house.",
+          "alts": ["The girl is sitting at the door of the house touching the dog that is sleeping.", "The girl, touching the sleeping dog, is seated at the house door.", "The girl stroking the sleeping dog sits at the door of the house."]
+        },
+        {
+          "prompt": "Rājinī nārīhi puṭṭhe pañhe vyakarontī sabhāyaṃ nisinnā parisaṃ āmantetvā kathaṃ kathesi.",
+          "answer": "The queen, seated in the assembly and explaining the questions asked by the women, addressed the retinue and made a speech.",
+          "alts": ["Seated in the assembly explaining the questions asked by the women, the queen addressed the retinue and spoke.", "The queen sitting in the assembly, answering the questions asked by the women, called the retinue and gave a talk."]
+        },
+        {
+          "prompt": "Aṭaviṃ gantvā rukkhaṃ chinditvā sākhāyo ākaḍḍhantiyo itthiyo sigāle disvā bhāyiṃsu.",
+          "answer": "The women who went to the forest, cut a tree and were dragging the branches saw jackals and were frightened.",
+          "alts": ["Having gone to the forest and cut a tree, the women dragging the branches saw jackals and got frightened.", "The women, having gone to the forest and cut down a tree, saw jackals while dragging the branches and were afraid."]
+        },
+        {
+          "prompt": "Gehadvāre nisīditvā dussaṃ sibbantī bhaginī gītaṃ gāyati.",
+          "answer": "The sister sits at the door of the house sewing a cloth and sings a song.",
+          "alts": ["Sitting at the house door and sewing cloth, the sister sings a song.", "The sister, sitting at the door of the house sewing a cloth, sings a song."]
+        },
+        {
+          "prompt": "Asappuriso pāpakammāni paṭicchādetvā upāsakehi saddhiṃ sallapanto vihārasmiṃ āsane nisinno hoti.",
+          "answer": "The wicked man, having concealed his evil deeds, is seated on a seat in the monastery talking with the lay devotees.",
+          "alts": ["Having hidden his evil deeds, the wicked man sits on a seat in the monastery conversing with the lay devotees.", "The wicked man is seated in the monastery on a seat, talking with the lay devotees, having concealed his evil deeds."]
+        },
+        {
+          "prompt": "Sāṭakena veṭhetvā nilīyitaṃ suvaṇṇaṃ passituṃ ākaṅkhamānā yuvati ovarakassa (room) dvāraṃ vivari.",
+          "answer": "The young woman, wishing to see the gold wrapped in cloth and hidden, opened the door of the bedroom.",
+          "alts": ["Wishing to see the gold wrapped in a cloth and hidden away, the young woman opened the door of the room.", "The young woman who wished to see the gold hidden, wrapped in cloth, opened the door of the bedroom."]
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "kind": "to_pali",
+      "instruction": "Translate into Pāli. Use a feminine present participle for “while doing …”.",
+      "items": [
+        {
+          "prompt": "Seated on the bed the girl drank the milk given by her mother.",
+          "answer": "Mañce nisinnā kaññā ammāya dinnaṃ khīraṃ pivi.",
+          "alts": ["Mañce nisinnā dārikā ammāya dinnaṃ khīraṃ pivi.", "Mañcasmiṃ nisinnā kaññā ammāya dinnaṃ khīraṃ pivi."]
+        },
+        {
+          "prompt": "Taking the pots (ghaṭe) and talking the women went to the river to bring water.",
+          "answer": "Ghaṭe gahetvā kathentiyo nāriyo udakaṃ ānetuṃ nadiṃ agamiṃsu.",
+          "alts": ["Ghaṭe gahetvā kathentiyo itthiyo udakaṃ ānetuṃ nadiṃ agamiṃsu.", "Ghaṭe gahetvā kathentiyo nāriyo udakaṃ ānetuṃ nadiṃ gamiṃsu."]
+        },
+        {
+          "prompt": "Without wishing to harass the bird the woman released him from the cage (pañjara).",
+          "answer": "Sakuṇaṃ viheṭhetuṃ anicchantī itthī taṃ pañjaramhā muñci.",
+          "alts": ["Sakuṇaṃ viheṭhetuṃ na icchantī itthī taṃ pañjaramhā muñci.", "Sakuṇaṃ viheṭhetuṃ anicchantī nārī taṃ pañjaramhā muñci."]
+        },
+        {
+          "prompt": "Unable (asakkoti) to pick the fruits from the tree the young girl called the farmer.",
+          "answer": "Rukkhamhā phalāni ocinituṃ asakkontī kumārī kassakaṃ pakkosi.",
+          "alts": ["Rukkhamhā phalāni ocinituṃ asakkontī dārikā kassakaṃ pakkosi."]
+        },
+        {
+          "prompt": "There is no (natthi) milk in the bowl of the crying child.",
+          "answer": "Rodantassa dārakassa patte khīraṃ natthi.",
+          "alts": ["Rodantassa dārakassa pattasmiṃ khīraṃ natthi."]
+        },
+        {
+          "prompt": "The girls who were singing under the tree started dancing.",
+          "answer": "Rukkhamūle gāyantiyo dārikāyo naccituṃ ārabhiṃsu.",
+          "alts": ["Rukkhamūle gāyantiyo kumāriyo naccituṃ ārabhiṃsu."]
+        }
+      ]
+    },
+    {
+      "id": "c",
+      "kind": "to_english",
+      "optional": true,
+      "instruction": "More practice: translate into English.",
+      "items": [
+        {
+          "prompt": "Sace tvaṃ mūlaṃ vissajjetuṃ iccheyyāsi, mā vatthaṃ kiṇāhi.",
+          "answer": "If you wish to spend money, do not buy cloth.",
+          "alts": ["If you want to spend money, don't buy clothes.", "If you would like to spend the money, do not buy cloth."]
+        },
+        {
+          "prompt": "Sace tumhe bhūpālassa dūtaṃ pesetha amacce pi ārocetha.",
+          "answer": "If you send the king's messenger, inform the ministers too.",
+          "alts": ["If you send the messenger of the king, inform the ministers also.", "If you send the king's messenger, tell the ministers as well."]
+        },
+        {
+          "prompt": "Kassako chinnā sākhāyo khettamhā nīharitvā aṭaviyaṃ pakkhipi.",
+          "answer": "The farmer took the cut branches out of the field and threw them into the forest.",
+          "alts": ["Having taken the cut branches out of the field, the farmer put them in the forest.", "The farmer removed the branches that had been cut from the field and threw them into the forest."]
+        },
+        {
+          "prompt": "Pokkharaṇiyā tīre (bank) ṭhatvā kadaliphalaṃ khādantī kaññā bhaginiyā dinnaṃ padumaṃ gaṇhi.",
+          "answer": "Standing on the bank of the pond and eating a banana, the girl took the lotus given by her sister.",
+          "alts": ["The girl, standing on the bank of the pond eating a banana, took the lotus given by her sister.", "Standing at the edge of the pond and eating a banana, the girl took the lotus given by the sister."]
+        },
+        {
+          "prompt": "Amhākaṃ (our) hatthapādesu vīsati (twenty) aṅguliyo santi.",
+          "answer": "There are twenty fingers on our hands and feet.",
+          "alts": ["We have twenty fingers and toes on our hands and feet.", "On our hands and feet there are twenty fingers."]
+        },
+        {
+          "prompt": "Rattiyā gehā nikkhamituṃ bhāyantī kaññā dvāraṃ na vivari.",
+          "answer": "The girl, afraid to go out of the house at night, did not open the door.",
+          "alts": ["Being afraid to leave the house at night, the girl did not open the door.", "The girl who feared to go out of the house at night did not open the door."]
+        },
+        {
+          "prompt": "Sace tvaṃ yaṭṭhiyā kukkuraṃ pahareyyāsi so ḍaseyya.",
+          "answer": "If you hit the dog with a stick, it would bite.",
+          "alts": ["If you strike the dog with a stick, it will bite you.", "If you would hit the dog with a stick, he might bite."]
+        },
+        {
+          "prompt": "Mayaṃ sappurisā bhavituṃ ākaṅkhamānā samaṇe upasaṅkamma dhammaṃ sutvā kusalaṃ kātuṃ ārabhimha.",
+          "answer": "Wishing to become good men, we approached the monks, heard the dhamma and began to do good.",
+          "alts": ["We, wishing to be good men, went to the monks, heard the dhamma and started to do good deeds.", "Having approached the monks wishing to become good men and heard the dhamma, we began to do good."]
+        },
+        {
+          "prompt": "Pāpakammehi anubandhitā asappurisā corā niraye (purgatory) uppajjitvā dukkhaṃ vindanti.",
+          "answer": "Wicked thieves pursued by their evil deeds are born in hell and experience suffering.",
+          "alts": ["The wicked thieves, followed by their evil deeds, are born in purgatory and experience suffering.", "Evil thieves haunted by evil deeds are reborn in hell and suffer."]
+        },
+        {
+          "prompt": "Mā puññaṃ parivajjetvā pāpaṃ karotha, sace kareyyātha manussalokamhā cavitvā dukkhaṃ vindissatha.",
+          "answer": "Do not avoid merit and do evil; if you do, after departing from the human world you will experience suffering.",
+          "alts": ["Do not avoid good and do evil; if you were to do so, having departed from the human world you will experience suffering.", "Do not shun merit and commit evil. If you do, you will suffer after leaving the human world."]
+        },
+        {
+          "prompt": "Sace tumhe sagge uppajjitvā modituṃ patthetha puññāni karotha.",
+          "answer": "If you wish to be born in heaven and rejoice, do meritorious deeds.",
+          "alts": ["If you aspire to be born in heaven and be happy, do good deeds.", "If you wish to be reborn in heaven and enjoy, do meritorious deeds."]
+        },
+        {
+          "prompt": "Saccaṃ ñātuṃ ussahantā brāhmaṇā sahāyakehi saha mantayiṃsu.",
+          "answer": "The brahmins who tried to know the truth consulted with their friends.",
+          "alts": ["Brahmins trying to know the truth discussed with their friends.", "The brahmins, striving to know the truth, took counsel with their friends."]
+        },
+        {
+          "prompt": "Nāriyā pañjare (cage) pakkhittā sukā kadaliphalaṃ khādantā nisinnā honti.",
+          "answer": "The parrots put in a cage by the woman sit eating bananas.",
+          "alts": ["The parrots placed in the cage by the woman are sitting eating bananas.", "The parrots put into a cage by the woman sit and eat bananas."]
+        },
+        {
+          "prompt": "Goṇaṃ viheṭhetuṃ na icchanto vāṇijo sakaṭamhā bhaṇḍāni nīharitvā bhūmiyaṃ nikkhipitvā kassakaṃ ārocesi.",
+          "answer": "The merchant, not wishing to harass the ox, took the goods out of the cart, put them on the ground and informed the farmer.",
+          "alts": ["Not wishing to trouble the ox, the merchant took the goods from the cart, placed them on the ground and told the farmer.", "The merchant, who did not want to harass the ox, unloaded the goods from the cart, put them on the ground and informed the farmer."]
+        },
+        {
+          "prompt": "Aṭaviyaṃ viharantā migā ca goṇā ca varāhā ca sīhamhā bhāyanti.",
+          "answer": "Deer, oxen and boars living in the forest are afraid of the lion.",
+          "alts": ["The deer, oxen and boars living in the forest fear the lion.", "Deer, oxen and pigs dwelling in the forest are frightened of the lion."]
+        },
+        {
+          "prompt": "Samaṇā saddhāya upāsakehi dinnaṃ bhuñjitvā saccaṃ adhigantuṃ vāyamantā sīlāni rakkhanti.",
+          "answer": "Monks, having eaten what lay devotees gave with faith, keep the precepts, striving to attain the truth.",
+          "alts": ["The monks, who have eaten the food given with faith by the lay devotees, observe the precepts while trying to attain the truth.", "Having eaten what was given by lay devotees with faith, the monks keep the precepts striving to realize the truth."]
+        },
+        {
+          "prompt": "Rattiyā nikkhantā doṇi nadiṃ taritvā pabhāte (in the morning) dīpaṃ pāpuṇi.",
+          "answer": "The boat that set out at night crossed the river and reached the island in the morning.",
+          "alts": ["The boat which left at night crossed the river and arrived at the island in the morning.", "Having set out at night and crossed the river, the boat reached the island in the morning."]
+        },
+        {
+          "prompt": "Gehassa chāyāya ṭhatvā dārikāya bhūmiyaṃ nikkhittaṃ odanaṃ sunakho khādituṃ ārabhi.",
+          "answer": "Standing in the shade of the house, the dog began to eat the rice put on the ground by the girl.",
+          "alts": ["The dog, standing in the shadow of the house, began to eat the rice that the girl had put on the ground.", "Having stood in the shade of the house, the dog started to eat the rice placed on the ground by the girl."]
+        },
+        {
+          "prompt": "Bhariyāya nāḷiyā mitaṃ dhaññaṃ ādāya kassako āpaṇaṃ gato hoti.",
+          "answer": "The farmer has gone to the shop taking the grain measured by his wife with a measure.",
+          "alts": ["The farmer has gone to the market taking the grain measured by the wife with a nāḷi.", "Taking the grain measured by his wife in a nāḷi, the farmer has gone to the shop."]
+        },
+        {
+          "prompt": "Uḍḍente kāke disvā vālukāya ca udakena ca kīḷantī dārikā hasamānā dhāvi.",
+          "answer": "Seeing the crows flying, the girl playing with sand and water ran laughing.",
+          "alts": ["The girl who was playing with sand and water saw crows flying and ran, laughing.", "Having seen the flying crows, the girl playing with sand and water ran laughing."]
+        },
+        {
+          "prompt": "Rathaṃ pājetuṃ (to drive) uggaṇhanto puriso dakkho (clever) rathācariyo bhavituṃ vāyami.",
+          "answer": "The man learning to drive a chariot tried to become a clever chariot teacher.",
+          "alts": ["The man who was learning to drive a chariot tried to become a skilful chariot-teacher.", "Learning to drive a chariot, the man tried to become a clever teacher of chariot-driving."]
+        },
+        {
+          "prompt": "Vivaṭamhā dvāramhā nikkhantā kumārā pañjarehi muttā sakuṇā viya (like) uyyānaṃ dhāviṃsu.",
+          "answer": "The boys who came out through the open door ran to the park like birds freed from cages.",
+          "alts": ["The boys who came out of the open door ran to the park like birds released from cages.", "The boys, having come out of the open door, ran into the park like birds let out of their cages."]
+        }
+      ]
+    },
+    {
+      "id": "d",
+      "kind": "to_pali",
+      "optional": true,
+      "instruction": "More practice: translate into Pāli.",
+      "items": [
+        {
+          "prompt": "Being chased by the hunter and his dogs the deer ran into the forest.",
+          "answer": "Luddakena ca sunakhehi ca anubandhitā migā aṭaviṃ dhāviṃsu.",
+          "alts": ["Luddakena ca sunakhehi ca anubandhitā migā araññaṃ dhāviṃsu."]
+        },
+        {
+          "prompt": "Wishing to get profit the women sold garments in shops.",
+          "answer": "Lābhaṃ labhituṃ icchantiyo nāriyo āpaṇesu vatthāni vikkiṇiṃsu.",
+          "alts": ["Lābhaṃ labhituṃ icchantiyo itthiyo āpaṇesu vatthāni vikkiṇiṃsu."]
+        },
+        {
+          "prompt": "In order to buy oil (tela) to light lamps the boy went from shop to shop.",
+          "answer": "Dīpe jāletuṃ telaṃ kiṇituṃ kumāro āpaṇā āpaṇaṃ agami.",
+          "alts": ["Dīpe jāletuṃ telaṃ kiṇituṃ dārako āpaṇā āpaṇaṃ agami."]
+        },
+        {
+          "prompt": "I gave the box to the girl sitting in the shade of the tree.",
+          "answer": "Ahaṃ rukkhassa chāyāyaṃ nisinnāya kumāriyā mañjūsaṃ adāsiṃ.",
+          "alts": ["Ahaṃ rukkhassa chāyāyaṃ nisinnāya kaññāya mañjūsaṃ adāsiṃ."]
+        },
+        {
+          "prompt": "The girls laughed pulling the creeper from the tree.",
+          "answer": "Dārikāyo rukkhamhā lataṃ ākaḍḍhantiyo hasiṃsu.",
+          "alts": ["Dārikāyo rukkhamhā latāyo ākaḍḍhantiyo hasiṃsu."]
+        },
+        {
+          "prompt": "They who oppress women and children are wicked men.",
+          "answer": "Nāriyo ca dārake ca pīḷentā asappurisā honti.",
+          "alts": ["Itthiyo ca dārake ca pīḷentā asappurisā honti."]
+        },
+        {
+          "prompt": "We see with our eyes the rays of the sun falling on the ground.",
+          "answer": "Mayaṃ nayanehi bhūmiyaṃ patantiyo suriyassa rasmiyo passāma.",
+          "alts": ["Mayaṃ nayanehi suriyassa bhūmiyaṃ patantiyo rasmiyo passāma."]
+        },
+        {
+          "prompt": "Hitting with a stick the woman killed the serpent entering the house.",
+          "answer": "Yaṭṭhiyā paharantī itthī gehaṃ pavisantaṃ sappaṃ māresi.",
+          "alts": ["Yaṭṭhiyā paharantī nārī gehaṃ pavisantaṃ sappaṃ māresi."]
+        },
+        {
+          "prompt": "Putting fruits and flowers in boxes sisters sat at the open door.",
+          "answer": "Mañjūsāsu phalāni ca pupphāni ca pakkhipantiyo bhaginiyo vivaṭe dvāre nisīdiṃsu.",
+          "alts": ["Mañjūsāsu phalāni ca pupphāni ca pakkhipantiyo bhaginiyo vivaṭamhi dvāre nisīdiṃsu."]
+        },
+        {
+          "prompt": "If you (sg.) will come out of water and protect the child I will step into the pond and bathe.",
+          "answer": "Sace tvaṃ udakā uttaritvā dārakaṃ rakkheyyāsi, ahaṃ pokkharaṇiṃ otaritvā nahāyeyyāmi.",
+          "alts": ["Sace tvaṃ udakamhā uttaritvā dārakaṃ rakkheyyāsi, ahaṃ pokkharaṇiṃ otaritvā nahāyeyyāmi."]
+        },
+        {
+          "prompt": "We got angry with the women committing evil and left the hall.",
+          "answer": "Mayaṃ pāpaṃ karontīnaṃ nārīnaṃ kujjhitvā sālāya nikkhamimha.",
+          "alts": ["Mayaṃ pāpaṃ karontīnaṃ itthīnaṃ kujjhitvā sālāya nikkhamimha."]
+        },
+        {
+          "prompt": "Do not shoot the cows and deer roaming in the park, the king and queen will get angry.",
+          "answer": "Uyyāne āhiṇḍante gāvī ca mige ca mā vijjhatha, bhūpālo ca rājinī ca kujjhissanti.",
+          "alts": ["Uyyāne āhiṇḍante gāvī ca mige ca mā māretha, bhūpālo ca rājinī ca kujjhissanti."]
+        },
+        {
+          "prompt": "May the king and his ministers not oppress the people living in the island.",
+          "answer": "Bhūpālo amaccā ca dīpe vasante manusse mā pīḷentu.",
+          "alts": ["Bhūpālo ca amaccā ca dīpe vasante manusse mā pīḷentu."]
+        },
+        {
+          "prompt": "I gave rice to the starving dogs walking on the road.",
+          "answer": "Ahaṃ magge carantānaṃ khudāya pīḷitānaṃ sunakhānaṃ odanaṃ adāsiṃ.",
+          "alts": ["Ahaṃ magge carantānaṃ khudāya pīḷitānaṃ sunakhānaṃ bhattaṃ adāsiṃ."]
+        }
+      ]
+    }
+  ],
+  "reference": [
+    {
+      "label": "Base in -a",
+      "ending": "-nta / -māna; fem. -ntī / -mānā",
+      "example": "pacanta, pacantī"
+    },
+    {
+      "label": "Base in -e / -aya",
+      "ending": "-nta on -e; -māna on -aya",
+      "example": "corenta, corayamāna, corentī"
+    },
+    {
+      "label": "Base in -nā",
+      "ending": "shortened: -na- + -nta / -māna",
+      "example": "kiṇanta, kiṇamāna, kiṇantī"
+    },
+    {
+      "label": "Feminine in -ntī",
+      "ending": "declined like nadī",
+      "example": "pacantī, pacantiṃ, pacantiyā"
+    },
+    {
+      "label": "Feminine in -mānā",
+      "ending": "declined like vanitā",
+      "example": "pacamānā, pacamānāya"
+    },
+    {
+      "label": "Agreement",
+      "ending": "gender · number · case",
+      "example": "bhattaṃ pacantiyā ammāya"
+    }
+  ],
+  "summary": "Present participle on every base · feminine -ntī (like nadī) and -mānā (like vanitā) · agrees in gender, number and case"
+}

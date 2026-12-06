@@ -1,0 +1,473 @@
+{
+  "id": "l23",
+  "number": 23,
+  "chapter": 4,
+  "title": "The Causative",
+  "subtitle": "Making someone act · -e / -āpe: pāceti, pacāpeti · the agent in the accusative or instrumental",
+  "tags": ["Verb form", "Causative"],
+  "minutes": 25,
+  "published": false,
+  "revision": {
+    "title": "Quick Revision — Lesson XXII",
+    "summaryHtml": "The <strong>future passive participle</strong> is made with <strong>-tabba</strong> or <strong>-anīya</strong>: <em>pacitabba / pacanīya, kātabba / karaṇīya, dātabba, daṭṭhabba</em>. It means “must be, should be, fit to be …”, agrees with its noun, and the doer stands in the instrumental: <em>kassakena kātabbaṃ kammaṃ</em>.",
+    "connectionHtml": "<strong>Connection:</strong> So far the subject <em>does</em> the action itself. The <strong>causative</strong> adds a second person: the subject <em>gets someone to do</em> the action — <em>ammā bhaginiṃ bhattaṃ pacāpeti</em> “mother gets the sister to cook rice”.",
+    "questions": [
+      {
+        "q": "“Monks should be saluted by lay devotees” in Pāli?",
+        "a": "<strong>Upāsakehi samaṇā vanditabbā honti.</strong>"
+      },
+      {
+        "q": "Future passive participles of <em>karoti</em> and <em>dadāti</em>?",
+        "a": "<strong>kātabba / karaṇīya</strong>; <strong>dātabba</strong>."
+      },
+      {
+        "q": "In which case is the doer of a -tabba participle?",
+        "a": "The <strong>instrumental</strong>."
+      }
+    ]
+  },
+  "teach": [
+    {
+      "id": "causative",
+      "title": "The causative",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "eyebrow": "Grammar — Part A",
+          "html": "Forming the causative"
+        },
+        {
+          "type": "prose",
+          "html": "A <strong>causative</strong> verb says that the subject <em>causes</em> or <em>gets</em> someone else to act. It is made by adding <strong>-e / -aya</strong> or <strong>-āpe / -āpaya</strong> to the root or base. Sometimes the root vowel is strengthened (<em>pac- → pāc-</em>, <em>kar- → kār-</em>). A base already in <strong>-e / -aya</strong> always takes <strong>-āpe / -āpaya</strong>: <em>coreti → corāpeti</em>."
+        },
+        {
+          "type": "table",
+          "caption": "Causatives",
+          "head": ["Verb", "Causative", "Meaning"],
+          "rows": [
+            [
+              "<span class=\"pali\">pacati</span>",
+              "<span class=\"pali\">pāceti / pācayati · pacāpeti / pācāpayati</span>",
+              "gets (someone) to cook"
+            ],
+            [
+              "<span class=\"pali\">bhuñjati</span>",
+              "<span class=\"pali\">bhojeti · bhojāpeti</span>",
+              "feeds"
+            ],
+            [
+              "<span class=\"pali\">coreti</span>",
+              "<span class=\"pali\">corāpeti / corāpayati</span>",
+              "gets (someone) to steal"
+            ],
+            [
+              "<span class=\"pali\">kiṇāti</span>",
+              "<span class=\"pali\">kiṇāpeti / kiṇāpayati</span>",
+              "gets (someone) to buy"
+            ],
+            [
+              "<span class=\"pali\">karoti</span>",
+              "<span class=\"pali\">kāreti / kārāpayati</span>",
+              "gets (something) made / built"
+            ],
+            [
+              "<span class=\"pali\">dadāti / deti</span>",
+              "<span class=\"pali\">dāpeti / dāpayati</span>",
+              "gets (someone) to give"
+            ],
+            [
+              "<span class=\"pali\">chindati</span>",
+              "<span class=\"pali\">chindāpeti / chedāpeti</span>",
+              "gets (something) cut"
+            ],
+            [
+              "<span class=\"pali\">nisīdati</span>",
+              "<span class=\"pali\">nisīdāpeti</span>",
+              "seats"
+            ]
+          ]
+        },
+        {
+          "type": "conjugation",
+          "word": "pacāpeti",
+          "tense": "pres",
+          "pronouns": false,
+          "caption": "pacāpeti — gets (someone) to cook"
+        },
+        {
+          "type": "callout",
+          "html": "The causative verb is conjugated like any verb in <em>-e</em> (<em>deseti</em>): <em>pacāpesi, pacāpessati, pacāpetvā, pacāpetuṃ</em>. The past participle is <em>pacāpita</em> / <em>kārāpita</em>."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "eyebrow": "Grammar — Part B",
+          "html": "The one who is made to act"
+        },
+        {
+          "type": "prose",
+          "html": "In a causative sentence the <strong>agent</strong> — the person who actually carries out the action — stands in the <strong>accusative or the instrumental</strong>: <em>Ammā <u>bhaginiṃ</u> bhattaṃ pacāpeti</em> or <em>ammā <u>bhaginiyā</u> bhattaṃ pacāpeti</em>. The thing done keeps its own case (here <em>bhattaṃ</em>, accusative)."
+        },
+        {
+          "type": "pairs",
+          "items": [
+            {
+              "pali": "Ammā bhagin<span class=\"decl-ending\">iṃ</span> bhattaṃ pacāpeti.",
+              "english": "Mother gets the sister to cook rice."
+            },
+            {
+              "pali": "Vejjo putt<span class=\"decl-ending\">ena</span> āpaṇamhā khīraṃ kiṇāpesi.",
+              "english": "The doctor got his son to buy milk from the market."
+            },
+            {
+              "pali": "Upāsakā amacc<span class=\"decl-ending\">ena</span> samaṇānaṃ vihāraṃ kārāpesuṃ.",
+              "english": "Lay devotees got the minister to build a monastery for the monks."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "html": "When the base verb is <em>already</em> done to someone (as with <em>bhuñjati</em> → <em>bhojeti</em>), the person is the object: <em>bhūpālo samaṇe bhojāpesi</em> “the king fed the monks”. And <em>kārāpita</em> works as an adjective: <em>sappurisena kārāpitesu vihāresu</em> “in the monasteries caused to be built by the good man”."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "html": "Common mistakes"
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Ammā bhaginī bhattaṃ pacāpeti.",
+              "right": "Ammā bhaginiṃ / bhaginiyā bhattaṃ pacāpeti.",
+              "why": "The agent of a causative is accusative or instrumental, never nominative: the nominative is the one who gives the order."
+            },
+            {
+              "wrong": "Vāṇijo rukkhe chindati (meaning “he had trees cut”).",
+              "right": "Vāṇijo rukkhe chindāpeti.",
+              "why": "<em>chindati</em> says the merchant cuts them himself. To say he got someone to cut, use the causative."
+            },
+            {
+              "wrong": "Corāpetvā (for “having stolen”).",
+              "right": "Coretvā.",
+              "why": "<em>corāpetvā</em> means “having got (someone) to steal”. Use the plain gerund when the subject acts alone."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "group": "Neuter nouns",
+      "pali": ["khaṇḍa"],
+      "english": ["piece"]
+    },
+    {
+      "group": "Neuter nouns",
+      "pali": ["sippa"],
+      "english": ["arts and science"]
+    },
+    {
+      "group": "Verbs",
+      "pali": ["coreti"],
+      "english": ["steals"]
+    }
+  ],
+  "examples": [
+    {
+      "pali": "Ammā bhagin<span class=\"decl-ending\">iṃ</span> bhattaṃ pac<span class=\"decl-ending\">āpeti</span>.",
+      "english": "Mother gets the sister to cook rice."
+    },
+    {
+      "pali": "Bhūpālo samaṇe ca yācake ca bhoj<span class=\"decl-ending\">āpesi</span>.",
+      "english": "The king fed the recluses and beggars."
+    },
+    {
+      "pali": "Coro mittena kakacaṃ cor<span class=\"decl-ending\">āpetvā</span> vanaṃ dhāvi.",
+      "english": "The thief ran to the forest, having got a friend to steal a saw."
+    },
+    {
+      "pali": "Vejjo puttena āpaṇamhā khīraṃ kiṇ<span class=\"decl-ending\">āpesi</span>.",
+      "english": "The doctor got his son to buy milk from the market."
+    },
+    {
+      "pali": "Upāsakā amaccena samaṇānaṃ vihāraṃ kār<span class=\"decl-ending\">āpesuṃ</span>.",
+      "english": "Lay devotees got the minister to build a monastery for the monks."
+    },
+    {
+      "pali": "Yuvati bhaginiyā ācariyassa mūlaṃ d<span class=\"decl-ending\">āpetvā</span> sippaṃ uggaṇhi.",
+      "english": "The maiden got her sister to give money to the teacher and learnt an art."
+    },
+    {
+      "pali": "Brāhmaṇo coraṃ / corena saccaṃ bhās<span class=\"decl-ending\">āpetuṃ</span> vāyami.",
+      "english": "The brahmin tried to make the thief speak the truth."
+    }
+  ],
+  "sentences": [
+    {
+      "type": "sentence",
+      "dir": "p2e",
+      "pali": ["Ammā bhaginiṃ bhattaṃ pacāpeti."],
+      "english": ["Mother gets the sister to cook rice.", "The mother has her sister cook the rice."]
+    },
+    {
+      "type": "sentence",
+      "dir": "p2e",
+      "pali": ["Bhūpālo amacce vihāraṃ kārāpesi."],
+      "english": ["The king had the ministers build a monastery.", "The king got a monastery built by the ministers."]
+    },
+    {
+      "type": "sentence",
+      "dir": "p2e",
+      "pali": ["Vāṇijo rukkhe chindāpesi."],
+      "english": ["The merchant had the trees cut.", "The merchant got the trees cut down."]
+    },
+    {
+      "type": "sentence",
+      "dir": "p2e",
+      "pali": ["Upāsakā samaṇe bhojāpesuṃ."],
+      "english": ["The lay devotees fed the monks.", "The lay devotees gave the monks food."]
+    },
+    {
+      "type": "sentence",
+      "dir": "e2p",
+      "pali": ["Ammā dārikaṃ khīraṃ pāyeti.", "Ammā dārikāya khīraṃ pāyeti."],
+      "english": ["The mother gives the girl milk to drink."]
+    },
+    {
+      "type": "sentence",
+      "dir": "e2p",
+      "pali": ["Vāṇijo puttena bhaṇḍāni kiṇāpesi.", "Vāṇijo putte bhaṇḍāni kiṇāpesi."],
+      "english": ["The merchant got his son to buy goods."]
+    },
+    {
+      "type": "sentence",
+      "dir": "e2p",
+      "pali": ["Coro mittena kakacaṃ corāpesi.", "Coro mittaṃ kakacaṃ corāpesi."],
+      "english": ["The thief got a friend to steal a saw."]
+    },
+    {
+      "type": "sentence",
+      "dir": "e2p",
+      "pali": ["Samaṇo upāsake dhammaṃ desāpesi.", "Samaṇo upāsakehi dhammaṃ desāpesi."],
+      "english": ["The monk got the lay devotees to preach the doctrine."]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a",
+      "kind": "to_english",
+      "instruction": "Translate into English. The causative: “gets someone to …, has something done”.",
+      "items": [
+        {
+          "prompt": "Ammā samaṇehi asappurise putte anusāsāpesi.",
+          "answer": "The mother got the monks to admonish her wicked sons.",
+          "alts": ["The mother had the monks advise her bad sons.", "The mother had her wicked sons instructed by the monks."]
+        },
+        {
+          "prompt": "Tumhe manusse pīḷente core āmantāpetvā ovadatha.",
+          "answer": "You have the thieves who oppress people summoned and admonish them.",
+          "alts": ["Having had the thieves who torment people called, you advise them.", "You get the thieves who oppress men summoned and then admonish them."]
+        },
+        {
+          "prompt": "Vāṇijo kassakena rukkhe chindāpetvā / chedāpetvā sakaṭena nagaraṃ netvā vikkiṇi.",
+          "answer": "The merchant had the farmer cut the trees, took them to the city by cart and sold them.",
+          "alts": ["Having got the farmer to cut down the trees and taken them to the city in a cart, the merchant sold them.", "The merchant got the trees cut by the farmer, carried them to the city by cart and sold them."]
+        },
+        {
+          "prompt": "Samaṇo upāsake sannipātāpetvā dhammaṃ desesi.",
+          "answer": "The monk, having got the lay devotees to assemble, preached the dhamma.",
+          "alts": ["The monk had the lay devotees gathered together and preached the doctrine.", "Having assembled the lay devotees, the monk taught the dhamma."]
+        },
+        {
+          "prompt": "Mātulo kumārehi pupphāni ca phalāni ca ocināpesi.",
+          "answer": "The uncle had the boys pick flowers and fruits.",
+          "alts": ["The uncle got the boys to pick flowers and fruits.", "The maternal uncle made the boys gather flowers and fruits."]
+        },
+        {
+          "prompt": "Dārikā sunakhaṃ pokkharaṇiṃ otarāpesi.",
+          "answer": "The girl made the dog go down into the pond.",
+          "alts": ["The girl got the dog to descend into the pond.", "The girl caused the dog to go down to the pond."]
+        },
+        {
+          "prompt": "Amacco vāṇije ca kassake ca pakkosāpetvā pucchissati.",
+          "answer": "The minister will have the merchants and farmers summoned and question them.",
+          "alts": ["Having summoned the merchants and farmers, the minister will ask them.", "The minister, having got the merchants and the farmers called, will question them."]
+        },
+        {
+          "prompt": "Kaññāhi āhaṭāni pupphāni vanitāyo āsiñcāpesuṃ.",
+          "answer": "The women had the flowers brought by the girls sprinkled.",
+          "alts": ["The women got the flowers brought by the girls sprinkled (with water).", "The women had the flowers that the girls had brought sprinkled."]
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "kind": "to_pali",
+      "instruction": "Translate into Pāli. Use a causative verb; put the one made to act in the accusative or instrumental.",
+      "items": [
+        {
+          "prompt": "The wicked man gets his sons to shoot birds.",
+          "answer": "Asappuriso puttehi sakuṇe vijjhāpeti.",
+          "alts": ["Asappuriso putte sakuṇe vijjhāpeti.", "Asappuriso puttehi sakuṇe vijjhāpenti."]
+        },
+        {
+          "prompt": "The lay devotees will get the monk to preach the doctrine.",
+          "answer": "Upāsakā samaṇena dhammaṃ desāpessanti.",
+          "alts": ["Upāsakā samaṇaṃ dhammaṃ desāpessanti."]
+        },
+        {
+          "prompt": "Women get their children to honour the Buddha’s disciples.",
+          "answer": "Itthiyo puttehi buddhassa sāvake vandāpenti.",
+          "alts": ["Itthiyo putte buddhassa sāvake vandāpenti.", "Vanitāyo puttehi buddhassa sāvake vandāpenti."]
+        },
+        {
+          "prompt": "The young woman will get her sister to speak at the assembly.",
+          "answer": "Yuvati bhaginiṃ sabhāyaṃ bhāsāpessati.",
+          "alts": ["Yuvati bhaginiyā sabhāyaṃ bhāsāpessati."]
+        },
+        {
+          "prompt": "The farmer caused the tree to fall into the pit.",
+          "answer": "Kassako rukkhaṃ āvāṭe pātesi.",
+          "alts": ["Kassako rukkhaṃ āvāṭe patāpesi."]
+        },
+        {
+          "prompt": "You (pl.) will get the flowers sprinkled with water.",
+          "answer": "Tumhe pupphāni udakena āsiñcāpessatha.",
+          "alts": ["Tumhe udakena pupphāni āsiñcāpessatha."]
+        }
+      ]
+    },
+    {
+      "id": "c",
+      "kind": "to_english",
+      "optional": true,
+      "instruction": "More practice: translate into English.",
+      "items": [
+        {
+          "prompt": "Bhariyāya kātabbaṃ kammaṃ ahaṃ karomi.",
+          "answer": "I do the work that should be done by my wife.",
+          "alts": ["I do the work which is to be done by the wife.", "I myself do the work that my wife ought to do."]
+        },
+        {
+          "prompt": "Luddako mittena migaṃ vijjhitvā mārāpesi.",
+          "answer": "The hunter shot the deer and got his friend to kill it.",
+          "alts": ["Having shot the deer, the hunter had his friend kill it.", "The hunter pierced a deer and had it killed by a friend."]
+        },
+        {
+          "prompt": "Brāhmaṇo ācāriyena kumāriṃ dhammaṃ uggaṇhāpesi.",
+          "answer": "The brahmin got the teacher to teach the girl the dhamma.",
+          "alts": ["The brahmin had the teacher make the girl learn the doctrine.", "The brahmin had the girl taught the dhamma by the teacher."]
+        },
+        {
+          "prompt": "Ammā dārikaṃ khīraṃ pāyetvā mañce sayāpesi.",
+          "answer": "The mother gave the girl milk to drink and put her to bed.",
+          "alts": ["Having made the girl drink milk, the mother laid her on the bed.", "The mother, having given the girl milk to drink, made her lie on the bed."]
+        },
+        {
+          "prompt": "Vāṇijā assehi bhaṇḍāni gāhāpetvā vikkiṇituṃ nagaraṃ gamiṃsu.",
+          "answer": "The merchants made the horses carry the goods and went to the city to sell them.",
+          "alts": ["Having got the horses to take the goods, the merchants went to the city to sell.", "The merchants, having had the goods taken by horses, went to the city to sell them."]
+        },
+        {
+          "prompt": "Vanitā sahāyakena rukkhassa sākhāyo ākaḍḍhāpetvā gehaṃ nesi.",
+          "answer": "The woman had her friend drag the branches of the tree and took them home.",
+          "alts": ["Having got her friend to pull the branches of the tree, the woman took them home.", "The woman got a friend to haul the tree's branches and carried them to the house."]
+        },
+        {
+          "prompt": "Ammā puttena gehaṃ āgataṃ samaṇaṃ vandāpesi.",
+          "answer": "The mother got her son to salute the monk who had come to the house.",
+          "alts": ["The mother made her son pay respect to the monk who had come home.", "The mother had the monk who had come to the house saluted by her son."]
+        },
+        {
+          "prompt": "Upāsakā samaṇe āsanesu nisīdāpetvā bhojāpesuṃ.",
+          "answer": "The lay devotees seated the monks on seats and fed them.",
+          "alts": ["Having made the monks sit on the seats, the lay devotees fed them.", "The lay devotees had the monks sit on the seats and gave them food."]
+        },
+        {
+          "prompt": "Bhaginī bhinnapattassa khaṇḍāni (pieces) āmasantī rodantī gehadvāre aṭṭhāsi.",
+          "answer": "The sister stood at the door of the house touching the pieces of the broken bowl and weeping.",
+          "alts": ["Touching the pieces of the broken bowl and weeping, the sister stood at the house door.", "The sister stood weeping at the house door, touching the pieces of the broken bowl."]
+        },
+        {
+          "prompt": "Udakaṃ āharituṃ gacchantiyo nāriyo sallapantiyo rukkhamūlesu patitāni kusumāni oloketvā modiṃsu.",
+          "answer": "The women going to fetch water, chatting, looked at the flowers fallen at the foot of the trees and rejoiced.",
+          "alts": ["Women going to bring water, conversing, saw the flowers that had fallen at the tree roots and were glad.", "The women on their way to fetch water chatted, looked at the flowers lying at the roots of the trees and were happy."]
+        },
+        {
+          "prompt": "Luddako tuṇḍena phalaṃ ocinituṃ vāyamantaṃ suvaṃ sarena vijjhi.",
+          "answer": "The hunter shot with an arrow the parrot that was trying to pick a fruit with its beak.",
+          "alts": ["The hunter pierced with an arrow the parrot striving to pluck the fruit with its beak.", "With an arrow the hunter struck the parrot that was making an effort to pick fruit with its beak."]
+        },
+        {
+          "prompt": "Sappurisena kārāpitesu vihāresu samaṇā vasanti.",
+          "answer": "Monks live in the monasteries caused to be built by the good man.",
+          "alts": ["Monks dwell in the monasteries that the good man had built.", "The monks live in the monasteries built at the good man's instance."]
+        }
+      ]
+    },
+    {
+      "id": "d",
+      "kind": "to_pali",
+      "optional": true,
+      "instruction": "More practice: translate into Pāli.",
+      "items": [
+        {
+          "prompt": "The king got his ministers to build a monastery.",
+          "answer": "Bhūpālo amaccehi vihāraṃ kārāpesi.",
+          "alts": ["Bhūpālo amacce vihāraṃ kārāpesi."]
+        },
+        {
+          "prompt": "The queen will live in the palace which the king got built.",
+          "answer": "Rājinī bhūpālassa kārāpite pāsāde vasissati.",
+          "alts": ["Rājinī bhūpālena kārāpite pāsāde vasissati."]
+        },
+        {
+          "prompt": "The merchant got his wife to put the goods in boxes.",
+          "answer": "Vāṇijo bhariyāya bhaṇḍāni mañjūsāsu ṭhapāpesi.",
+          "alts": ["Vāṇijo bhariyaṃ bhaṇḍāni mañjūsāsu ṭhapāpesi."]
+        },
+        {
+          "prompt": "The brahmin got the Buddha’s disciple to preach to his people.",
+          "answer": "Brāhmaṇo buddhassa sāvakena manussānaṃ dhammaṃ desāpesi.",
+          "alts": ["Brāhmaṇo buddhassa sāvakaṃ manussānaṃ dhammaṃ desāpesi."]
+        }
+      ]
+    }
+  ],
+  "reference": [
+    {
+      "label": "Formation",
+      "ending": "-e / -aya · -āpe / -āpaya",
+      "example": "pāceti, pacāpeti"
+    },
+    {
+      "label": "Bases in -e",
+      "ending": "always -āpe",
+      "example": "coreti → corāpeti"
+    },
+    {
+      "label": "Root vowel",
+      "ending": "often strengthened",
+      "example": "pac- → pāc-, kar- → kār-"
+    },
+    {
+      "label": "The one made to act",
+      "ending": "accusative or instrumental",
+      "example": "bhaginiṃ / bhaginiyā"
+    },
+    {
+      "label": "Gerund / infinitive",
+      "ending": "-āpetvā / -āpetuṃ",
+      "example": "kārāpetvā, bhāsāpetuṃ"
+    },
+    {
+      "label": "Past participle",
+      "ending": "-āpita",
+      "example": "kārāpita"
+    }
+  ],
+  "summary": "-e / -āpe: the subject gets someone to act · the agent in the accusative or instrumental · pāceti, pacāpeti, bhojeti, kāreti, dāpeti · coreti → corāpeti"
+}

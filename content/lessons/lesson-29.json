@@ -1,0 +1,714 @@
+{
+  "id": "l29",
+  "number": 29,
+  "chapter": 5,
+  "title": "Neuter Nouns in -i and -u",
+  "subtitle": "aṭṭhi and cakkhu · akkhi, dadhi, madhu …",
+  "tags": ["Nouns", "Neuter", "-i nouns", "-u nouns"],
+  "minutes": 30,
+  "published": false,
+  "revision": {
+    "title": "Quick Revision — Lesson XXVIII",
+    "summaryHtml": "Agent nouns and relatives have two bases, <strong>-u</strong> and <strong>-ar</strong>: <em>satthā, satthāraṃ, satthārā, satthu, satthari</em>; plural <em>satthāro, satthārehi / satthūhi, satthārānaṃ / satthūnaṃ</em>. <em>Pitā, bhātā, mātā, dhītā, bhattā, nattā</em> follow the same pattern.",
+    "connectionHtml": "<strong>Connection:</strong> The neuter nouns in <strong>-i</strong> (<em>aṭṭhi</em>) and <strong>-u</strong> (<em>cakkhu</em>) are declined like the masculine <em>aggi</em> and <em>garu</em>, except in the nominative, vocative and accusative, which are the same in the neuter.",
+    "questions": [
+      {
+        "q": "“The father had his daughter salute the teacher”?",
+        "a": "<strong>Pitā dhītaraṃ satthāraṃ vandāpesi.</strong>"
+      },
+      {
+        "q": "Nominative plural of <em>satthu</em> and of <em>mātu</em>?",
+        "a": "<strong>satthāro; mātaro</strong>."
+      },
+      {
+        "q": "“Of the brother” in Pāli?",
+        "a": "<strong>bhātu / bhātuno / bhātussa</strong>."
+      }
+    ]
+  },
+  "teach": [
+    {
+      "id": "neuter-iu",
+      "title": "Neuter nouns in -i and -u",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "eyebrow": "Grammar — Part A",
+          "html": "Neuter nouns in <em>-i</em>: <em>aṭṭhi</em>"
+        },
+        {
+          "type": "prose",
+          "html": "A neuter noun in <strong>-i</strong> is declined like the masculine <em>aggi</em> except in the <strong>nominative, vocative and accusative</strong>, where the neuter has <em>aṭṭhi, aṭṭhiṃ</em> in the singular and <strong>aṭṭhī / aṭṭhīni</strong> in the plural. The locative singular has an extra form, <em>aṭṭhini</em>."
+        },
+        {
+          "type": "paradigm",
+          "word": "aṭṭhi",
+          "gender": "n"
+        },
+        {
+          "type": "table",
+          "caption": "Neuter nouns in -i",
+          "head": ["Pāli", "Meaning", "Pāli", "Meaning"],
+          "rows": [
+            [
+              "<span class=\"pali\">aṭṭhi</span>",
+              "bone, seed",
+              "<span class=\"pali\">akkhi</span>",
+              "eye"
+            ],
+            [
+              "<span class=\"pali\">vāri</span>",
+              "water",
+              "<span class=\"pali\">sappi</span>",
+              "ghee"
+            ],
+            [
+              "<span class=\"pali\">dadhi</span>",
+              "curds",
+              "<span class=\"pali\">acci</span>",
+              "flame"
+            ],
+            [
+              "<span class=\"pali\">satthi</span>",
+              "thigh",
+              "",
+              ""
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "eyebrow": "Grammar — Part B",
+          "html": "Neuter nouns in <em>-u</em>: <em>cakkhu</em>"
+        },
+        {
+          "type": "prose",
+          "html": "The neuter nouns in <strong>-u</strong> follow <em>garu</em>, with the same difference: <strong>cakkhu, cakkhuṃ</strong> in the singular and <strong>cakkhū / cakkhūni</strong> in the plural."
+        },
+        {
+          "type": "paradigm",
+          "word": "cakkhu",
+          "gender": "n"
+        },
+        {
+          "type": "table",
+          "caption": "Neuter nouns in -u",
+          "head": ["Pāli", "Meaning", "Pāli", "Meaning"],
+          "rows": [
+            [
+              "<span class=\"pali\">cakkhu</span>",
+              "eye",
+              "<span class=\"pali\">dhanu</span>",
+              "bow"
+            ],
+            [
+              "<span class=\"pali\">madhu</span>",
+              "honey",
+              "<span class=\"pali\">assu</span>",
+              "tear"
+            ],
+            [
+              "<span class=\"pali\">jāṇu / jaṇṇu</span>",
+              "knee",
+              "<span class=\"pali\">dāru</span>",
+              "firewood"
+            ],
+            [
+              "<span class=\"pali\">ambu</span>",
+              "water",
+              "<span class=\"pali\">vasu</span>",
+              "wealth"
+            ],
+            [
+              "<span class=\"pali\">vatthu</span>",
+              "ground, site, estate",
+              "",
+              ""
+            ]
+          ]
+        },
+        {
+          "type": "pairs",
+          "items": [
+            {
+              "pali": "Dīpinā hatāya gāviyā aṭṭh<span class=\"decl-ending\">īni</span> bhūmiyaṃ vippakiṇṇāni honti.",
+              "english": "The bones of the cow killed by the leopard are scattered on the ground."
+            },
+            {
+              "pali": "Tvaṃ sapp<span class=\"decl-ending\">inā</span> ca madhun<span class=\"decl-ending\">ā</span> ca sammissetvā odanaṃ bhuñjissasi.",
+              "english": "You will eat rice mixed with ghee and honey."
+            },
+            {
+              "pali": "Bhattā mātuyā akkh<span class=\"decl-ending\">īsu</span> ass<span class=\"decl-ending\">ūni</span> disvā bhariyāya kujjhi.",
+              "english": "The husband, seeing tears in his mother’s eyes, got angry with his wife."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "html": "<strong>Neuter plural.</strong> The nominative and accusative plural may end in <em>-ī / -ū</em> or in <em>-īni / -ūni</em>: <em>aṭṭhī, aṭṭhīni; cakkhū, cakkhūni</em>. The adjective or participle that goes with them takes the neuter plural <em>-āni</em>: <em>vippakiṇṇāni aṭṭhīni</em>."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "html": "Common mistakes"
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Gāvī aṭṭhino bhūmiyaṃ honti.",
+              "right": "Gāviyā aṭṭhīni bhūmiyaṃ honti.",
+              "why": "The subject “bones” is neuter plural: <em>aṭṭhīni</em>. <em>Aṭṭhino</em> is genitive/dative singular."
+            },
+            {
+              "wrong": "Sappinaṃ pacitaṃ odanaṃ.",
+              "right": "Sappinā pacitaṃ odanaṃ.",
+              "why": "“Cooked in ghee” takes the instrumental <em>-inā</em>; the accusative is <em>sappiṃ</em>."
+            },
+            {
+              "wrong": "Akkhi passāmi (“I see the eyes”)",
+              "right": "Akkhīni passāmi.",
+              "why": "A plural object needs the plural form: <em>akkhī / akkhīni</em>."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "group": "Masculine nouns",
+      "pali": ["pavattu"],
+      "english": ["reciter"]
+    },
+    {
+      "group": "Masculine nouns",
+      "pali": ["puttadāra"],
+      "english": ["children and wife"]
+    },
+    {
+      "group": "Masculine nouns",
+      "pali": ["madhukara"],
+      "english": ["bee"]
+    },
+    {
+      "group": "Masculine nouns",
+      "pali": ["vāta"],
+      "english": ["wind"]
+    },
+    {
+      "group": "Masculine nouns",
+      "pali": ["sissa"],
+      "english": ["pupil"]
+    },
+    {
+      "group": "Masculine nouns",
+      "pali": ["attha"],
+      "english": ["meaning", "welfare", "purpose"]
+    },
+    {
+      "group": "Masculine nouns",
+      "pali": ["Bodhisatta"],
+      "english": ["the Bodhisatta", "Buddha-to-be"]
+    },
+    {
+      "group": "Feminine nouns",
+      "pali": ["upamā"],
+      "english": ["simile"]
+    },
+    {
+      "group": "Feminine nouns",
+      "pali": ["patthanā"],
+      "english": ["hope", "expectation"]
+    },
+    {
+      "group": "Feminine nouns",
+      "pali": ["saññā"],
+      "english": ["perception"]
+    },
+    {
+      "group": "Neuter nouns",
+      "pali": ["akkhi"],
+      "english": ["eye"]
+    },
+    {
+      "group": "Neuter nouns",
+      "pali": ["acci"],
+      "english": ["flame"]
+    },
+    {
+      "group": "Neuter nouns",
+      "pali": ["aṭṭhi"],
+      "english": ["bone"]
+    },
+    {
+      "group": "Neuter nouns",
+      "pali": ["ambu"],
+      "english": ["water"]
+    },
+    {
+      "group": "Neuter nouns",
+      "pali": ["assu"],
+      "english": ["tear"]
+    },
+    {
+      "group": "Neuter nouns",
+      "pali": ["cakkhu"],
+      "english": ["eye"]
+    },
+    {
+      "group": "Neuter nouns",
+      "pali": ["jāṇu"],
+      "english": ["knee"]
+    },
+    {
+      "group": "Neuter nouns",
+      "pali": ["dadhi"],
+      "english": ["curd"]
+    },
+    {
+      "group": "Neuter nouns",
+      "pali": ["dāru"],
+      "english": ["firewood"]
+    },
+    {
+      "group": "Neuter nouns",
+      "pali": ["dhanu"],
+      "english": ["bow"]
+    },
+    {
+      "group": "Neuter nouns",
+      "pali": ["madhu"],
+      "english": ["honey"]
+    },
+    {
+      "group": "Neuter nouns",
+      "pali": ["mukha"],
+      "english": ["face", "mouth"]
+    },
+    {
+      "group": "Neuter nouns",
+      "pali": ["vatthu"],
+      "english": ["estate"]
+    },
+    {
+      "group": "Neuter nouns",
+      "pali": ["vasu"],
+      "english": ["wealth"]
+    },
+    {
+      "group": "Neuter nouns",
+      "pali": ["vāri"],
+      "english": ["river"]
+    },
+    {
+      "group": "Neuter nouns",
+      "pali": ["satthi"],
+      "english": ["thigh"]
+    },
+    {
+      "group": "Neuter nouns",
+      "pali": ["sappi"],
+      "english": ["ghee"]
+    },
+    {
+      "group": "Adjectives",
+      "pali": ["upalitta"],
+      "english": ["smeared"]
+    },
+    {
+      "group": "Adjectives",
+      "pali": ["vega"],
+      "english": ["speed"]
+    },
+    {
+      "group": "Verbs",
+      "pali": ["anukampati"],
+      "english": ["feels compassionate"]
+    },
+    {
+      "group": "Verbs",
+      "pali": ["anugacchati"],
+      "english": ["follows"]
+    },
+    {
+      "group": "Verbs",
+      "pali": ["pabbajati"],
+      "english": ["goes forth", "renounces the world", "gets ordained"]
+    },
+    {
+      "group": "Verbs",
+      "pali": ["parājeti"],
+      "english": ["defeats"]
+    },
+    {
+      "group": "Verbs",
+      "pali": ["palobheti"],
+      "english": ["tempts"]
+    },
+    {
+      "group": "Verbs",
+      "pali": ["pavatteti"],
+      "english": ["sets in motion"]
+    },
+    {
+      "group": "Verbs",
+      "pali": ["vaḍḍheti"],
+      "english": ["developes", "increases"]
+    },
+    {
+      "group": "Verbs",
+      "pali": ["vāceti"],
+      "english": ["teaches"]
+    },
+    {
+      "group": "Verbs",
+      "pali": ["vippakirati"],
+      "english": ["scatters"]
+    },
+    {
+      "group": "Verbs",
+      "pali": ["samijjhati"],
+      "english": ["fulfils", "succeeds"]
+    },
+    {
+      "group": "Verbs",
+      "pali": ["sammisseti"],
+      "english": ["mixes"]
+    },
+    {
+      "group": "Adverbs",
+      "pali": ["khippaṃ"],
+      "english": ["soon"]
+    }
+  ],
+  "examples": [
+    {
+      "pali": "Dīpassa acc<span class=\"decl-ending\">iṃ</span> passāmi.",
+      "english": "I see the flame of the lamp."
+    },
+    {
+      "pali": "Dhītuyā akkh<span class=\"decl-ending\">īsu</span> ass<span class=\"decl-ending\">ūni</span> santi.",
+      "english": "There are tears in the daughter’s eyes."
+    },
+    {
+      "pali": "Vār<span class=\"decl-ending\">inā</span> vatthāni dhovāmi.",
+      "english": "I wash the clothes with water."
+    },
+    {
+      "pali": "Mayaṃ madh<span class=\"decl-ending\">uṃ</span> ca dadh<span class=\"decl-ending\">iṃ</span> ca kiṇāma.",
+      "english": "We buy honey and curds."
+    },
+    {
+      "pali": "Cakkh<span class=\"decl-ending\">ūhi</span> rūpāni passāma.",
+      "english": "We see forms with the eyes."
+    },
+    {
+      "pali": "Aṭṭh<span class=\"decl-ending\">īni</span> bhūmiyaṃ patitāni honti.",
+      "english": "Bones lie fallen on the ground."
+    }
+  ],
+  "sentences": [
+    {
+      "type": "sentence",
+      "dir": "p2e",
+      "pali": ["Kaññāya akkhīsu assūni santi."],
+      "english": ["There are tears in the girl’s eyes.", "The girl has tears in her eyes."]
+    },
+    {
+      "type": "sentence",
+      "dir": "p2e",
+      "pali": ["Kapi madhuṃ khādati."],
+      "english": ["The monkey eats honey.", "A monkey is eating honey."]
+    },
+    {
+      "type": "sentence",
+      "dir": "p2e",
+      "pali": ["Vārinā vatthāni dhovāmi."],
+      "english": ["I wash the clothes with water.", "I wash clothes in water."]
+    },
+    {
+      "type": "sentence",
+      "dir": "p2e",
+      "pali": ["Dīpassa acci vātena naccati."],
+      "english": ["The flame of the lamp dances in the wind.", "The lamp's flame flickers in the wind."]
+    },
+    {
+      "type": "sentence",
+      "dir": "e2p",
+      "pali": ["Dārūni aṭaviyā āharāmi.", "Aṭaviyā dārūni āharāmi."],
+      "english": ["I bring firewood from the forest."]
+    },
+    {
+      "type": "sentence",
+      "dir": "e2p",
+      "pali": ["Sappinā odanaṃ pacati.", "Odanaṃ sappinā pacati."],
+      "english": ["She cooks rice with ghee."]
+    },
+    {
+      "type": "sentence",
+      "dir": "e2p",
+      "pali": ["Sunakhassa aṭṭhīni santi.", "Sunakhassa aṭṭhīni honti."],
+      "english": ["The dog has bones."]
+    },
+    {
+      "type": "sentence",
+      "dir": "e2p",
+      "pali": ["Cakkhūhi rūpāni passāmi.", "Cakkhunā rūpaṃ passāmi."],
+      "english": ["I see forms with my eyes."]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a",
+      "kind": "to_english",
+      "instruction": "Translate into English. Neuter nouns in -i and -u: aṭṭhi, akkhi, cakkhu, madhu, …",
+      "items": [
+        {
+          "prompt": "Gehaṃ pavisantaṃ ahiṃ disvā kaññā bhāyitvā assūni pavattentī rodituṃ ārabhi.",
+          "answer": "Seeing a serpent entering the house, the girl was frightened and began to cry, shedding tears.",
+          "alts": ["The girl saw a snake coming into the house, became afraid and began to weep with tears flowing.", "Having seen a snake entering the house and become afraid, the girl began to cry shedding tears."]
+        },
+        {
+          "prompt": "Dīpinā hatāya gāviyā aṭṭhīni bhūmiyaṃ vippakiṇṇāni honti.",
+          "answer": "The bones of the cow killed by the leopard are scattered on the ground.",
+          "alts": ["The bones of the cow that was killed by the leopard lie scattered on the ground.", "Scattered on the ground are the bones of the cow killed by a leopard."]
+        },
+        {
+          "prompt": "Nadiyā vārinā vatthāni dhovanto pitā nahāpetuṃ puttaṃ pakkosi.",
+          "answer": "The father, washing clothes with the river water, called his son to bathe him.",
+          "alts": ["Washing clothes in the water of the river, the father called his son to have him bathe.", "The father who was washing clothes with river water called his son in order to bathe him."]
+        },
+        {
+          "prompt": "Tvaṃ sappinā ca madhunā ca sammissetvā odanaṃ bhuñjissasi.",
+          "answer": "You will eat rice, having mixed it with ghee and honey.",
+          "alts": ["You will eat the rice after mixing it with ghee and honey.", "Mixing ghee and honey with it, you will eat the rice."]
+        },
+        {
+          "prompt": "Mayaṃ khīramhā dadhiṃ labhāma.",
+          "answer": "We get curds from milk.",
+          "alts": ["We obtain curd from the milk.", "We get curds out of milk."]
+        },
+        {
+          "prompt": "Bhikkhu dīpassa acciṃ olokento aniccasaññaṃ (perception of impermanence) vaḍḍhento (developing) nisīdi.",
+          "answer": "The monk sat looking at the flame of the lamp, developing the perception of impermanence.",
+          "alts": ["The monk sat watching the lamp's flame and cultivating the perception of impermanence.", "Gazing at the flame of the lamp, the monk sat developing the idea of impermanence."]
+        },
+        {
+          "prompt": "Pāpakārī luddako dhanuṃ ca sare ca ādāya aṭaviṃ paviṭṭho.",
+          "answer": "The evil hunter, taking a bow and arrows, entered the forest.",
+          "alts": ["The wicked hunter took a bow and arrows and went into the forest.", "Having taken his bow and arrows, the evil-doing hunter entered the forest."]
+        },
+        {
+          "prompt": "Sattu amaccassa satthiṃ asīnā paharitvā aṭṭhiṃ chindi.",
+          "answer": "The enemy struck the minister's thigh with a sword and cut the bone.",
+          "alts": ["Having struck the minister's thigh with a sword, the enemy cut the bone.", "The enemy hit the thigh of the minister with a sword and broke his bone."]
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "kind": "to_pali",
+      "instruction": "Translate into Pāli.",
+      "items": [
+        {
+          "prompt": "He saw the bones of the animals killed by the leopard in the forest.",
+          "answer": "So aṭaviyaṃ dīpinā hatānaṃ pasūnaṃ aṭṭhīni passi.",
+          "alts": ["So dīpinā aṭaviyaṃ hatānaṃ pasūnaṃ aṭṭhīni passi."]
+        },
+        {
+          "prompt": "You (pl.) will bathe in the river water.",
+          "answer": "Tumhe nadiyā vārinā nahāyissatha.",
+          "alts": ["Tumhe nadiyā vārimhi nahāyissatha."]
+        },
+        {
+          "prompt": "There are tears in the eyes of the daughter who is a young girl.",
+          "answer": "Kumāriyā dhītuyā akkhīsu assūni santi.",
+          "alts": ["Kumāriyā dhītuyā akkhīsu assūni honti."]
+        },
+        {
+          "prompt": "The farmer sells ghee and curd to the merchants.",
+          "answer": "Kassako vāṇijānaṃ sappiṃ ca dadhiṃ ca vikkiṇāti.",
+          "alts": ["Kassako sappiṃ ca dadhiṃ ca vāṇijānaṃ vikkiṇāti."]
+        },
+        {
+          "prompt": "The flames of the lamps danced in the wind ( vātena).",
+          "answer": "Dīpānaṃ accīni vātena nacciṃsu.",
+          "alts": ["Dīpānaṃ accī vātena nacciṃsu."]
+        },
+        {
+          "prompt": "There is eczema on the feet of the enemy.",
+          "answer": "Sattuno pādesu daddu atthi.",
+          "alts": ["Sattussa pādesu daddu atthi."]
+        }
+      ]
+    },
+    {
+      "id": "c",
+      "kind": "to_english",
+      "optional": true,
+      "instruction": "More practice: translate into English.",
+      "items": [
+        {
+          "prompt": "Ahaṃ sappinā pacitaṃ odanaṃ madhunā bhuñjituṃ na icchāmi.",
+          "answer": "I do not wish to eat with honey the rice cooked in ghee.",
+          "alts": ["I do not want to eat rice cooked with ghee together with honey.", "I don't wish to eat the rice cooked in ghee with honey."]
+        },
+        {
+          "prompt": "Nattā hatthehi ca jaṇṇūhi ca gacchantaṃ yācakaṃ disvā anukampamāno bhojanaṃ ca vatthaṃ ca dāpesi.",
+          "answer": "The grandson, seeing a beggar going on hands and knees, felt compassion and had food and clothes given.",
+          "alts": ["Seeing a beggar who moved on his hands and knees, the grandson, feeling pity, gave food and a cloth.", "Out of compassion for the beggar crawling on hands and knees, the grandson had food and clothes given to him."]
+        },
+        {
+          "prompt": "Dārūni saṃharantiyo itthiyo aṭaviyaṃ āhiṇḍantiyo gāyiṃsu.",
+          "answer": "The women gathering firewood sang as they wandered in the forest.",
+          "alts": ["Collecting firewood and wandering in the forest, the women sang.", "The women who were collecting firewood sang while walking about in the forest."]
+        },
+        {
+          "prompt": "Ambūmhi jātāni padumāni na ambunā upalittāni (smeared) honti.",
+          "answer": "Lotuses born in water are not smeared by the water.",
+          "alts": ["The lotuses that grow in the water are not stained by the water.", "Lotuses born in water do not get smeared with water."]
+        },
+        {
+          "prompt": "Manussā nānākammāni (various work) katvā vasuṃ saṃharitvā puttadāre (children and wife) posetuṃ ussahanti.",
+          "answer": "People, doing various works and collecting wealth, strive to support their children and wives.",
+          "alts": ["Men do various jobs, gather wealth and try to support their wives and children.", "Having done many kinds of work and collected wealth, people try to feed their wives and children."]
+        },
+        {
+          "prompt": "Bhattā mātuyā akkhīsu assūni disvā bhariyāya kujjhi.",
+          "answer": "The husband, seeing tears in his mother's eyes, got angry with his wife.",
+          "alts": ["Having seen tears in the mother's eyes, the husband was angry with his wife.", "The husband saw tears in his mother's eyes and became angry with the wife."]
+        },
+        {
+          "prompt": "Pitā khettavatthūni puttānaṃ ca nattārānaṃ ca vibhajitvā vihāraṃ gantvā pabbaji.",
+          "answer": "The father divided his fields and estates among his sons and grandsons, went to the monastery and was ordained.",
+          "alts": ["Having divided his fields and lands between sons and grandsons, the father went to the monastery and became a monk.", "The father shared out the fields and properties to sons and grandsons, then went to a monastery and renounced the world."]
+        },
+        {
+          "prompt": "Pakkhīhi khāditānaṃ phalānaṃ aṭṭhīni rukkhamūle patitāni honti.",
+          "answer": "The seeds of the fruits eaten by the birds lie fallen at the foot of the tree.",
+          "alts": ["The seeds of fruits eaten by birds have fallen at the root of the tree.", "Seeds of the fruits which the birds ate are lying at the tree's foot."]
+        },
+        {
+          "prompt": "Ācariyo sissānaṃ (pupils) sippaṃ (art) vācento te anukampamāno dhammena jīvituṃ anusāsi.",
+          "answer": "The teacher, teaching the art to his pupils and feeling compassion for them, instructed them to live righteously.",
+          "alts": ["Teaching his pupils the craft, the teacher compassionately advised them to live by the dhamma.", "The teacher taught the pupils the art, and out of compassion advised them to live righteously."]
+        },
+        {
+          "prompt": "Bodhisatto samaṇo māraṃ (the evil one) parājetvā Buddho bhavi / ahosi.",
+          "answer": "The recluse Bodhisatta, having defeated Māra, became a Buddha.",
+          "alts": ["The Bodhisatta, an ascetic, defeated Māra and became the Buddha.", "Having conquered the evil one, the Bodhisatta recluse became a Buddha."]
+        },
+        {
+          "prompt": "Buddhaṃ passitvā dhammaṃ sotuṃ patthentā narā dhammaṃ carituṃ vāyamanti.",
+          "answer": "Men who, having seen the Buddha, wish to hear the dhamma, strive to practise the dhamma.",
+          "alts": ["Having seen the Buddha, people who wish to hear the dhamma try to practise it.", "After seeing the Buddha, men aspiring to hear the dhamma make an effort to live by it."]
+        },
+        {
+          "prompt": "Sace sappurisānaṃ sabbā patthanā (fem. aspirations) samijjheyyuṃ manussā loke sukhaṃ vindeyyuṃ.",
+          "answer": "If all the aspirations of good men were fulfilled, people in the world would find happiness.",
+          "alts": ["If every wish of the good were to be fulfilled, men would experience happiness in the world.", "Were all the hopes of good people to succeed, people would find happiness in the world."]
+        },
+        {
+          "prompt": "Vyādhinā pīḷitā mātā assūni pavattentī dhītuyā gehaṃ āgantvā mañce sayitvā yāguṃ yāci.",
+          "answer": "The mother, afflicted by sickness and shedding tears, came to her daughter's house, lay on a bed and asked for gruel.",
+          "alts": ["Tormented by illness and crying, the mother came to the daughter's house, lay down on the bed and begged for gruel.", "The sick mother, shedding tears, went to her daughter's house, lay on the bed and asked for gruel."]
+        },
+        {
+          "prompt": "Mātaraṃ anukampamānā dhītā khippaṃ (soon) yāguṃ paṭiyādetvā mātuyā mukhaṃ (face) dhovitvā yāguṃ pāyesi.",
+          "answer": "The daughter, feeling compassion for her mother, quickly prepared gruel, washed her mother's face and gave her the gruel to drink.",
+          "alts": ["Having pity on her mother, the daughter soon prepared gruel, washed mother's face and made her drink the gruel.", "Out of compassion for the mother the daughter promptly made gruel, washed the mother's face and gave her gruel to drink."]
+        },
+        {
+          "prompt": "Pitarā puṭṭhaṃ pañhaṃ bhattā sammā (correctly) vibhajitvā upamāya (with a simile) atthaṃ vyākari / vyākāsi.",
+          "answer": "The husband analysed correctly the question asked by the father and explained the meaning with a simile.",
+          "alts": ["Having analysed properly the question that the father asked, the husband explained the meaning by means of a simile.", "The husband answered the father's question by correctly dividing it up and explaining the meaning through a simile."]
+        },
+        {
+          "prompt": "Luddako aṭaviyā bhūmiyaṃ dhaññaṃ vippakiritvā mige palobhetvā (tempting) māretuṃ ussahi.",
+          "answer": "The hunter scattered corn on the ground in the forest, tempted the deer and tried to kill them.",
+          "alts": ["Having scattered grain on the forest floor and lured the deer, the hunter tried to kill them.", "The hunter strewed grain on the ground in the forest, enticed the deer and made an effort to kill them."]
+        },
+        {
+          "prompt": "Dhaññaṃ khādantā migā āgacchantaṃ luddakaṃ disvā vegena (speedily) dhāviṃsu.",
+          "answer": "The deer eating the corn saw the hunter coming and ran away speedily.",
+          "alts": ["The deer which were eating grain saw the hunter approaching and ran fast.", "Seeing the hunter coming, the deer that were eating the corn ran off at speed."]
+        }
+      ]
+    },
+    {
+      "id": "d",
+      "kind": "to_pali",
+      "optional": true,
+      "instruction": "More practice: translate into Pāli.",
+      "items": [
+        {
+          "prompt": "The bee (bhamara / madhukara) collects honey from flowers without hurting them.",
+          "answer": "Madhukaro pupphāni na vihiṃsanto pupphehi madhuṃ saṃharati.",
+          "alts": ["Madhukaro pupphehi madhuṃ saṃharati, pupphāni na vihiṃsanto."]
+        },
+        {
+          "prompt": "The woman bringing firewood from the forest fell into the river.",
+          "answer": "Aṭaviyā dārūni ānentī itthī nadiyaṃ patitā ahosi.",
+          "alts": ["Aṭaviyā dārūni ānentī vanitā nadiyaṃ patitā ahosi."]
+        },
+        {
+          "prompt": "Planting trees in the fields and gardens men try to collect wealth.",
+          "answer": "Khettesu ca uyyānesu ca rukkhe ropentā manussā vasuṃ saṃharituṃ ussahanti.",
+          "alts": ["Uyyānesu ca khettesu ca rukkhe ropentā manussā vasuṃ saṃharituṃ ussahanti."]
+        },
+        {
+          "prompt": "The husband brought a gem for the wife from the city.",
+          "answer": "Bhattā bhariyāya nagaramhā maṇiṃ āhari.",
+          "alts": ["Bhattā nagaramhā bhariyāya maṇiṃ āhari."]
+        }
+      ]
+    }
+  ],
+  "reference": [
+    {
+      "label": "Nom. / voc. / acc. singular",
+      "ending": "-i, -iṃ · -u, -uṃ",
+      "example": "aṭṭhi, aṭṭhiṃ · cakkhu, cakkhuṃ"
+    },
+    {
+      "label": "Instrumental / ablative singular",
+      "ending": "-inā · -unā",
+      "example": "aṭṭhinā · cakkhunā"
+    },
+    {
+      "label": "Dative / genitive singular",
+      "ending": "-ino / -issa · -uno / -ussa",
+      "example": "aṭṭhino, aṭṭhissa"
+    },
+    {
+      "label": "Locative singular",
+      "ending": "-ini / -imhi / -ismiṃ · -umhi / -usmiṃ",
+      "example": "aṭṭhini, aṭṭhimhi"
+    },
+    {
+      "label": "Nom. / voc. / acc. plural",
+      "ending": "-ī, -īni · -ū, -ūni",
+      "example": "aṭṭhī, aṭṭhīni · cakkhū, cakkhūni"
+    },
+    {
+      "label": "Instr. / abl. plural",
+      "ending": "-īhi · -ūhi",
+      "example": "aṭṭhīhi · cakkhūhi"
+    },
+    {
+      "label": "Gen. / dat. plural",
+      "ending": "-īnaṃ · -ūnaṃ",
+      "example": "aṭṭhīnaṃ · cakkhūnaṃ"
+    },
+    {
+      "label": "Locative plural",
+      "ending": "-īsu · -ūsu",
+      "example": "aṭṭhīsu · cakkhūsu"
+    }
+  ],
+  "summary": "Neuter nouns in -i (aṭṭhi, akkhi, acci, vāri, sappi, dadhi, satthi) and -u (cakkhu, madhu, assu, dāru, dhanu, vasu, vatthu) · like aggi and garu · nom./acc. plural -ī / -īni, -ū / -ūni"
+}

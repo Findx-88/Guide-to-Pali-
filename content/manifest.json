@@ -1,5 +1,5 @@
 {
-  "version": "9a88cad53755",
+  "version": "cc9d60d03b42",
   "chapters": [
     {
       "id": "ch1",
@@ -347,8 +347,8 @@
       "subtitle": "Every person and number, in five tenses and moods",
       "blurb": "Say I, you, he, we, you all and they, in the present, the future, wishes, commands and the past.",
       "published": false,
-      "recap": null,
-      "mindmap": null,
+      "recap": "content/recap/chapter-03.json",
+      "mindmap": "content/mindmaps/chapter-03.json",
       "lessons": [
         {
           "id": "l12",
@@ -605,9 +605,296 @@
       "subtitle": "Feminine nouns, three participles and the causative",
       "blurb": "Meet the feminine nouns, describe with participles (“cooked”, “to be cooked”) and make others act.",
       "published": false,
-      "recap": null,
-      "mindmap": null,
-      "lessons": []
+      "recap": "content/recap/chapter-04.json",
+      "mindmap": "content/mindmaps/chapter-04.json",
+      "lessons": [
+        {
+          "id": "l18",
+          "number": 18,
+          "title": "Feminine Nouns in -ā",
+          "subtitle": "vanitā “woman” · -ā, -aṃ, -āya, -āyo, -āhi, -ānaṃ, -āsu · the first feminine nouns",
+          "summary": "Feminine nouns in -ā · vanitā · -āya serves five cases · vocative -e · plural -ā / -āyo, -āhi, -ānaṃ, -āsu",
+          "minutes": 25,
+          "xp": 50,
+          "published": false,
+          "tags": [
+            "Nouns",
+            "Feminine",
+            "Declension"
+          ],
+          "file": "content/lessons/lesson-18.json",
+          "vocab": 43,
+          "exercises": [
+            {
+              "id": "l18.a",
+              "kind": "to_english",
+              "items": 8
+            },
+            {
+              "id": "l18.b",
+              "kind": "to_pali",
+              "items": 6
+            },
+            {
+              "id": "l18.c",
+              "kind": "to_english",
+              "items": 12,
+              "optional": true
+            },
+            {
+              "id": "l18.d",
+              "kind": "to_pali",
+              "items": 4,
+              "optional": true
+            }
+          ]
+        },
+        {
+          "id": "l19",
+          "number": 19,
+          "title": "The Past Participle",
+          "subtitle": "pacita, gata, chinna, diṭṭha · passive for transitive verbs, active for intransitive · the agent in the instrumental",
+          "summary": "-ta / -na participles · passive from transitive, active from intransitive · declined in three genders · the doer in the instrumental · gata, kata, diṭṭha, dinna, ñāta …",
+          "minutes": 30,
+          "xp": 50,
+          "published": false,
+          "tags": [
+            "Participles",
+            "Past participle",
+            "Passive"
+          ],
+          "file": "content/lessons/lesson-19.json",
+          "vocab": 8,
+          "exercises": [
+            {
+              "id": "l19.a",
+              "kind": "to_english",
+              "items": 8
+            },
+            {
+              "id": "l19.b",
+              "kind": "to_pali",
+              "items": 6
+            },
+            {
+              "id": "l19.c",
+              "kind": "to_english",
+              "items": 22,
+              "optional": true
+            },
+            {
+              "id": "l19.d",
+              "kind": "to_pali",
+              "items": 24,
+              "optional": true
+            }
+          ]
+        },
+        {
+          "id": "l20",
+          "number": 20,
+          "title": "Feminine Nouns in -i and -ī",
+          "subtitle": "bhūmi “ground” · nadī “river” · -iyā, -iyo, -īhi, -īnaṃ, -īsu",
+          "summary": "Feminine nouns in -i (bhūmi) and -ī (nadī) · -iyā for five cases · plural -ī/-iyo, -īhi, -īnaṃ, -īsu · only nom./voc. sg. differ",
+          "minutes": 25,
+          "xp": 50,
+          "published": false,
+          "tags": [
+            "Nouns",
+            "Feminine",
+            "Declension"
+          ],
+          "file": "content/lessons/lesson-20.json",
+          "vocab": 37,
+          "exercises": [
+            {
+              "id": "l20.a",
+              "kind": "to_english",
+              "items": 8
+            },
+            {
+              "id": "l20.b",
+              "kind": "to_pali",
+              "items": 6
+            },
+            {
+              "id": "l20.c",
+              "kind": "to_english",
+              "items": 7,
+              "optional": true
+            },
+            {
+              "id": "l20.d",
+              "kind": "to_pali",
+              "items": 4,
+              "optional": true
+            }
+          ]
+        },
+        {
+          "id": "l21",
+          "number": 21,
+          "title": "The Present Participle (continued)",
+          "subtitle": "corenta, kiṇanta · the feminine pacantī, pacamānā · declined like nadī and vanitā",
+          "summary": "Present participle on every base · feminine -ntī (like nadī) and -mānā (like vanitā) · agrees in gender, number and case",
+          "minutes": 25,
+          "xp": 50,
+          "published": false,
+          "tags": [
+            "Participles",
+            "Present participle",
+            "Feminine"
+          ],
+          "file": "content/lessons/lesson-21.json",
+          "vocab": 9,
+          "exercises": [
+            {
+              "id": "l21.a",
+              "kind": "to_english",
+              "items": 8
+            },
+            {
+              "id": "l21.b",
+              "kind": "to_pali",
+              "items": 6
+            },
+            {
+              "id": "l21.c",
+              "kind": "to_english",
+              "items": 22,
+              "optional": true
+            },
+            {
+              "id": "l21.d",
+              "kind": "to_pali",
+              "items": 14,
+              "optional": true
+            }
+          ]
+        },
+        {
+          "id": "l22",
+          "number": 22,
+          "title": "The Future Passive Participle",
+          "subtitle": "pacitabba, pacanīya · “must be, should be, fit to be” · -tabba and -anīya",
+          "summary": "-tabba / -anīya: must be, should be, fit to be done · agrees with its noun · the doer in the instrumental · kātabba, dātabba, daṭṭhabba, pātabba",
+          "minutes": 25,
+          "xp": 50,
+          "published": false,
+          "tags": [
+            "Participles",
+            "Future passive participle",
+            "Passive"
+          ],
+          "file": "content/lessons/lesson-22.json",
+          "vocab": 6,
+          "exercises": [
+            {
+              "id": "l22.a",
+              "kind": "to_english",
+              "items": 8
+            },
+            {
+              "id": "l22.b",
+              "kind": "to_pali",
+              "items": 6
+            },
+            {
+              "id": "l22.c",
+              "kind": "to_english",
+              "items": 17,
+              "optional": true
+            },
+            {
+              "id": "l22.d",
+              "kind": "to_pali",
+              "items": 6,
+              "optional": true
+            }
+          ]
+        },
+        {
+          "id": "l23",
+          "number": 23,
+          "title": "The Causative",
+          "subtitle": "Making someone act · -e / -āpe: pāceti, pacāpeti · the agent in the accusative or instrumental",
+          "summary": "-e / -āpe: the subject gets someone to act · the agent in the accusative or instrumental · pāceti, pacāpeti, bhojeti, kāreti, dāpeti · coreti → corāpeti",
+          "minutes": 25,
+          "xp": 50,
+          "published": false,
+          "tags": [
+            "Verb form",
+            "Causative"
+          ],
+          "file": "content/lessons/lesson-23.json",
+          "vocab": 3,
+          "exercises": [
+            {
+              "id": "l23.a",
+              "kind": "to_english",
+              "items": 8
+            },
+            {
+              "id": "l23.b",
+              "kind": "to_pali",
+              "items": 6
+            },
+            {
+              "id": "l23.c",
+              "kind": "to_english",
+              "items": 12,
+              "optional": true
+            },
+            {
+              "id": "l23.d",
+              "kind": "to_pali",
+              "items": 4,
+              "optional": true
+            }
+          ]
+        },
+        {
+          "id": "l24",
+          "number": 24,
+          "title": "Feminine Nouns in -u",
+          "subtitle": "dhenu, vadhu, rajju · a short feminine class · plurals in -ū and -uyo",
+          "summary": "Feminine nouns in -u: dhenu, vadhu, rajju, yāgu, kāsu, dhātu, sassu · singular -uyā, plural -ū / -uyo · like bhūmi",
+          "minutes": 20,
+          "xp": 50,
+          "published": false,
+          "tags": [
+            "Nouns",
+            "Feminine",
+            "-u nouns"
+          ],
+          "file": "content/lessons/lesson-24.json",
+          "vocab": 23,
+          "exercises": [
+            {
+              "id": "l24.a",
+              "kind": "to_english",
+              "items": 8
+            },
+            {
+              "id": "l24.b",
+              "kind": "to_pali",
+              "items": 6
+            },
+            {
+              "id": "l24.c",
+              "kind": "to_english",
+              "items": 12,
+              "optional": true
+            },
+            {
+              "id": "l24.d",
+              "kind": "to_pali",
+              "items": 6,
+              "optional": true
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "ch5",
@@ -616,9 +903,258 @@
       "subtitle": "The remaining noun patterns and the -vantu adjectives",
       "blurb": "Decline every remaining noun pattern of the Primer, and adjectives that mean “having …”.",
       "published": false,
-      "recap": null,
-      "mindmap": null,
-      "lessons": []
+      "recap": "content/recap/chapter-05.json",
+      "mindmap": "content/mindmaps/chapter-05.json",
+      "lessons": [
+        {
+          "id": "l25",
+          "number": 25,
+          "title": "Masculine Nouns in -i",
+          "subtitle": "aggi in all eight cases · muni, kapi, pati …",
+          "summary": "Masculine nouns in -i: aggi, muni, isi, kavi, pati, gahapati, atithi, giri, maṇi · singular -inā, -ino / -issa, -imhi · plural -ī / -ayo, -īhi, -īnaṃ, -īsu",
+          "minutes": 30,
+          "xp": 50,
+          "published": false,
+          "tags": [
+            "Nouns",
+            "Masculine",
+            "-i nouns"
+          ],
+          "file": "content/lessons/lesson-25.json",
+          "vocab": 32,
+          "exercises": [
+            {
+              "id": "l25.a",
+              "kind": "to_english",
+              "items": 8
+            },
+            {
+              "id": "l25.b",
+              "kind": "to_pali",
+              "items": 6
+            },
+            {
+              "id": "l25.c",
+              "kind": "to_english",
+              "items": 32,
+              "optional": true
+            },
+            {
+              "id": "l25.d",
+              "kind": "to_pali",
+              "items": 14,
+              "optional": true
+            }
+          ]
+        },
+        {
+          "id": "l26",
+          "number": 26,
+          "title": "Masculine Nouns in -ī",
+          "subtitle": "pakkhī: like aggi, with -ino forms · hatthī, pāpakārī …",
+          "summary": "Masculine nouns in -ī: pakkhī, hatthī, seṭṭhī, mantī, balī, sāmī · like aggi except nom. -ī, acc. -inaṃ / -iṃ, loc. -ini · plural -ī / -ino",
+          "minutes": 25,
+          "xp": 50,
+          "published": false,
+          "tags": [
+            "Nouns",
+            "Masculine",
+            "-ī nouns"
+          ],
+          "file": "content/lessons/lesson-26.json",
+          "vocab": 19,
+          "exercises": [
+            {
+              "id": "l26.a",
+              "kind": "to_english",
+              "items": 8
+            },
+            {
+              "id": "l26.b",
+              "kind": "to_pali",
+              "items": 6
+            },
+            {
+              "id": "l26.c",
+              "kind": "to_english",
+              "items": 17,
+              "optional": true
+            },
+            {
+              "id": "l26.d",
+              "kind": "to_pali",
+              "items": 4,
+              "optional": true
+            }
+          ]
+        },
+        {
+          "id": "l27",
+          "number": 27,
+          "title": "Masculine Nouns in -u and -ū",
+          "subtitle": "garu and vidū · bhikkhu, setu, sabbaññū …",
+          "summary": "Masculine nouns in -u (garu, bhikkhu, setu, ketu, sattu) and -ū (vidū, pabhū, viññū, sabbaññū) · like aggi with -u / -ū · plural -ū / -avo, or -ū / -uno",
+          "minutes": 25,
+          "xp": 50,
+          "published": false,
+          "tags": [
+            "Nouns",
+            "Masculine",
+            "-u nouns",
+            "-ū nouns"
+          ],
+          "file": "content/lessons/lesson-27.json",
+          "vocab": 24,
+          "exercises": [
+            {
+              "id": "l27.a",
+              "kind": "to_english",
+              "items": 8
+            },
+            {
+              "id": "l27.b",
+              "kind": "to_pali",
+              "items": 6
+            },
+            {
+              "id": "l27.c",
+              "kind": "to_english",
+              "items": 12,
+              "optional": true
+            },
+            {
+              "id": "l27.d",
+              "kind": "to_pali",
+              "items": 6,
+              "optional": true
+            }
+          ]
+        },
+        {
+          "id": "l28",
+          "number": 28,
+          "title": "Agent & Relationship Nouns",
+          "subtitle": "satthu and pitu, mātu (-ar stems) · kattu, bhātu, dhītu …",
+          "summary": "Agent nouns (satthā, kattā, dātā, netā, jetā) and relatives (pitā, bhātā, mātā, dhītā, bhattā, nattā) · bases in -u / -ar · nom. -ā, acc. -araṃ, plural -āro / -aro",
+          "minutes": 30,
+          "xp": 50,
+          "published": false,
+          "tags": [
+            "Nouns",
+            "Agent nouns",
+            "Kinship"
+          ],
+          "file": "content/lessons/lesson-28.json",
+          "vocab": 23,
+          "exercises": [
+            {
+              "id": "l28.a",
+              "kind": "to_english",
+              "items": 8
+            },
+            {
+              "id": "l28.b",
+              "kind": "to_pali",
+              "items": 6
+            },
+            {
+              "id": "l28.c",
+              "kind": "to_english",
+              "items": 17,
+              "optional": true
+            },
+            {
+              "id": "l28.d",
+              "kind": "to_pali",
+              "items": 6,
+              "optional": true
+            }
+          ]
+        },
+        {
+          "id": "l29",
+          "number": 29,
+          "title": "Neuter Nouns in -i and -u",
+          "subtitle": "aṭṭhi and cakkhu · akkhi, dadhi, madhu …",
+          "summary": "Neuter nouns in -i (aṭṭhi, akkhi, acci, vāri, sappi, dadhi, satthi) and -u (cakkhu, madhu, assu, dāru, dhanu, vasu, vatthu) · like aggi and garu · nom./acc. plural -ī / -īni, -ū / -ūni",
+          "minutes": 30,
+          "xp": 50,
+          "published": false,
+          "tags": [
+            "Nouns",
+            "Neuter",
+            "-i nouns",
+            "-u nouns"
+          ],
+          "file": "content/lessons/lesson-29.json",
+          "vocab": 41,
+          "exercises": [
+            {
+              "id": "l29.a",
+              "kind": "to_english",
+              "items": 8
+            },
+            {
+              "id": "l29.b",
+              "kind": "to_pali",
+              "items": 6
+            },
+            {
+              "id": "l29.c",
+              "kind": "to_english",
+              "items": 17,
+              "optional": true
+            },
+            {
+              "id": "l29.d",
+              "kind": "to_pali",
+              "items": 4,
+              "optional": true
+            }
+          ]
+        },
+        {
+          "id": "l30",
+          "number": 30,
+          "title": "Adjectives in -vantu and -mantu",
+          "subtitle": "“Having …”: guṇavantu, cakkhumantu in three genders",
+          "summary": "-vantu / -mantu: “having …” · guṇavā, cakkhumā · three genders: masc. like the participle in -nta, neuter -vantaṃ / -vantāni, fem. -vatī like nadī",
+          "minutes": 30,
+          "xp": 50,
+          "published": false,
+          "tags": [
+            "Adjectives",
+            "-vantu",
+            "-mantu"
+          ],
+          "file": "content/lessons/lesson-30.json",
+          "vocab": 24,
+          "exercises": [
+            {
+              "id": "l30.a",
+              "kind": "to_english",
+              "items": 8
+            },
+            {
+              "id": "l30.b",
+              "kind": "to_pali",
+              "items": 6
+            },
+            {
+              "id": "l30.c",
+              "kind": "to_english",
+              "items": 22,
+              "optional": true
+            },
+            {
+              "id": "l30.d",
+              "kind": "to_pali",
+              "items": 9,
+              "optional": true
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "ch6",
@@ -627,9 +1163,93 @@
       "subtitle": "Personal, relative, demonstrative and interrogative pronouns",
       "blurb": "I and you, he who, that, who? and whoever: the pronouns, and the adverbs built from them.",
       "published": false,
-      "recap": null,
-      "mindmap": null,
-      "lessons": []
+      "recap": "content/recap/chapter-06.json",
+      "mindmap": "content/mindmaps/chapter-06.json",
+      "lessons": [
+        {
+          "id": "l31",
+          "number": 31,
+          "title": "Personal Pronouns",
+          "subtitle": "ahaṃ and tvaṃ in every case · mama, me, amhākaṃ, tumhe, vo …",
+          "summary": "ahaṃ / mayaṃ and tvaṃ / tumhe in every case · long forms mama, tava, amhākaṃ, tumhākaṃ · short forms me, te, no, vo never start a sentence",
+          "minutes": 35,
+          "xp": 50,
+          "published": false,
+          "tags": [
+            "Pronouns",
+            "Personal pronouns"
+          ],
+          "file": "content/lessons/lesson-31.json",
+          "vocab": 11,
+          "exercises": [
+            {
+              "id": "l31.a",
+              "kind": "to_english",
+              "items": 8
+            },
+            {
+              "id": "l31.b",
+              "kind": "to_pali",
+              "items": 6
+            },
+            {
+              "id": "l31.c",
+              "kind": "to_english",
+              "items": 22,
+              "optional": true
+            },
+            {
+              "id": "l31.d",
+              "kind": "to_pali",
+              "items": 9,
+              "optional": true
+            }
+          ]
+        },
+        {
+          "id": "l32",
+          "number": 32,
+          "title": "Relative, Demonstrative & Interrogative Pronouns",
+          "subtitle": "yo, so, ko in three genders · koci, kiñci · yattha / tattha / kattha …",
+          "summary": "yo / so / ko in three genders · relative clause first, then so · -ci = some, any · adverbs: yattha-tattha-kattha, yadā-tadā-kadā, yathā-tathā, yasmā-tasmā",
+          "minutes": 40,
+          "xp": 50,
+          "published": false,
+          "tags": [
+            "Pronouns",
+            "Relative",
+            "Demonstrative",
+            "Interrogative",
+            "Adverbs"
+          ],
+          "file": "content/lessons/lesson-32.json",
+          "vocab": 27,
+          "exercises": [
+            {
+              "id": "l32.a",
+              "kind": "to_english",
+              "items": 8
+            },
+            {
+              "id": "l32.b",
+              "kind": "to_pali",
+              "items": 6
+            },
+            {
+              "id": "l32.c",
+              "kind": "to_english",
+              "items": 22,
+              "optional": true
+            },
+            {
+              "id": "l32.d",
+              "kind": "to_pali",
+              "items": 4,
+              "optional": true
+            }
+          ]
+        }
+      ]
     }
   ],
   "achievements": [
@@ -676,6 +1296,61 @@
         "value": "ch2"
       },
       "xp": 100
+    },
+    {
+      "id": "chapter_three",
+      "icon": "sun",
+      "name": "Tenses & Moods",
+      "description": "Finish Chapter 3",
+      "rule": {
+        "type": "chapter_completed",
+        "value": "ch3"
+      },
+      "xp": 100
+    },
+    {
+      "id": "chapter_four",
+      "icon": "bridge",
+      "name": "Participles & Causatives",
+      "description": "Finish Chapter 4",
+      "rule": {
+        "type": "chapter_completed",
+        "value": "ch4"
+      },
+      "xp": 100
+    },
+    {
+      "id": "chapter_five",
+      "icon": "gem",
+      "name": "Every Noun",
+      "description": "Finish Chapter 5",
+      "rule": {
+        "type": "chapter_completed",
+        "value": "ch5"
+      },
+      "xp": 100
+    },
+    {
+      "id": "chapter_six",
+      "icon": "lotus",
+      "name": "Who, What, Where",
+      "description": "Finish Chapter 6",
+      "rule": {
+        "type": "chapter_completed",
+        "value": "ch6"
+      },
+      "xp": 100
+    },
+    {
+      "id": "finish_primer",
+      "icon": "wheel",
+      "name": "The Whole Primer",
+      "description": "Complete all 32 lessons",
+      "rule": {
+        "type": "lessons_completed",
+        "value": 32
+      },
+      "xp": 250
     },
     {
       "id": "streak_3",

@@ -4,5 +4,7 @@
   "title": "Pronouns",
   "subtitle": "Personal, relative, demonstrative and interrogative pronouns",
   "blurb": "I and you, he who, that, who? and whoever: the pronouns, and the adverbs built from them.",
-  "published": false
+  "published": false,
+  "recap": "content/recap/chapter-06.json",
+  "mindmap": "content/mindmaps/chapter-06.json"
 }

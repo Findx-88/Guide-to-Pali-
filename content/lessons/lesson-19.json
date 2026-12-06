@@ -1,0 +1,1126 @@
+{
+  "id": "l19",
+  "number": 19,
+  "chapter": 4,
+  "title": "The Past Participle",
+  "subtitle": "pacita, gata, chinna, diṭṭha · passive for transitive verbs, active for intransitive · the agent in the instrumental",
+  "tags": [
+    "Participles",
+    "Past participle",
+    "Passive"
+  ],
+  "minutes": 30,
+  "published": false,
+  "revision": {
+    "title": "Quick Revision — Lesson XVIII",
+    "summaryHtml": "Feminine nouns in <strong>-ā</strong> (<em>vanitā</em>) decline: nom. <em>vanitā</em>, acc. <em>vanitaṃ</em>, <em>vanitāya</em> for ins. / abl. / dat. / gen. / loc., voc. <em>vanite</em>; plural <em>vanitā, vanitāyo, -āhi, -ānaṃ, -āsu</em>.",
+    "connectionHtml": "<strong>Connection:</strong> You now have feminine nouns, so the next verb form can take three genders. The <strong>past participle</strong> is an adjective made from a verb that says what <em>has been done</em>: <em>kataṃ kammaṃ</em> “the deed (that was) done”, <em>nimantitā kaññā</em> “the girl (who was) invited”.",
+    "questions": [
+      {
+        "q": "“To the women” (vanitā)?",
+        "a": "<strong>vanitānaṃ</strong>"
+      },
+      {
+        "q": "“O girl!” (kaññā)?",
+        "a": "<strong>kaññe</strong>"
+      },
+      {
+        "q": "“In the hall” (sālā)?",
+        "a": "<strong>sālāyaṃ</strong> (or sālāya)"
+      }
+    ]
+  },
+  "teach": [
+    {
+      "id": "past-participle",
+      "title": "The Past Participle",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "eyebrow": "Grammar — Part A",
+          "html": "Forming the past participle"
+        },
+        {
+          "type": "prose",
+          "html": "The <strong>past participle</strong> is made from a verb root with <strong>-ta</strong>, with or without a joining <em>-i-</em>, or with <strong>-na</strong>. It means “done, having been done” and is declined like a noun in <em>-a</em>."
+        },
+        {
+          "type": "table",
+          "caption": "With -ta",
+          "head": [
+            "Verb",
+            "Root + ending",
+            "Past participle"
+          ],
+          "rows": [
+            [
+              "<span class=\"pali\">pacati</span> cooks",
+              "pac + i + ta",
+              "<span class=\"pali\">pacita</span> cooked"
+            ],
+            [
+              "<span class=\"pali\">bhāsati</span> speaks",
+              "bhās + i + ta",
+              "<span class=\"pali\">bhāsita</span> spoken"
+            ],
+            [
+              "<span class=\"pali\">yācati</span> begs",
+              "yāc + i + ta",
+              "<span class=\"pali\">yācita</span> begged"
+            ],
+            [
+              "<span class=\"pali\">deseti</span> preaches",
+              "dis + i + ta",
+              "<span class=\"pali\">desita</span> preached"
+            ],
+            [
+              "<span class=\"pali\">pūjeti</span> honours",
+              "pūj + i + ta",
+              "<span class=\"pali\">pūjita</span> honoured"
+            ],
+            [
+              "<span class=\"pali\">gacchati</span> goes",
+              "gam + ta",
+              "<span class=\"pali\">gata</span> gone"
+            ],
+            [
+              "<span class=\"pali\">hanati</span> kills",
+              "han + ta",
+              "<span class=\"pali\">hata</span> killed"
+            ],
+            [
+              "<span class=\"pali\">neti</span> leads",
+              "nī + ta",
+              "<span class=\"pali\">nīta</span> led"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "With -na",
+          "head": [
+            "Verb",
+            "Root + ending",
+            "Past participle"
+          ],
+          "rows": [
+            [
+              "<span class=\"pali\">chindati</span> cuts",
+              "chid + na",
+              "<span class=\"pali\">chinna</span> cut"
+            ],
+            [
+              "<span class=\"pali\">bhindati</span> breaks",
+              "bhid + na",
+              "<span class=\"pali\">bhinna</span> broken"
+            ],
+            [
+              "<span class=\"pali\">nisīdati</span> sits",
+              "ni + sad + na",
+              "<span class=\"pali\">nisinna</span> seated"
+            ],
+            [
+              "<span class=\"pali\">tarati</span> crosses",
+              "tṛ + na",
+              "<span class=\"pali\">tiṇṇa</span> crossed"
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "eyebrow": "Grammar — Part B",
+          "html": "Passive or active?"
+        },
+        {
+          "type": "prose",
+          "html": "The meaning depends on the verb. From a <strong>transitive</strong> verb (one that takes an object) the participle is <strong>passive</strong>; from an <strong>intransitive</strong> verb (one that does not) it is <strong>active</strong>."
+        },
+        {
+          "type": "table",
+          "caption": "Transitive → passive · intransitive → active",
+          "head": [
+            "Verb",
+            "Participle",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "<span class=\"pali\">pacati</span> (transitive)",
+              "<span class=\"pali\">pacito odano</span>",
+              "the rice that is cooked"
+            ],
+            [
+              "<span class=\"pali\">chindati</span> (transitive)",
+              "<span class=\"pali\">chinnaṃ paṇṇaṃ</span>",
+              "the leaf that is cut"
+            ],
+            [
+              "<span class=\"pali\">nimanteti</span> (transitive)",
+              "<span class=\"pali\">nimantitā kaññā</span>",
+              "the girl who is invited"
+            ],
+            [
+              "<span class=\"pali\">gacchati</span> (intransitive)",
+              "<span class=\"pali\">manusso gato (hoti)</span>",
+              "the man has gone"
+            ],
+            [
+              "<span class=\"pali\">patati</span> (intransitive)",
+              "<span class=\"pali\">pupphaṃ patitaṃ (hoti)</span>",
+              "the flower has fallen"
+            ],
+            [
+              "<span class=\"pali\">tiṭṭhati</span> (intransitive)",
+              "<span class=\"pali\">kaññā ṭhitā (hoti)</span>",
+              "the girl has stood"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "html": "<strong>Who did it?</strong> With a passive participle the doer stands in the <strong>instrumental</strong>: <em>Buddhena desitaṃ dhammaṃ</em> “the dhamma preached <em>by the Buddha</em>”, <em>ammāya pakkhittaṃ suvaṇṇaṃ</em> “the gold put <em>by the mother</em>”."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "eyebrow": "Grammar — Part C",
+          "html": "Declension in three genders"
+        },
+        {
+          "type": "prose",
+          "html": "The participle agrees with its noun in <strong>gender, number and case</strong>: masculine like <em>nara</em>, neuter like <em>phala</em>, feminine like <em>vanitā</em>."
+        },
+        {
+          "type": "paradigm",
+          "word": "pacita",
+          "participle": true,
+          "gender": "m"
+        },
+        {
+          "type": "paradigm",
+          "word": "pacita",
+          "participle": true,
+          "gender": "f"
+        },
+        {
+          "type": "paradigm",
+          "word": "pacita",
+          "participle": true,
+          "gender": "n"
+        },
+        {
+          "type": "pairs",
+          "items": [
+            {
+              "pali": "Pacit<span class=\"decl-ending\">o</span> odano.",
+              "english": "The cooked rice. (masculine)"
+            },
+            {
+              "pali": "Pacit<span class=\"decl-ending\">aṃ</span> bhattaṃ.",
+              "english": "The cooked rice. (neuter)"
+            },
+            {
+              "pali": "Nimantit<span class=\"decl-ending\">ā</span> kaññā.",
+              "english": "The invited girl. (feminine)"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "eyebrow": "Learn these",
+          "html": "Some past participles"
+        },
+        {
+          "type": "table",
+          "caption": "Verb → past participle (a pair shows two forms)",
+          "head": [
+            "Verb",
+            "Participle",
+            "Verb",
+            "Participle"
+          ],
+          "rows": [
+            [
+              "<span class=\"pali\">kasati</span>",
+              "<span class=\"pali\">kasita, kaṭṭha</span>",
+              "<span class=\"pali\">pucchati</span>",
+              "<span class=\"pali\">pucchita, puṭṭha</span>"
+            ],
+            [
+              "<span class=\"pali\">pacati</span>",
+              "<span class=\"pali\">pacita, pakka</span>",
+              "<span class=\"pali\">ḍasati</span>",
+              "<span class=\"pali\">daṭṭha</span>"
+            ],
+            [
+              "<span class=\"pali\">phusati</span>",
+              "<span class=\"pali\">phuṭṭha</span>",
+              "<span class=\"pali\">pavisati</span>",
+              "<span class=\"pali\">paviṭṭha</span>"
+            ],
+            [
+              "<span class=\"pali\">āmasati</span>",
+              "<span class=\"pali\">āmasita, āmaṭṭha</span>",
+              "<span class=\"pali\">labhati</span>",
+              "<span class=\"pali\">laddha, labhita</span>"
+            ],
+            [
+              "<span class=\"pali\">ārabhati</span>",
+              "<span class=\"pali\">āraddha</span>",
+              "<span class=\"pali\">bhavati</span>",
+              "<span class=\"pali\">bhūta</span>"
+            ],
+            [
+              "<span class=\"pali\">bhuñjati</span>",
+              "<span class=\"pali\">bhuñjita, bhutta</span>",
+              "<span class=\"pali\">vapati</span>",
+              "<span class=\"pali\">vutta</span>"
+            ],
+            [
+              "<span class=\"pali\">vasati</span>",
+              "<span class=\"pali\">vuttha</span>",
+              "<span class=\"pali\">āsiñcati</span>",
+              "<span class=\"pali\">āsitta</span>"
+            ],
+            [
+              "<span class=\"pali\">khipati</span>",
+              "<span class=\"pali\">khitta</span>",
+              "<span class=\"pali\">dhovati</span>",
+              "<span class=\"pali\">dhovita, dhota</span>"
+            ],
+            [
+              "<span class=\"pali\">pajahati</span>",
+              "<span class=\"pali\">pahīna</span>",
+              "<span class=\"pali\">vivarati</span>",
+              "<span class=\"pali\">vivaṭa</span>"
+            ],
+            [
+              "<span class=\"pali\">pivati</span>",
+              "<span class=\"pali\">pīta</span>",
+              "<span class=\"pali\">cavati</span>",
+              "<span class=\"pali\">cuta</span>"
+            ],
+            [
+              "<span class=\"pali\">hanati</span>",
+              "<span class=\"pali\">hata</span>",
+              "<span class=\"pali\">nikkhamati</span>",
+              "<span class=\"pali\">nikkhanta</span>"
+            ],
+            [
+              "<span class=\"pali\">jānāti</span>",
+              "<span class=\"pali\">ñāta</span>",
+              "<span class=\"pali\">suṇāti</span>",
+              "<span class=\"pali\">suta</span>"
+            ],
+            [
+              "<span class=\"pali\">mināti</span>",
+              "<span class=\"pali\">mita</span>",
+              "<span class=\"pali\">gaṇhāti</span>",
+              "<span class=\"pali\">gahita</span>"
+            ],
+            [
+              "<span class=\"pali\">kiṇāti</span>",
+              "<span class=\"pali\">kīta</span>",
+              "<span class=\"pali\">pāpuṇāti</span>",
+              "<span class=\"pali\">patta</span>"
+            ],
+            [
+              "<span class=\"pali\">karoti</span>",
+              "<span class=\"pali\">kata</span>",
+              "<span class=\"pali\">tiṭṭhati</span>",
+              "<span class=\"pali\">ṭhita</span>"
+            ],
+            [
+              "<span class=\"pali\">harati</span>",
+              "<span class=\"pali\">haṭa</span>",
+              "<span class=\"pali\">kujjhati</span>",
+              "<span class=\"pali\">kuddha</span>"
+            ],
+            [
+              "<span class=\"pali\">dadāti</span>",
+              "<span class=\"pali\">dinna</span>",
+              "<span class=\"pali\">pasīdati</span>",
+              "<span class=\"pali\">pasanna</span>"
+            ],
+            [
+              "<span class=\"pali\">passati</span>",
+              "<span class=\"pali\">diṭṭha</span>",
+              "<span class=\"pali\">muñcati</span>",
+              "<span class=\"pali\">mutta</span>"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "html": "A past participle can be the main verb: <em>Upāsakehi Buddho diṭṭho hoti</em> “the Buddha was seen by the lay devotees”. The <em>hoti</em> may be left out."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "html": "Common mistakes"
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Kassako kasito khette.",
+              "right": "Kassakena kasite khette.",
+              "why": "“The field ploughed <em>by the farmer</em>”: the doer is instrumental and the participle agrees with <em>khette</em> (locative)."
+            },
+            {
+              "wrong": "Dārikāya pakkhitto suvaṇṇaṃ",
+              "right": "Dārikāya pakkhittaṃ suvaṇṇaṃ",
+              "why": "The participle takes the gender of the noun it describes: <em>suvaṇṇaṃ</em> is neuter, so <em>pakkhittaṃ</em>."
+            },
+            {
+              "wrong": "Kaññā nimantito",
+              "right": "Kaññā nimantitā",
+              "why": "A feminine noun needs a feminine participle: <em>-ā</em>."
+            },
+            {
+              "wrong": "Manusso gato = “the man was gone by someone”",
+              "right": "Manusso gato = “the man has gone”",
+              "why": "<em>Gacchati</em> is intransitive, so <em>gata</em> is active."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "group": "Masculine nouns",
+      "pali": [
+        "adhamma"
+      ],
+      "english": [
+        "unrighteousness"
+      ]
+    },
+    {
+      "group": "Adjectives",
+      "pali": [
+        "thoka"
+      ],
+      "english": [
+        "little",
+        "a little"
+      ]
+    },
+    {
+      "group": "Verbs",
+      "pali": [
+        "ārabhati"
+      ],
+      "english": [
+        "starts",
+        "commences"
+      ]
+    },
+    {
+      "group": "Verbs",
+      "pali": [
+        "kiṇāti"
+      ],
+      "english": [
+        "buys"
+      ]
+    },
+    {
+      "group": "Verbs",
+      "pali": [
+        "pāpuṇāti"
+      ],
+      "english": [
+        "attains"
+      ]
+    },
+    {
+      "group": "Verbs",
+      "pali": [
+        "bhavati"
+      ],
+      "english": [
+        "becomes"
+      ]
+    },
+    {
+      "group": "Verbs",
+      "pali": [
+        "muñcati"
+      ],
+      "english": [
+        "releases",
+        "frees"
+      ]
+    },
+    {
+      "group": "Adverbs",
+      "pali": [
+        "sīghaṃ"
+      ],
+      "english": [
+        "fast"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "pali": "Upāsakehi vihāraṃ paviṭṭho Buddho diṭṭho hoti.",
+      "english": "The Buddha who entered the monastery was seen by the lay devotees."
+    },
+    {
+      "pali": "Te Buddhena desitaṃ dhammaṃ suṇiṃsu.",
+      "english": "They listened to the dhamma preached by the Buddha."
+    },
+    {
+      "pali": "Dārikāya āhaṭāni bhaṇḍāni ammā piṭakesu pakkhipi.",
+      "english": "The mother put in baskets the goods brought by the girl."
+    },
+    {
+      "pali": "Vāṇijo patitassa rukkhassa sākhāyo chindi.",
+      "english": "The merchant cut the branches of the fallen tree."
+    },
+    {
+      "pali": "Mayaṃ udakena āsittehi pupphehi Buddhaṃ pūjema.",
+      "english": "We may worship the Buddha with flowers sprinkled with water."
+    },
+    {
+      "pali": "Kassakena kasite khette sūkaro sayati.",
+      "english": "A pig sleeps in the field ploughed by the farmer."
+    }
+  ],
+  "sentences": [
+    {
+      "type": "sentence",
+      "dir": "p2e",
+      "pali": [
+        "Ammāya pacitaṃ bhattaṃ puttā bhuñjanti."
+      ],
+      "english": [
+        "The sons eat the rice cooked by the mother.",
+        "The sons eat the rice that the mother cooked."
+      ]
+    },
+    {
+      "type": "sentence",
+      "dir": "p2e",
+      "pali": [
+        "Kassakena chinnā sākhāyo patiṃsu."
+      ],
+      "english": [
+        "The branches cut by the farmer fell.",
+        "The branches that the farmer cut fell."
+      ]
+    },
+    {
+      "type": "sentence",
+      "dir": "p2e",
+      "pali": [
+        "Samaṇo gāmaṃ gato."
+      ],
+      "english": [
+        "The monk has gone to the village.",
+        "The monk went to the village."
+      ]
+    },
+    {
+      "type": "sentence",
+      "dir": "p2e",
+      "pali": [
+        "Dārikā gehaṃ paviṭṭhā."
+      ],
+      "english": [
+        "The girl has entered the house.",
+        "The girls have entered the house.",
+        "The girl entered the house."
+      ]
+    },
+    {
+      "type": "sentence",
+      "dir": "p2e",
+      "pali": [
+        "Buddhena desitaṃ dhammaṃ upāsakā suṇanti."
+      ],
+      "english": [
+        "The lay devotees listen to the dhamma preached by the Buddha.",
+        "The lay devotees hear the dhamma taught by the Buddha."
+      ]
+    },
+    {
+      "type": "sentence",
+      "dir": "e2p",
+      "pali": [
+        "Ahaṃ vanitāya pacitaṃ bhattaṃ bhuñjāmi."
+      ],
+      "english": [
+        "I eat the rice cooked by the woman."
+      ]
+    },
+    {
+      "type": "sentence",
+      "dir": "e2p",
+      "pali": [
+        "Kassakena ropitā rukkhā pabbate honti."
+      ],
+      "english": [
+        "The trees planted by the farmer are on the mountain."
+      ]
+    },
+    {
+      "type": "sentence",
+      "dir": "e2p",
+      "pali": [
+        "Bhūpālo āsane nisinno."
+      ],
+      "english": [
+        "The king is seated on the seat."
+      ]
+    },
+    {
+      "type": "sentence",
+      "dir": "e2p",
+      "pali": [
+        "Dārako ammāya dinnaṃ mūlaṃ gaṇhāti."
+      ],
+      "english": [
+        "The child takes the money given by the mother."
+      ]
+    },
+    {
+      "type": "sentence",
+      "dir": "e2p",
+      "pali": [
+        "Kumārehi diṭṭho sīho palāyi.",
+        "Kumārehi diṭṭho sīho dhāvi."
+      ],
+      "english": [
+        "The lion seen by the boys ran away."
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a",
+      "kind": "to_english",
+      "instruction": "Translate into English. A participle describes its noun; the doer is in the instrumental.",
+      "items": [
+        {
+          "prompt": "Ammāya mañjūsāyaṃ pakkhittaṃ suvaṇṇaṃ dārikā na gaṇhi.",
+          "answer": "The girl did not take the gold put in the box by the mother.",
+          "alts": [
+            "The girl did not take the gold that the mother put in the box.",
+            "The girl did not take the gold placed in the box by the mother.",
+            "The girl did not take the gold deposited by the mother in the box."
+          ]
+        },
+        {
+          "prompt": "Dhotāni vatthāni gahetvā bhariyā udakamhā uttari.",
+          "answer": "Taking the washed clothes, the wife came up out of the water.",
+          "alts": [
+            "The wife took the washed clothes and came up from the water.",
+            "Having taken the washed clothes, the wife got out of the water.",
+            "The wife got out of the water carrying the washed clothes."
+          ]
+        },
+        {
+          "prompt": "Kassakehi uyyāne ropitesu rukkhesu phalāni bhaviṃsu.",
+          "answer": "There were fruits on the trees planted in the park by the farmers.",
+          "alts": [
+            "Fruits appeared on the trees planted in the park by the farmers.",
+            "The trees planted by the farmers in the park bore fruit.",
+            "There were fruits on the trees that the farmers planted in the park."
+          ]
+        },
+        {
+          "prompt": "Buddhā devehi ca narehi ca pūjitā honti.",
+          "answer": "Buddhas are honoured by gods and men.",
+          "alts": [
+            "Buddhas are worshipped by gods and men.",
+            "The Buddhas are revered by both gods and men.",
+            "Buddhas are honoured by devas and humans."
+          ]
+        },
+        {
+          "prompt": "Udakena pūritaṃ pattaṃ gahetvā vanitā gehaṃ āgatā hoti.",
+          "answer": "The woman has come home taking a bowl filled with water.",
+          "alts": [
+            "Having taken a bowl filled with water, the woman has come home.",
+            "The woman has come home with a bowl full of water.",
+            "The woman came home having taken a bowl filled with water."
+          ]
+        },
+        {
+          "prompt": "Adhammena (unrighteously) dīpaṃ pālentena bhūpālena pīḷitā manussā kuddhā honti.",
+          "answer": "The people oppressed by the king who rules the island unrighteously are angry.",
+          "alts": [
+            "The people oppressed by the king ruling the island unrighteously become angry.",
+            "People oppressed by a king who governs the island unrighteously are angry.",
+            "The people, oppressed by the king who rules the island unjustly, are angry."
+          ]
+        },
+        {
+          "prompt": "Pakkaṃ (ripe) phalaṃ tuṇḍena gahetvā uḍḍentaṃ suvaṃ ahaṃ apassiṃ.",
+          "answer": "I saw a parrot flying, having taken a ripe fruit in its beak.",
+          "alts": [
+            "I saw the parrot flying with a ripe fruit taken in its beak.",
+            "I saw a parrot that had taken a ripe fruit in its beak flying.",
+            "I saw a parrot flying after taking a ripe fruit with its beak."
+          ]
+        },
+        {
+          "prompt": "Udento suriyo brāhmaṇena namassito hoti.",
+          "answer": "The rising sun is worshipped by the brahmin.",
+          "alts": [
+            "The sun that is rising is saluted by the brahmin.",
+            "The rising sun is revered by the brahmin.",
+            "The brahmin worships the rising sun."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "kind": "to_pali",
+      "instruction": "Translate into Pāli. Use a past participle for the “who / that was …” part.",
+      "items": [
+        {
+          "prompt": "The man who came to the assembly could not speak with the ministers.",
+          "answer": "Sabhaṃ āgato puriso amaccehi saddhiṃ sallapituṃ na sakki.",
+          "alts": [
+            "Sabhaṃ āgato puriso amaccehi saddhiṃ kathetuṃ na sakki."
+          ]
+        },
+        {
+          "prompt": "The child ran to the shop taking the money given by the mother.",
+          "answer": "Dārako ammāya dinnaṃ mūlaṃ gahetvā āpaṇaṃ dhāvi.",
+          "alts": [
+            "Dārako ammāya dinnaṃ mūlaṃ gaṇhitvā āpaṇaṃ dhāvi."
+          ]
+        },
+        {
+          "prompt": "The king is seated in the chariot drawn by horses.",
+          "answer": "Bhūpālo assehi ākaḍḍhite rathe nisinno hoti.",
+          "alts": [
+            "Bhūpālo assehi nīte rathe nisinno hoti.",
+            "Bhūpālo assehi ākaḍḍhite rathe nisinno."
+          ]
+        },
+        {
+          "prompt": "Having discussed with the wise man the farmers sent a messenger to the king.",
+          "answer": "Paṇḍitena saddhiṃ mantetvā kassakā bhūpālassa dūtaṃ pahiṇiṃsu.",
+          "alts": []
+        },
+        {
+          "prompt": "The children went out of the open door.",
+          "answer": "Dārakā vivaṭamhā dvāramhā nikkhamiṃsu.",
+          "alts": [
+            "Dārakā vivaṭā dvārā nikkhamiṃsu."
+          ]
+        },
+        {
+          "prompt": "The women who got down to the water washed clothes and bathed.",
+          "answer": "Udakaṃ otiṇṇā vanitāyo vatthāni dhoviṃsu nahāyiṃsu.",
+          "alts": [
+            "Udakaṃ otiṇṇā vanitāyo vatthāni dhovitvā nahāyiṃsu.",
+            "Udakaṃ otiṇṇā vanitā vatthāni dhoviṃsu nahāyiṃsu."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c",
+      "kind": "to_english",
+      "optional": true,
+      "instruction": "More practice: translate into English.",
+      "items": [
+        {
+          "prompt": "Ammāya jālitaṃ dīpaṃ ādāya putto vihāraṃ paviṭṭho hoti.",
+          "answer": "The son has entered the monastery taking the lamp lit by the mother.",
+          "alts": [
+            "The son, having taken the lamp lit by his mother, has entered the monastery.",
+            "Taking the lamp that the mother lit, the son has entered the monastery."
+          ]
+        },
+        {
+          "prompt": "Vanitāya dussena chādite āsane samaṇo nisīditvā sannipatitāya parisāya dhammaṃ desesi.",
+          "answer": "The monk sat on the seat covered with cloth by the woman and preached the dhamma to the assembled retinue.",
+          "alts": [
+            "The monk sat on the seat covered by the woman with cloth and taught the dhamma to the gathered assembly.",
+            "Having sat on the seat covered with cloth by the woman, the monk preached the dhamma to the assembled retinue."
+          ]
+        },
+        {
+          "prompt": "Kassakena khettaṃ ānītā goṇā tiṇaṃ khādantā āhiṇḍiṃsu.",
+          "answer": "The oxen brought to the field by the farmer wandered eating grass.",
+          "alts": [
+            "The oxen that the farmer brought to the field wandered about eating grass.",
+            "Oxen led to the field by the farmer roamed eating grass."
+          ]
+        },
+        {
+          "prompt": "Vāṇijā mañjūsāsu ṭhapitāni dussāni na vikkiṇiṃsu",
+          "answer": "The merchants did not sell the clothes kept in the boxes.",
+          "alts": [
+            "The merchants did not sell the cloths placed in the boxes.",
+            "Merchants did not sell the clothes that were put in the boxes."
+          ]
+        },
+        {
+          "prompt": "Sace tvaṃ saccaṃ jāneyyāsi mā puttaṃ akkosa.",
+          "answer": "If you know the truth, do not scold your son.",
+          "alts": [
+            "If you would know the truth, do not abuse the son.",
+            "If you were to know the truth, do not scold the son."
+          ]
+        },
+        {
+          "prompt": "Nāvāya nikkhantā narā samuddaṃ taritvā dīpaṃ pāpuṇitvā bhariyāhi saddhiṃ kathentā modanti.",
+          "answer": "The men who set out by ship, crossed the ocean and reached the island, rejoice talking with their wives.",
+          "alts": [
+            "Men who left in a ship, crossed the sea and reached the island, rejoice, talking with their wives.",
+            "The men who departed by ship, having crossed the ocean and reached the island, are happy conversing with their wives."
+          ]
+        },
+        {
+          "prompt": "Magge ṭhite vāṇijassa sakaṭe ahaṃ kaññāya ānītāni bhaṇḍāni ṭhapesiṃ.",
+          "answer": "I put the goods brought by the girl in the merchant's cart standing on the road.",
+          "alts": [
+            "I placed the goods brought by the girl on the merchant's cart that stood on the road.",
+            "I put the goods that the girl brought into the merchant's cart standing on the road."
+          ]
+        },
+        {
+          "prompt": "Dhammena laddhena dhanena putte posetvā jīvantā manussā devatāhi rakkhitā honti.",
+          "answer": "People who live bringing up their sons with wealth righteously earned are protected by the deities.",
+          "alts": [
+            "People who nourish their sons with wealth obtained righteously are protected by the deities.",
+            "The men who live supporting their sons with righteously gained wealth are protected by deities."
+          ]
+        },
+        {
+          "prompt": "Sāvakehi ca upāsakehi ca parivārito Buddho vihārassa chāyāya nisinno hoti.",
+          "answer": "The Buddha, surrounded by disciples and lay devotees, is seated in the shade of the monastery.",
+          "alts": [
+            "The Buddha is seated in the shade of the monastery, accompanied by disciples and lay devotees.",
+            "The Buddha, attended by disciples and lay devotees, is sitting in the shadow of the monastery."
+          ]
+        },
+        {
+          "prompt": "Ammāya pāpehi nivāritā puttā sappurisā hutvā dhammaṃ suṇanti.",
+          "answer": "The sons, kept from evil by their mother, become good men and listen to the dhamma.",
+          "alts": [
+            "The sons, prevented from evil things by the mother, having become good men, listen to the dhamma.",
+            "Sons who were restrained from evil by their mother become good men and hear the dhamma."
+          ]
+        },
+        {
+          "prompt": "Kassake pīḷentā corā paṇḍitena anusāsitā sappurisā bhavituṃ vāyamantā upāsakehi saddhiṃ uyyāne rukkhe ropenti.",
+          "answer": "The thieves who oppressed the farmers, instructed by the wise man, try to become good men and plant trees in the park with the lay devotees.",
+          "alts": [
+            "The thieves who were oppressing farmers, having been admonished by the wise man, try to become good men and plant trees in the park together with the lay devotees.",
+            "Thieves who oppress farmers, when instructed by the wise man, strive to be good men and plant trees in the park with the lay devotees."
+          ]
+        },
+        {
+          "prompt": "Vanitā puttāya paṭiyāditamhā bhattamhā khudāya pīḷitassa yācakassa thokaṃ (little) datvā pānīyaṃ ca dadi / adāsi.",
+          "answer": "The woman gave a little of the rice prepared for her son to the beggar oppressed by hunger and gave him water too.",
+          "alts": [
+            "Having given a little of the rice prepared for the son to the beggar tormented by hunger, the woman also gave water.",
+            "The woman gave the hungry beggar a little of the rice prepared for her son, and gave water as well."
+          ]
+        },
+        {
+          "prompt": "Sabhāyaṃ nisīditvā dārikāya gāyitaṃ gītaṃ sutvā kaññāyo modiṃsu.",
+          "answer": "Sitting in the assembly and hearing the song sung by the girl, the girls rejoiced.",
+          "alts": [
+            "The girls sat in the assembly, heard the song sung by the girl and rejoiced.",
+            "Having sat in the assembly and heard the song sung by the girl, the young women were happy."
+          ]
+        },
+        {
+          "prompt": "Amaccena nimantitā purisā sālāyaṃ nisīdituṃ asakkontā uyyāne sannipatiṃsu.",
+          "answer": "The men invited by the minister, unable to sit in the hall, assembled in the park.",
+          "alts": [
+            "The men who were invited by the minister, not being able to sit in the hall, gathered in the park.",
+            "Invited by the minister, the men who could not sit in the hall assembled in the park."
+          ]
+        },
+        {
+          "prompt": "Kassakehi khettesu vuttehi bījehi thokaṃ (little) sakuṇā khādiṃsu.",
+          "answer": "The birds ate a little of the seeds sown in the fields by the farmers.",
+          "alts": [
+            "Birds ate a few of the seeds sown by the farmers in the fields.",
+            "The birds ate a little of the seeds that the farmers had sown in the fields."
+          ]
+        },
+        {
+          "prompt": "Kumārehi rukkhamūle nilīyitvā sayanto sappo diṭṭho hoti.",
+          "answer": "A snake sleeping hidden at the foot of the tree has been seen by the boys.",
+          "alts": [
+            "The snake that was sleeping hidden at the foot of the tree was seen by the boys.",
+            "The boys saw a snake hiding and sleeping at the foot of the tree."
+          ]
+        },
+        {
+          "prompt": "Vāṇijena dīpamhā āhaṭāni vatthāni kiṇituṃ vanitāyo icchanti.",
+          "answer": "The women want to buy the clothes brought from the island by the merchant.",
+          "alts": [
+            "The women wish to buy the cloths that the merchant brought from the island.",
+            "Women want to buy the clothes brought by the merchant from the island."
+          ]
+        },
+        {
+          "prompt": "Sace bhūpālo dhammena manusse rakkheyya te kammāni katvā dārake posentā sukhaṃ vindeyyuṃ.",
+          "answer": "If the king protected the people righteously, they, doing their work and bringing up their children, would experience happiness.",
+          "alts": [
+            "If the king would protect the people righteously, they would do their work, bring up their children and experience happiness.",
+            "If the king protects the people righteously, they will work, nourish their children and find happiness."
+          ]
+        },
+        {
+          "prompt": "Puttena yācitā ammā mittānaṃ odanaṃ paṭiyādesi.",
+          "answer": "The mother, asked by her son, prepared rice for his friends.",
+          "alts": [
+            "Requested by the son, the mother prepared rice for the friends.",
+            "The mother, having been begged by her son, prepared rice for his friends."
+          ]
+        },
+        {
+          "prompt": "Amaccena puṭṭhaṃ pañhaṃ adhigantuṃ asakkonto corānaṃ dūto cintetuṃ ārabhi.",
+          "answer": "The thieves' messenger, unable to find the answer to the question asked by the minister, began to think.",
+          "alts": [
+            "Unable to solve the question asked by the minister, the thieves' messenger started to think.",
+            "The messenger of the thieves, not being able to understand the question asked by the minister, began to think."
+          ]
+        },
+        {
+          "prompt": "Corehi guhāyaṃ nilīyitāni bhaṇḍāni passitvā vānarā tāni (them) ādāya rukkhe āruhiṃsu.",
+          "answer": "The monkeys saw the goods hidden in the cave by the thieves, took them and climbed the trees.",
+          "alts": [
+            "Having seen the goods hidden by the thieves in the cave, the monkeys took them and climbed up the trees.",
+            "The monkeys saw the goods the thieves had hidden in the cave and climbed the trees with them."
+          ]
+        },
+        {
+          "prompt": "Ahaṃ pariyesitaṃ dhammaṃ adhigantvā modāmi.",
+          "answer": "I rejoice, having attained the dhamma that was sought.",
+          "alts": [
+            "Having attained the dhamma I searched for, I rejoice.",
+            "I am happy having reached the dhamma that was sought."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d",
+      "kind": "to_pali",
+      "optional": true,
+      "instruction": "More practice: translate into Pāli.",
+      "items": [
+        {
+          "prompt": "Buddhas and their disciples are worshipped by gods and men.",
+          "answer": "Buddhā sāvakā ca devehi ca narehi ca namassitā honti.",
+          "alts": [
+            "Buddhā sāvakā ca devehi ca narehi ca pūjitā honti."
+          ]
+        },
+        {
+          "prompt": "The merchant sold the clothes sewn by women.",
+          "answer": "Vāṇijo vanitāhi sibbitāni vatthāni vikkiṇi.",
+          "alts": []
+        },
+        {
+          "prompt": "I did not take the flowers and fruits brought by the girl from the forest.",
+          "answer": "Ahaṃ kaññāya vanamhā āhaṭāni pupphāni ca phalāni ca na gaṇhiṃ.",
+          "alts": [
+            "Ahaṃ dārikāya vanamhā āhaṭāni pupphāni ca phalāni ca na gaṇhiṃ."
+          ]
+        },
+        {
+          "prompt": "Being chased by the dog, the girls quickly (sīghaṃ) ran home.",
+          "answer": "Sunakhena anubandhitā dārikāyo sīghaṃ gehaṃ dhāviṃsu.",
+          "alts": [
+            "Sunakhena anubaddhā dārikāyo sīghaṃ gehaṃ dhāviṃsu."
+          ]
+        },
+        {
+          "prompt": "The teacher having seen the evil deed done by the girl advised her.",
+          "answer": "Ācariyo dārikāya kataṃ pāpakammaṃ disvā taṃ ovadi.",
+          "alts": [
+            "Ācariyo dārikāya kataṃ pāpakammaṃ passitvā taṃ ovadi."
+          ]
+        },
+        {
+          "prompt": "We did not light the lamps prepared by the women.",
+          "answer": "Mayaṃ vanitāhi paṭiyādite dīpe na jālayimha.",
+          "alts": []
+        },
+        {
+          "prompt": "You (sg.) do not drag the branches cut by the farmer from the mountain.",
+          "answer": "Tvaṃ kassakena pabbatamhā chinnā sākhāyo na ākaḍḍhasi.",
+          "alts": [
+            "Tvaṃ kassakena pabbatā chinnā sākhāyo na ākaḍḍhasi."
+          ]
+        },
+        {
+          "prompt": "Without getting the pay for the work done, the woman is angry.",
+          "answer": "Katassa kammassa vetanaṃ alabhitvā vanitā kuddhā hoti.",
+          "alts": [
+            "Katassa kammassa vetanaṃ alabhitvā vanitā kuddhā."
+          ]
+        },
+        {
+          "prompt": "Do not ask for fruits from the boy sitting on the branch.",
+          "answer": "Sākhāyaṃ nisinnaṃ dārakaṃ phalāni mā yācāhi.",
+          "alts": [
+            "Sākhāyaṃ nisinnaṃ dārakaṃ phalāni mā yācatha."
+          ]
+        },
+        {
+          "prompt": "The woman who is scolded by the brahmin cries, seated at the door.",
+          "answer": "Brāhmaṇena akkositā vanitā dvāre nisinnā rodati.",
+          "alts": []
+        },
+        {
+          "prompt": "The girl being called by the mother ran home to eat rice.",
+          "answer": "Ammāya pakkositā dārikā bhattaṃ bhuñjituṃ gehaṃ dhāvi.",
+          "alts": [
+            "Ammāya āmantitā dārikā bhattaṃ bhuñjituṃ gehaṃ dhāvi."
+          ]
+        },
+        {
+          "prompt": "The men who tried to cut the creepers started pulling the branches.",
+          "answer": "Latāyo chindituṃ vāyamantā narā sākhāyo ākaḍḍhituṃ ārabhiṃsu.",
+          "alts": []
+        },
+        {
+          "prompt": "The farmer who makes a living righteously, ploughing his fields experiences happiness with his wife and children.",
+          "answer": "Dhammena jīvanto kassako khettaṃ kasanto bhariyāya ca puttehi ca saddhiṃ sukhaṃ vindati.",
+          "alts": [
+            "Khettaṃ kasanto dhammena jīvanto kassako bhariyāya ca puttehi ca saddhiṃ sukhaṃ vindati."
+          ]
+        },
+        {
+          "prompt": "Deities who have departed from the world of gods and are born in the human world rejoice listening to the dhamma preached by the Buddha.",
+          "answer": "Devalokamhā cutā manussaloke uppannā devatāyo Buddhena desitaṃ dhammaṃ sutvā modanti.",
+          "alts": [
+            "Devalokamhā cutā manussaloke uppannā devatāyo Buddhena desitaṃ dhammaṃ suṇitvā modanti."
+          ]
+        },
+        {
+          "prompt": "The thieves who were instructed by the monk became good men.",
+          "answer": "Samaṇena anusāsitā corā sappurisā ahesuṃ.",
+          "alts": [
+            "Samaṇena ovaditā corā sappurisā ahesuṃ.",
+            "Samaṇena anusāsitā corā sappurisā bhaviṃsu."
+          ]
+        },
+        {
+          "prompt": "There were no fruits on the trees planted by the farmer.",
+          "answer": "Kassakena ropitesu rukkhesu phalāni na ahesuṃ.",
+          "alts": [
+            "Kassakena ropitesu rukkhesu phalāni na bhaviṃsu."
+          ]
+        },
+        {
+          "prompt": "Bitten by the dog the girl ran home and cried.",
+          "answer": "Sunakhena daṭṭhā dārikā gehaṃ dhāvitvā rodi.",
+          "alts": [
+            "Sunakhena daṭṭhā dārikā gehaṃ dhāvi, rodi ca."
+          ]
+        },
+        {
+          "prompt": "The minister is not known to the doctor.",
+          "answer": "Amacco vejjena na ñāto hoti.",
+          "alts": [
+            "Amacco vejjena na ñāto."
+          ]
+        },
+        {
+          "prompt": "Seated under the tree the girls played with sand.",
+          "answer": "Rukkhamūle nisinnā dārikāyo vālukāya kīḷiṃsu.",
+          "alts": [
+            "Rukkhassa mūle nisinnā dārikāyo vālukāya kīḷiṃsu."
+          ]
+        },
+        {
+          "prompt": "Sons, do not drink liquor.",
+          "answer": "Puttā, suraṃ mā pivatha.",
+          "alts": [
+            "Puttā, mā suraṃ pivatha."
+          ]
+        },
+        {
+          "prompt": "Mothers prevent children from evil.",
+          "answer": "Ammāyo dārake pāpā nivārenti.",
+          "alts": [
+            "Ammāyo dārake pāpamhā nivārenti."
+          ]
+        },
+        {
+          "prompt": "I gave water to the dog oppressed with thirst.",
+          "answer": "Ahaṃ pipāsāya pīḷitassa sunakhassa udakaṃ adāsiṃ.",
+          "alts": [
+            "Ahaṃ pipāsāya pīḷitassa sunakhassa udakaṃ adadiṃ."
+          ]
+        },
+        {
+          "prompt": "Seeing the hunter coming we hid among the trees.",
+          "answer": "Āgacchantaṃ luddakaṃ disvā mayaṃ rukkhesu nilīyimha.",
+          "alts": [
+            "Āgacchantaṃ luddakaṃ passitvā mayaṃ rukkhesu nilīyimha."
+          ]
+        },
+        {
+          "prompt": "We prepared alms with faith and gave to the monks.",
+          "answer": "Mayaṃ saddhāya dānaṃ paṭiyādetvā samaṇānaṃ adamha.",
+          "alts": [
+            "Mayaṃ saddhāya dānaṃ paṭiyādetvā samaṇānaṃ dadimha."
+          ]
+        }
+      ]
+    }
+  ],
+  "reference": [
+    {
+      "label": "With -ta (and -i-)",
+      "ending": "-ita / -ta",
+      "example": "pacita, desita, gata, kata"
+    },
+    {
+      "label": "With -na",
+      "ending": "-na",
+      "example": "chinna, nisinna, tiṇṇa"
+    },
+    {
+      "label": "Masculine / neuter",
+      "ending": "like nara / phala",
+      "example": "pacito, pacitaṃ"
+    },
+    {
+      "label": "Feminine",
+      "ending": "like vanitā",
+      "example": "pacitā, pacitāya"
+    },
+    {
+      "label": "Transitive verb",
+      "ending": "passive meaning",
+      "example": "pacito odano “cooked rice”"
+    },
+    {
+      "label": "Intransitive verb",
+      "ending": "active meaning",
+      "example": "gato “has gone”"
+    },
+    {
+      "label": "The doer",
+      "ending": "instrumental",
+      "example": "Buddhena desitaṃ dhammaṃ"
+    }
+  ],
+  "summary": "-ta / -na participles · passive from transitive, active from intransitive · declined in three genders · the doer in the instrumental · gata, kata, diṭṭha, dinna, ñāta …"
+}

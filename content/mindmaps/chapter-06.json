@@ -1,0 +1,51 @@
+{
+  "root": {
+    "id": "root", "label": "Pronouns", "sub": "I · you · he who · who?",
+    "detail": "<p>Chapter 6 completes the Primer: the personal pronouns in all cases, the relative, demonstrative and interrogative pronouns, and the adverbs built from them.</p>",
+    "children": [
+      {
+        "id": "pers", "label": "Personal pronouns", "sub": "ahaṃ · tvaṃ", "lesson": "l31",
+        "detail": "<p>One set of forms for every gender; no vocative.</p>",
+        "children": [
+          { "id": "p-1", "label": "First person", "sub": "ahaṃ · mayaṃ · amhe", "detail": "<p><em>maṃ, mayā, mama, mayi; amhākaṃ, amhehi, amhesu</em>.</p>" },
+          { "id": "p-2", "label": "Second person", "sub": "tvaṃ · tumhe", "detail": "<p><em>taṃ, tayā, tava, tayi; tumhākaṃ, tumhehi, tumhesu</em>.</p>" },
+          { "id": "p-short", "label": "Short forms", "sub": "me · te · no · vo", "detail": "<p>Never at the head of a sentence.</p>" }
+        ]
+      },
+      {
+        "id": "rel", "label": "Relative", "sub": "yo · yā · yaṃ", "lesson": "l32",
+        "detail": "<p>“He who, which”: introduces a clause that comes first.</p>",
+        "children": [
+          { "id": "r-agree", "label": "Agreement", "sub": "gender · number · own case", "detail": "<p>Gender and number of the noun it stands for; case of its own clause.</p>" }
+        ]
+      },
+      {
+        "id": "dem", "label": "Demonstrative", "sub": "so · sā · taṃ", "lesson": "l32",
+        "detail": "<p>“He, that”: takes up the relative clause in the main clause.</p>"
+      },
+      {
+        "id": "int", "label": "Interrogative", "sub": "ko · kā · kiṃ", "lesson": "l32",
+        "detail": "<p>“Who? which? what?”</p>",
+        "children": [
+          { "id": "i-ci", "label": "Indefinite -ci", "sub": "koci · kāci · kiñci", "detail": "<p>“Some, any”: <em>kiṃ + ci = kiñci</em>.</p>" }
+        ]
+      },
+      {
+        "id": "adv", "label": "Pronominal adverbs", "sub": "yattha · tattha · kattha", "lesson": "l32",
+        "detail": "<p>The same three stems give place, time, manner, reason and source.</p>",
+        "children": [
+          { "id": "a-place", "label": "Place", "sub": "yattha · tattha · kattha", "detail": "<p>Where · there · where?</p>" },
+          { "id": "a-time", "label": "Time", "sub": "yadā · tadā · kadā", "detail": "<p>When · then · when?</p>" },
+          { "id": "a-reason", "label": "Reason", "sub": "yasmā · tasmā · kasmā", "detail": "<p>Because · therefore · why?</p>" }
+        ]
+      }
+    ]
+  },
+  "links": [
+    { "from": "rel", "to": "dem", "label": "paired: yo … so …" },
+    { "from": "int", "to": "rel", "label": "same endings" },
+    { "from": "a-place", "to": "rel", "label": "yattha … tattha" },
+    { "from": "p-short", "to": "p-1", "label": "short forms of ahaṃ" },
+    { "from": "p-short", "to": "p-2", "label": "short forms of tvaṃ" }
+  ]
+}

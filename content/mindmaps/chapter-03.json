@@ -1,0 +1,75 @@
+{
+  "root": {
+    "id": "root", "label": "The finite verb", "sub": "person · number · tense",
+    "detail": "<p>Chapter 3 shows the verb in all six persons, in two tenses, the past and two moods. The ending alone says who acts and when.</p>",
+    "children": [
+      {
+        "id": "persons", "label": "Six persons", "sub": "pacati · pacasi · pacāmi", "lesson": "l12",
+        "detail": "<p>3rd, 2nd and 1st person, singular and plural: <em>so, te · tvaṃ, tumhe · ahaṃ, mayaṃ</em>.</p>",
+        "children": [
+          { "id": "p-3", "label": "3rd person", "sub": "-ti · -nti", "detail": "<p><em>so pacati, te pacanti</em>. Every noun subject is 3rd person.</p>" },
+          { "id": "p-2", "label": "2nd person", "sub": "-si · -tha", "detail": "<p><em>tvaṃ pacasi, tumhe pacatha</em>.</p>" },
+          { "id": "p-1", "label": "1st person", "sub": "-mi · -ma", "detail": "<p><em>ahaṃ pacāmi, mayaṃ pacāma</em>: the vowel before <em>-mi, -ma</em> is long.</p>" },
+          { "id": "p-drop", "label": "Pronoun optional", "detail": "<p><em>Gacchāmi</em> alone means “I go”.</p>" }
+        ]
+      },
+      {
+        "id": "bases", "label": "Four bases", "sub": "-a · -e · -ā/-nā · -o", "lesson": "l13",
+        "detail": "<p>The same endings on four kinds of base: <em>pacati, coreti, kiṇāti, karoti</em>.</p>",
+        "children": [
+          { "id": "b-e", "label": "Base in -e / -aya", "sub": "coreti · corayati", "detail": "<p>Two forms side by side: <em>coreti</em> and <em>corayati</em>.</p>" },
+          { "id": "b-na", "label": "Base in -nā", "sub": "kiṇāti · suṇāti", "detail": "<p>Short gerunds worth learning: <em>ñatvā, sutvā, patvā</em>.</p>" },
+          { "id": "b-special", "label": "Special verbs", "sub": "atthi · hoti · karoti", "detail": "<p><em>Atthi, santi; hoti, honti; karoti, karonti</em>. <em>Atthi</em> has only a present.</p>" }
+        ]
+      },
+      {
+        "id": "fut", "label": "Future", "sub": "will · -ssa-", "lesson": "l14",
+        "detail": "<p>Base + <em>(i)ssa</em> + the present endings: <em>pacissati, coressati</em>.</p>",
+        "children": [
+          { "id": "f-i", "label": "Joining -i-", "sub": "pacissati · but coressati", "detail": "<p>Bases in <em>-a</em> and <em>-ā</em> add <em>-i-</em>; bases in <em>-e</em> do not.</p>" },
+          { "id": "f-irr", "label": "Irregular futures", "sub": "gamissati · dassati · karissati", "detail": "<p>Learn them as words: <em>gamissati, dassati, ṭhassati, karissati, hessati</em>.</p>" }
+        ]
+      },
+      {
+        "id": "opt", "label": "Optative", "sub": "would · should · -eyya", "lesson": "l15",
+        "detail": "<p><em>-eyya</em> on the root: <em>paceyya, coreyya, kareyya</em>.</p>",
+        "children": [
+          { "id": "o-if", "label": "If …", "sub": "sace · yadi", "detail": "<p>Both verbs optative: <em>Sace so paceyya, ahaṃ bhuñjeyyāmi</em>.</p>" },
+          { "id": "o-advice", "label": "Advice", "sub": "you should …", "detail": "<p><em>Pāpaṃ parivajjeyyātha</em> “you should avoid evil”.</p>" },
+          { "id": "o-part", "label": "Particles", "sub": "ca · pi · na · viya · addhā", "detail": "<p><em>ca</em> after each word; <em>pi</em> after the word it stresses; <em>na</em> before the verb.</p>" }
+        ]
+      },
+      {
+        "id": "imp", "label": "Imperative", "sub": "let · do! · -tu", "lesson": "l16",
+        "detail": "<p>Commands, requests and blessings: <em>pacatu, pacantu, paca / pacāhi</em>.</p>",
+        "children": [
+          { "id": "i-same", "label": "Like the present", "sub": "-tha · -āmi · -āma", "detail": "<p>Three forms look like the present; the sentence decides.</p>" },
+          { "id": "i-ma", "label": "Mā", "sub": "do not", "detail": "<p><em>Mā tvaṃ sunakhaṃ āmasāhi</em> “do not touch the dog”.</p>" },
+          { "id": "i-voc", "label": "Vocative", "sub": "Putta! Upāsakā!", "detail": "<p>The person addressed is in the vocative (Lesson 8).</p>" }
+        ]
+      },
+      {
+        "id": "past", "label": "Past", "sub": "did · -i, -iṃsu", "lesson": "l17",
+        "detail": "<p>The aorist: <em>(a)paci, (a)paciṃsu, (a)paciṃ</em>; <em>coresi / corayi</em>.</p>",
+        "children": [
+          { "id": "a-aug", "label": "Augment a-", "sub": "optional · not a negative", "detail": "<p><em>Apaci</em> and <em>paci</em> both mean “he cooked”.</p>" },
+          { "id": "a-e", "label": "Base in -e", "sub": "coresi · coresuṃ", "detail": "<p><em>-si, -suṃ</em> on the <em>-e</em>, or <em>-i, -iṃsu</em> on <em>-aya</em>.</p>" },
+          { "id": "a-irr", "label": "Irregular pasts", "sub": "ahosi · akāsi · adāsi", "detail": "<p>And <em>aṭṭhāsi</em> “he stood”.</p>" }
+        ]
+      },
+      {
+        "id": "found", "label": "Chapter 2 forms", "sub": "-tvā · -tuṃ · -nta", "lesson": "l09",
+        "detail": "<p>Gerunds, infinitives and participles join any of these tenses: <em>gehaṃ gantvā bhuñjissāmi</em>.</p>"
+      }
+    ]
+  },
+  "links": [
+    { "from": "p-3", "to": "i-same", "label": "endings reused" },
+    { "from": "fut", "to": "persons", "label": "present endings after -ssa-" },
+    { "from": "o-if", "to": "fut", "label": "English often says “will”" },
+    { "from": "i-ma", "to": "o-part", "label": "mā forbids, na denies" },
+    { "from": "b-e", "to": "a-e", "label": "-e base, its own past" },
+    { "from": "b-special", "to": "a-irr", "label": "hoti → ahosi, karoti → akāsi" },
+    { "from": "f-irr", "to": "a-irr", "label": "learn as words" }
+  ]
+}

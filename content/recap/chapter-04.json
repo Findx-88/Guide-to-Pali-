@@ -1,0 +1,142 @@
+{
+  "intro": "Chapter 4 finishes the feminine nouns and widens the participle: one that says what <em>is being done</em>, one for what <em>has been done</em>, one for what <em>should be done</em>. The causative then lets the subject get someone else to act.",
+  "sections": [
+    {
+      "id": "concepts",
+      "title": "Core concepts",
+      "icon": "sparkle",
+      "blocks": [
+        { "type": "prose", "html": "A <strong>participle</strong> is a verb that works as an adjective: it describes a noun and agrees with it in gender, number and case. Pāli has three, each with its own sign and its own sense of time and voice." },
+        { "type": "table", "caption": "Three participles and the causative", "head": ["Form", "Sign", "Meaning", "Lesson"], "rows": [
+          ["Present participle", "<span class=\"decl-ending\">-nta, -māna</span> (f. <span class=\"decl-ending\">-ntī, -mānā</span>)", "doing, while doing (active)", "XXI"],
+          ["Past participle", "<span class=\"decl-ending\">-ita, -ta, -na</span>", "done, having done (passive, or active with verbs of motion)", "XIX"],
+          ["Future passive participle", "<span class=\"decl-ending\">-tabba, -anīya</span>", "to be done, should be done", "XXII"],
+          ["Causative", "<span class=\"decl-ending\">-e, -āpe</span>", "gets someone to do", "XXIII"]
+        ] },
+        { "type": "callout", "html": "The <strong>doer</strong> of a passive participle is in the <strong>instrumental</strong>: <em>kassakena kātabbaṃ kammaṃ</em> “work to be done by the farmer”. The one <strong>made to act</strong> in a causative is in the accusative or instrumental." }
+      ]
+    },
+    {
+      "id": "grammar",
+      "title": "Grammar",
+      "icon": "wheel",
+      "blocks": [
+        { "type": "heading", "level": 3, "html": "Feminine nouns — four classes" },
+        { "type": "table", "caption": "Singular endings", "head": ["Case", "-ā · vanitā", "-i · bhūmi", "-ī · nadī", "-u · dhenu"], "rows": [
+          ["Nominative", "<span class=\"pali\">vanitā</span>", "<span class=\"pali\">bhūmi</span>", "<span class=\"pali\">nadī</span>", "<span class=\"pali\">dhenu</span>"],
+          ["Accusative", "<span class=\"pali\">vanitaṃ</span>", "<span class=\"pali\">bhūmiṃ</span>", "<span class=\"pali\">nadiṃ</span>", "<span class=\"pali\">dhenuṃ</span>"],
+          ["Instr. / abl. / dat. / gen.", "<span class=\"pali\">vanitāya</span>", "<span class=\"pali\">bhūmiyā</span>", "<span class=\"pali\">nadiyā</span>", "<span class=\"pali\">dhenuyā</span>"],
+          ["Locative", "<span class=\"pali\">vanitāya, vanitāyaṃ</span>", "<span class=\"pali\">bhūmiyā, bhūmiyaṃ</span>", "<span class=\"pali\">nadiyā, nadiyaṃ</span>", "<span class=\"pali\">dhenuyā, dhenuyaṃ</span>"]
+        ] },
+        { "type": "table", "caption": "Plural endings", "head": ["Case", "-ā · vanitā", "-i · bhūmi", "-ī · nadī", "-u · dhenu"], "rows": [
+          ["Nom. / acc.", "<span class=\"pali\">vanitā, vanitāyo</span>", "<span class=\"pali\">bhūmī, bhūmiyo</span>", "<span class=\"pali\">nadī, nadiyo</span>", "<span class=\"pali\">dhenū, dhenuyo</span>"],
+          ["Instr. / abl.", "<span class=\"pali\">vanitāhi</span>", "<span class=\"pali\">bhūmīhi</span>", "<span class=\"pali\">nadīhi</span>", "<span class=\"pali\">dhenūhi</span>"],
+          ["Gen. / dat.", "<span class=\"pali\">vanitānaṃ</span>", "<span class=\"pali\">bhūmīnaṃ</span>", "<span class=\"pali\">nadīnaṃ</span>", "<span class=\"pali\">dhenūnaṃ</span>"],
+          ["Locative", "<span class=\"pali\">vanitāsu</span>", "<span class=\"pali\">bhūmīsu</span>", "<span class=\"pali\">nadīsu</span>", "<span class=\"pali\">dhenūsu</span>"]
+        ] },
+        { "type": "heading", "level": 3, "html": "One verb, four forms — <em>pacati</em>" },
+        { "type": "table", "caption": "Participles and causative of pacati “cooks”", "head": ["Form", "Masculine / neuter", "Feminine", "Meaning"], "rows": [
+          ["Present, -nta", "<span class=\"pali\">pacanta</span>", "<span class=\"pali\">pacantī</span>", "cooking"],
+          ["Present, -māna", "<span class=\"pali\">pacamāna</span>", "<span class=\"pali\">pacamānā</span>", "cooking"],
+          ["Past", "<span class=\"pali\">pacita</span>", "<span class=\"pali\">pacitā</span>", "cooked"],
+          ["Future passive", "<span class=\"pali\">pacitabba / pacanīya</span>", "<span class=\"pali\">pacitabbā / pacanīyā</span>", "to be cooked"],
+          ["Causative", "<span class=\"pali\">pacāpeti / pāceti</span>", "—", "gets (someone) to cook"]
+        ] },
+        { "type": "table", "caption": "Irregular participles worth knowing", "head": ["Verb", "Past", "Future passive"], "rows": [
+          ["<span class=\"pali\">karoti</span> does", "<span class=\"pali\">kata</span>", "<span class=\"pali\">kātabba, karaṇīya</span>"],
+          ["<span class=\"pali\">dadāti</span> gives", "<span class=\"pali\">dinna</span>", "<span class=\"pali\">dātabba</span>"],
+          ["<span class=\"pali\">passati</span> sees", "<span class=\"pali\">diṭṭha</span>", "<span class=\"pali\">daṭṭhabba, dassanīya</span>"],
+          ["<span class=\"pali\">bhuñjati</span> eats", "<span class=\"pali\">bhutta</span>", "<span class=\"pali\">bhuñjitabba, bhojanīya</span>"],
+          ["<span class=\"pali\">pivati</span> drinks", "<span class=\"pali\">pīta</span>", "<span class=\"pali\">pātabba</span>"]
+        ] }
+      ]
+    },
+    {
+      "id": "vocabulary",
+      "title": "Vocabulary",
+      "icon": "book",
+      "blocks": [
+        { "type": "vocab_from_lessons", "lessons": ["l18", "l19", "l20", "l21", "l22", "l23", "l24"] }
+      ]
+    },
+    {
+      "id": "sentences",
+      "title": "Sentence structure",
+      "icon": "path",
+      "blocks": [
+        { "type": "steps", "items": [
+          "Find the <strong>noun</strong> and its <strong>gender</strong>: a feminine noun in <em>-ā, -i, -ī, -u</em> takes the feminine endings.",
+          "A <strong>participle</strong> goes next to the noun it describes and agrees with it: <em>bhattaṃ pacantī kaññā</em>.",
+          "With a <strong>past participle</strong> the doer is in the instrumental: <em>kumārehi āhaṭāni pupphāni</em>.",
+          "For “should be done” use <strong>-tabba / -anīya</strong>, with the doer in the instrumental: <em>manussehi kātabbaṃ</em>.",
+          "To say the subject <strong>gets someone to act</strong>, use the causative and put the one made to act in the accusative or instrumental: <em>ammā bhaginiṃ bhattaṃ pacāpeti</em>."
+        ] },
+        { "type": "pairs", "items": [
+          { "pali": "Bhattaṃ pacantī kaññā gāyati.", "english": "The girl cooking rice sings." },
+          { "pali": "Vadhū sassuyā dhenuṃ rajjuyā bandhitvā khettaṃ nesi.", "english": "The daughter-in-law tied the mother-in-law’s cow with a rope and took it to the field." },
+          { "pali": "Upāsakehi samaṇā vanditabbā honti.", "english": "Monks should be saluted by lay devotees." },
+          { "pali": "Upāsakā amaccena samaṇānaṃ vihāraṃ kārāpesuṃ.", "english": "Lay devotees got the minister to build a monastery for the monks." }
+        ] }
+      ]
+    },
+    {
+      "id": "rules",
+      "title": "Important rules",
+      "icon": "scroll",
+      "blocks": [
+        { "type": "list", "items": [
+          "Feminine nouns share the singular <strong>-yā / -āya</strong> for the instrumental, ablative, dative and genitive; only the locative has a separate <em>-yaṃ</em>.",
+          "The plural of feminine nouns in <em>-i, -ī, -u</em> has a short and a long nominative: <em>bhūmī / bhūmiyo, nadī / nadiyo, dhenū / dhenuyo</em>.",
+          "A participle is declined like an <strong>adjective</strong>: <em>-a</em> nouns for the masculine and neuter, <em>-ā</em> or <em>-ī</em> nouns for the feminine.",
+          "The <strong>past participle</strong> is passive for most verbs; with verbs of motion it can be active: <em>gato</em> “gone”.",
+          "<strong>-tabba</strong> usually takes a joining <em>-i-</em>: <em>pacitabba</em>; irregular ones are learned as words: <em>kātabba, dātabba, daṭṭhabba, pātabba</em>.",
+          "A causative of a base in <strong>-e</strong> always takes <em>-āpe</em>: <em>coreti → corāpeti</em>.",
+          "A causative verb is conjugated like any verb in <em>-e</em>: <em>kārāpesi, kārāpessati, kārāpetvā</em>."
+        ] }
+      ]
+    },
+    {
+      "id": "examples",
+      "title": "Examples",
+      "icon": "speaker",
+      "blocks": [
+        { "type": "pairs", "items": [
+          { "pali": "Nadiyā tīre ṭhitā itthiyo hasanti.", "english": "The women standing on the river bank laugh. (feminine nouns, past participle)" },
+          { "pali": "Gāyantiyo kumāriyo pokkharaṇiṃ otariṃsu.", "english": "The girls, singing, went down to the pond. (present participle, feminine)" },
+          { "pali": "Corena gahitaṃ dhanaṃ pariyesitabbaṃ hoti.", "english": "The money taken by the thief must be searched for. (past and future passive)" },
+          { "pali": "Vāṇijo kassakena rukkhe chindāpetvā nagaraṃ nesi.", "english": "The merchant had the farmer cut the trees and took them to the city. (causative)" },
+          { "pali": "Ammā dārikaṃ khīraṃ pāyetvā mañce sayāpesi.", "english": "The mother gave the girl milk to drink and put her to bed. (causative)" }
+        ] }
+      ]
+    },
+    {
+      "id": "mistakes",
+      "title": "Common mistakes",
+      "icon": "target",
+      "blocks": [
+        { "type": "mistakes", "items": [
+          { "wrong": "Ammā bhaginī bhattaṃ pacāpeti.", "right": "Ammā bhaginiṃ bhattaṃ pacāpeti.", "why": "The one made to act is accusative or instrumental, never nominative." },
+          { "wrong": "Dīpā jāletabbaṃ honti.", "right": "Dīpā jāletabbā honti.", "why": "The participle agrees with its noun in gender and number." },
+          { "wrong": "Kaṇerūni aṭaviyaṃ caranti.", "right": "Kaṇeruyo aṭaviyaṃ caranti.", "why": "Feminine nouns in <em>-u</em> have <em>-ū / -uyo</em> in the plural; <em>-ūni</em> is neuter." },
+          { "wrong": "Kumārehi āhaṭo pupphāni", "right": "Kumārehi āhaṭāni pupphāni", "why": "<em>Puppha</em> is neuter plural, so the participle ends in <em>-āni</em>." },
+          { "wrong": "Corāpetvā = “having stolen”", "right": "Corāpetvā = “having got (someone) to steal”", "why": "The causative adds a second actor; for “having stolen” use <em>coretvā</em>." }
+        ] }
+      ]
+    },
+    {
+      "id": "takeaways",
+      "title": "Key takeaways",
+      "icon": "check",
+      "blocks": [
+        { "type": "takeaways", "items": [
+          "Feminine nouns end in <em>-ā, -i, -ī, -u</em>; they share one singular ending, <em>-yā / -āya</em>, for four cases.",
+          "<strong>-nta / -māna</strong> doing · <strong>-ita / -ta / -na</strong> done · <strong>-tabba / -anīya</strong> to be done.",
+          "A participle agrees with its noun; the doer of a passive participle is in the instrumental.",
+          "<strong>-āpe</strong> makes the causative: the subject gets someone else to act.",
+          "Learn the irregular participles as words: <em>kata, dinna, diṭṭha, bhutta; kātabba, dātabba, daṭṭhabba</em>.",
+          "Chapter 5 turns to the remaining noun classes: masculine and neuter nouns in <em>-i, -ī, -u, -ū</em>."
+        ] }
+      ]
+    }
+  ]
+}

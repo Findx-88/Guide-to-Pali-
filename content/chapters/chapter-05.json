@@ -4,5 +4,7 @@
   "title": "Masculine & Neuter Nouns, Adjectives",
   "subtitle": "The remaining noun patterns and the -vantu adjectives",
   "blurb": "Decline every remaining noun pattern of the Primer, and adjectives that mean “having …”.",
-  "published": false
+  "published": false,
+  "recap": "content/recap/chapter-05.json",
+  "mindmap": "content/mindmaps/chapter-05.json"
 }

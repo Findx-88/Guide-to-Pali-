@@ -1,0 +1,685 @@
+{
+  "id": "l30",
+  "number": 30,
+  "chapter": 5,
+  "title": "Adjectives in -vantu and -mantu",
+  "subtitle": "“Having …”: guṇavantu, cakkhumantu in three genders",
+  "tags": ["Adjectives", "-vantu", "-mantu"],
+  "minutes": 30,
+  "published": false,
+  "revision": {
+    "title": "Quick Revision — Lesson XXIX",
+    "summaryHtml": "Neuter nouns in <strong>-i</strong> (<em>aṭṭhi, akkhi, acci, vāri, sappi, dadhi</em>) and <strong>-u</strong> (<em>cakkhu, madhu, assu, dāru, dhanu</em>) are declined like <em>aggi</em> and <em>garu</em>; the nominative, vocative and accusative plural is <strong>-ī / -īni, -ū / -ūni</strong>.",
+    "connectionHtml": "<strong>Connection:</strong> To say that someone <em>has</em> a quality — virtue, wealth, eyes — Pāli adds <strong>-vantu</strong> or <strong>-mantu</strong> to the noun: <em>guṇa → guṇavantu</em> “having virtue”, <em>cakkhu → cakkhumantu</em> “having eyes”.",
+    "questions": [
+      {
+        "q": "“The eyes of the girl have tears”?",
+        "a": "<strong>Kaññāya akkhīsu assūni santi.</strong>"
+      },
+      {
+        "q": "Neuter plural of <em>aṭṭhi</em> (nominative)?",
+        "a": "<strong>aṭṭhī / aṭṭhīni</strong>."
+      },
+      {
+        "q": "“I wash clothes with water”?",
+        "a": "<strong>Vārinā vatthāni dhovāmi.</strong>"
+      }
+    ]
+  },
+  "teach": [
+    {
+      "id": "vantu",
+      "title": "Adjectives in -vantu and -mantu",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "eyebrow": "Grammar — Part A",
+          "html": "What they mean"
+        },
+        {
+          "type": "prose",
+          "html": "The endings <strong>-vantu</strong> and <strong>-mantu</strong> mean “<strong>having</strong>, <strong>possessing</strong>”: <em>guṇavantu</em> “having virtue, virtuous”, <em>dhanavantu</em> “having wealth, rich”, <em>cakkhumantu</em> “having eyes”, <em>buddhimantu</em> “intelligent”. <em>-mantu</em> is used after a short vowel or in some fixed words; otherwise <em>-vantu</em>. They are <strong>attributive adjectives</strong> and can stand for a person (“the virtuous one”) too. They agree with their noun in gender, number and case."
+        },
+        {
+          "type": "table",
+          "caption": "Adjectives in -vantu and -mantu",
+          "head": ["Pāli", "Meaning", "Pāli", "Meaning"],
+          "rows": [
+            [
+              "<span class=\"pali\">dhanavantu</span>",
+              "rich",
+              "<span class=\"pali\">balavantu</span>",
+              "powerful"
+            ],
+            [
+              "<span class=\"pali\">Bhagavantu</span>",
+              "the Fortunate One, the Buddha",
+              "<span class=\"pali\">paññavantu</span>",
+              "wise"
+            ],
+            [
+              "<span class=\"pali\">yasavantu</span>",
+              "famous",
+              "<span class=\"pali\">puññavantu</span>",
+              "fortunate, meritorious"
+            ],
+            [
+              "<span class=\"pali\">kulavantu</span>",
+              "of good family",
+              "<span class=\"pali\">phalavantu</span>",
+              "fruitful"
+            ],
+            [
+              "<span class=\"pali\">sotavantu</span>",
+              "attentive, having ears",
+              "<span class=\"pali\">himavantu</span>",
+              "the Himalaya"
+            ],
+            [
+              "<span class=\"pali\">sīlavantu</span>",
+              "virtuous",
+              "<span class=\"pali\">vaṇṇavantu</span>",
+              "colourful"
+            ],
+            [
+              "<span class=\"pali\">saddhāvantu</span>",
+              "devoted",
+              "<span class=\"pali\">bhānumantu</span>",
+              "the sun, radiant"
+            ],
+            [
+              "<span class=\"pali\">satimantu</span>",
+              "mindful",
+              "<span class=\"pali\">buddhimantu</span>",
+              "intelligent"
+            ],
+            [
+              "<span class=\"pali\">cakkhumantu</span>",
+              "having eyes",
+              "<span class=\"pali\">bandhumantu</span>",
+              "having relations"
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "eyebrow": "Grammar — Part B",
+          "html": "The three genders"
+        },
+        {
+          "type": "prose",
+          "html": "<strong>Masculine.</strong> The singular nominative is <em>guṇavā</em> or <em>guṇavanto</em>. Note how much this resembles the present participle in <em>-nta</em> (Lesson 21): <em>guṇavatā, guṇavato</em> are like <em>gacchatā, gacchato</em>. Words in <em>-mantu</em> follow suit: <em>cakkhumā, cakkhumanto</em>."
+        },
+        {
+          "type": "paradigm",
+          "word": "guṇavantu",
+          "gender": "m"
+        },
+        {
+          "type": "prose",
+          "html": "<strong>Neuter.</strong> The nominative and accusative are <em>-vantaṃ</em> in the singular and <em>-vantāni</em> in the plural; the other cases are the same as the masculine."
+        },
+        {
+          "type": "paradigm",
+          "word": "ojavantu",
+          "gender": "n"
+        },
+        {
+          "type": "prose",
+          "html": "<strong>Feminine.</strong> <em>Guṇavatī / guṇavantī</em> and <em>cakkhumatī / cakkhumantī</em> are declined like <em>kumārī</em>, the feminine nouns in <em>-ī</em>."
+        },
+        {
+          "type": "paradigm",
+          "word": "guṇavantu",
+          "gender": "f"
+        },
+        {
+          "type": "pairs",
+          "items": [
+            {
+              "pali": "Balavant<span class=\"decl-ending\">ehi</span> bhūpatīhi arayo parājitā honti.",
+              "english": "Enemies are defeated by powerful kings."
+            },
+            {
+              "pali": "Guṇavat<span class=\"decl-ending\">ī</span> yuvati sīlaṃ rakkhantī mātaraṃ posesi.",
+              "english": "The virtuous young woman, keeping the precepts, supported her mother."
+            },
+            {
+              "pali": "Guṇav<span class=\"decl-ending\">ā</span> puriso ojavant<span class=\"decl-ending\">āni</span> phalāni vibhaji.",
+              "english": "The virtuous man shared out the luscious fruits."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "html": "<strong>Without a noun.</strong> These adjectives often stand alone for a person: <em>dhanavā</em> “a rich man”, <em>paññavā isi</em> “a wise sage”, <em>Bhagavā</em> “the Buddha”. A shorter form turns up in compounds and in the singular genitive: <em>kulavato bhātā</em> “the brother of the man of good family”."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "html": "Common mistakes"
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Guṇavantā yuvati",
+              "right": "Guṇavatī yuvati",
+              "why": "A feminine noun needs the feminine adjective: <em>guṇavatī</em>, declined like <em>nadī</em>."
+            },
+            {
+              "wrong": "Phalavantā rukkhā phalāni ocinitabbā honti.",
+              "right": "Phalavantāni phalāni …",
+              "why": "The adjective agrees with the noun it describes: neuter plural <em>-vantāni</em> with <em>phalāni</em>."
+            },
+            {
+              "wrong": "Cakkhuvā manussā",
+              "right": "Cakkhumā / cakkhumanto manussā",
+              "why": "After <em>cakkhu</em> the suffix is <em>-mantu</em>, not <em>-vantu</em>."
+            },
+            {
+              "wrong": "Buddhimā itthī",
+              "right": "Buddhimatī itthī",
+              "why": "<em>Buddhimā</em> is masculine; for a woman use <em>buddhimatī</em>."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "group": "Masculine nouns",
+      "pali": ["uraga"],
+      "english": ["reptile"]
+    },
+    {
+      "group": "Masculine nouns",
+      "pali": ["Bhagavā"],
+      "english": ["the Buddha"]
+    },
+    {
+      "group": "Masculine nouns",
+      "pali": ["bhānumā"],
+      "english": ["sun"]
+    },
+    {
+      "group": "Adjectives",
+      "pali": ["ojavantu"],
+      "english": ["luscious"]
+    },
+    {
+      "group": "Adjectives",
+      "pali": ["kulavantu"],
+      "english": ["man of good family"]
+    },
+    {
+      "group": "Adjectives",
+      "pali": ["guṇavantu"],
+      "english": ["virtuous"]
+    },
+    {
+      "group": "Adjectives",
+      "pali": ["dubbala"],
+      "english": ["weak"]
+    },
+    {
+      "group": "Adjectives",
+      "pali": ["balavantu"],
+      "english": ["powerful"]
+    },
+    {
+      "group": "Adjectives",
+      "pali": ["yasavantu"],
+      "english": ["famous"]
+    },
+    {
+      "group": "Adjectives",
+      "pali": ["vaṇṇavantu"],
+      "english": ["colourful"]
+    },
+    {
+      "group": "Adjectives",
+      "pali": ["himavantu"],
+      "english": ["Himalaya"]
+    },
+    {
+      "group": "Adjectives",
+      "pali": ["dhanavantu"],
+      "english": ["rich"]
+    },
+    {
+      "group": "Adjectives",
+      "pali": ["sotavantu"],
+      "english": ["attentive"]
+    },
+    {
+      "group": "Adjectives",
+      "pali": ["sīlavantu"],
+      "english": ["virtuous"]
+    },
+    {
+      "group": "Adjectives",
+      "pali": ["saddhāvantu"],
+      "english": ["devoted"]
+    },
+    {
+      "group": "Adjectives",
+      "pali": ["satimantu"],
+      "english": ["mindful"]
+    },
+    {
+      "group": "Adjectives",
+      "pali": ["cakkhumantu"],
+      "english": ["having eyes"]
+    },
+    {
+      "group": "Adjectives",
+      "pali": ["paññavantu"],
+      "english": ["wise"]
+    },
+    {
+      "group": "Adjectives",
+      "pali": ["puññavantu"],
+      "english": ["fortunate"]
+    },
+    {
+      "group": "Adjectives",
+      "pali": ["phalavantu"],
+      "english": ["fruitful"]
+    },
+    {
+      "group": "Adjectives",
+      "pali": ["bhānumantu"],
+      "english": ["sun", "radiant"]
+    },
+    {
+      "group": "Adjectives",
+      "pali": ["buddhimantu"],
+      "english": ["intelligent"]
+    },
+    {
+      "group": "Adjectives",
+      "pali": ["bandhumantu"],
+      "english": ["having relations"]
+    },
+    {
+      "group": "Adverbs",
+      "pali": ["kadāci"],
+      "english": ["sometimes"]
+    }
+  ],
+  "examples": [
+    {
+      "pali": "Guṇav<span class=\"decl-ending\">ā</span> puriso sappurisānaṃ dānaṃ deti.",
+      "english": "The virtuous man gives alms to good men."
+    },
+    {
+      "pali": "Sīlavat<span class=\"decl-ending\">ī</span> kaññā mātaraṃ posesi.",
+      "english": "The virtuous girl supported her mother."
+    },
+    {
+      "pali": "Dhanavant<span class=\"decl-ending\">ā</span> vāṇijā bhaṇḍāni vikkiṇanti.",
+      "english": "The rich merchants sell goods."
+    },
+    {
+      "pali": "Cakkhum<span class=\"decl-ending\">anto</span> manussā suriyaṃ passanti.",
+      "english": "People with eyes see the sun."
+    },
+    {
+      "pali": "Paññavat<span class=\"decl-ending\">iyā</span> yuvatiyā pañhaṃ pucchiṃ.",
+      "english": "I asked the wise young woman a question."
+    },
+    {
+      "pali": "Bhagav<span class=\"decl-ending\">ā</span> dhammaṃ deseti.",
+      "english": "The Fortunate One preaches the dhamma."
+    }
+  ],
+  "sentences": [
+    {
+      "type": "sentence",
+      "dir": "p2e",
+      "pali": ["Dhanavā puriso dānaṃ deti."],
+      "english": ["The rich man gives alms.", "A rich man gives a gift."]
+    },
+    {
+      "type": "sentence",
+      "dir": "p2e",
+      "pali": ["Sīlavantā upāsakā dhammaṃ suṇanti."],
+      "english": ["The virtuous lay devotees listen to the dhamma.", "Virtuous lay devotees hear the dhamma."]
+    },
+    {
+      "type": "sentence",
+      "dir": "p2e",
+      "pali": ["Guṇavatī itthī gāyati."],
+      "english": ["The virtuous woman sings.", "A virtuous woman is singing."]
+    },
+    {
+      "type": "sentence",
+      "dir": "p2e",
+      "pali": ["Phalavantā taravo uyyāne ropitā honti."],
+      "english": ["Fruitful trees are planted in the park.", "The trees bearing fruit have been planted in the park."]
+    },
+    {
+      "type": "sentence",
+      "dir": "e2p",
+      "pali": ["Balavā bhūpati dīpaṃ pāleti.", "Balavā bhūpati dīpaṃ pālesi."],
+      "english": ["The powerful king rules the island."]
+    },
+    {
+      "type": "sentence",
+      "dir": "e2p",
+      "pali": ["Paññavantā bhikkhū dhammaṃ desenti."],
+      "english": ["Wise monks preach the dhamma."]
+    },
+    {
+      "type": "sentence",
+      "dir": "e2p",
+      "pali": ["Sīlavatī vadhū gāyati."],
+      "english": ["The virtuous daughter-in-law sings."]
+    },
+    {
+      "type": "sentence",
+      "dir": "e2p",
+      "pali": ["Cakkhumā puriso rukkhaṃ passati.", "Cakkhumanto puriso rukkhaṃ passati."],
+      "english": ["The man with eyes sees the tree."]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a",
+      "kind": "to_english",
+      "instruction": "Translate into English. Adjectives “having …”: -vantu, -mantu.",
+      "items": [
+        {
+          "prompt": "Balavantehi bhūpatīhi arayo parājitā honti.",
+          "answer": "Enemies are defeated by powerful kings.",
+          "alts": ["The foes are conquered by the mighty kings.", "Enemies are overcome by strong kings."]
+        },
+        {
+          "prompt": "Mayaṃ cakkhūhi bhānumantassa suriyassa rasmiyo oloketuṃ na sakkoma.",
+          "answer": "We cannot look at the rays of the radiant sun with our eyes.",
+          "alts": ["We are not able to look at the rays of the radiant sun with the eyes.", "With our eyes we cannot gaze on the rays of the shining sun."]
+        },
+        {
+          "prompt": "Bhikkhavo Bhagavatā desitaṃ dhammaṃ sutvā satimantā bhavituṃ vāyamiṃsu.",
+          "answer": "The monks, having heard the dhamma preached by the Fortunate One, strove to become mindful.",
+          "alts": ["After hearing the dhamma taught by the Buddha, the monks tried to be mindful.", "Hearing the doctrine taught by the Blessed One, the monks made an effort to become mindful."]
+        },
+        {
+          "prompt": "Sīlavantā upāsakā Bhagavantaṃ vanditvā dhammaṃ sutvā satimantā bhavituṃ vāyamiṃsu.",
+          "answer": "The virtuous lay devotees, having saluted the Fortunate One and heard the dhamma, strove to become mindful.",
+          "alts": ["Virtuous lay devotees paid homage to the Buddha, heard the dhamma and tried to become mindful.", "Having worshipped the Blessed One and listened to the dhamma, the virtuous lay devotees strove to be mindful."]
+        },
+        {
+          "prompt": "Paññavantehi icchitaṃ patthitaṃ samijjhissati.",
+          "answer": "What is wished and hoped for by the wise will be fulfilled.",
+          "alts": ["The wise will succeed in what they wish and hope for.", "What the wise desire and aspire to will be achieved."]
+        },
+        {
+          "prompt": "Kulavato bhātā Bhagavatā saha mantento bhūmiyaṃ pattharitāya kilañjāyaṃ (mat) nisinno ahosi.",
+          "answer": "The brother of the man of good family, conversing with the Fortunate One, was seated on a mat spread on the ground.",
+          "alts": ["The brother of the high-born man sat on a mat laid on the ground, talking with the Buddha.", "Talking with the Blessed One, the well-born man's brother sat down on the mat spread on the floor."]
+        },
+        {
+          "prompt": "Phalavantesu tarūsu nisinnā pakkhino phalāni khāditvā aṭṭhīni bhūmiyaṃ pātesuṃ.",
+          "answer": "Birds sitting on fruitful trees ate the fruits and dropped the seeds on the ground.",
+          "alts": ["The birds perched on the fruit-bearing trees ate fruits and let the seeds fall to the ground.", "Having eaten fruits while sitting on the fruitful trees, the birds dropped the stones on the ground."]
+        },
+        {
+          "prompt": "Himavati bahū (many) pasavo ca pakkhī ca uragā (reptiles) ca vasanti.",
+          "answer": "Many animals, birds and reptiles live in the Himalaya.",
+          "alts": ["In the Himalaya live many beasts, birds and serpents.", "Many animals and birds and reptiles dwell in the Himalayas."]
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "kind": "to_pali",
+      "instruction": "Translate into Pāli.",
+      "items": [
+        {
+          "prompt": "Sages living in the Himalaya sometimes ( kadāci) come to towns.",
+          "answer": "Himavati vasantā isayo kadāci nagarāni āgacchanti.",
+          "alts": ["Himavati vasantā isī kadāci nagarāni āgacchanti."]
+        },
+        {
+          "prompt": "Mindful monks preached the doctrine to wise lay devotees.",
+          "answer": "Satimantā bhikkhū paññavantānaṃ upāsakānaṃ dhammaṃ desesuṃ.",
+          "alts": ["Satimantā bhikkhū paññavantānaṃ upāsakānaṃ dhammaṃ desayiṃsu."]
+        },
+        {
+          "prompt": "Fortunate people have virtuous friends and relations.",
+          "answer": "Puññavantānaṃ guṇavantā mittā ca bandhavo ca honti.",
+          "alts": ["Puññavantānaṃ guṇavantā bandhavo ca mittā ca honti."]
+        },
+        {
+          "prompt": "Rich merchants go from village to village selling goods.",
+          "answer": "Dhanavantā vāṇijā bhaṇḍāni vikkiṇantā gāmā gāmaṃ gacchanti.",
+          "alts": ["Dhanavantā vāṇijā gāmā gāmaṃ gacchanti bhaṇḍāni vikkiṇantā."]
+        },
+        {
+          "prompt": "The virtuous girl was the wife of the rich teacher.",
+          "answer": "Sīlavatī kaññā dhanavantassa ācariyassa bhariyā ahosi.",
+          "alts": ["Sīlavatī dārikā dhanavantassa ācariyassa bhariyā ahosi."]
+        },
+        {
+          "prompt": "The intelligent monk answered the question asked by the powerful eminent person.",
+          "answer": "Buddhimā bhikkhu balavatā pabhunā puṭṭhaṃ pañhaṃ vyākari.",
+          "alts": ["Buddhimā bhikkhu balavatā pabhunā puṭṭhaṃ pañhaṃ vyākāsi."]
+        }
+      ]
+    },
+    {
+      "id": "c",
+      "kind": "to_english",
+      "optional": true,
+      "instruction": "More practice: translate into English.",
+      "items": [
+        {
+          "prompt": "Sīlavantā dhammaṃ sutvā cakkhumantā bhavituṃ ussahissanti.",
+          "answer": "The virtuous, having heard the dhamma, will strive to become men with eyes (to see).",
+          "alts": ["Virtuous people, after hearing the dhamma, will try to become seeing ones.", "The virtuous will make an effort to become clear-sighted after hearing the dhamma."]
+        },
+        {
+          "prompt": "Guṇavato bandhu sīlavatiṃ pañhaṃ pucchi.",
+          "answer": "The relative of the virtuous man asked the virtuous woman a question.",
+          "alts": ["A relation of the virtuous man asked a question of the virtuous woman.", "The virtuous man's kinsman put a question to the virtuous woman."]
+        },
+        {
+          "prompt": "Guṇavatī yuvati sīlaṃ rakkhantī mātaraṃ posesi.",
+          "answer": "The virtuous young woman, keeping the precepts, supported her mother.",
+          "alts": ["Observing the precepts, the virtuous young woman looked after her mother.", "The good young woman who kept the precepts maintained her mother."]
+        },
+        {
+          "prompt": "Yasavatiyā bandhavo balavanto pabhuno abhaviṃsu.",
+          "answer": "The relatives of the famous woman became powerful leaders.",
+          "alts": ["The famous woman's relations became strong, eminent men.", "The kinsmen of the renowned woman became powerful people of rank."]
+        },
+        {
+          "prompt": "Dhanavantassa sappurisassa bhariyā puññavatī ahosi.",
+          "answer": "The wife of the rich good man was fortunate.",
+          "alts": ["The rich good man's wife was a meritorious woman.", "The wife of the wealthy virtuous man was a woman of merit."]
+        },
+        {
+          "prompt": "Sīlavantesu vasantā asappurisā pi guṇavantā bhaveyyuṃ.",
+          "answer": "Even wicked men living among the virtuous might become virtuous.",
+          "alts": ["Even bad men who live among virtuous people may become good.", "Wicked people too, living with the virtuous, would become virtuous."]
+        },
+        {
+          "prompt": "Sīlavatiyo mātaro putte guṇavante kātuṃ ussahanti.",
+          "answer": "Virtuous mothers strive to make their sons virtuous.",
+          "alts": ["Good mothers try to make their sons virtuous.", "Mothers who are virtuous make an effort to make their sons good."]
+        },
+        {
+          "prompt": "Buddhimā puriso pāpaṃ karonte putte anusāsituṃ paññavantaṃ bhikkhuṃ pakkosi.",
+          "answer": "The intelligent man called a wise monk to advise his sons who were doing evil.",
+          "alts": ["To admonish his sons who were doing evil, the intelligent man summoned a wise monk.", "The sensible man invited a wise monk in order to advise the sons who were doing wrong."]
+        },
+        {
+          "prompt": "Kulavato nattā sīlavatā bhikkhunā dhammaṃ sutvā pasīditvā gehaṃ pahāya bhikkhūsu pabbaji.",
+          "answer": "The grandson of the man of good family, having heard the dhamma from a virtuous monk and become devout, left his home and was ordained among the monks.",
+          "alts": ["After hearing the dhamma from a virtuous monk and becoming confident, the grandson of the well-born man gave up his home and became a monk.", "The high-born man's grandson, pleased on hearing the dhamma from a virtuous monk, abandoned his house and went forth among the monks."]
+        },
+        {
+          "prompt": "Balavantā pabhuno guṇavanto bhavantu.",
+          "answer": "May powerful leaders be virtuous.",
+          "alts": ["Let the strong eminent men be virtuous.", "May the mighty leaders become virtuous."]
+        },
+        {
+          "prompt": "Dhanavantā balavantā kadāci karahaci (seldom) guṇavantā bhavanti.",
+          "answer": "The rich and powerful are only sometimes, rarely, virtuous.",
+          "alts": ["The wealthy and the strong are virtuous only now and then.", "The rich and the powerful are seldom virtuous."]
+        },
+        {
+          "prompt": "Himavantasmā āgato paññavā isi sīlavatiyā mātuyā uyyāne atithi ahosi.",
+          "answer": "The wise sage who came from the Himalaya was a guest in the park of the virtuous mother.",
+          "alts": ["The wise sage come from the Himalaya was a guest in the virtuous mother's garden.", "A wise sage who had come from the Himalayas became the guest of the virtuous mother in the park."]
+        },
+        {
+          "prompt": "Dubbalaṃ (weak) sīlavatiṃ itthiṃ disvā anukampamānā dhanavatī taṃ (her) posesi.",
+          "answer": "Seeing a weak virtuous woman, the rich woman, feeling compassion, supported her.",
+          "alts": ["The rich woman saw the weak virtuous woman, felt pity and looked after her.", "A wealthy woman, moved by compassion on seeing a feeble virtuous woman, maintained her."]
+        },
+        {
+          "prompt": "Himavati phalavantā taravo na chinditabbā honti.",
+          "answer": "Fruitful trees in the Himalaya should not be cut.",
+          "alts": ["Trees bearing fruit in the Himalaya must not be cut down.", "The fruit-bearing trees of the Himalaya are not to be cut."]
+        },
+        {
+          "prompt": "Dhammassa viññātāro yasavantā bhavituṃ na ussahanti.",
+          "answer": "Those who know the dhamma do not strive to become famous.",
+          "alts": ["The knowers of the dhamma do not try to be famous.", "Understanders of the dhamma do not make an effort to become renowned."]
+        },
+        {
+          "prompt": "Bandhumā balavā hoti, dhanavā bandhumā hoti.",
+          "answer": "One who has relations is strong; one who is rich has relations.",
+          "alts": ["A man with relatives is powerful, and a rich man has relatives.", "The one with kinsmen is strong; the wealthy one has kinsmen."]
+        },
+        {
+          "prompt": "Sīlavatī rājinī guṇavatīhi itthīhi saddhiṃ sālāyaṃ nisīditvā yasavatiyā kaññāya kathaṃ suṇi.",
+          "answer": "The virtuous queen sat in the hall with virtuous women and listened to the talk of the famous girl.",
+          "alts": ["Having sat in the hall with virtuous women, the virtuous queen listened to the speech of the famous girl.", "The good queen, seated in the hall with good women, heard the talk of the renowned girl."]
+        },
+        {
+          "prompt": "Guṇavā puriso rukkhamhā ojavantāni phalāni ocinitvā vihāre vasantānaṃ sīlavantānaṃ bhikkhūnaṃ vibhaji.",
+          "answer": "The virtuous man picked luscious fruits from the tree and distributed them among the virtuous monks living in the monastery.",
+          "alts": ["Having plucked nourishing fruits from the tree, the virtuous man shared them with the virtuous monks who live in the monastery.", "The good man gathered juicy fruits from the tree and gave them out to the virtuous monks dwelling in the monastery."]
+        },
+        {
+          "prompt": "Balavatiyā rājiniyā amaccā dhammena dīpe manusse pālesuṃ.",
+          "answer": "The ministers of the powerful queen ruled the people of the island righteously.",
+          "alts": ["The powerful queen's ministers governed the people on the island by the dhamma.", "The ministers of the mighty queen ruled men in the island with righteousness."]
+        },
+        {
+          "prompt": "Yasavantīnaṃ nārīnaṃ dhītaro pi yasavantiyo bhavissanti.",
+          "answer": "The daughters of famous women will also be famous.",
+          "alts": ["Daughters of renowned women will become famous too.", "The famous women's daughters also will be famous."]
+        },
+        {
+          "prompt": "Paññavantiyā yuvatiyā puṭṭho dhanavā pañhaṃ vyākātuṃ asakkonto sabhāyaṃ nisīdi.",
+          "answer": "The rich man, asked a question by the wise young woman and unable to answer it, sat in the hall.",
+          "alts": ["Questioned by the wise young woman, the rich man sat in the assembly unable to answer the question.", "The wealthy man, being asked by the wise maiden and not able to explain the question, sat down in the hall."]
+        },
+        {
+          "prompt": "Bhānumā suriyo manussānaṃ ālokaṃ deti.",
+          "answer": "The radiant sun gives light to people.",
+          "alts": ["The shining sun gives men light.", "The sun, the radiant one, gives people light."]
+        }
+      ]
+    },
+    {
+      "id": "d",
+      "kind": "to_pali",
+      "optional": true,
+      "instruction": "More practice: translate into Pāli.",
+      "items": [
+        {
+          "prompt": "There are garlands in the hand of the virtuous girl.",
+          "answer": "Sīlavatiyā kumāriyā hatthe mālāyo santi.",
+          "alts": ["Sīlavatiyā dārikāya hatthe mālāyo santi."]
+        },
+        {
+          "prompt": "The rich are famous, the wise are virtuous.",
+          "answer": "Dhanavantā yasavantā honti, paññavantā sīlavantā honti.",
+          "alts": ["Dhanavantā yasavantā, paññavantā sīlavantā."]
+        },
+        {
+          "prompt": "You (pl.) do not avoid virtuous and wise men.",
+          "answer": "Tumhe sīlavante paññavante ca purise na parivajjetha.",
+          "alts": ["Tumhe sīlavante ca paññavante ca purise na parivajjetha."]
+        },
+        {
+          "prompt": "The Fortunate One is living in the famous island ruled by the powerful king.",
+          "answer": "Bhagavā balavatā bhūpatinā pālite yasavante dīpe viharati.",
+          "alts": ["Bhagavā yasavante balavatā bhūpatinā pālite dīpe viharati."]
+        },
+        {
+          "prompt": "If a wise monk lives in the village, people will become virtuous.",
+          "answer": "Sace paññavā bhikkhu gāme vasati, manussā sīlavantā bhavissanti.",
+          "alts": ["Sace paññavā bhikkhu gāme vasissati, manussā sīlavantā bhavissanti."]
+        },
+        {
+          "prompt": "May men of good families become virtuous and wise.",
+          "answer": "Kulavantā manussā sīlavantā paññavantā ca bhavantu.",
+          "alts": ["Kulavantā manussā paññavantā ca sīlavantā ca bhavantu."]
+        },
+        {
+          "prompt": "People will follow the rich and powerful.",
+          "answer": "Manussā dhanavante balavante ca anugacchissanti.",
+          "alts": ["Manussā balavante dhanavante ca anugacchissanti."]
+        },
+        {
+          "prompt": "The famous king defeated the powerful enemy who has many relations.",
+          "answer": "Yasavā bhūpati bandhumantaṃ balavantaṃ sattuṃ parājesi.",
+          "alts": ["Yasavā bhūpati balavantaṃ bandhumantaṃ sattuṃ parājesi."]
+        },
+        {
+          "prompt": "People with eyes see the radiant sun.",
+          "answer": "Cakkhumantā manussā bhānumantaṃ suriyaṃ passanti.",
+          "alts": ["Cakkhumanto manussā bhānumantaṃ suriyaṃ passanti."]
+        }
+      ]
+    }
+  ],
+  "reference": [
+    {
+      "label": "Meaning",
+      "ending": "-vantu / -mantu: “having …”",
+      "example": "guṇavantu, cakkhumantu"
+    },
+    {
+      "label": "Masculine nominative",
+      "ending": "-vā / -vanto · -mā / -manto",
+      "example": "guṇavā, cakkhumā"
+    },
+    {
+      "label": "Masculine instrumental",
+      "ending": "-vatā / -vantena",
+      "example": "guṇavatā"
+    },
+    {
+      "label": "Masculine dative / genitive",
+      "ending": "-vato / -vantassa",
+      "example": "guṇavato"
+    },
+    {
+      "label": "Masculine plural",
+      "ending": "-vanto, -vantā · -vantehi · -vataṃ, -vantānaṃ",
+      "example": "guṇavantā, guṇavantehi"
+    },
+    {
+      "label": "Neuter nom. / acc.",
+      "ending": "-vantaṃ · -vantāni",
+      "example": "ojavantaṃ, ojavantāni"
+    },
+    {
+      "label": "Feminine",
+      "ending": "-vatī / -vantī · -matī / -mantī (like nadī)",
+      "example": "guṇavatī, cakkhumatī"
+    }
+  ],
+  "summary": "-vantu / -mantu: “having …” · guṇavā, cakkhumā · three genders: masc. like the participle in -nta, neuter -vantaṃ / -vantāni, fem. -vatī like nadī"
+}

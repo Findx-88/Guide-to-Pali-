@@ -1,0 +1,971 @@
+{
+  "id": "l20",
+  "number": 20,
+  "chapter": 4,
+  "title": "Feminine Nouns in -i and -ī",
+  "subtitle": "bhūmi “ground” · nadī “river” · -iyā, -iyo, -īhi, -īnaṃ, -īsu",
+  "tags": [
+    "Nouns",
+    "Feminine",
+    "Declension"
+  ],
+  "minutes": 25,
+  "published": false,
+  "revision": {
+    "title": "Quick Revision — Lesson XIX",
+    "summaryHtml": "The past participle says what <em>has been done</em>: <em>pacita, gata, chinna, diṭṭha</em>. From a transitive verb it is passive (<em>pacito odano</em> “cooked rice”), from an intransitive verb active (<em>gato</em> “gone”). It agrees with its noun in three genders; the doer stands in the instrumental: <em>Buddhena desitaṃ dhammaṃ</em>.",
+    "connectionHtml": "<strong>Connection:</strong> A feminine participle ends like <em>vanitā</em>: <em>nimantitā kaññā</em>. This lesson adds two more kinds of feminine noun, those ending in <strong>-i</strong> and in <strong>-ī</strong>, such as <em>bhūmi</em> “ground” and <em>nadī</em> “river”.",
+    "questions": [
+      {
+        "q": "“The rice cooked by the mother” (ammā, pacita)?",
+        "a": "<strong>ammāya pacitaṃ bhattaṃ</strong>"
+      },
+      {
+        "q": "“The girl has stood” (tiṭṭhati)?",
+        "a": "<strong>kaññā ṭhitā (hoti)</strong>"
+      },
+      {
+        "q": "Why <em>Buddhena desitaṃ dhammaṃ</em>?",
+        "a": "The doer of a passive participle is in the <strong>instrumental</strong>."
+      }
+    ]
+  },
+  "teach": [
+    {
+      "id": "feminine-i",
+      "title": "Feminine nouns in -i and -ī",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "eyebrow": "Grammar — Part A",
+          "html": "Nouns in <em>-i</em>: <em>bhūmi</em> “ground”"
+        },
+        {
+          "type": "prose",
+          "html": "Feminine nouns ending in a short <strong>-i</strong> follow <em>bhūmi</em>. The singular looks like <em>vanitā</em>, but the stem vowel is <em>-i</em>: <em>bhūmiyā</em> serves for the instrumental, ablative, dative, genitive and locative."
+        },
+        {
+          "type": "paradigm",
+          "word": "bhūmi"
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "eyebrow": "Grammar — Part B",
+          "html": "Nouns in <em>-ī</em>: <em>nadī</em> “river”"
+        },
+        {
+          "type": "prose",
+          "html": "Feminine nouns ending in a long <strong>-ī</strong> are declined in the same way. The <strong>only difference</strong> is the nominative and vocative singular, which end in <strong>-ī</strong>: <em>nadī</em>, not <em>nadi</em>."
+        },
+        {
+          "type": "paradigm",
+          "word": "nadī"
+        },
+        {
+          "type": "callout",
+          "html": "<strong>The plural is the same for both:</strong> <em>-ī / -iyo</em> (nom., acc., voc.), <em>-īhi</em>, <em>-īnaṃ</em>, <em>-īsu</em>. The vowel before the ending is <em>long</em> in the plural, short in the singular: <em>bhūmiṃ</em> but <em>bhūmīhi</em>."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "eyebrow": "Learn these",
+          "html": "Nouns to know"
+        },
+        {
+          "type": "table",
+          "caption": "Feminine nouns in -i",
+          "head": [
+            "Word",
+            "Meaning",
+            "Word",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "<span class=\"pali\">aṅguli</span>",
+              "finger",
+              "<span class=\"pali\">iddhi</span>",
+              "psychic power"
+            ],
+            [
+              "<span class=\"pali\">aṭavi</span>",
+              "forest",
+              "<span class=\"pali\">asani</span>",
+              "thunderbolt"
+            ],
+            [
+              "<span class=\"pali\">ratti</span>",
+              "night",
+              "<span class=\"pali\">nāḷi</span>",
+              "a measure"
+            ],
+            [
+              "<span class=\"pali\">doṇi</span>",
+              "boat",
+              "<span class=\"pali\">rasmi</span>",
+              "ray"
+            ],
+            [
+              "<span class=\"pali\">yuvati</span>",
+              "young woman",
+              "<span class=\"pali\">yaṭṭhi</span>",
+              "walking stick"
+            ],
+            [
+              "<span class=\"pali\">bhūmi</span>",
+              "ground",
+              "<span class=\"pali\">sammajjanī</span>",
+              "broom"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Feminine nouns in -ī",
+          "head": [
+            "Word",
+            "Meaning",
+            "Word",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "<span class=\"pali\">nadī</span>",
+              "river",
+              "<span class=\"pali\">nārī / itthī</span>",
+              "woman"
+            ],
+            [
+              "<span class=\"pali\">taruṇī</span>",
+              "young woman",
+              "<span class=\"pali\">bhaginī</span>",
+              "sister"
+            ],
+            [
+              "<span class=\"pali\">vāpī</span>",
+              "tank",
+              "<span class=\"pali\">pokkharaṇī</span>",
+              "pond"
+            ],
+            [
+              "<span class=\"pali\">kadalī</span>",
+              "banana",
+              "<span class=\"pali\">brāhmaṇī</span>",
+              "brahmin woman"
+            ],
+            [
+              "<span class=\"pali\">gāvī</span>",
+              "cow",
+              "<span class=\"pali\">rājinī / devī</span>",
+              "queen"
+            ],
+            [
+              "<span class=\"pali\">kumārī</span>",
+              "girl",
+              "",
+              ""
+            ]
+          ]
+        },
+        {
+          "type": "pairs",
+          "items": [
+            {
+              "pali": "Naro nad<span class=\"decl-ending\">iṃ</span> tarati.",
+              "english": "The man crosses the river."
+            },
+            {
+              "pali": "Taruṇ<span class=\"decl-ending\">iyo</span> vāp<span class=\"decl-ending\">īsu</span> nahāyanti.",
+              "english": "The young women bathe in the tanks."
+            },
+            {
+              "pali": "Ahaṃ bhagin<span class=\"decl-ending\">iyā</span> saddhiṃ gacchāmi.",
+              "english": "I go with my sister."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "html": "Common mistakes"
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Nadi sīghaṃ vahati.",
+              "right": "Nadī sīghaṃ vahati.",
+              "why": "<em>Nadī</em> is a long <em>-ī</em> noun: the nominative singular is long."
+            },
+            {
+              "wrong": "Bhūmī nisīdati (“sits on the ground”)",
+              "right": "Bhūmiyaṃ nisīdati",
+              "why": "The locative singular is <em>-iyaṃ / -iyā</em>, not the long form."
+            },
+            {
+              "wrong": "Ahaṃ nadiyaṃ passāmi.",
+              "right": "Ahaṃ nadiṃ passāmi.",
+              "why": "The accusative singular is <em>-iṃ</em>; <em>nadiyaṃ</em> is the locative."
+            },
+            {
+              "wrong": "Nārihi vatthāni dhovanti.",
+              "right": "Nārīhi vatthāni dhovāpenti.",
+              "why": "The plural instrumental takes a long vowel: <em>nārīhi</em>. (And it is <em>nārīhi</em> “by women”, not the subject.)"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "group": "Feminine nouns",
+      "pali": [
+        "aṅguli"
+      ],
+      "english": [
+        "finger"
+      ]
+    },
+    {
+      "group": "Feminine nouns",
+      "pali": [
+        "aṭavi"
+      ],
+      "english": [
+        "forest"
+      ]
+    },
+    {
+      "group": "Feminine nouns",
+      "pali": [
+        "asani"
+      ],
+      "english": [
+        "thunder"
+      ]
+    },
+    {
+      "group": "Feminine nouns",
+      "pali": [
+        "itthī"
+      ],
+      "english": [
+        "woman"
+      ]
+    },
+    {
+      "group": "Feminine nouns",
+      "pali": [
+        "iddhi"
+      ],
+      "english": [
+        "psychic power"
+      ]
+    },
+    {
+      "group": "Feminine nouns",
+      "pali": [
+        "kadalī"
+      ],
+      "english": [
+        "banana",
+        "plantain"
+      ]
+    },
+    {
+      "group": "Feminine nouns",
+      "pali": [
+        "kumārī"
+      ],
+      "english": [
+        "girl"
+      ]
+    },
+    {
+      "group": "Feminine nouns",
+      "pali": [
+        "gāvī"
+      ],
+      "english": [
+        "cow"
+      ]
+    },
+    {
+      "group": "Feminine nouns",
+      "pali": [
+        "taruṇī"
+      ],
+      "english": [
+        "young woman"
+      ]
+    },
+    {
+      "group": "Feminine nouns",
+      "pali": [
+        "devī"
+      ],
+      "english": [
+        "queen"
+      ]
+    },
+    {
+      "group": "Feminine nouns",
+      "pali": [
+        "doṇi"
+      ],
+      "english": [
+        "boat"
+      ]
+    },
+    {
+      "group": "Feminine nouns",
+      "pali": [
+        "nadī"
+      ],
+      "english": [
+        "river"
+      ]
+    },
+    {
+      "group": "Feminine nouns",
+      "pali": [
+        "nārī"
+      ],
+      "english": [
+        "woman"
+      ]
+    },
+    {
+      "group": "Feminine nouns",
+      "pali": [
+        "nāḷi"
+      ],
+      "english": [
+        "a unit of measure"
+      ]
+    },
+    {
+      "group": "Feminine nouns",
+      "pali": [
+        "pokkharaṇī"
+      ],
+      "english": [
+        "pond"
+      ]
+    },
+    {
+      "group": "Feminine nouns",
+      "pali": [
+        "brāhmaṇī"
+      ],
+      "english": [
+        "brahmin woman"
+      ]
+    },
+    {
+      "group": "Feminine nouns",
+      "pali": [
+        "bhaginī"
+      ],
+      "english": [
+        "sister"
+      ]
+    },
+    {
+      "group": "Feminine nouns",
+      "pali": [
+        "bhūmi"
+      ],
+      "english": [
+        "ground"
+      ]
+    },
+    {
+      "group": "Feminine nouns",
+      "pali": [
+        "yaṭṭhi"
+      ],
+      "english": [
+        "walking stick"
+      ]
+    },
+    {
+      "group": "Feminine nouns",
+      "pali": [
+        "yuvati"
+      ],
+      "english": [
+        "young woman"
+      ]
+    },
+    {
+      "group": "Feminine nouns",
+      "pali": [
+        "ratti"
+      ],
+      "english": [
+        "night"
+      ]
+    },
+    {
+      "group": "Feminine nouns",
+      "pali": [
+        "rasmi"
+      ],
+      "english": [
+        "ray"
+      ]
+    },
+    {
+      "group": "Feminine nouns",
+      "pali": [
+        "rājinī"
+      ],
+      "english": [
+        "queen"
+      ]
+    },
+    {
+      "group": "Feminine nouns",
+      "pali": [
+        "vāpī"
+      ],
+      "english": [
+        "tank"
+      ]
+    },
+    {
+      "group": "Feminine nouns",
+      "pali": [
+        "sammajjanī"
+      ],
+      "english": [
+        "broom"
+      ]
+    },
+    {
+      "group": "Neuter nouns",
+      "pali": [
+        "tīra"
+      ],
+      "english": [
+        "bank"
+      ]
+    },
+    {
+      "group": "Verbs",
+      "pali": [
+        "āroceti"
+      ],
+      "english": [
+        "informs"
+      ]
+    },
+    {
+      "group": "Verbs",
+      "pali": [
+        "nīhareti"
+      ],
+      "english": [
+        "takes out"
+      ]
+    },
+    {
+      "group": "Verbs",
+      "pali": [
+        "paṭicchādeti"
+      ],
+      "english": [
+        "conceals",
+        "hides"
+      ]
+    },
+    {
+      "group": "Verbs",
+      "pali": [
+        "pattheti"
+      ],
+      "english": [
+        "wishes",
+        "aspires"
+      ]
+    },
+    {
+      "group": "Verbs",
+      "pali": [
+        "peseti"
+      ],
+      "english": [
+        "sends"
+      ]
+    },
+    {
+      "group": "Verbs",
+      "pali": [
+        "vissajjeti"
+      ],
+      "english": [
+        "spends"
+      ]
+    },
+    {
+      "group": "Verbs",
+      "pali": [
+        "viheṭheti"
+      ],
+      "english": [
+        "harasses"
+      ]
+    },
+    {
+      "group": "Verbs",
+      "pali": [
+        "veṭheti"
+      ],
+      "english": [
+        "wraps"
+      ]
+    },
+    {
+      "group": "Verbs",
+      "pali": [
+        "vyākaroti"
+      ],
+      "english": [
+        "explains"
+      ]
+    },
+    {
+      "group": "Indeclinables",
+      "pali": [
+        "puna"
+      ],
+      "english": [
+        "again"
+      ]
+    },
+    {
+      "group": "Indeclinables",
+      "pali": [
+        "vā"
+      ],
+      "english": [
+        "or"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "pali": "Naro nad<span class=\"decl-ending\">iṃ</span> tarati.",
+      "english": "The man crosses the river."
+    },
+    {
+      "pali": "Nad<span class=\"decl-ending\">ī</span> pabbatamhā otarati.",
+      "english": "The river comes down from the mountain."
+    },
+    {
+      "pali": "Taruṇ<span class=\"decl-ending\">iyo</span> vāp<span class=\"decl-ending\">iyā</span> padumāni ocinanti.",
+      "english": "The young women pick lotuses from the tank."
+    },
+    {
+      "pali": "Gāv<span class=\"decl-ending\">iyo</span> aṭav<span class=\"decl-ending\">iyaṃ</span> āhiṇḍanti.",
+      "english": "The cows roam in the forest."
+    },
+    {
+      "pali": "Ahaṃ bhagin<span class=\"decl-ending\">iyā</span> saddhiṃ pokkharaṇ<span class=\"decl-ending\">iyā</span> tīre ṭhito.",
+      "english": "I stand on the bank of the pond with my sister."
+    },
+    {
+      "pali": "Kumār<span class=\"decl-ending\">īnaṃ</span> mālāyo dadāmi.",
+      "english": "I give garlands to the girls."
+    },
+    {
+      "pali": "Nār<span class=\"decl-ending\">īhi</span> saddhiṃ gāmaṃ gacchāma.",
+      "english": "We go to the village with the women."
+    },
+    {
+      "pali": "Rājin<span class=\"decl-ending\">iyā</span> āhaṭāni padumāni bhūmiyaṃ patiṃsu.",
+      "english": "The lotuses brought by the queen fell on the ground."
+    }
+  ],
+  "sentences": [
+    {
+      "type": "sentence",
+      "dir": "p2e",
+      "pali": [
+        "Bhaginī vāpiyā padumāni ocināti."
+      ],
+      "english": [
+        "The sister picks lotuses from the tank.",
+        "The sister picks lotuses out of the tank."
+      ]
+    },
+    {
+      "type": "sentence",
+      "dir": "p2e",
+      "pali": [
+        "Gāviyo nadiyā tīre carantu."
+      ],
+      "english": [
+        "Let the cows graze on the river bank.",
+        "Let the cows move on the bank of the river.",
+        "May the cows wander on the river bank."
+      ]
+    },
+    {
+      "type": "sentence",
+      "dir": "p2e",
+      "pali": [
+        "Yuvatī pokkharaṇiyaṃ nahāyati."
+      ],
+      "english": [
+        "The young woman bathes in the pond.",
+        "The maiden bathes in the pond."
+      ]
+    },
+    {
+      "type": "sentence",
+      "dir": "p2e",
+      "pali": [
+        "Rājinī doṇiyā nadiṃ taritvā amaccehi saddhiṃ kathesi."
+      ],
+      "english": [
+        "The queen crossed the river by boat and spoke with the ministers.",
+        "Having crossed the river by boat, the queen talked with the ministers."
+      ]
+    },
+    {
+      "type": "sentence",
+      "dir": "p2e",
+      "pali": [
+        "Mā nāriyo akkosatha."
+      ],
+      "english": [
+        "Do not scold the women.",
+        "Do not abuse the women.",
+        "Do not scold women."
+      ]
+    },
+    {
+      "type": "sentence",
+      "dir": "e2p",
+      "pali": [
+        "Kumārī bhūmiyaṃ nisīdati."
+      ],
+      "english": [
+        "The girl sits on the ground."
+      ]
+    },
+    {
+      "type": "sentence",
+      "dir": "e2p",
+      "pali": [
+        "Nadiyaṃ macchā santi.",
+        "Nadiyaṃ macchā honti."
+      ],
+      "english": [
+        "There are fish in the river."
+      ]
+    },
+    {
+      "type": "sentence",
+      "dir": "e2p",
+      "pali": [
+        "Bhaginiyo vatthāni dhovanti."
+      ],
+      "english": [
+        "The sisters wash clothes."
+      ]
+    },
+    {
+      "type": "sentence",
+      "dir": "e2p",
+      "pali": [
+        "Ahaṃ gāviṃ passāmi."
+      ],
+      "english": [
+        "I see a cow."
+      ]
+    },
+    {
+      "type": "sentence",
+      "dir": "e2p",
+      "pali": [
+        "Taruṇiyo rattiyā gehaṃ agamiṃsu.",
+        "Taruṇiyo rattiyaṃ gehaṃ agamiṃsu."
+      ],
+      "english": [
+        "The young women went home at night."
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a",
+      "kind": "to_english",
+      "instruction": "Translate into English. Mind the short and long vowels: -i / -ī.",
+      "items": [
+        {
+          "prompt": "Bhūpālo rājiniyā saddhiṃ nāvāya nadiṃ taranto udake carante macche olokento amaccehi saddhiṃ katheti.",
+          "answer": "The king, crossing the river by boat with the queen and looking at the fish moving in the water, talks with the ministers.",
+          "alts": [
+            "While crossing the river with the queen in a boat and looking at the fish swimming in the water, the king talks with the ministers.",
+            "The king talks with the ministers, crossing the river by boat with the queen and watching the fish moving in the water."
+          ]
+        },
+        {
+          "prompt": "Pānīyaṃ pivitvā dārikāya bhūmiyaṃ nikkhitto patto bhinno hoti.",
+          "answer": "The bowl put on the ground by the girl after she drank water is broken.",
+          "alts": [
+            "The bowl placed on the ground by the girl after drinking water is broken.",
+            "The bowl that the girl put on the ground after drinking water is broken.",
+            "The bowl put down on the ground by the girl, having drunk the water, has been broken."
+          ]
+        },
+        {
+          "prompt": "Kassakānaṃ gāviyo aṭaviyaṃ āhiṇḍitvā khettaṃ āgamiṃsu.",
+          "answer": "The farmers' cows wandered in the forest and came to the field.",
+          "alts": [
+            "The cows of the farmers roamed in the forest and came to the field.",
+            "Having wandered in the forest, the farmers' cows came to the field."
+          ]
+        },
+        {
+          "prompt": "Rattiyā samuddasmiṃ patitā candassa rasmiyo oloketvā taruṇiyo modiṃsu.",
+          "answer": "Seeing the rays of the moon fallen on the ocean at night, the young women rejoiced.",
+          "alts": [
+            "The young women rejoiced looking at the moon's rays that fell on the ocean at night.",
+            "Having looked at the moonbeams fallen on the sea at night, the young women were happy."
+          ]
+        },
+        {
+          "prompt": "Upāsakā iddhiyā ākāse gacchantaṃ tāpasaṃ disvā pasannā honti.",
+          "answer": "The lay devotees are pleased, seeing the hermit going through the sky by psychic power.",
+          "alts": [
+            "The lay devotees become pleased on seeing the hermit going through the sky by supernormal power.",
+            "Having seen the hermit going in the sky by psychic power, the lay devotees are pleased."
+          ]
+        },
+        {
+          "prompt": "Bhaginiyā saddhiṃ pokkharaṇiyā tīre (bank) ṭhatvā so padumāni ocinituṃ vāyami.",
+          "answer": "Standing on the bank of the pond with his sister, he tried to pick lotuses.",
+          "alts": [
+            "Having stood on the bank of the pond with his sister, he tried to pick lotuses.",
+            "He stood with his sister on the bank of the pond and tried to pick lotuses."
+          ]
+        },
+        {
+          "prompt": "Nāriyo vāpīsu nahāyituṃ vā (or) vatthāni dhovituṃ vā na icchiṃsu.",
+          "answer": "The women did not wish to bathe or wash clothes in the tanks.",
+          "alts": [
+            "The women did not want to bathe or to wash clothes in the tanks.",
+            "Women did not wish either to bathe or to wash clothes in the tanks."
+          ]
+        },
+        {
+          "prompt": "Yuvatiyā puṭṭhaṃ pañhaṃ vyākātuṃ asakkonto ahaṃ tāya (with her) saddhiṃ sallapituṃ ārabhiṃ.",
+          "answer": "Unable to explain the question asked by the young woman, I began to converse with her.",
+          "alts": [
+            "Not being able to explain the question asked by the maiden, I began to talk with her.",
+            "I, being unable to answer the question asked by the young woman, began to converse with her."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "kind": "to_pali",
+      "instruction": "Translate into Pāli. Use -i / -ī nouns with the right ending.",
+      "items": [
+        {
+          "prompt": "There are lotuses and fishes in ponds in the king’s park.",
+          "answer": "Bhūpālassa uyyāne pokkharaṇīsu padumāni ca macchā ca santi.",
+          "alts": [
+            "Bhūpālassa uyyāne pokkharaṇīsu macchā ca padumāni ca santi."
+          ]
+        },
+        {
+          "prompt": "The young women picked lotuses from the tank and kept them on the ground.",
+          "answer": "Taruṇiyo vāpiyā padumāni ocinitvā bhūmiyaṃ ṭhapesuṃ.",
+          "alts": [
+            "Taruṇiyo vāpiyā padumāni ocinitvā bhūmiyā ṭhapesuṃ."
+          ]
+        },
+        {
+          "prompt": "The queen spoke with her sisters who came having crossed the river by boat.",
+          "answer": "Rājinī doṇiyā nadiṃ taritvā āgatāhi bhaginīhi saddhiṃ kathesi.",
+          "alts": [
+            "Rājinī nāvāya nadiṃ taritvā āgatāhi bhaginīhi saddhiṃ kathesi."
+          ]
+        },
+        {
+          "prompt": "I saw the dog chasing the cow in the field.",
+          "answer": "Ahaṃ khette gāviṃ anubandhantaṃ sunakhaṃ apassiṃ.",
+          "alts": [
+            "Ahaṃ gāviṃ anubandhantaṃ sunakhaṃ khette apassiṃ."
+          ]
+        },
+        {
+          "prompt": "Women and girls did not climb trees to pick fruits and flowers.",
+          "answer": "Nāriyo ca kumāriyo ca phalāni ca pupphāni ca ocinituṃ rukkhe na āruhiṃsu.",
+          "alts": [
+            "Itthiyo ca kumāriyo ca phalāni ca pupphāni ca ocinituṃ rukkhe na āruhiṃsu."
+          ]
+        },
+        {
+          "prompt": "You (pl.) went to the river to bathe and got frightened hearing the peal of thunder (asanisaddaṃ).",
+          "answer": "Tumhe nahāyituṃ nadiṃ gantvā asanisaddaṃ sutvā bhāyittha.",
+          "alts": [
+            "Tumhe nahāyituṃ nadiṃ agamittha, asanisaddaṃ sutvā bhāyittha."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c",
+      "kind": "to_english",
+      "optional": true,
+      "instruction": "More practice: translate into English.",
+      "items": [
+        {
+          "prompt": "Asappurisassa puttena kataṃ pāpakammaṃ paṭicchādetuṃ ammā na ussahi.",
+          "answer": "The mother did not try to conceal the evil deed done by the wicked man's son.",
+          "alts": [
+            "The mother did not make an effort to hide the evil deed done by the son of the wicked man.",
+            "The mother did not try to hide the bad deed the wicked man's son had done."
+          ]
+        },
+        {
+          "prompt": "Bhaginiyā dussena veṭhetvā mañcasmiṃ ṭhapitaṃ bhaṇḍaṃ itthī mañjūsāyaṃ pakkhipi.",
+          "answer": "The woman put into the box the goods wrapped in cloth by her sister and placed on the bed.",
+          "alts": [
+            "The woman put in the box the goods which the sister had wrapped in cloth and put on the bed.",
+            "The woman placed in the box the goods that were wrapped with cloth by the sister and kept on the bed."
+          ]
+        },
+        {
+          "prompt": "Mā tumhe magge sayantaṃ kukkuraṃ viheṭhetha.",
+          "answer": "Do not harass the dog sleeping on the road.",
+          "alts": [
+            "Do not trouble the dog that is sleeping on the road.",
+            "You, do not disturb the dog sleeping in the road."
+          ]
+        },
+        {
+          "prompt": "Sappuriso amacco dhanaṃ vissajjetvā yācakānaṃ vasituṃ sālāyo gāmesu karitvā bhūpālaṃ ārocesi.",
+          "answer": "The good minister spent money, had halls built in the villages for beggars to live in, and informed the king.",
+          "alts": [
+            "The good minister spent wealth, made halls in the villages for the beggars to live in and told the king.",
+            "Having spent money and built halls in the villages for the beggars to live in, the good minister informed the king."
+          ]
+        },
+        {
+          "prompt": "Kumāro suvaṃ hatthamhā muñcitvā taṃ uḍḍentaṃ passamāno rodanto rukkhamūle aṭṭhāsi.",
+          "answer": "The boy released the parrot from his hand and stood at the foot of the tree crying, watching it fly.",
+          "alts": [
+            "Having let the parrot go from his hand, the boy stood crying at the foot of the tree, watching it fly.",
+            "The boy freed the parrot from his hand and stood weeping at the foot of the tree watching it flying."
+          ]
+        },
+        {
+          "prompt": "Saddhāya dānaṃ dadamānā kusalaṃ karontā sappurisā puna (again) manussaloke uppajjituṃ patthenti.",
+          "answer": "Good men who give alms with faith and do good deeds aspire to be born again in the human world.",
+          "alts": [
+            "Good men, giving alms with faith and doing good, wish to be born again in the human world.",
+            "Good men who give alms faithfully and do good wish to be reborn in the world of men."
+          ]
+        },
+        {
+          "prompt": "Kumāro mañjūsaṃ vivaritvā sāṭakaṃ nīharitvā ammāya pesesi.",
+          "answer": "The boy opened the box, took out a cloth and sent it to his mother.",
+          "alts": [
+            "Having opened the box and taken out a cloth, the boy sent it to the mother.",
+            "The boy opened the box, took out the cloth and sent it to the mother."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d",
+      "kind": "to_pali",
+      "optional": true,
+      "instruction": "More practice: translate into Pāli.",
+      "items": [
+        {
+          "prompt": "You (pl.) do not conceal the evil committed with your friends.",
+          "answer": "Tumhe mittehi saddhiṃ kataṃ pāpakammaṃ mā paṭicchādetha.",
+          "alts": [
+            "Tumhe mittehi saddhiṃ kataṃ pāpakammaṃ na paṭicchādetha."
+          ]
+        },
+        {
+          "prompt": "If you (sg.) spent money to buy clothes, inform your mother.",
+          "answer": "Sace tvaṃ vatthāni kiṇituṃ mūlaṃ vissajjeyyāsi, ammāya ārocehi.",
+          "alts": [
+            "Sace tvaṃ vatthāni kiṇituṃ dhanaṃ vissajjeyyāsi, ammāya ārocehi."
+          ]
+        },
+        {
+          "prompt": "Send the lotuses wrapped in lotus leaves to the young girls seated in the hall.",
+          "answer": "Padumapaṇṇehi veṭhitāni padumāni sālāyaṃ nisinnānaṃ kumārīnaṃ pesetha.",
+          "alts": [
+            "Padumapaṇṇehi veṭhitāni padumāni sālāyaṃ nisinnānaṃ kumārīnaṃ pesehi."
+          ]
+        },
+        {
+          "prompt": "We can explain the questions asked by the women in the assembly.",
+          "answer": "Mayaṃ sabhāyaṃ nārīhi puṭṭhe pañhe vyākātuṃ sakkoma.",
+          "alts": [
+            "Mayaṃ sabhāyaṃ itthīhi puṭṭhe pañhe vyākātuṃ sakkoma."
+          ]
+        }
+      ]
+    }
+  ],
+  "reference": [
+    {
+      "label": "Nominative sg.",
+      "ending": "-i / -ī",
+      "example": "bhūmi, nadī"
+    },
+    {
+      "label": "Accusative sg.",
+      "ending": "-iṃ",
+      "example": "bhūmiṃ, nadiṃ"
+    },
+    {
+      "label": "Ins. / abl. / dat. / gen. sg.",
+      "ending": "-iyā",
+      "example": "bhūmiyā, nadiyā"
+    },
+    {
+      "label": "Locative sg.",
+      "ending": "-iyā / -iyaṃ",
+      "example": "bhūmiyā, nadiyaṃ"
+    },
+    {
+      "label": "Nom. / acc. / voc. pl.",
+      "ending": "-ī / -iyo",
+      "example": "bhūmī, nadiyo"
+    },
+    {
+      "label": "Ins. / abl. pl.",
+      "ending": "-īhi",
+      "example": "nadīhi"
+    },
+    {
+      "label": "Dat. / gen. pl.",
+      "ending": "-īnaṃ",
+      "example": "nadīnaṃ"
+    },
+    {
+      "label": "Locative pl.",
+      "ending": "-īsu",
+      "example": "nadīsu"
+    }
+  ],
+  "summary": "Feminine nouns in -i (bhūmi) and -ī (nadī) · -iyā for five cases · plural -ī/-iyo, -īhi, -īnaṃ, -īsu · only nom./voc. sg. differ"
+}

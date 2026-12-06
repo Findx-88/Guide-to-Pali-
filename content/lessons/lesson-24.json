@@ -1,0 +1,569 @@
+{
+  "id": "l24",
+  "number": 24,
+  "chapter": 4,
+  "title": "Feminine Nouns in -u",
+  "subtitle": "dhenu, vadhu, rajju · a short feminine class · plurals in -ū and -uyo",
+  "tags": ["Nouns", "Feminine", "-u nouns"],
+  "minutes": 20,
+  "published": false,
+  "revision": {
+    "title": "Quick Revision — Lesson XXIII",
+    "summaryHtml": "The <strong>causative</strong> is made with <strong>-e / -aya</strong> or <strong>-āpe / -āpaya</strong>: <em>pāceti, pacāpeti, bhojeti, kāreti, dāpeti</em>; bases in -e always take <em>-āpe</em> (<em>coreti → corāpeti</em>). The one made to act is in the <strong>accusative or instrumental</strong>: <em>ammā bhaginiṃ bhattaṃ pacāpeti</em>.",
+    "connectionHtml": "<strong>Connection:</strong> You have met feminine nouns in <em>-ā</em> (<em>vanitā</em>), <em>-i</em> (<em>bhūmi</em>) and <em>-ī</em> (<em>nadī</em>). The last feminine class is the nouns in <strong>-u</strong>, such as <em>dhenu</em> “cow”. It follows the same pattern as <em>bhūmi</em>.",
+    "questions": [
+      {
+        "q": "“The king got the ministers to build a monastery”?",
+        "a": "<strong>Bhūpālo amaccehi vihāraṃ kārāpesi.</strong>"
+      },
+      {
+        "q": "Causative of <em>coreti</em>?",
+        "a": "<strong>corāpeti</strong> (bases in -e take -āpe)."
+      },
+      {
+        "q": "Which case marks the one who is made to act?",
+        "a": "The <strong>accusative or the instrumental</strong>."
+      }
+    ]
+  },
+  "teach": [
+    {
+      "id": "u-nouns",
+      "title": "Feminine nouns in -u",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "eyebrow": "Grammar — Part A",
+          "html": "Declension of <em>dhenu</em>"
+        },
+        {
+          "type": "prose",
+          "html": "A small number of feminine nouns end in <strong>-u</strong>. They are declined like the feminine nouns in <em>-i</em> (<em>bhūmi</em>), with a long <strong>-ū</strong> in the plural and the singular endings <strong>-uyā</strong>."
+        },
+        {
+          "type": "paradigm",
+          "word": "dhenu",
+          "gender": "f"
+        },
+        {
+          "type": "callout",
+          "html": "As with <em>bhūmi</em>, the nominative, vocative and accusative plural can be either the long <strong>dhenū</strong> or the fuller <strong>dhenuyo</strong>. The locative singular may be <em>dhenuyā</em> or <em>dhenuyaṃ</em>."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "eyebrow": "Grammar — Part B",
+          "html": "Nouns declined like <em>dhenu</em>"
+        },
+        {
+          "type": "table",
+          "caption": "Feminine nouns in -u",
+          "head": ["Pāli", "Meaning", "Pāli", "Meaning"],
+          "rows": [
+            [
+              "<span class=\"pali\">yāgu</span>",
+              "gruel",
+              "<span class=\"pali\">kaṇeru</span>",
+              "cow-elephant"
+            ],
+            [
+              "<span class=\"pali\">kāsu</span>",
+              "pit",
+              "<span class=\"pali\">dhātu</span>",
+              "element, relic"
+            ],
+            [
+              "<span class=\"pali\">vijju</span>",
+              "lightning",
+              "<span class=\"pali\">sassu</span>",
+              "mother-in-law"
+            ],
+            [
+              "<span class=\"pali\">rajju</span>",
+              "rope",
+              "<span class=\"pali\">vadhu</span>",
+              "daughter-in-law"
+            ],
+            [
+              "<span class=\"pali\">daddu</span>",
+              "eczema",
+              "<span class=\"pali\">dhenu</span>",
+              "cow"
+            ]
+          ]
+        },
+        {
+          "type": "prose",
+          "html": "<em>Vadhu</em> also appears with a long <em>-ū</em> in the nominative singular, <strong>vadhū</strong>, as in the book’s sentences."
+        },
+        {
+          "type": "pairs",
+          "items": [
+            {
+              "pali": "Vadhū sassu<span class=\"decl-ending\">yā</span> dhenu<span class=\"decl-ending\">ṃ</span> rajju<span class=\"decl-ending\">yā</span> bandhitvā khettaṃ nesi.",
+              "english": "The daughter-in-law tied the mother-in-law’s cow with a rope and took it to the field."
+            },
+            {
+              "pali": "Mayaṃ aṭaviyaṃ carantiyo kaṇeru<span class=\"decl-ending\">yo</span> apassimha.",
+              "english": "We women, wandering in the forest, saw cow-elephants."
+            },
+            {
+              "pali": "Vadhū khette kāsū<span class=\"decl-ending\">su</span> patitāni phalāni saṃhari.",
+              "english": "The daughter-in-law collected the fruits fallen in the pits in the field."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "html": "Common mistakes"
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Vadhū dhenu rajjuyā bandhi.",
+              "right": "Vadhū dhenuṃ rajjuyā bandhi.",
+              "why": "The object takes <em>-ṃ</em>: <em>dhenuṃ</em> is the accusative singular."
+            },
+            {
+              "wrong": "Kaṇerūni aṭaviyaṃ caranti.",
+              "right": "Kaṇeruyo aṭaviyaṃ caranti.",
+              "why": "<em>-ūni</em> belongs to neuter nouns; feminine nouns in -u have <em>-ū / -uyo</em>."
+            },
+            {
+              "wrong": "dhenuyaṃ (“of the cow”).",
+              "right": "dhenuyā",
+              "why": "<em>-uyaṃ</em> is only the locative; for “of the cow” use <em>-uyā</em> (genitive, same as the instrumental, ablative, dative)."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "group": "Feminine nouns",
+      "pali": ["kaṇeru"],
+      "english": ["cow elephant", "female elephant"]
+    },
+    {
+      "group": "Feminine nouns",
+      "pali": ["kāsu"],
+      "english": ["pit"]
+    },
+    {
+      "group": "Feminine nouns",
+      "pali": ["daddu"],
+      "english": ["eczema"]
+    },
+    {
+      "group": "Feminine nouns",
+      "pali": ["dhātu"],
+      "english": ["relics", "elements"]
+    },
+    {
+      "group": "Feminine nouns",
+      "pali": ["dhenu"],
+      "english": ["cow"]
+    },
+    {
+      "group": "Feminine nouns",
+      "pali": ["yāgu"],
+      "english": ["gruel"]
+    },
+    {
+      "group": "Feminine nouns",
+      "pali": ["rajju"],
+      "english": ["rope"]
+    },
+    {
+      "group": "Feminine nouns",
+      "pali": ["vadhu"],
+      "english": ["wife", "daughter-in-law"]
+    },
+    {
+      "group": "Feminine nouns",
+      "pali": ["vijju"],
+      "english": ["lightning"]
+    },
+    {
+      "group": "Feminine nouns",
+      "pali": ["sassu"],
+      "english": ["mother-in-law"]
+    },
+    {
+      "group": "Adjectives",
+      "pali": ["sakala"],
+      "english": ["entire"]
+    },
+    {
+      "group": "Verbs",
+      "pali": ["chaḍḍeti"],
+      "english": ["throws away"]
+    },
+    {
+      "group": "Verbs",
+      "pali": ["thaketi"],
+      "english": ["closes", "shuts"]
+    },
+    {
+      "group": "Verbs",
+      "pali": ["nāseti"],
+      "english": ["destroys"]
+    },
+    {
+      "group": "Verbs",
+      "pali": ["pattharati"],
+      "english": ["spread"]
+    },
+    {
+      "group": "Verbs",
+      "pali": ["bandhati"],
+      "english": ["binds", "ties"]
+    },
+    {
+      "group": "Verbs",
+      "pali": ["bhajati"],
+      "english": ["keeps company"]
+    },
+    {
+      "group": "Verbs",
+      "pali": ["bhañjati"],
+      "english": ["breaks"]
+    },
+    {
+      "group": "Verbs",
+      "pali": ["māpeti"],
+      "english": ["creates", "builds"]
+    },
+    {
+      "group": "Verbs",
+      "pali": ["vibhajati"],
+      "english": ["distributes"]
+    },
+    {
+      "group": "Verbs",
+      "pali": ["vihiṃsati"],
+      "english": ["hurts", "harms"]
+    },
+    {
+      "group": "Verbs",
+      "pali": ["sammajjati"],
+      "english": ["sweeps"]
+    },
+    {
+      "group": "Indeclinables",
+      "pali": ["natthi"],
+      "english": ["is not", "there is not"]
+    }
+  ],
+  "examples": [
+    {
+      "pali": "Vadhū sassu<span class=\"decl-ending\">yā</span> dhenu<span class=\"decl-ending\">ṃ</span> rajju<span class=\"decl-ending\">yā</span> bandhitvā khettaṃ nesi.",
+      "english": "The daughter-in-law tied the mother-in-law’s cow with a rope and took it to the field."
+    },
+    {
+      "pali": "Ammā yāgu<span class=\"decl-ending\">ṃ</span> pacitvā dārakānaṃ datvā mañce nisīdi.",
+      "english": "The mother cooked gruel, gave it to the children and sat on the bed."
+    },
+    {
+      "pali": "Vijju<span class=\"decl-ending\">yā</span> ālokena sīhaṃ passāmi.",
+      "english": "I see the lion by the light of the lightning."
+    },
+    {
+      "pali": "Kaṇeru<span class=\"decl-ending\">yo</span> aṭaviyaṃ carantiyo apassimha.",
+      "english": "We saw cow-elephants walking in the forest."
+    },
+    {
+      "pali": "Dhātuyo mālāhi pūjema.",
+      "english": "We honour the relics with garlands."
+    }
+  ],
+  "sentences": [
+    {
+      "type": "sentence",
+      "dir": "p2e",
+      "pali": ["Vadhū sassuyā pāde vandi."],
+      "english": ["The daughter-in-law saluted the mother-in-law’s feet.", "The daughter-in-law bowed at the feet of the mother-in-law."]
+    },
+    {
+      "type": "sentence",
+      "dir": "p2e",
+      "pali": ["Dhenuyo tiṇāni khādanti."],
+      "english": ["The cows eat grass.", "Cows are eating grass."]
+    },
+    {
+      "type": "sentence",
+      "dir": "p2e",
+      "pali": ["Kāsuyaṃ udakaṃ natthi."],
+      "english": ["There is no water in the pit.", "The pit has no water."]
+    },
+    {
+      "type": "sentence",
+      "dir": "p2e",
+      "pali": ["Kaṇeruyo rukkhasākhāyo bhañjanti."],
+      "english": ["The cow-elephants break the branches of trees.", "Cow-elephants break tree branches."]
+    },
+    {
+      "type": "sentence",
+      "dir": "e2p",
+      "pali": ["Ammā yāguṃ pacati.", "Ammā yāguṃ pacati."],
+      "english": ["The mother cooks gruel."]
+    },
+    {
+      "type": "sentence",
+      "dir": "e2p",
+      "pali": ["Vadhū dhenuṃ rajjuyā bandhi.", "Vadhū rajjuyā dhenuṃ bandhi."],
+      "english": ["The daughter-in-law tied the cow with a rope."]
+    },
+    {
+      "type": "sentence",
+      "dir": "e2p",
+      "pali": ["Dhenuyo khettaṃ gacchanti.", "Dhenū khettaṃ gacchanti."],
+      "english": ["The cows go to the field."]
+    },
+    {
+      "type": "sentence",
+      "dir": "e2p",
+      "pali": ["Vijjuyā ālokena aṭaviṃ passāmi.", "Vijjuyā ālokena aṭaviṃ passati."],
+      "english": ["I see the forest by the light of the lightning."]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a",
+      "kind": "to_english",
+      "instruction": "Translate into English. Feminine nouns in -u: dhenu, vadhu, rajju, …",
+      "items": [
+        {
+          "prompt": "Vadhū sassuyā dhenuṃ rajjuyā bandhitvā khettaṃ nesi.",
+          "answer": "The daughter-in-law tied the mother-in-law's cow with a rope and took it to the field.",
+          "alts": ["Having tied the mother-in-law's cow with a rope, the daughter-in-law took it to the field.", "The daughter-in-law bound the cow of her mother-in-law with a rope and led it to the field."]
+        },
+        {
+          "prompt": "Ammā yāguṃ pacitvā dārakānaṃ datvā mañce nisīdi.",
+          "answer": "The mother cooked gruel, gave it to the children and sat on the bed.",
+          "alts": ["Having cooked gruel and given it to the children, the mother sat on the bed.", "After cooking the gruel and giving it to the children, mother sat down on the bed."]
+        },
+        {
+          "prompt": "Yuvatiyā hatthesu ca aṅgulīsu ca daddu atthi.",
+          "answer": "The young woman has eczema on her hands and fingers.",
+          "alts": ["There is eczema on the young woman's hands and fingers.", "The maiden has a skin disease on the hands and the fingers."]
+        },
+        {
+          "prompt": "Mayaṃ aṭaviyaṃ carantiyo kaṇeruyo apassimha.",
+          "answer": "We women, wandering in the forest, saw cow-elephants.",
+          "alts": ["We, walking about in the forest, saw female elephants.", "We (women) saw cow-elephants moving about in the forest."]
+        },
+        {
+          "prompt": "Itthī yuvatiyā bhattaṃ pacāpetvā dārikānaṃ thokaṃ thokaṃ vibhaji.",
+          "answer": "The woman had the young woman cook rice and distributed it little by little to the girls.",
+          "alts": ["Having got the young woman to cook the rice, the woman distributed it a little at a time among the girls.", "The woman, having had rice cooked by the young woman, shared it out bit by bit to the girls."]
+        },
+        {
+          "prompt": "Tumhe vijjuyā ālokena guhāyaṃ sayantaṃ sīhaṃ passittha.",
+          "answer": "By the light of the lightning you saw the lion sleeping in the cave.",
+          "alts": ["You saw the lion sleeping in the cave by the light of the lightning.", "You all saw by the lightning's light a lion lying in the cave."]
+        },
+        {
+          "prompt": "Yuvatiyā hatthesu kumārehi dinnā mālāyo santi.",
+          "answer": "There are garlands given by the boys in the young woman's hands.",
+          "alts": ["In the young woman's hands there are garlands given by the boys.", "The young woman holds garlands that were given by the boys."]
+        },
+        {
+          "prompt": "Vadhū khette kāsūsu patitāni phalāni saṃhari.",
+          "answer": "The daughter-in-law collected the fruits fallen in the pits in the field.",
+          "alts": ["The daughter-in-law gathered the fruits that had fallen into the pits in the field.", "In the field the daughter-in-law picked up the fruits fallen in the pits."]
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "kind": "to_pali",
+      "instruction": "Translate into Pāli.",
+      "items": [
+        {
+          "prompt": "The mother took the gold kept in the box and gave it to the daughter.",
+          "answer": "Ammā mañjūsāyaṃ ṭhapitaṃ suvaṇṇaṃ gahetvā dārikāya adāsi.",
+          "alts": ["Ammā mañjūsāya ṭhapitaṃ suvaṇṇaṃ gahetvā dārikāya adāsi."]
+        },
+        {
+          "prompt": "The daughter-in-law honoured the gods with garlands and fruits.",
+          "answer": "Vadhū devatāyo mālāhi ca phalehi ca pūjesi.",
+          "alts": ["Vadhū devatāyo phalehi ca mālāhi ca pūjesi."]
+        },
+        {
+          "prompt": "If you dig holes, I will plant trees.",
+          "answer": "Sace tumhe kāsuyo khaṇatha, ahaṃ rukkhe ropessāmi.",
+          "alts": ["Sace tumhe kāsū khaṇatha, ahaṃ rukkhe ropessāmi."]
+        },
+        {
+          "prompt": "You (pl.) go to the field and bring the corn home.",
+          "answer": "Tumhe khettaṃ gantvā dhaññaṃ gehaṃ ānetha.",
+          "alts": ["Tumhe khettaṃ gantvā gehaṃ dhaññaṃ ānetha."]
+        },
+        {
+          "prompt": "Cow-elephants wandered in the forest eating plantain trees.",
+          "answer": "Kaṇeruyo kadaliyo khādantiyo aṭaviyaṃ āhiṇḍiṃsu.",
+          "alts": ["Kaṇeruyo aṭaviyaṃ kadaliyo khādantiyo āhiṇḍiṃsu."]
+        },
+        {
+          "prompt": "I looked at the girls crossing the river by boat.",
+          "answer": "Ahaṃ nāvāya nadiṃ tarantiyo dārikāyo olokesiṃ.",
+          "alts": ["Ahaṃ nāvāya nadiṃ tarantiyo kumāriyo olokesiṃ."]
+        }
+      ]
+    },
+    {
+      "id": "c",
+      "kind": "to_english",
+      "optional": true,
+      "instruction": "More practice: translate into English.",
+      "items": [
+        {
+          "prompt": "Brāhmaṇo Buddhassa dhātuyo vibhajitvā bhūpālānaṃ adadi / adāsi.",
+          "answer": "The brahmin divided the relics of the Buddha and gave them to the kings.",
+          "alts": ["Having divided the Buddha's relics, the brahmin gave them to the kings.", "The brahmin distributed the Buddha's relics and gave them to the rulers."]
+        },
+        {
+          "prompt": "Vadhū sassuyā pāde vandi.",
+          "answer": "The daughter-in-law saluted the mother-in-law's feet.",
+          "alts": ["The daughter-in-law bowed at the feet of her mother-in-law.", "The daughter-in-law paid homage at the mother-in-law's feet."]
+        },
+        {
+          "prompt": "Yuvatiyā gehaṃ sammajjitabbaṃ hoti.",
+          "answer": "The house has to be swept by the young woman.",
+          "alts": ["The young woman must sweep the house.", "The house should be swept by the young woman."]
+        },
+        {
+          "prompt": "Devatāyo sakalaṃ (entire) vihāraṃ obhāsentiyo Buddhaṃ upasaṅkamiṃsu.",
+          "answer": "The goddesses, lighting up the whole monastery, approached the Buddha.",
+          "alts": ["The deities, illuminating the entire monastery, went to the Buddha.", "Illuminating the whole monastery, the goddesses approached the Buddha."]
+        },
+        {
+          "prompt": "Aṭavīsu vasantiyo kaṇeruyo sākhāyo bhañjitvā khādanti.",
+          "answer": "Cow-elephants living in the forests break branches and eat them.",
+          "alts": ["The female elephants that live in the forests break the branches and eat.", "Having broken branches, the cow-elephants dwelling in the forests eat (them)."]
+        },
+        {
+          "prompt": "Ahaṃ rukkhassa chāyāyaṃ nisinnānaṃ dhenūnaṃ ca goṇānaṃ ca tiṇāni adadiṃ / adāsiṃ.",
+          "answer": "I gave grass to the cows and oxen sitting in the shade of the tree.",
+          "alts": ["I gave grass to the cows and the bulls sitting in the tree's shade.", "I fed grass to the cattle and oxen seated in the shade of the tree."]
+        },
+        {
+          "prompt": "Itthī magge gacchantiṃ ammaṃ passitvā rathamhā oruyha taṃ vanditvā rathasmiṃ āropetvā gehaṃ nesi.",
+          "answer": "The woman, having seen her mother going along the road, got down from the carriage, saluted her, put her in the carriage and took her home.",
+          "alts": ["Seeing her mother walking on the road, the woman got down from the cart, bowed to her, made her get into the cart and took her home.", "The woman saw her mother walking along the road, descended from the carriage, saluted her, placed her in the carriage and took her to the house."]
+        },
+        {
+          "prompt": "Vadhū gehassa dvāraṃ thaketvā nahāyituṃ nadiṃ upasaṅkamitvā yuvatīhi saddhiṃ sallapantī nadiyā tīre aṭṭhāsi.",
+          "answer": "The daughter-in-law shut the door of the house, went to the river to bathe and stood on the river bank chatting with the young women.",
+          "alts": ["Having closed the door of the house and gone to the river to bathe, the daughter-in-law stood on the bank of the river talking with the young women.", "The daughter-in-law closed the house door, approached the river to bathe, and stood on the river bank conversing with the young women."]
+        },
+        {
+          "prompt": "Bhūpālo manusse vihiṃsante core nāsetvā dīpaṃ pālesi.",
+          "answer": "The king destroyed the thieves who harmed the people and ruled the island.",
+          "alts": ["Having destroyed the thieves who were harming people, the king ruled the island.", "The king did away with the thieves who were hurting the men and governed the island."]
+        },
+        {
+          "prompt": "Ammā asappurise bhajamāne putte samaṇehi ovādāpesi.",
+          "answer": "The mother had the sons who kept company with wicked men admonished by monks.",
+          "alts": ["The mother got the monks to advise the sons who associate with bad men.", "The mother had the monks admonish her sons who were keeping company with wicked men."]
+        },
+        {
+          "prompt": "Sappurisena kiṇitvā āhaṭehi bhaṇḍehi chaḍḍetabbaṃ natthi.",
+          "answer": "Among the goods bought and brought by the good man there is nothing to be thrown away.",
+          "alts": ["Of the goods that the good man bought and brought there is nothing that should be thrown away.", "There is nothing to be discarded among the goods bought and brought by the good man."]
+        },
+        {
+          "prompt": "Mā tumhe gāme vasante kassake vihiṃsatha.",
+          "answer": "Do not harm the farmers living in the village.",
+          "alts": ["Do not hurt the farmers who live in the village.", "You must not harm the farmers dwelling in the village."]
+        }
+      ]
+    },
+    {
+      "id": "d",
+      "kind": "to_pali",
+      "optional": true,
+      "instruction": "More practice: translate into Pāli.",
+      "items": [
+        {
+          "prompt": "Young women pulled the branches fallen in the pit.",
+          "answer": "Yuvatiyo kāsūsu patitā sākhāyo ākaḍḍhiṃsu.",
+          "alts": ["Yuvatiyo kāsuyaṃ patitā sākhāyo ākaḍḍhiṃsu."]
+        },
+        {
+          "prompt": "The rays of the sun illuminate the world.",
+          "answer": "Suriyassa rasmiyo lokaṃ obhāsenti.",
+          "alts": ["Suriyassa rasmiyo loke obhāsenti."]
+        },
+        {
+          "prompt": "Singing songs the sisters went to the tank to bathe.",
+          "answer": "Bhaginiyo gītāni gāyantiyo nahāyituṃ pokkharaṇiṃ gamiṃsu.",
+          "alts": ["Bhaginiyo gītāni gāyantiyo pokkharaṇiṃ nahāyituṃ gamiṃsu."]
+        },
+        {
+          "prompt": "The woman tied the cow with a rope and brought it to the field.",
+          "answer": "Vanitā dhenuṃ rajjuyā bandhitvā khettaṃ nesi.",
+          "alts": ["Itthī dhenuṃ rajjuyā bandhitvā khettaṃ nesi.", "Vanitā rajjuyā dhenuṃ bandhitvā khettaṃ nesi."]
+        },
+        {
+          "prompt": "The daughter-in-law went to the city with the mother-in-law to honour the relics of the Buddha.",
+          "answer": "Vadhū sassuyā saddhiṃ buddhassa dhātuyo pūjetuṃ nagaraṃ gamissati.",
+          "alts": ["Vadhū sassuyā saddhiṃ buddhassa dhātuyo pūjetuṃ nagaraṃ gacchati."]
+        },
+        {
+          "prompt": "May virtue and wisdom illuminate the minds of men in the world.",
+          "answer": "Sīlaṃ paññā ca loke manussānaṃ cittāni obhāsentu.",
+          "alts": ["Sīlaṃ paññā ca manussānaṃ cittāni loke obhāsentu."]
+        }
+      ]
+    }
+  ],
+  "reference": [
+    {
+      "label": "Nominative singular",
+      "ending": "-u (-ū)",
+      "example": "dhenu, vadhū"
+    },
+    {
+      "label": "Accusative singular",
+      "ending": "-uṃ",
+      "example": "dhenuṃ"
+    },
+    {
+      "label": "Instr. / abl. / dat. / gen. singular",
+      "ending": "-uyā",
+      "example": "dhenuyā"
+    },
+    {
+      "label": "Locative singular",
+      "ending": "-uyā / -uyaṃ",
+      "example": "dhenuyā, dhenuyaṃ"
+    },
+    {
+      "label": "Nom. / acc. plural",
+      "ending": "-ū / -uyo",
+      "example": "dhenū, dhenuyo"
+    },
+    {
+      "label": "Instr. / abl. plural",
+      "ending": "-ūhi (-ūbhi)",
+      "example": "dhenūhi"
+    },
+    {
+      "label": "Gen. / dat. plural",
+      "ending": "-ūnaṃ",
+      "example": "dhenūnaṃ"
+    },
+    {
+      "label": "Locative plural",
+      "ending": "-ūsu",
+      "example": "dhenūsu"
+    }
+  ],
+  "summary": "Feminine nouns in -u: dhenu, vadhu, rajju, yāgu, kāsu, dhātu, sassu · singular -uyā, plural -ū / -uyo · like bhūmi"
+}

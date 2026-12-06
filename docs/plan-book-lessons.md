@@ -10,7 +10,7 @@ connect them to everything already built: the path, Flashcards, the Vocabulary s
 
 | | Done | To do |
 |---|---|---|
-| Chapters | 1 *The Eight Cases* (L1–8), 2 *Non-Finite Verb Forms* (L9–11), published | 3, 4, 5, 6 (shown as “Coming soon” from `content/roadmap.json`) |
+| Chapters | 1 *The Eight Cases* (L1–8), 2 *Non-Finite Verb Forms* (L9–11), published | 3, 4, 5, 6 (drafted; shown as “Coming soon” until published) |
 | Lessons | 11 published (`lesson-01…11.json`); 12–15 drafted on `chapter-3` | 17 lessons, 16–32 (see §9) |
 | Grammar engine | **All 32 lessons already**: every noun/adjective pattern, five tenses, three participles, causative, pronouns (`js/engine/*`, 99 tests, 98.3 % of the book’s exercise words understood) | — |
 | Vocabulary | 603 words; 458 from later lessons, searchable, tagged “L18 · soon”, kept out of Flashcards | They join Flashcards automatically when their lesson is published |
@@ -200,7 +200,7 @@ are split words to rejoin from the book). The *saṅkam-* words the probe also f
 |---|---|---|---|
 | B5 ✓ | **16 The Imperative** | 1 word; 16 + 15 items | -tu/-ntu, -hi/-a/-tha, -mi/-ma; *mā* + imperative for “do not”; tables *pacati*, *coreti* (imp) |
 | B6 ✓ | **17 The Past Tense** | 0 words; 25 + 10 items | -i/-iṃsu, -ittha, -iṃ/-imha; -esi / -ayi for -e bases; optional *a-* augment (both accepted); *ahosi, akāsi, adāsi, aṭṭhāsi* — drafted |
-| B7 | Chapter 3 wrap-up | — | recap “Verb Conjugations, Tenses & Moods”, mind map of the five tenses/moods, `chapter_three`; publish 12–17; merge |
+| B7 ◐ | Chapter 3 wrap-up | — | recap “Verb Conjugations, Tenses & Moods”, mind map of the five tenses/moods, `chapter_three`; publish 12–17; merge |
 
 ### Phase C — Chapter 4: Feminine Nouns & Further Participles (branch `chapter-4`, Lessons 18–24)
 
@@ -237,10 +237,10 @@ are split words to rejoin from the book). The *saṅkam-* words the probe also f
 
 ### Phase F — Close (branch `close`)
 
-1. Course-wide review: a final mastery quiz drawing from all 32 lessons.
-2. Retire `content/roadmap.json` (every chapter is real now) and its “Coming soon” code path.
-3. README and this plan updated to “complete”; the vocabulary “soon” tags should all be gone.
-4. A last full run: all tests, lexicon coverage (expect ~100 % of the book’s exercise words), a click-through.
+1. ✓ Course-wide review: a final mastery quiz drawing from all 32 lessons.
+2. ✓ Retire `content/roadmap.json` (every chapter is real now) and its “Coming soon” code path.
+3. ✓ README and this plan updated to “complete”; the vocabulary “soon” tags should all be gone.
+4. ✓ A last full run: all tests, lexicon coverage (expect ~100 % of the book’s exercise words), a click-through.
 5. Deploy the Worker and site — only when asked.
 
 **Pace.** One lesson per turn, one wrap-up per turn: 17 lesson turns + 4 wrap-ups + 1 close ≈ 22 turns.

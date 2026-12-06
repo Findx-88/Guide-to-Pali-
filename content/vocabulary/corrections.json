@@ -484,6 +484,33 @@
         "righteous"
       ],
       "lesson": 32
+    },
+    {
+      "lemma": "saññā",
+      "pos": "noun",
+      "code": "f",
+      "meaning": [
+        "perception"
+      ],
+      "lesson": 29
+    },
+    {
+      "lemma": "hita",
+      "pos": "noun",
+      "code": "n",
+      "meaning": [
+        "welfare"
+      ],
+      "lesson": 31
+    },
+    {
+      "lemma": "sukha",
+      "pos": "noun",
+      "code": "n",
+      "meaning": [
+        "happiness"
+      ],
+      "lesson": 31
     }
   ],
   "lessons": {

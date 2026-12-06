@@ -1,6 +1,6 @@
-// Lessons page — the original lesson list (chapters, filters, "coming soon" roadmap) in the clean layout.
+// Lessons page — the lesson list (chapters, filters, chapters still to be published) in the clean layout.
 import { h, clear } from '../dom.js';
-import { store, isDone, loadJson } from '../store.js';
+import { store, isDone } from '../store.js';
 import { icon } from '../ui/icons.js';
 import { ROMAN } from '../ui/numerals.js';
 import { ring } from '../ui/widgets.js';
@@ -12,11 +12,9 @@ const FILTERS = [['all', 'All'], ['available', 'Available'], ['completed', 'Comp
 export default async function lessonsPage() {
   const s = store.state;
   const nextId = s.resume.lessonId;
-  const road = await loadJson('content/roadmap.json').catch(() => ({ chapters: [] }));
   const st = { filter: 'all' };
 
-  // every lesson number once: written (published or draft) or still only on the roadmap
-  const totalPlanned = new Set([...store.manifest.chapters, ...road.chapters].flatMap((c) => c.lessons.map((l) => l.number))).size;
+  const totalPlanned = new Set(store.manifest.chapters.flatMap((c) => c.lessons.map((l) => l.number))).size;
   const doneCount = store.manifest.chapters.flatMap((c) => c.lessons).filter((l) => isDone(l.id)).length;
 
   const body = h('div.lessons-body');
@@ -44,32 +42,25 @@ export default async function lessonsPage() {
       h('a.btn.btn-ghost.btn-sm', { href: `#/chapter/${c.id}` }, icon('map', 16), 'Recap')), h('div.stack.lrows', {}, lessons.map(lessonRow)));
   }
 
-  /** A chapter not published yet: its drafted lessons (openable on localhost) and the roadmap's planned ones. */
-  function plannedBlock(c, planned) {
+  /** A chapter not published yet: its drafted lessons (openable on localhost) show as coming soon. */
+  function plannedBlock(c) {
     if (!(st.filter === 'all' || st.filter === 'soon')) return null;
-    const drafted = (c?.lessons || []).map((l) => ({ ...l, published: false, draft: true }));
-    const numbers = new Set(drafted.map((l) => l.number));
-    const lessons = [...drafted, ...(planned?.lessons || []).filter((l) => !numbers.has(l.number)).map((l) => ({ ...l, id: `planned-${l.number}`, published: false }))]
-      .sort((a, b) => a.number - b.number);
-    const title = c?.title || planned.title;
-    const range = planned?.range || `${lessons[0]?.number}–${lessons.at(-1)?.number}`;
+    const drafted = c.lessons.map((l) => ({ ...l, published: false, draft: true }));
+    const lessons = drafted.sort((a, b) => a.number - b.number);
+    const range = `${lessons[0]?.number}–${lessons.at(-1)?.number}`;
     return h('section.chapter-sec.planned', {}, h('div.chapter-head.card', {}, h('span.lock-ic', {}, icon('lock', 22)),
-      h('div', {}, h('p.eyebrow', {}, 'Chapter ', c?.number ?? planned.number, ' · Lessons ', range), h('h2', {}, title), h('p.muted.small', {}, 'Coming soon'))),
+      h('div', {}, h('p.eyebrow', {}, 'Chapter ', c.number, ' · Lessons ', range), h('h2', {}, c.title), h('p.muted.small', {}, 'Coming soon'))),
       h('div.stack.lrows', {}, lessons.map(lessonRow)));
   }
 
   function paint() {
     clear(body);
-    const numbers = [...new Set([...store.manifest.chapters.map((c) => c.number), ...road.chapters.map((c) => c.number)])].sort((a, b) => a - b);
-    const blocks = numbers.map((n) => {
-      const c = store.manifest.chapters.find((x) => x.number === n);
-      const planned = road.chapters.find((x) => x.number === n);
-      return c?.published ? chapterBlock(c) : plannedBlock(c, planned);
-    }).filter(Boolean);
+    const blocks = [...store.manifest.chapters].sort((a, b) => a.number - b.number)
+      .map((c) => (c.published ? chapterBlock(c) : plannedBlock(c))).filter(Boolean);
     body.append(...(blocks.length ? blocks : [h('div.empty', {}, icon('book', 40), h('h3', {}, 'Nothing here'), h('p.muted', {}, 'No lessons match this filter.'))]));
   }
 
   paint();
   return h('div.page.lessons', {}, h('p.eyebrow', {}, 'The curriculum'), h('h1', {}, 'All ', h('em', {}, 'lessons')),
-    h('p.muted', {}, `${doneCount} of ${totalPlanned} lessons complete. Follow the Pāli Primer of Lily de Silva, one calm lesson at a time.`), filterRow, body);
+    h('p.muted', {}, `${doneCount} of ${totalPlanned} lessons complete. Follow the Pāli Primer of Lily de Silva, one calm lesson at a time.`), filterRow, doneCount ? h('a.btn.btn-ghost.btn-sm.course-review', { href: '#/quiz/course/1' }, icon('target', 16), 'Course review: mixed words and sentences from every lesson') : null, body);
 }

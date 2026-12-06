@@ -7256,6 +7256,54 @@
     32
    ],
    "introduced": 32
+  },
+  {
+   "variants": [],
+   "code": "f",
+   "pos": "noun",
+   "genders": [
+    "f"
+   ],
+   "lemma": "saññā",
+   "meaning": [
+    "perception"
+   ],
+   "lessons": [
+    29
+   ],
+   "introduced": 29
+  },
+  {
+   "variants": [],
+   "code": "n",
+   "pos": "noun",
+   "genders": [
+    "n"
+   ],
+   "lemma": "hita",
+   "meaning": [
+    "welfare"
+   ],
+   "lessons": [
+    31
+   ],
+   "introduced": 31
+  },
+  {
+   "variants": [],
+   "code": "n",
+   "pos": "noun",
+   "genders": [
+    "n"
+   ],
+   "lemma": "sukha",
+   "meaning": [
+    "happiness"
+   ],
+   "lessons": [
+    31
+   ],
+   "introduced": 31
   }
  ]
 }

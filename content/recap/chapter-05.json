@@ -1,0 +1,148 @@
+{
+  "intro": "Chapter 5 completes the noun system. Masculine and neuter nouns in <em>-i, -ī, -u, -ū</em>, the two-based agent and family nouns, and the adjectives that mean “having …” all follow a few endings you already know. Learn the pattern once and the whole noun system opens.",
+  "sections": [
+    {
+      "id": "concepts",
+      "title": "Core concepts",
+      "icon": "sparkle",
+      "blocks": [
+        { "type": "prose", "html": "A Pāli noun belongs to a <strong>class</strong> set by the last vowel of its stem. You have now met every class the Primer teaches. The classes in <strong>-i</strong> and <strong>-u</strong> are related: they share one set of endings, with <em>i</em> and <em>u</em> swapped, and the long-vowel stems (<em>-ī, -ū</em>) differ only in a few forms." },
+        { "type": "table", "caption": "The noun classes of Chapters 4 and 5", "head": ["Class", "Model", "Gender", "Lesson"], "rows": [
+          ["<span class=\"decl-ending\">-ā</span>", "<span class=\"pali\">vanitā</span>", "feminine", "XVIII"],
+          ["<span class=\"decl-ending\">-i, -ī</span>", "<span class=\"pali\">bhūmi, nadī</span>", "feminine", "XX"],
+          ["<span class=\"decl-ending\">-u</span>", "<span class=\"pali\">dhenu</span>", "feminine", "XXIV"],
+          ["<span class=\"decl-ending\">-i</span>", "<span class=\"pali\">aggi</span>", "masculine", "XXV"],
+          ["<span class=\"decl-ending\">-ī</span>", "<span class=\"pali\">pakkhī</span>", "masculine", "XXVI"],
+          ["<span class=\"decl-ending\">-u, -ū</span>", "<span class=\"pali\">garu, vidū</span>", "masculine", "XXVII"],
+          ["<span class=\"decl-ending\">-u / -ar</span>", "<span class=\"pali\">satthu, pitu, mātu</span>", "agent, family", "XXVIII"],
+          ["<span class=\"decl-ending\">-i, -u</span>", "<span class=\"pali\">aṭṭhi, cakkhu</span>", "neuter", "XXIX"],
+          ["<span class=\"decl-ending\">-vantu, -mantu</span>", "<span class=\"pali\">guṇavantu, cakkhumantu</span>", "adjective, 3 genders", "XXX"]
+        ] },
+        { "type": "callout", "html": "<strong>Gender is a fact about the word</strong>, not the ending alone: <em>aggi</em> (masculine) and <em>aṭṭhi</em> (neuter) have the same stem vowel but differ in the nominative, vocative and accusative. The dictionary and the vocabulary lists give the gender." }
+      ]
+    },
+    {
+      "id": "grammar",
+      "title": "Grammar",
+      "icon": "wheel",
+      "blocks": [
+        { "type": "heading", "level": 3, "html": "Masculine and neuter nouns in -i and -u" },
+        { "type": "table", "caption": "Singular", "head": ["Case", "aggi · m.", "pakkhī · m.", "garu · m.", "aṭṭhi · n.", "cakkhu · n."], "rows": [
+          ["Nom.", "<span class=\"pali\">aggi</span>", "<span class=\"pali\">pakkhī</span>", "<span class=\"pali\">garu</span>", "<span class=\"pali\">aṭṭhi</span>", "<span class=\"pali\">cakkhu</span>"],
+          ["Acc.", "<span class=\"pali\">aggiṃ</span>", "<span class=\"pali\">pakkhiṃ / pakkhinaṃ</span>", "<span class=\"pali\">garuṃ</span>", "<span class=\"pali\">aṭṭhiṃ</span>", "<span class=\"pali\">cakkhuṃ</span>"],
+          ["Instr. / abl.", "<span class=\"pali\">agginā</span>", "<span class=\"pali\">pakkhinā</span>", "<span class=\"pali\">garunā</span>", "<span class=\"pali\">aṭṭhinā</span>", "<span class=\"pali\">cakkhunā</span>"],
+          ["Dat. / gen.", "<span class=\"pali\">aggino, aggissa</span>", "<span class=\"pali\">pakkhino, pakkhissa</span>", "<span class=\"pali\">garuno, garussa</span>", "<span class=\"pali\">aṭṭhino, aṭṭhissa</span>", "<span class=\"pali\">cakkhuno, cakkhussa</span>"],
+          ["Loc.", "<span class=\"pali\">aggimhi, aggismiṃ</span>", "<span class=\"pali\">pakkhini, pakkhimhi</span>", "<span class=\"pali\">garumhi, garusmiṃ</span>", "<span class=\"pali\">aṭṭhini, aṭṭhimhi</span>", "<span class=\"pali\">cakkhumhi, cakkhusmiṃ</span>"]
+        ] },
+        { "type": "table", "caption": "Plural", "head": ["Case", "aggi · m.", "pakkhī · m.", "garu · m.", "aṭṭhi · n.", "cakkhu · n."], "rows": [
+          ["Nom. / acc.", "<span class=\"pali\">aggī, aggayo</span>", "<span class=\"pali\">pakkhī, pakkhino</span>", "<span class=\"pali\">garū, garavo</span>", "<span class=\"pali\">aṭṭhī, aṭṭhīni</span>", "<span class=\"pali\">cakkhū, cakkhūni</span>"],
+          ["Instr. / abl.", "<span class=\"pali\">aggīhi</span>", "<span class=\"pali\">pakkhīhi</span>", "<span class=\"pali\">garūhi</span>", "<span class=\"pali\">aṭṭhīhi</span>", "<span class=\"pali\">cakkhūhi</span>"],
+          ["Gen. / dat.", "<span class=\"pali\">aggīnaṃ</span>", "<span class=\"pali\">pakkhīnaṃ</span>", "<span class=\"pali\">garūnaṃ</span>", "<span class=\"pali\">aṭṭhīnaṃ</span>", "<span class=\"pali\">cakkhūnaṃ</span>"],
+          ["Loc.", "<span class=\"pali\">aggīsu</span>", "<span class=\"pali\">pakkhīsu</span>", "<span class=\"pali\">garūsu</span>", "<span class=\"pali\">aṭṭhīsu</span>", "<span class=\"pali\">cakkhūsu</span>"]
+        ] },
+        { "type": "heading", "level": 3, "html": "Agent and family nouns (two bases)" },
+        { "type": "table", "caption": "satthu · pitu · mātu", "head": ["Case", "satthu “teacher”", "pitu “father”", "mātu “mother”"], "rows": [
+          ["Nom.", "<span class=\"pali\">satthā</span>", "<span class=\"pali\">pitā</span>", "<span class=\"pali\">mātā</span>"],
+          ["Acc.", "<span class=\"pali\">satthāraṃ</span>", "<span class=\"pali\">pitaraṃ</span>", "<span class=\"pali\">mātaraṃ</span>"],
+          ["Instr.", "<span class=\"pali\">satthārā</span>", "<span class=\"pali\">pitarā</span>", "<span class=\"pali\">mātarā, mātuyā</span>"],
+          ["Dat. / gen.", "<span class=\"pali\">satthu, satthuno, satthussa</span>", "<span class=\"pali\">pitu, pituno, pitussa</span>", "<span class=\"pali\">mātu, mātuyā, mātāya</span>"],
+          ["Loc.", "<span class=\"pali\">satthari</span>", "<span class=\"pali\">pitari</span>", "<span class=\"pali\">mātari, mātuyā</span>"],
+          ["Plural nom.", "<span class=\"pali\">satthāro</span>", "<span class=\"pali\">pitaro</span>", "<span class=\"pali\">mātaro</span>"]
+        ] },
+        { "type": "heading", "level": 3, "html": "Adjectives “having …”" },
+        { "type": "table", "caption": "guṇavantu “virtuous” — nominative", "head": ["", "Singular", "Plural"], "rows": [
+          ["Masculine", "<span class=\"pali\">guṇavā, guṇavanto</span>", "<span class=\"pali\">guṇavanto, guṇavantā</span>"],
+          ["Feminine", "<span class=\"pali\">guṇavatī, guṇavantī</span>", "<span class=\"pali\">guṇavatiyo</span>"],
+          ["Neuter", "<span class=\"pali\">guṇavantaṃ</span>", "<span class=\"pali\">guṇavantāni</span>"]
+        ] }
+      ]
+    },
+    {
+      "id": "vocabulary",
+      "title": "Vocabulary",
+      "icon": "book",
+      "blocks": [
+        { "type": "vocab_from_lessons", "lessons": ["l25", "l26", "l27", "l28", "l29", "l30"] }
+      ]
+    },
+    {
+      "id": "sentences",
+      "title": "Sentence structure",
+      "icon": "path",
+      "blocks": [
+        { "type": "steps", "items": [
+          "Identify the <strong>class</strong> of the noun from its ending and learn its gender from the word list.",
+          "Choose the <strong>case</strong> from the job in the sentence: doer, object, tool, giver, place.",
+          "Match the <strong>adjective</strong> (<em>-vantu / -mantu</em>, participle) to its noun in gender, number and case.",
+          "A <strong>relation</strong> or <strong>agent</strong> noun takes the <em>-u</em> form for “of / to” and the <em>-ar</em> form elsewhere: <em>pitu santike</em> “near the father”, <em>pitaraṃ passati</em> “sees the father”.",
+          "Put the verb last; participles, gerunds and the adjectives sit next to their nouns."
+        ] },
+        { "type": "pairs", "items": [
+          { "pali": "Munayo sīlaṃ rakkhantā girimhi guhāsu vasiṃsu.", "english": "The sages, keeping the precepts, lived in caves on the mountain." },
+          { "pali": "Bhikkhavo Bhagavatā desitaṃ dhammaṃ sutvā satimantā bhavituṃ vāyamiṃsu.", "english": "The monks, having heard the dhamma preached by the Fortunate One, strove to become mindful." },
+          { "pali": "Pitā dhītaraṃ ādāya vihāraṃ gantvā satthāraṃ vandāpesi.", "english": "The father took his daughter, went to the monastery and had her salute the teacher." }
+        ] }
+      ]
+    },
+    {
+      "id": "rules",
+      "title": "Important rules",
+      "icon": "scroll",
+      "blocks": [
+        { "type": "list", "items": [
+          "Short <strong>-i / -u</strong> in the singular, long <strong>-ī / -ū</strong> in most of the plural: <em>aggi → aggīhi, garu → garūhi</em>.",
+          "The <strong>nominative plural</strong> has two forms: <em>-ī / -ayo</em> for -i nouns and <em>-ū / -avo</em> for -u nouns; neuters add <em>-īni / -ūni</em>.",
+          "The neuter differs from the masculine only in the nominative, vocative and accusative.",
+          "Nouns in <strong>-ī</strong> (<em>pakkhī, hatthī</em>) have <em>-ī</em> in the nominative singular and an accusative in <em>-inaṃ / -iṃ</em>.",
+          "Agent and family nouns have <strong>-ā</strong> in the nominative singular and <em>-ar-</em> in most cases: <em>satthā, satthāraṃ, satthārā</em>.",
+          "<em>Bhattu</em> “husband” and <em>nattu</em> “grandson” are declined like <em>satthu</em>.",
+          "<strong>-vantu / -mantu</strong> mean “having”; the masculine looks like a present participle, the feminine is declined like <em>nadī</em>."
+        ] }
+      ]
+    },
+    {
+      "id": "examples",
+      "title": "Examples",
+      "icon": "speaker",
+      "blocks": [
+        { "type": "pairs", "items": [
+          { "pali": "Bhūpati asinā ariṃ paharitvā māresi.", "english": "The king struck the enemy with a sword and killed him. (-i nouns)" },
+          { "pali": "Seṭṭhī mahantaṃ dhanaṃ vissajjetvā samaṇānaṃ vihāraṃ kārāpesi.", "english": "The banker spent great wealth and had a monastery built for the monks. (-ī nouns)" },
+          { "pali": "Sīhā ca dīpayo ca aṭaviyaṃ vasante pasavo māretvā khādanti.", "english": "Lions and leopards kill and eat the animals living in the forest. (-u nouns)" },
+          { "pali": "Bhātā pitarā saddhiṃ mātuyā pacitaṃ yāguṃ bhuñji.", "english": "The brother ate with the father the gruel cooked by the mother. (family nouns)" },
+          { "pali": "Dīpinā hatāya gāviyā aṭṭhīni bhūmiyaṃ vippakiṇṇāni honti.", "english": "The bones of the cow killed by the leopard are scattered on the ground. (neuter)" },
+          { "pali": "Dhanavantā vāṇijā bhaṇḍāni vikkiṇantā gāmā gāmaṃ gacchanti.", "english": "Rich merchants go from village to village selling goods. (-vantu)" }
+        ] }
+      ]
+    },
+    {
+      "id": "mistakes",
+      "title": "Common mistakes",
+      "icon": "target",
+      "blocks": [
+        { "type": "mistakes", "items": [
+          { "wrong": "Munayo vasati.", "right": "Munayo vasanti.", "why": "A plural subject takes a plural verb." },
+          { "wrong": "Pakkhi gāyati.", "right": "Pakkhī gāyati.", "why": "The nominative of an <em>-ī</em> noun keeps its long vowel." },
+          { "wrong": "Aṭṭhino bhūmiyaṃ patitāni honti.", "right": "Aṭṭhīni bhūmiyaṃ patitāni honti.", "why": "“Bones” is neuter plural: <em>aṭṭhīni</em>. <em>Aṭṭhino</em> is genitive/dative singular." },
+          { "wrong": "Pitu dhītaraṃ passati.", "right": "Pitā dhītaraṃ passati.", "why": "The subject is nominative <em>pitā</em>; <em>pitu</em> means “of the father”." },
+          { "wrong": "Guṇavantā itthī", "right": "Guṇavatī itthī", "why": "The feminine adjective is <em>guṇavatī</em>." }
+        ] }
+      ]
+    },
+    {
+      "id": "takeaways",
+      "title": "Key takeaways",
+      "icon": "check",
+      "blocks": [
+        { "type": "takeaways", "items": [
+          "-i and -u nouns share one set of endings; the long-vowel nouns differ in only a few forms.",
+          "The neuter has its own nominative, vocative and accusative; everything else matches the masculine.",
+          "Family and agent nouns: <em>-ā</em> in the nominative, <em>-ar-</em> in the middle cases, <em>-u</em> for “of / to”.",
+          "<em>-vantu / -mantu</em> = “having”; three genders; the feminine is <em>-vatī / -matī</em>.",
+          "Plural nominatives have a long and a fuller form (<em>-ī / -ayo</em>, <em>-ū / -avo</em>): both are correct.",
+          "Chapter 6 turns to the pronouns: <em>I, you, he, who, that</em>."
+        ] }
+      ]
+    }
+  ]
+}

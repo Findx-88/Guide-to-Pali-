@@ -7,7 +7,7 @@
 //   node scripts/scaffold-lesson.mjs 18 primer.txt --check    which of the book's exercise sentences the lesson uses
 //
 // The draft has:
-//   • the title, summary and chapter from content/roadmap.json, and `published: false`;
+//   • the title, summary and chapter from content/roadmap.json when it exists, and `published: false`;
 //   • the vocabulary the book introduces in this lesson (content/vocabulary/words.json, verbs.json), one entry per word;
 //   • every exercise sentence of the book, as items with empty answers: the first 8 / 6 as Exercises A and B, the rest
 //     as "More practice" (C and D, `optional`: they earn XP but are not needed to complete the lesson);
@@ -58,7 +58,8 @@ function bookLesson(text, number) {
 
 // ───────── the draft ─────────
 function draft(book) {
-  const roadmap = read('content/roadmap.json');
+  let roadmap = { chapters: [] };
+  try { roadmap = read('content/roadmap.json'); } catch { /* the roadmap is retired: the lessons are all written */ }
   const ch = roadmap.chapters.find((c) => c.lessons.some((l) => l.number === n));
   const plan = ch?.lessons.find((l) => l.number === n) || { title: `Lesson ${n}`, summary: '', tags: [] };
 
@@ -116,6 +117,15 @@ const book = bookLesson(readFileSync(src, 'utf8'), n);
 if (args.includes('--check')) {
   if (!existsSync(file)) { console.error(`no lesson-${pad}.json yet`); process.exit(1); }
   check(book, JSON.parse(readFileSync(file, 'utf8')));
+} else if (args.includes('--fill-vocab')) {
+  // A lesson written with "vocab": "auto" gets the vocabulary the word list tags for this lesson (the book's list), grouped.
+  const lesson = JSON.parse(readFileSync(file, 'utf8'));
+  if (lesson.vocab !== 'auto') { console.error('the lesson’s "vocab" is not "auto"; nothing to fill'); process.exit(1); }
+  lesson.vocab = draft(book).vocab;
+  // Keep short string arrays on one line so the lesson stays readable and easy to edit.
+  const compact = JSON.stringify(lesson, null, 2).replace(/\[\s*("[^"\\\]]*"(?:,\s*"[^"\\\]]*")*)\s*\]/g, (m, inner) => `[${inner.replace(/,\s+/g, ', ')}]`);
+  writeFileSync(file, `${compact}\n`);
+  console.log(`lesson-${pad}.json: ${lesson.vocab.length} vocabulary entries filled in`);
 } else {
   const json = `${JSON.stringify(draft(book), null, 2)}\n`;
   if (args.includes('--print')) process.stdout.write(json);

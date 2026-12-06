@@ -1,0 +1,815 @@
+{
+  "id": "l25",
+  "number": 25,
+  "chapter": 5,
+  "title": "Masculine Nouns in -i",
+  "subtitle": "aggi in all eight cases · muni, kapi, pati …",
+  "tags": ["Nouns", "Masculine", "-i nouns"],
+  "minutes": 30,
+  "published": false,
+  "revision": {
+    "title": "Quick Revision — Lesson XXIV",
+    "summaryHtml": "The feminine nouns in <strong>-u</strong> (<em>dhenu, vadhu, rajju, yāgu, kāsu, dhātu, sassu</em>) are declined like <em>bhūmi</em>: singular <strong>-uyā</strong>, plural <strong>-ū / -uyo</strong>, <strong>-ūhi, -ūnaṃ, -ūsu</strong>.",
+    "connectionHtml": "<strong>Connection:</strong> Chapter 4 completed the feminine nouns. Chapter 5 turns to <strong>masculine and neuter</strong> nouns whose stem ends in <strong>-i, -ī, -u, -ū</strong>. The first group is the masculine nouns in <strong>-i</strong>, declined like <em>aggi</em> “fire”.",
+    "questions": [
+      {
+        "q": "“The cow” in the accusative and in the plural nominative?",
+        "a": "<strong>dhenuṃ</strong>; <strong>dhenū / dhenuyo</strong>."
+      },
+      {
+        "q": "Which ending do all four feminine classes share for the instrumental singular?",
+        "a": "<strong>-yā / -āya</strong>: <em>vanitāya, bhūmiyā, nadiyā, dhenuyā</em>."
+      },
+      {
+        "q": "“The daughter-in-law tied the cow with a rope” in Pāli?",
+        "a": "<strong>Vadhū dhenuṃ rajjuyā bandhi.</strong>"
+      }
+    ]
+  },
+  "teach": [
+    {
+      "id": "i-nouns",
+      "title": "Masculine nouns in -i",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "eyebrow": "Grammar — Part A",
+          "html": "Declension of <em>aggi</em>"
+        },
+        {
+          "type": "prose",
+          "html": "A masculine noun in <strong>-i</strong> has a <strong>short -i</strong> in the singular and a <strong>long -ī</strong> in most of the plural. It borrows from the -a nouns in the ablative, dative, genitive and locative singular (<em>-mhā, -ssa, -mhi</em>) and from the feminine nouns in the plural (<em>-ī, -īhi, -īnaṃ</em>)."
+        },
+        {
+          "type": "paradigm",
+          "word": "aggi",
+          "gender": "m"
+        },
+        {
+          "type": "callout",
+          "html": "The nominative plural has two forms: <strong>aggī</strong> or <strong>aggayo</strong>. Both are common, and <em>aggī</em> serves for the accusative plural too. The dative and genitive are the same, as are the instrumental and the ablative plural."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "eyebrow": "Grammar — Part B",
+          "html": "Nouns declined like <em>aggi</em>"
+        },
+        {
+          "type": "table",
+          "caption": "Masculine nouns in -i",
+          "head": ["Pāli", "Meaning", "Pāli", "Meaning"],
+          "rows": [
+            [
+              "<span class=\"pali\">muni / isi</span>",
+              "sage",
+              "<span class=\"pali\">kavi</span>",
+              "poet"
+            ],
+            [
+              "<span class=\"pali\">ari</span>",
+              "enemy",
+              "<span class=\"pali\">bhūpati</span>",
+              "king"
+            ],
+            [
+              "<span class=\"pali\">pati</span>",
+              "husband, master",
+              "<span class=\"pali\">gahapati</span>",
+              "householder"
+            ],
+            [
+              "<span class=\"pali\">adhipati</span>",
+              "lord, leader",
+              "<span class=\"pali\">atithi</span>",
+              "guest"
+            ],
+            [
+              "<span class=\"pali\">vyādhi</span>",
+              "illness",
+              "<span class=\"pali\">udadhi</span>",
+              "ocean"
+            ],
+            [
+              "<span class=\"pali\">nidhi</span>",
+              "(hidden) treasure",
+              "<span class=\"pali\">vīhi</span>",
+              "paddy"
+            ],
+            [
+              "<span class=\"pali\">kapi</span>",
+              "monkey",
+              "<span class=\"pali\">ahi</span>",
+              "serpent"
+            ],
+            [
+              "<span class=\"pali\">dīpi</span>",
+              "leopard",
+              "<span class=\"pali\">ravi</span>",
+              "sun"
+            ],
+            [
+              "<span class=\"pali\">giri</span>",
+              "mountain",
+              "<span class=\"pali\">maṇi</span>",
+              "gem"
+            ],
+            [
+              "<span class=\"pali\">asi</span>",
+              "sword",
+              "<span class=\"pali\">rāsi</span>",
+              "heap"
+            ],
+            [
+              "<span class=\"pali\">pāṇi</span>",
+              "hand",
+              "<span class=\"pali\">kucchi</span>",
+              "belly"
+            ],
+            [
+              "<span class=\"pali\">muṭṭhi</span>",
+              "fist, hammer",
+              "",
+              ""
+            ]
+          ]
+        },
+        {
+          "type": "pairs",
+          "items": [
+            {
+              "pali": "Bhūpat<span class=\"decl-ending\">i</span> as<span class=\"decl-ending\">inā</span> ar<span class=\"decl-ending\">iṃ</span> paharitvā māresi.",
+              "english": "The king struck the enemy with a sword and killed him."
+            },
+            {
+              "pali": "Gahapat<span class=\"decl-ending\">ayo</span> bhariyāhi ca puttehi ca gehesu vasantā sukhaṃ vindanti.",
+              "english": "Householders living in their houses with wives and sons find happiness."
+            },
+            {
+              "pali": "Vyādh<span class=\"decl-ending\">inā</span> pīḷito naro mañce sayati.",
+              "english": "The man afflicted by sickness lies on the bed."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "html": "<strong>Remember:</strong> <em>pati</em> “husband” and <em>bhūpati</em> “king” follow <em>aggi</em>, but <em>pati</em> as the last part of the compound <em>gahapati</em> is also declined this way: <em>gahapatinā, gahapatayo</em>. Some -i nouns, such as <em>sahāyaka</em>, are not in this class: check the final vowel."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "html": "Common mistakes"
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Munayo sīlaṃ rakkhanti, muni vasanti.",
+              "right": "Munayo sīlaṃ rakkhanti, munayo vasanti.",
+              "why": "The plural subject needs the plural form of the noun: <em>munayo</em> (or <em>munī</em>)."
+            },
+            {
+              "wrong": "Bhūpatiṃ asi ariṃ paharitvā.",
+              "right": "Bhūpati asinā ariṃ paharitvā.",
+              "why": "The tool is in the instrumental: <em>asinā</em>, and the king is the nominative <em>bhūpati</em>."
+            },
+            {
+              "wrong": "Gahapatissa māresi.",
+              "right": "Gahapatinā māresi.",
+              "why": "<em>-ssa</em> is genitive or dative; the doer needs the instrumental <em>-nā</em>."
+            },
+            {
+              "wrong": "Isi → isīnaṃ for “sages” (nominative).",
+              "right": "isayo / isī",
+              "why": "<em>-īnaṃ</em> is genitive/dative plural; nominative plural is <em>-ayo / -ī</em>."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "group": "Masculine nouns",
+      "pali": ["aggi"],
+      "english": ["fire"]
+    },
+    {
+      "group": "Masculine nouns",
+      "pali": ["atithi"],
+      "english": ["guest"]
+    },
+    {
+      "group": "Masculine nouns",
+      "pali": ["adhipati"],
+      "english": ["chief"]
+    },
+    {
+      "group": "Masculine nouns",
+      "pali": ["ari"],
+      "english": ["enemy"]
+    },
+    {
+      "group": "Masculine nouns",
+      "pali": ["asi"],
+      "english": ["sword"]
+    },
+    {
+      "group": "Masculine nouns",
+      "pali": ["ahi"],
+      "english": ["serpent"]
+    },
+    {
+      "group": "Masculine nouns",
+      "pali": ["isi"],
+      "english": ["sage"]
+    },
+    {
+      "group": "Masculine nouns",
+      "pali": ["udadhi"],
+      "english": ["ocean", "sea"]
+    },
+    {
+      "group": "Masculine nouns",
+      "pali": ["kapi"],
+      "english": ["monkey"]
+    },
+    {
+      "group": "Masculine nouns",
+      "pali": ["kavi"],
+      "english": ["poet"]
+    },
+    {
+      "group": "Masculine nouns",
+      "pali": ["kucchi"],
+      "english": ["belly"]
+    },
+    {
+      "group": "Masculine nouns",
+      "pali": ["gahapati"],
+      "english": ["householder"]
+    },
+    {
+      "group": "Masculine nouns",
+      "pali": ["giri"],
+      "english": ["mountain"]
+    },
+    {
+      "group": "Masculine nouns",
+      "pali": ["dīpi"],
+      "english": ["leopard"]
+    },
+    {
+      "group": "Masculine nouns",
+      "pali": ["nidhi"],
+      "english": ["treasure"]
+    },
+    {
+      "group": "Masculine nouns",
+      "pali": ["pati"],
+      "english": ["husband"]
+    },
+    {
+      "group": "Masculine nouns",
+      "pali": ["pāṇi"],
+      "english": ["palm", "hand"]
+    },
+    {
+      "group": "Masculine nouns",
+      "pali": ["bhūpati"],
+      "english": ["king"]
+    },
+    {
+      "group": "Masculine nouns",
+      "pali": ["maṇi"],
+      "english": ["gem"]
+    },
+    {
+      "group": "Masculine nouns",
+      "pali": ["muṭṭhi"],
+      "english": ["fist"]
+    },
+    {
+      "group": "Masculine nouns",
+      "pali": ["muni"],
+      "english": ["sage"]
+    },
+    {
+      "group": "Masculine nouns",
+      "pali": ["ravi"],
+      "english": ["sun"]
+    },
+    {
+      "group": "Masculine nouns",
+      "pali": ["rāsi"],
+      "english": ["heap"]
+    },
+    {
+      "group": "Masculine nouns",
+      "pali": ["vīhi"],
+      "english": ["paddy"]
+    },
+    {
+      "group": "Masculine nouns",
+      "pali": ["vyādhi"],
+      "english": ["sickness"]
+    },
+    {
+      "group": "Masculine nouns",
+      "pali": ["sadda"],
+      "english": ["sound"]
+    },
+    {
+      "group": "Feminine nouns",
+      "pali": ["kilañjā"],
+      "english": ["mat"]
+    },
+    {
+      "group": "Neuter nouns",
+      "pali": ["kulāvaka"],
+      "english": ["nest"]
+    },
+    {
+      "group": "Verbs",
+      "pali": ["duhati"],
+      "english": ["milks"]
+    },
+    {
+      "group": "Verbs",
+      "pali": ["samassāseti"],
+      "english": ["consoles", "comforts"]
+    },
+    {
+      "group": "Verbs",
+      "pali": ["sādiyati"],
+      "english": ["enjoys"]
+    },
+    {
+      "group": "Adverbs",
+      "pali": ["tattha"],
+      "english": ["there"]
+    }
+  ],
+  "examples": [
+    {
+      "pali": "Muni sīlaṃ rakkhanto girimhi vasati.",
+      "english": "The sage lives on the mountain keeping the precepts."
+    },
+    {
+      "pali": "Bhūpat<span class=\"decl-ending\">i</span> as<span class=\"decl-ending\">inā</span> ar<span class=\"decl-ending\">iṃ</span> paharitvā māresi.",
+      "english": "The king struck the enemy with a sword and killed him."
+    },
+    {
+      "pali": "Gahapat<span class=\"decl-ending\">ayo</span> isiṃ upasaṅkamiṃsu.",
+      "english": "The householders approached the sage."
+    },
+    {
+      "pali": "Ravi<span class=\"decl-ending\">ṃ</span> girimhā udentaṃ passāmi.",
+      "english": "I see the sun rising from the mountain."
+    },
+    {
+      "pali": "Atithi<span class=\"decl-ending\">naṃ</span> odanaṃ pacāmi.",
+      "english": "I cook rice for the guests."
+    },
+    {
+      "pali": "Kapayo rukkhesu carantā pupphāni khādanti.",
+      "english": "Monkeys, moving about in the trees, eat the flowers."
+    }
+  ],
+  "sentences": [
+    {
+      "type": "sentence",
+      "dir": "p2e",
+      "pali": ["Munayo girimhi vasanti."],
+      "english": ["The sages live on the mountain.", "Sages dwell on a mountain."]
+    },
+    {
+      "type": "sentence",
+      "dir": "p2e",
+      "pali": ["Kavi patinā dinnaṃ maṇiṃ gaṇhi."],
+      "english": ["The poet took the gem given by the husband.", "The poet accepted the jewel that the husband gave."]
+    },
+    {
+      "type": "sentence",
+      "dir": "p2e",
+      "pali": ["Gahapati atithinā saddhiṃ kathesi."],
+      "english": ["The householder spoke with the guest.", "The householder talked with the guest."]
+    },
+    {
+      "type": "sentence",
+      "dir": "p2e",
+      "pali": ["Ahayo bhūmiyaṃ caranti."],
+      "english": ["Serpents move on the ground.", "Snakes crawl on the earth."]
+    },
+    {
+      "type": "sentence",
+      "dir": "e2p",
+      "pali": ["Isi dhammaṃ desesi.", "Muni dhammaṃ desesi."],
+      "english": ["The sage preached the dhamma."]
+    },
+    {
+      "type": "sentence",
+      "dir": "e2p",
+      "pali": ["Gahapati asinā coraṃ pahari."],
+      "english": ["The householder struck the thief with a sword."]
+    },
+    {
+      "type": "sentence",
+      "dir": "e2p",
+      "pali": ["Kapayo rukkhesu vasanti."],
+      "english": ["Monkeys live in the trees."]
+    },
+    {
+      "type": "sentence",
+      "dir": "e2p",
+      "pali": ["Bhūpatino maṇayo santi.", "Bhūpatissa maṇayo santi."],
+      "english": ["The king has gems."]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a",
+      "kind": "to_english",
+      "instruction": "Translate into English. Masculine nouns in -i: aggi, muni, pati, …",
+      "items": [
+        {
+          "prompt": "Munayo sīlaṃ rakkhantā girimhi guhāsu vasiṃsu.",
+          "answer": "The sages, keeping the precepts, lived in caves on the mountain.",
+          "alts": ["Sages dwelt in the caves on the mountain, observing the precepts.", "The sages lived in the mountain caves keeping the precepts."]
+        },
+        {
+          "prompt": "Ācariyena saddhiṃ viharanto kavi isi hoti.",
+          "answer": "The poet living with the teacher becomes a sage.",
+          "alts": ["The poet who dwells with the teacher becomes a sage.", "A poet staying with a teacher is a sage."]
+        },
+        {
+          "prompt": "Bhūpati asinā ariṃ paharitvā māresi.",
+          "answer": "The king struck the enemy with a sword and killed him.",
+          "alts": ["Having struck the enemy with a sword, the king killed him.", "The king hit the foe with a sword and slew him."]
+        },
+        {
+          "prompt": "Pati bhariyāya paṭiyāditaṃ odanaṃ bhuñjitvā khettaṃ agami.",
+          "answer": "The husband ate the rice prepared by his wife and went to the field.",
+          "alts": ["Having eaten the rice cooked by his wife, the husband went to the field.", "The husband went to the field after eating the rice that the wife had prepared."]
+        },
+        {
+          "prompt": "Sappurisā gahapatayo bhariyāhi ca puttehi ca gehesu vasantā sukhaṃ vindanti.",
+          "answer": "Good householders living in their houses with wives and sons find happiness.",
+          "alts": ["Virtuous householders who live in houses with their wives and sons experience happiness.", "The good householders, dwelling in their houses with their wives and sons, obtain happiness."]
+        },
+        {
+          "prompt": "Nidhiṃ pariyesanto adhipati sahāyakehi saddhiṃ dīpaṃ agacchi.",
+          "answer": "The chief, searching for treasure, went to the island with his friends.",
+          "alts": ["Looking for a treasure, the leader went to the island with his friends.", "The leader went to the island together with his friends in search of treasure."]
+        },
+        {
+          "prompt": "Atithīnaṃ odanaṃ pacantī itthī aggiṃ jālesi.",
+          "answer": "The woman cooking rice for the guests lit the fire.",
+          "alts": ["The woman who was cooking rice for the guests kindled a fire.", "Cooking rice for the guests, the woman lit the fire."]
+        },
+        {
+          "prompt": "Vyādhinā pīḷito naro mañce sayati.",
+          "answer": "The man afflicted by sickness lies on the bed.",
+          "alts": ["A man troubled by illness lies on the bed.", "The man, oppressed by disease, is lying on the bed."]
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "kind": "to_pali",
+      "instruction": "Translate into Pāli.",
+      "items": [
+        {
+          "prompt": "The husbands brought gems from the island for their wives.",
+          "answer": "Patayo dīpamhā bhariyānaṃ maṇayo āhariṃsu.",
+          "alts": ["Patī dīpamhā bhariyānaṃ maṇayo āhariṃsu.", "Patayo dīpamhā bhariyānaṃ maṇī āhariṃsu."]
+        },
+        {
+          "prompt": "Sicknesses oppress people living in the world.",
+          "answer": "Vyādhayo loke vasante manusse pīḷenti.",
+          "alts": ["Vyādhī loke vasante manusse pīḷenti."]
+        },
+        {
+          "prompt": "Sitting on the ground the woman measured paddy with a nāḷi.",
+          "answer": "Bhūmiyaṃ nisīditvā itthī nāḷiyā vīhiṃ mini.",
+          "alts": ["Bhūmiyaṃ nisinnā itthī nāḷiyā vīhiṃ mini."]
+        },
+        {
+          "prompt": "Householders who do evil do not worship sages.",
+          "answer": "Pāpaṃ karontā gahapatayo isayo na pūjenti.",
+          "alts": ["Pāpaṃ karontā gahapatī isayo na pūjenti.", "Pāpaṃ karontā gahapatayo isī na pūjenti."]
+        },
+        {
+          "prompt": "If you dig up the treasure you will get gems.",
+          "answer": "Sace tumhe nidhiṃ khaṇeyyātha, maṇayo labhissatha.",
+          "alts": ["Sace tumhe nidhiṃ khaṇeyyātha, maṇī labhissatha."]
+        },
+        {
+          "prompt": "I washed the clothes which were to be washed by the wife.",
+          "answer": "Bhariyāya dhotabbāni vatthāni ahaṃ dhoviṃ.",
+          "alts": ["Ahaṃ bhariyāya dhotabbāni vatthāni dhoviṃ."]
+        }
+      ]
+    },
+    {
+      "id": "c",
+      "kind": "to_english",
+      "optional": true,
+      "instruction": "More practice: translate into English.",
+      "items": [
+        {
+          "prompt": "Gahapati vīhīnaṃ rāsiṃ minanto bhariyāya saddhiṃ kathesi.",
+          "answer": "The householder, measuring the heap of paddy, talked with his wife.",
+          "alts": ["While measuring a heap of paddy the householder spoke with his wife.", "Measuring the heap of paddy, the householder conversed with his wife."]
+        },
+        {
+          "prompt": "Dārikā girimhā udentaṃ raviṃ olokentī hasanti.",
+          "answer": "The girls, looking at the sun rising from the mountain, laugh.",
+          "alts": ["The girls laugh as they look at the sun rising over the mountain.", "Looking at the sun rising from the mountain, the girls laugh."]
+        },
+        {
+          "prompt": "Bhūpatino muṭṭhimhi maṇayo bhavanti.",
+          "answer": "There are gems in the king's fist.",
+          "alts": ["The king has gems in his fist.", "Gems are in the fist of the king."]
+        },
+        {
+          "prompt": "Ari kavino soṇaṃ yaṭṭhiyā paharitvā dhāvi.",
+          "answer": "The enemy hit the poet's dog with a stick and ran away.",
+          "alts": ["Having struck the poet's dog with a stick, the enemy ran.", "The foe struck the dog of the poet with a stick and ran off."]
+        },
+        {
+          "prompt": "Kavi patinā dinnaṃ maṇiṃ pāṇinā gaṇhi.",
+          "answer": "The poet took with his hand the gem given by the husband.",
+          "alts": ["The poet took in his hand the jewel given by the husband.", "With his hand the poet received the gem that the husband gave."]
+        },
+        {
+          "prompt": "Nāriyo patīhi saddhiṃ udadhiṃ gantvā nahāyituṃ ārabhiṃsu.",
+          "answer": "The women went to the ocean with their husbands and began to bathe.",
+          "alts": ["Having gone to the sea with their husbands, the women began to bathe.", "The women, together with their husbands, went to the ocean and started bathing."]
+        },
+        {
+          "prompt": "Adhipati atithiṃ khādanīyehi ca bhojanīyehi ca bhojāpesi.",
+          "answer": "The chief fed the guest with hard and soft food.",
+          "alts": ["The leader had the guest fed with solid and soft foods.", "The chief gave the guest hard food and soft food to eat."]
+        },
+        {
+          "prompt": "Bhūpatinā kattabbāni kammāni adhipatayo na karissanti.",
+          "answer": "The chiefs will not do the works that should be done by the king.",
+          "alts": ["The leaders will not perform the duties which are to be done by the king.", "The chiefs will not do the tasks the king ought to do."]
+        },
+        {
+          "prompt": "Munīhi pariyesitabbaṃ dhammaṃ ahaṃ pi uggaṇhituṃ icchāmi.",
+          "answer": "I too wish to learn the dhamma that is to be sought by sages.",
+          "alts": ["I also want to learn the dhamma which should be searched for by sages.", "I, too, wish to study the doctrine that sages should seek."]
+        },
+        {
+          "prompt": "Ahaṃ dīpaṃ jāletvā udakena āsittāni padumāni Buddhassa pūjemi.",
+          "answer": "Having lit a lamp, I honour the Buddha with lotuses sprinkled with water.",
+          "alts": ["I light a lamp and offer to the Buddha lotuses sprinkled with water.", "After lighting a lamp I worship the Buddha with lotuses sprinkled with water."]
+        },
+        {
+          "prompt": "Tvaṃ girimhi vasante dīpayo oloketuṃ luddakena saha giriṃ āruhasi.",
+          "answer": "You climb the mountain with a hunter to look at the leopards living on it.",
+          "alts": ["You go up the mountain together with a hunter to see the leopards that live there.", "With a hunter you ascend the mountain to see the leopards dwelling on it."]
+        },
+        {
+          "prompt": "Devī parisāya saha sabhāyaṃ nisinnā hoti.",
+          "answer": "The queen is seated in the hall with the retinue.",
+          "alts": ["The queen sits in the assembly hall together with her retinue.", "The queen is sitting in the hall along with the assembly."]
+        },
+        {
+          "prompt": "Gahapatayo pañhe pucchituṃ ākaṅkhamānā isiṃ upasaṅkamiṃsu.",
+          "answer": "The householders, wishing to ask questions, approached the sage.",
+          "alts": ["Desiring to ask questions, the householders went to the sage.", "The householders approached the sage because they wanted to ask questions."]
+        },
+        {
+          "prompt": "Gahapatīhi puṭṭho isi pañhe vyākari.",
+          "answer": "The sage, asked by the householders, answered the questions.",
+          "alts": ["Questioned by the householders, the sage answered the questions.", "The sage explained the questions that the householders had asked him."]
+        },
+        {
+          "prompt": "Nāriyā dhotāni vatthāni gaṇhante kapayo disvā kumārā pāsāṇehi te pahariṃsu.",
+          "answer": "Seeing the monkeys taking the clothes washed by the woman, the boys hit them with stones.",
+          "alts": ["The boys saw the monkeys taking the clothes washed by the woman and struck them with stones.", "When the boys saw monkeys carrying off the clothes washed by the woman, they pelted them with stones."]
+        },
+        {
+          "prompt": "Uyyāne āhiṇḍitvā tiṇaṃ khādantiyo gāviyo ca goṇā ca ajā ca aṭaviṃ pavisitvā dīpiṃ disvā bhāyiṃsu.",
+          "answer": "The cows, oxen and goats that wandered in the park eating grass entered the forest, saw a leopard and were afraid.",
+          "alts": ["Having wandered in the park eating grass, the cows, oxen and goats entered the forest, saw a leopard and became frightened.", "The cows eating grass, together with the oxen and goats, after roaming in the park went into the forest, saw a leopard and feared."]
+        },
+        {
+          "prompt": "Gahapatīhi munayo ca atithayo ca bhojetabbā honti.",
+          "answer": "Sages and guests should be fed by householders.",
+          "alts": ["Householders must feed sages and guests.", "The sages and the guests are to be given food by the householders."]
+        },
+        {
+          "prompt": "Ammā mañjūsāya pakkhipitvā rakkhite maṇayo dārikāya ca vadhuyā ca adadi / adāsi.",
+          "answer": "The mother gave the gems, which she had put and kept in a box, to the girl and to the daughter-in-law.",
+          "alts": ["The mother gave the gems kept in the box, having put them there, to the girl and the daughter-in-law.", "Mother gave the girl and the daughter-in-law the gems that had been placed and guarded in the box."]
+        },
+        {
+          "prompt": "Yadi tumhe bhūpatiṃ upasaṅkameyyātha mayaṃ rathaṃ paṭiyādessāma.",
+          "answer": "If you approach the king, we will prepare the carriage.",
+          "alts": ["If you were to go to the king, we will make the chariot ready.", "If you visit the king, we shall get the chariot ready."]
+        },
+        {
+          "prompt": "Gahapati coraṃ gīvāya gahetvā pādena kucchiṃ pahari.",
+          "answer": "The householder seized the thief by the neck and struck his belly with his foot.",
+          "alts": ["Having grabbed the thief by the neck, the householder kicked him in the belly.", "The householder took hold of the thief by the neck and hit him in the belly with his foot."]
+        },
+        {
+          "prompt": "Sakuṇehi katāni kulāvakāni (nests) mā tumhe bhindatha.",
+          "answer": "Do not destroy the nests made by the birds.",
+          "alts": ["Do not break the nests the birds have made.", "You must not break up the nests built by birds."]
+        },
+        {
+          "prompt": "Gītaṃ gāyantī yuvati gāviṃ upasaṅkamma khīraṃ duhituṃ (to milk) ārabhi.",
+          "answer": "The young woman, singing a song, approached the cow and began to milk it.",
+          "alts": ["Singing a song, the young woman went up to the cow and began to milk it.", "The maiden went to the cow singing a song and started to milk her."]
+        },
+        {
+          "prompt": "Buddhassa dhātuyo vandituṃ mayaṃ vihāraṃ gamimha.",
+          "answer": "We went to the monastery to worship the relics of the Buddha.",
+          "alts": ["We went to the monastery in order to pay homage to the Buddha's relics.", "To honour the relics of the Buddha, we went to the monastery."]
+        },
+        {
+          "prompt": "Mayaṃ kaññāyo dhammasālaṃ sammajjitvā kilañjāsu (on mats) nisīditvā dhammaṃ suṇimha.",
+          "answer": "We girls swept the preaching hall, sat on mats and listened to the dhamma.",
+          "alts": ["We girls, having swept the dhamma hall and sat down on the mats, heard the dhamma.", "After sweeping the hall, we girls sat on mats and listened to the dhamma."]
+        },
+        {
+          "prompt": "Mayaṃ locanehi rūpāni passāma, sotehi (with ears) saddaṃ (sound) suṇāma, jivhāya rasaṃ sādiyāma (we taste).",
+          "answer": "We see forms with the eyes, hear sound with the ears and taste flavour with the tongue.",
+          "alts": ["With our eyes we see objects, with our ears we hear a sound, with the tongue we taste flavour.", "We see shapes with our eyes, hear sounds with our ears and enjoy tastes with our tongues."]
+        },
+        {
+          "prompt": "Te aṭaviyā āhiṇḍantiyo gāviyo rajjūhi bandhitvā khettaṃ ānesuṃ.",
+          "answer": "They tied with ropes the cows wandering in the forest and brought them to the field.",
+          "alts": ["Having tied the cows that wandered in the forest with ropes, they brought them to the field.", "They bound with ropes the cows roaming in the forest and led them to the field."]
+        },
+        {
+          "prompt": "Bhariyā vyādhinā pīḷitassa patino hatthaṃ āmasantī taṃ (him) samassāsesi (comforted).",
+          "answer": "The wife, touching the hand of her husband who was afflicted by sickness, comforted him.",
+          "alts": ["Touching the hand of her husband troubled by illness, the wife consoled him.", "The wife stroked the hand of her sick husband and comforted him."]
+        },
+        {
+          "prompt": "Gahapati atithinā saddhiṃ sallapanto sālāya nisinno hoti.",
+          "answer": "The householder is sitting in the hall conversing with the guest.",
+          "alts": ["The householder sits in the hall talking with the guest.", "Conversing with the guest, the householder is seated in the hall."]
+        },
+        {
+          "prompt": "Muni saccaṃ adhigantvā manussānaṃ dhammaṃ desetuṃ pabbatamhā oruyha gāme vihāre vasati.",
+          "answer": "The sage, having attained the truth, came down from the mountain to preach the dhamma to people and lives in a monastery in the village.",
+          "alts": ["Having realised the truth, the sage descends from the mountain to teach the dhamma to men and dwells in a village monastery.", "The sage, after attaining the truth, came down from the mountain to teach people the dhamma and lives in the village monastery."]
+        },
+        {
+          "prompt": "Rajjuyā bandhitā gāvī tattha tattha (here and there) āhiṇḍituṃ asakkontī rukkhamūle tiṇaṃ khādati.",
+          "answer": "The cow, tied with a rope and unable to wander here and there, eats grass at the foot of a tree.",
+          "alts": ["The cow tied up with a rope, not able to roam about, eats grass at the root of the tree.", "Being tied by a rope and unable to move here and there, the cow eats grass at the tree's foot."]
+        },
+        {
+          "prompt": "Devī bhūpatinā saddhiṃ rathena gacchantī antarāmagge (on the way) kasante kassake passi.",
+          "answer": "The queen, going by chariot with the king, saw farmers ploughing on the way.",
+          "alts": ["As she went in the chariot with the king, the queen saw farmers ploughing along the road.", "On the way the queen travelling by chariot with the king saw the farmers who were ploughing."]
+        },
+        {
+          "prompt": "Mā tumhe akusalaṃ karotha, sace kareyyātha sukhaṃ vindituṃ na labhissatha.",
+          "answer": "Do not do evil; if you do, you will not be able to find happiness.",
+          "alts": ["Do not commit unwholesome deeds; if you do, you will not get to find happiness.", "Do not do what is unwholesome; if you do it you will not succeed in finding happiness."]
+        }
+      ]
+    },
+    {
+      "id": "d",
+      "kind": "to_pali",
+      "optional": true,
+      "instruction": "More practice: translate into Pāli.",
+      "items": [
+        {
+          "prompt": "We drank the gruel which was prepared by our mother.",
+          "answer": "Mayaṃ ammāya paṭiyāditaṃ yāguṃ pivimha.",
+          "alts": ["Ammāya paṭiyāditaṃ yāguṃ mayaṃ pivimha."]
+        },
+        {
+          "prompt": "You kindle the fire to cook rice and gruel for the guests coming from the city.",
+          "answer": "Tumhe nagaramhā āgatānaṃ atithīnaṃ odanaṃ ca yāguṃ ca pacituṃ aggiṃ jāletha.",
+          "alts": ["Tumhe nagaramhā āgatānaṃ atithīnaṃ yāguṃ ca odanaṃ ca pacituṃ aggiṃ jāletha."]
+        },
+        {
+          "prompt": "The householder hit with a sword the thief who entered the house.",
+          "answer": "Gahapati gehaṃ pavisantaṃ coraṃ asinā pahari.",
+          "alts": ["Gahapati asinā gehaṃ pavisantaṃ coraṃ pahari."]
+        },
+        {
+          "prompt": "The young girl gave grass to the cows standing in the shade of the tree.",
+          "answer": "Kumārī rukkhassa chāyāyaṃ ṭhitānaṃ gāvīnaṃ tiṇāni adāsi.",
+          "alts": ["Dārikā rukkhassa chāyāyaṃ ṭhitānaṃ gāvīnaṃ tiṇāni adāsi."]
+        },
+        {
+          "prompt": "Monkeys dwell on trees, lions sleep in caves, serpents move on the ground.",
+          "answer": "Kapayo rukkhesu vasanti, sīhā guhāsu sayanti, ahayo bhūmiyaṃ caranti.",
+          "alts": ["Kapī rukkhesu vasanti, sīhā guhāsu sayanti, ahī bhūmiyaṃ caranti."]
+        },
+        {
+          "prompt": "If you buy goods from the city and bring, I will sell them (tāni) to farmers.",
+          "answer": "Sace tumhe nagaramhā bhaṇḍāni kiṇitvā ānetha, ahaṃ tāni kassakānaṃ vikkiṇissāmi.",
+          "alts": ["Sace tumhe nagaramhā bhaṇḍāni kiṇitvā āneyyātha, ahaṃ tāni kassakānaṃ vikkiṇissāmi."]
+        },
+        {
+          "prompt": "O wicked man, if you do merit you will experience happiness.",
+          "answer": "Asappurisa, sace tvaṃ puññāni kareyyāsi, sukhaṃ vindeyyāsi.",
+          "alts": ["Sace tvaṃ asappurisa puññāni kareyyāsi, sukhaṃ vindeyyāsi."]
+        },
+        {
+          "prompt": "There are gems and gold in the boxes in my mother’s house.",
+          "answer": "Mama ammāya gehe mañjūsāsu maṇayo ca suvaṇṇaṃ ca santi.",
+          "alts": ["Mama ammāya gehe mañjūsāsu suvaṇṇaṃ ca maṇayo ca santi."]
+        },
+        {
+          "prompt": "The sage preached the doctrine to the king’s retinue seated on the ground.",
+          "answer": "Isi bhūmiyaṃ nisinnāya bhūpatino parisāya dhammaṃ desesi.",
+          "alts": ["Muni bhūmiyaṃ nisinnāya bhūpatino parisāya dhammaṃ desesi."]
+        },
+        {
+          "prompt": "Recluses, sages and poets are honoured by virtuous men.",
+          "answer": "Samaṇā ca isayo ca kavayo ca sappurisehi pūjitā honti.",
+          "alts": ["Samaṇā ca isī ca kavī ca sappurisehi pūjitā honti."]
+        },
+        {
+          "prompt": "We will get the treasure which is protected by the leader.",
+          "answer": "Mayaṃ adhipatinā rakkhitaṃ nidhiṃ labhissāma.",
+          "alts": ["Adhipatinā rakkhitaṃ nidhiṃ mayaṃ labhissāma."]
+        },
+        {
+          "prompt": "Do not cut branches of the trees planted in the park.",
+          "answer": "Uyyāne ropitānaṃ rukkhānaṃ sākhāyo mā chindatha.",
+          "alts": ["Mā tumhe uyyāne ropitānaṃ rukkhānaṃ sākhāyo chindatha."]
+        },
+        {
+          "prompt": "Being released from the cage the birds flew into the sky.",
+          "answer": "Pañjarā muttā sakuṇā ākāsaṃ uppatiṃsu.",
+          "alts": ["Pañjarā muttā sakuṇā ākāse uppatiṃsu."]
+        },
+        {
+          "prompt": "We did not see sages crossing the river through psychic power.",
+          "answer": "Mayaṃ iddhiyā nadiṃ tarante isayo na apassimha.",
+          "alts": ["Mayaṃ iddhiyā nadiṃ tarante isī na apassimha."]
+        }
+      ]
+    }
+  ],
+  "reference": [
+    {
+      "label": "Nominative / vocative singular",
+      "ending": "-i",
+      "example": "aggi"
+    },
+    {
+      "label": "Accusative singular",
+      "ending": "-iṃ",
+      "example": "aggiṃ"
+    },
+    {
+      "label": "Instrumental singular",
+      "ending": "-inā",
+      "example": "agginā"
+    },
+    {
+      "label": "Ablative singular",
+      "ending": "-inā / -imhā / -ismā",
+      "example": "agginā, aggimhā"
+    },
+    {
+      "label": "Dative / genitive singular",
+      "ending": "-ino / -issa",
+      "example": "aggino, aggissa"
+    },
+    {
+      "label": "Locative singular",
+      "ending": "-imhi / -ismiṃ",
+      "example": "aggimhi"
+    },
+    {
+      "label": "Nom. / acc. plural",
+      "ending": "-ī / -ayo",
+      "example": "aggī, aggayo"
+    },
+    {
+      "label": "Instr. / abl. plural",
+      "ending": "-īhi (-ībhi)",
+      "example": "aggīhi"
+    },
+    {
+      "label": "Dative / genitive plural",
+      "ending": "-īnaṃ",
+      "example": "aggīnaṃ"
+    },
+    {
+      "label": "Locative plural",
+      "ending": "-īsu",
+      "example": "aggīsu"
+    }
+  ],
+  "summary": "Masculine nouns in -i: aggi, muni, isi, kavi, pati, gahapati, atithi, giri, maṇi · singular -inā, -ino / -issa, -imhi · plural -ī / -ayo, -īhi, -īnaṃ, -īsu"
+}

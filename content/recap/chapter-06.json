@@ -1,0 +1,145 @@
+{
+  "intro": "Chapter 6 closes the Primer with the pronouns: the words that stand for people and things. <em>I</em> and <em>you</em> in every case, then <em>who, he, who?</em> in three genders and the small adverbs built from them, which let you join two clauses into one thought.",
+  "sections": [
+    {
+      "id": "concepts",
+      "title": "Core concepts",
+      "icon": "sparkle",
+      "blocks": [
+        { "type": "prose", "html": "A <strong>pronoun</strong> stands in place of a noun. The <strong>personal</strong> pronouns (<em>ahaṃ, tvaṃ</em>) have no gender; the <strong>relative</strong> (<em>yo</em>), <strong>demonstrative</strong> (<em>so</em>) and <strong>interrogative</strong> (<em>ko</em>) pronouns have three. None has a vocative. When they qualify a noun they act as adjectives." },
+        { "type": "table", "caption": "The pronouns of the Primer", "head": ["Pronoun", "Stem", "Meaning", "Lesson"], "rows": [
+          ["<span class=\"pali\">ahaṃ, mayaṃ</span>", "<span class=\"decl-ending\">amha-</span>", "I, we", "XXXI"],
+          ["<span class=\"pali\">tvaṃ, tumhe</span>", "<span class=\"decl-ending\">tumha-</span>", "you (sg., pl.)", "XXXI"],
+          ["<span class=\"pali\">yo, yā, yaṃ</span>", "<span class=\"decl-ending\">ya-</span>", "who, which (relative)", "XXXII"],
+          ["<span class=\"pali\">so, sā, taṃ</span>", "<span class=\"decl-ending\">ta-</span>", "he, she, it, that (demonstrative)", "XXXII"],
+          ["<span class=\"pali\">ko, kā, kiṃ</span>", "<span class=\"decl-ending\">ka-</span>", "who? which? what? (interrogative)", "XXXII"],
+          ["<span class=\"pali\">koci, kāci, kiñci</span>", "<span class=\"decl-ending\">ka- + ci</span>", "someone, anyone, some, any", "XXXII"]
+        ] },
+        { "type": "callout", "html": "<strong>Relative and demonstrative go in pairs.</strong> “<em>Yo</em> … <em>so</em> …” is “He who … he …”. The relative clause comes first; the demonstrative picks it up in the main clause. The adverbs pair the same way: <em>yattha … tattha</em>, <em>yadā … tadā</em>." }
+      ]
+    },
+    {
+      "id": "grammar",
+      "title": "Grammar",
+      "icon": "wheel",
+      "blocks": [
+        { "type": "heading", "level": 3, "html": "Personal pronouns" },
+        { "type": "table", "caption": "ahaṃ “I” and tvaṃ “you”", "head": ["Case", "ahaṃ", "mayaṃ (we)", "tvaṃ", "tumhe (you all)"], "rows": [
+          ["Nom.", "<span class=\"pali\">ahaṃ</span>", "<span class=\"pali\">mayaṃ, amhe</span>", "<span class=\"pali\">tvaṃ, tuvaṃ</span>", "<span class=\"pali\">tumhe</span>"],
+          ["Acc.", "<span class=\"pali\">maṃ, mamaṃ</span>", "<span class=\"pali\">amhe, amhākaṃ, no</span>", "<span class=\"pali\">taṃ, tavaṃ, tuvaṃ</span>", "<span class=\"pali\">tumhe, tumhākaṃ, vo</span>"],
+          ["Instr.", "<span class=\"pali\">mayā, me</span>", "<span class=\"pali\">amhehi, no</span>", "<span class=\"pali\">tvayā, tayā, te</span>", "<span class=\"pali\">tumhehi, vo</span>"],
+          ["Dat. / gen.", "<span class=\"pali\">mama, mayhaṃ, mamaṃ, me</span>", "<span class=\"pali\">amhaṃ, amhākaṃ, no</span>", "<span class=\"pali\">tava, tuyhaṃ, te</span>", "<span class=\"pali\">tumhaṃ, tumhākaṃ, vo</span>"],
+          ["Loc.", "<span class=\"pali\">mayi</span>", "<span class=\"pali\">amhesu</span>", "<span class=\"pali\">tvayi, tayi</span>", "<span class=\"pali\">tumhesu</span>"]
+        ] },
+        { "type": "heading", "level": 3, "html": "Relative · demonstrative · interrogative" },
+        { "type": "table", "caption": "Masculine singular, with the neuter and feminine nominative", "head": ["Case", "Relative", "Demonstrative", "Interrogative"], "rows": [
+          ["Nom. m.", "<span class=\"pali\">yo</span>", "<span class=\"pali\">so</span>", "<span class=\"pali\">ko</span>"],
+          ["Nom. n.", "<span class=\"pali\">yaṃ</span>", "<span class=\"pali\">taṃ</span>", "<span class=\"pali\">kiṃ</span>"],
+          ["Nom. f.", "<span class=\"pali\">yā</span>", "<span class=\"pali\">sā</span>", "<span class=\"pali\">kā</span>"],
+          ["Acc. m.", "<span class=\"pali\">yaṃ</span>", "<span class=\"pali\">taṃ</span>", "<span class=\"pali\">kaṃ</span>"],
+          ["Instr.", "<span class=\"pali\">yena</span>", "<span class=\"pali\">tena</span>", "<span class=\"pali\">kena</span>"],
+          ["Dat. / gen.", "<span class=\"pali\">yassa</span>", "<span class=\"pali\">tassa</span>", "<span class=\"pali\">kassa, kissa</span>"],
+          ["Loc.", "<span class=\"pali\">yasmiṃ, yamhi</span>", "<span class=\"pali\">tasmiṃ, tamhi</span>", "<span class=\"pali\">kasmiṃ, kamhi</span>"],
+          ["Nom. pl. m.", "<span class=\"pali\">ye</span>", "<span class=\"pali\">te</span>", "<span class=\"pali\">ke</span>"],
+          ["Nom. pl. f.", "<span class=\"pali\">yā, yāyo</span>", "<span class=\"pali\">tā, tāyo</span>", "<span class=\"pali\">kā, kāyo</span>"]
+        ] },
+        { "type": "heading", "level": 3, "html": "Pronominal adverbs" },
+        { "type": "table", "caption": "Relative · demonstrative · interrogative", "head": ["Idea", "Relative", "Demonstrative", "Interrogative"], "rows": [
+          ["place", "<span class=\"pali\">yattha, yatra</span>", "<span class=\"pali\">tattha, tatra</span>", "<span class=\"pali\">kattha, kutra</span>"],
+          ["time", "<span class=\"pali\">yadā</span>", "<span class=\"pali\">tadā</span>", "<span class=\"pali\">kadā</span>"],
+          ["manner", "<span class=\"pali\">yathā</span>", "<span class=\"pali\">tathā</span>", "<span class=\"pali\">kathaṃ</span>"],
+          ["reason", "<span class=\"pali\">yasmā</span>", "<span class=\"pali\">tasmā</span>", "<span class=\"pali\">kasmā</span>"],
+          ["source", "<span class=\"pali\">yato</span>", "<span class=\"pali\">tato</span>", "<span class=\"pali\">kuto</span>"]
+        ] }
+      ]
+    },
+    {
+      "id": "vocabulary",
+      "title": "Vocabulary",
+      "icon": "book",
+      "blocks": [
+        { "type": "vocab_from_lessons", "lessons": ["l31", "l32"] }
+      ]
+    },
+    {
+      "id": "sentences",
+      "title": "Sentence structure",
+      "icon": "path",
+      "blocks": [
+        { "type": "steps", "items": [
+          "Decide who or what the pronoun stands for, and its <strong>gender and number</strong>.",
+          "Give it the <strong>case</strong> its own clause needs: <em>yaṃ ahaṃ jānāmi</em> — <em>yaṃ</em> is the object of <em>jānāmi</em>.",
+          "Put the <strong>relative clause first</strong> (<em>yo … , yā … , yattha …</em>), the main clause second (<em>so, sā, tattha …</em>).",
+          "For a question start with <em>ko, kā, kiṃ</em> or <em>kattha, kadā, kasmā</em>, and end the sentence with the verb as usual.",
+          "Add <em>-ci</em> for “some, any”: <em>koci puriso</em>.",
+          "Use the <strong>short forms</strong> <em>me, te, no, vo</em> only after another word."
+        ] },
+        { "type": "pairs", "items": [
+          { "pali": "Yo dhanavā hoti, tena sīlavatā bhavitabbaṃ.", "english": "He who is rich should be virtuous." },
+          { "pali": "Yattha bhūpatayo dhammikā honti tattha manussā sukhaṃ vindanti.", "english": "Where kings are righteous, there men enjoy happiness." },
+          { "pali": "Ko tvaṃ asi? Ke tumhe hotha?", "english": "Who are you? Who are you all?" }
+        ] }
+      ]
+    },
+    {
+      "id": "rules",
+      "title": "Important rules",
+      "icon": "scroll",
+      "blocks": [
+        { "type": "list", "items": [
+          "<em>Ahaṃ</em> and <em>tvaṃ</em> have the <strong>same forms in every gender</strong>; they have no vocative.",
+          "<em>me, te, no, vo</em> are <strong>short forms</strong>: never first in a sentence, never next to a preposition-like word that takes stress.",
+          "<em>yo, so, ko</em> are declined alike: <em>yena, tena, kena; yassa, tassa, kassa; yasmiṃ, tasmiṃ, kasmiṃ</em>.",
+          "The <strong>neuter</strong> differs from the masculine only in the nominative and accusative: <em>yaṃ, taṃ, kiṃ</em>.",
+          "The <strong>feminine</strong> has <em>-ā</em> in the nominative and <em>-ssā / -āya</em> in the dative, genitive and locative.",
+          "The relative pronoun agrees with its antecedent in <strong>gender and number</strong>, and takes the <strong>case of its own clause</strong>.",
+          "Before <em>-ci</em> a final <em>-ṃ</em> becomes <em>-ñ-</em>: <em>kiṃ + ci = kiñci</em>."
+        ] }
+      ]
+    },
+    {
+      "id": "examples",
+      "title": "Examples",
+      "icon": "speaker",
+      "blocks": [
+        { "type": "pairs", "items": [
+          { "pali": "Mama ācariyo maṃ vācento potthakaṃ likhi.", "english": "My teacher, teaching me, wrote a book. (personal)" },
+          { "pali": "Amhehi katāni kammāni chāyāyo viya amhe anubandhanti.", "english": "The deeds done by us follow us like shadows. (personal)" },
+          { "pali": "Yaṃ ahaṃ ākaṅkhamāno ahosiṃ so āgato hoti.", "english": "He whom I was expecting has come. (relative)" },
+          { "pali": "Yā bhariyā sīlavatī hoti sā bhattuno piyāyati.", "english": "The wife who is virtuous is dear to her husband. (relative, feminine)" },
+          { "pali": "Kena dhenu aṭaviyā ānītā?", "english": "By whom was the cow brought from the forest? (interrogative)" },
+          { "pali": "Yadā amhehi icchitaṃ patthitaṃ samijjhati tadā amhe modāma.", "english": "When our wishes are fulfilled, then we rejoice. (adverbs)" }
+        ] }
+      ]
+    },
+    {
+      "id": "mistakes",
+      "title": "Common mistakes",
+      "icon": "target",
+      "blocks": [
+        { "type": "mistakes", "items": [
+          { "wrong": "Me ācariyo vācesi.", "right": "Mama ācariyo vācesi.", "why": "The short form <em>me</em> cannot start a sentence." },
+          { "wrong": "Yā bhariyā sīlavatī hoti so piyāyati.", "right": "… sā piyāyati.", "why": "The demonstrative takes the gender of the noun: <em>sā</em> for a woman." },
+          { "wrong": "Kiṃ puriso āgato?", "right": "Ko puriso āgato?", "why": "<em>Kiṃ</em> is neuter; before a masculine noun use <em>ko</em>." },
+          { "wrong": "Kasmā tvaṃ gacchasi? (“Where?”)", "right": "Kattha tvaṃ gacchasi?", "why": "<em>Kasmā</em> means “why”; “where” is <em>kattha / kuhiṃ</em>." },
+          { "wrong": "Kiṃci phalaṃ", "right": "Kiñci phalaṃ", "why": "Before <em>ci</em> the final <em>-ṃ</em> becomes <em>-ñ</em>." }
+        ] }
+      ]
+    },
+    {
+      "id": "takeaways",
+      "title": "Key takeaways",
+      "icon": "check",
+      "blocks": [
+        { "type": "takeaways", "items": [
+          "<em>ahaṃ, tvaṃ</em>: one set of forms for every gender; no vocative.",
+          "<em>yo, so, ko</em> follow one pattern and have three genders.",
+          "Relative clause first, then <em>so</em>: “who … he …”.",
+          "<em>-ci</em> after the interrogative means “some, any”.",
+          "<em>yattha / tattha / kattha</em> and its family place, time, manner and reason.",
+          "You have now met every noun, verb form and pronoun of the Primer. Read, and translate, and read again."
+        ] }
+      ]
+    }
+  ]
+}

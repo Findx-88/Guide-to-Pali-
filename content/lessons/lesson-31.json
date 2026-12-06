@@ -1,0 +1,586 @@
+{
+  "id": "l31",
+  "number": 31,
+  "chapter": 6,
+  "title": "Personal Pronouns",
+  "subtitle": "ahaṃ and tvaṃ in every case · mama, me, amhākaṃ, tumhe, vo …",
+  "tags": ["Pronouns", "Personal pronouns"],
+  "minutes": 35,
+  "published": false,
+  "revision": {
+    "title": "Quick Revision — Lesson XXX",
+    "summaryHtml": "Adjectives in <strong>-vantu / -mantu</strong> mean “having …”: <em>guṇavantu, dhanavantu, cakkhumantu</em>. The masculine is <em>guṇavā, guṇavanto</em>, the neuter <em>-vantaṃ</em>, the feminine <em>guṇavatī</em> (like <em>nadī</em>). They agree with the noun in gender, number and case.",
+    "connectionHtml": "<strong>Connection:</strong> You have used <em>ahaṃ, tvaṃ, mayaṃ, tumhe</em> as subjects since Lesson 12. This lesson gives their forms in <strong>every case</strong>, with the short forms <em>me, te, no, vo</em> that can stand for several cases.",
+    "questions": [
+      {
+        "q": "“Virtuous” in the masculine nominative singular, and the feminine?",
+        "a": "<strong>guṇavā</strong> (or <em>guṇavanto</em>); <strong>guṇavatī</strong>."
+      },
+      {
+        "q": "Which suffix means “having eyes”?",
+        "a": "<strong>-mantu</strong>: <em>cakkhumantu</em>."
+      },
+      {
+        "q": "“The rich merchants sell goods”?",
+        "a": "<strong>Dhanavantā vāṇijā bhaṇḍāni vikkiṇanti.</strong>"
+      }
+    ]
+  },
+  "teach": [
+    {
+      "id": "pronouns-1",
+      "title": "The personal pronouns",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "eyebrow": "Grammar — Part A",
+          "html": "The first person: <em>ahaṃ</em> “I”"
+        },
+        {
+          "type": "prose",
+          "html": "The pronouns of the first and second person are the same for <strong>all genders</strong>. They have no vocative. The first-person pronoun is built on the stem <strong>amha</strong>: <em>ahaṃ</em> “I”, <em>mayaṃ / amhe</em> “we”."
+        },
+        {
+          "type": "paradigm",
+          "word": "ahaṃ"
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "eyebrow": "Grammar — Part B",
+          "html": "The second person: <em>tvaṃ</em> “you”"
+        },
+        {
+          "type": "paradigm",
+          "word": "tvaṃ"
+        },
+        {
+          "type": "table",
+          "caption": "The short forms",
+          "head": ["Form", "Stands for", "Examples"],
+          "rows": [
+            [
+              "<span class=\"pali\">me</span>",
+              "instrumental or dative / genitive singular of <em>ahaṃ</em> (“by me, to me, my”)",
+              "<span class=\"pali\">me kammaṃ</span> “my work”"
+            ],
+            [
+              "<span class=\"pali\">te</span>",
+              "instrumental or dative / genitive singular of <em>tvaṃ</em> (“by you, to you, your”)",
+              "<span class=\"pali\">te putto</span> “your son”"
+            ],
+            [
+              "<span class=\"pali\">no</span>",
+              "accusative, instrumental, dative or genitive plural of <em>ahaṃ</em> (“us, by us, our”)",
+              "<span class=\"pali\">no gehaṃ</span> “our house”"
+            ],
+            [
+              "<span class=\"pali\">vo</span>",
+              "the same cases in the plural of <em>tvaṃ</em> (“you, by you, your”)",
+              "<span class=\"pali\">vo dhītaro</span> “your daughters”"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "html": "<strong>Short forms never start a sentence.</strong> They follow another word and are unstressed. The long forms (<em>mama, mayhaṃ, tava, tuyhaṃ, amhākaṃ, tumhākaṃ</em>) are used when the pronoun is stressed, or first in the sentence."
+        },
+        {
+          "type": "pairs",
+          "items": [
+            {
+              "pali": "Mama ācariyo maṃ vācento potthakaṃ likhi.",
+              "english": "My teacher, teaching me, wrote a book."
+            },
+            {
+              "pali": "Amhākaṃ dhītaro satthāraṃ namassituṃ Veḷuvanaṃ gamissanti.",
+              "english": "Our daughters will go to the Bamboo Grove to pay homage to the teacher."
+            },
+            {
+              "pali": "Tayā kītāni bhaṇḍāni tava dhītā mañjūsāsu pakkhipitvā ṭhapesi.",
+              "english": "Your daughter put the goods bought by you into boxes and kept them."
+            },
+            {
+              "pali": "Amhehi katāni puññāni ca pāpāni ca amhe anubandhanti.",
+              "english": "The merits and evil deeds done by us follow us."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "html": "Common mistakes"
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Me ācariyo maṃ vācesi.",
+              "right": "Mama ācariyo maṃ vācesi.",
+              "why": "The short form <em>me</em> may not stand first. Use <em>mama / mayhaṃ</em> at the head of a sentence."
+            },
+            {
+              "wrong": "Mayaṃ gāmaṃ gacchāmi.",
+              "right": "Mayaṃ gāmaṃ gacchāma.",
+              "why": "A plural pronoun takes the plural ending <em>-ma</em>."
+            },
+            {
+              "wrong": "Ahaṃ tava passāmi.",
+              "right": "Ahaṃ taṃ / tavaṃ passāmi.",
+              "why": "<em>Tava</em> is genitive (“your”); the accusative “you” is <em>taṃ</em> or <em>tavaṃ</em>."
+            },
+            {
+              "wrong": "Amhākaṃ passanti. (“They see us.”)",
+              "right": "Te amhe passanti.",
+              "why": "<em>Amhākaṃ</em> is genitive (“our”); “us” as an object is <em>amhe</em>."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "group": "Masculine nouns",
+      "pali": ["caṇḍāla"],
+      "english": ["outcast"]
+    },
+    {
+      "group": "Masculine nouns",
+      "pali": ["dāsa"],
+      "english": ["servant"]
+    },
+    {
+      "group": "Feminine nouns",
+      "pali": ["sakhī"],
+      "english": ["female friend"]
+    },
+    {
+      "group": "Neuter nouns",
+      "pali": ["potthaka"],
+      "english": ["book"]
+    },
+    {
+      "group": "Neuter nouns",
+      "pali": ["Veḷuvana"],
+      "english": ["the Bamboo Grove (a monastery)"]
+    },
+    {
+      "group": "Neuter nouns",
+      "pali": ["hita"],
+      "english": ["welfare"]
+    },
+    {
+      "group": "Neuter nouns",
+      "pali": ["sukha"],
+      "english": ["happiness"]
+    },
+    {
+      "group": "Adjectives",
+      "pali": ["jāta"],
+      "english": ["born"]
+    },
+    {
+      "group": "Verbs",
+      "pali": ["likhati"],
+      "english": ["writes"]
+    },
+    {
+      "group": "Indeclinables",
+      "pali": ["nānā"],
+      "english": ["various"]
+    },
+    {
+      "group": "Adverbs",
+      "pali": ["kuhiṃ"],
+      "english": ["where"]
+    }
+  ],
+  "examples": [
+    {
+      "pali": "Ahaṃ gāmaṃ gacchāmi, tvaṃ nagaraṃ gacchasi.",
+      "english": "I go to the village, you go to the city."
+    },
+    {
+      "pali": "Mayaṃ tumhe passāma.",
+      "english": "We see you (pl.)."
+    },
+    {
+      "pali": "Mama bhātā tava ācariyo hoti.",
+      "english": "My brother is your teacher."
+    },
+    {
+      "pali": "Amhehi saddhiṃ gaccha.",
+      "english": "Go with us."
+    },
+    {
+      "pali": "Tayā kataṃ kammaṃ mayā diṭṭhaṃ.",
+      "english": "I saw the work done by you."
+    },
+    {
+      "pali": "Tumhākaṃ gehe vasāma.",
+      "english": "We live in your house."
+    }
+  ],
+  "sentences": [
+    {
+      "type": "sentence",
+      "dir": "p2e",
+      "pali": ["Mama bhātā tava ācariyo hoti."],
+      "english": ["My brother is your teacher.", "My brother is your teacher."]
+    },
+    {
+      "type": "sentence",
+      "dir": "p2e",
+      "pali": ["Amhākaṃ dhītaro vihāraṃ gacchanti."],
+      "english": ["Our daughters go to the monastery.", "Our daughters are going to the monastery."]
+    },
+    {
+      "type": "sentence",
+      "dir": "p2e",
+      "pali": ["Tvaṃ maṃ passasi."],
+      "english": ["You see me.", "You are looking at me."]
+    },
+    {
+      "type": "sentence",
+      "dir": "p2e",
+      "pali": ["Tumhākaṃ puttā amhehi saddhiṃ kīḷanti."],
+      "english": ["Your sons play with us.", "Your sons are playing with us."]
+    },
+    {
+      "type": "sentence",
+      "dir": "e2p",
+      "pali": ["Ahaṃ taṃ passāmi.", "Ahaṃ tavaṃ passāmi."],
+      "english": ["I see you."]
+    },
+    {
+      "type": "sentence",
+      "dir": "e2p",
+      "pali": ["Mama ācariyo amhe vāceti.", "Mama ācariyo amhe vācesi."],
+      "english": ["My teacher teaches us."]
+    },
+    {
+      "type": "sentence",
+      "dir": "e2p",
+      "pali": ["Tava dhītā mayā saddhiṃ gacchati."],
+      "english": ["Your daughter goes with me."]
+    },
+    {
+      "type": "sentence",
+      "dir": "e2p",
+      "pali": ["Mayaṃ tumhākaṃ gehaṃ gamimha.", "Mayaṃ tumhākaṃ gehaṃ gacchāma."],
+      "english": ["We went to your house."]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a",
+      "kind": "to_english",
+      "instruction": "Translate into English. Personal pronouns: ahaṃ, tvaṃ and their cases.",
+      "items": [
+        {
+          "prompt": "Mama ācariyo maṃ vācento potthakaṃ (book) likhi (wrote).",
+          "answer": "My teacher, teaching me, wrote a book.",
+          "alts": ["While teaching me, my teacher wrote a book.", "My teacher wrote a book as he taught me."]
+        },
+        {
+          "prompt": "Mayhaṃ bhaginī gilānaṃ (sick) pitaraṃ posesi.",
+          "answer": "My sister looked after the sick father.",
+          "alts": ["My sister supported her sick father.", "My sister nursed the ailing father."]
+        },
+        {
+          "prompt": "Dātāro bhikkhūnaṃ dānaṃ dentā amhe pi bhojāpesuṃ.",
+          "answer": "The donors, giving alms to the monks, fed us too.",
+          "alts": ["The givers, while giving alms to the monks, also fed us.", "Giving gifts to the monks, the donors had us fed as well."]
+        },
+        {
+          "prompt": "Tumhākaṃ dhītaro kuhiṃ (where) gamissanti?",
+          "answer": "Where will your daughters go?",
+          "alts": ["Where are your daughters going to go?", "Where will the daughters of you all go?"]
+        },
+        {
+          "prompt": "Amhākaṃ dhītaro satthāraṃ namassituṃ Veḷuvanaṃ gamissanti.",
+          "answer": "Our daughters will go to the Bamboo Grove to pay homage to the teacher.",
+          "alts": ["Our daughters will go to Veḷuvana to worship the teacher.", "To pay respects to the teacher, our daughters will go to the Bamboo Grove."]
+        },
+        {
+          "prompt": "Amhaṃ kammāni karontā dāsā (servants) pi sappurisā bhavanti.",
+          "answer": "Even the servants who do our work become good men.",
+          "alts": ["The servants too, doing our work, become good people.", "Servants who do our tasks also become virtuous men."]
+        },
+        {
+          "prompt": "Amhehi katāni puññāni ca pāpāni ca amhe anubandhanti.",
+          "answer": "The merits and evil deeds done by us follow us.",
+          "alts": ["Both the good and the bad deeds that we have done follow us.", "The meritorious and the evil deeds made by us pursue us."]
+        },
+        {
+          "prompt": "Tayā kītāni bhaṇḍāni tava dhītā mañjūsāsu pakkhipitvā ṭhapesi.",
+          "answer": "Your daughter put the goods bought by you into boxes and kept them.",
+          "alts": ["Having put the goods you bought into boxes, your daughter kept them.", "Your daughter placed the wares purchased by you in the boxes and stored them."]
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "kind": "to_pali",
+      "instruction": "Translate into Pāli.",
+      "items": [
+        {
+          "prompt": "May our sons and grandsons live long and happily.",
+          "answer": "Amhākaṃ puttā ca nattārā ca dīghajīvino sukhino hontu.",
+          "alts": ["Amhākaṃ puttā ca nattārā ca sukhino dīghajīvino hontu."]
+        },
+        {
+          "prompt": "Trees should not be cut by us or by you.",
+          "answer": "Amhehi ca tumhehi ca rukkhā na chinditabbā.",
+          "alts": ["Amhehi ca tumhehi ca rukkhā na chinditabbā honti."]
+        },
+        {
+          "prompt": "Your king went to the island with the ministers and defeated the enemy.",
+          "answer": "Tava bhūpati mantīhi saddhiṃ dīpaṃ gantvā sattuṃ parājesi.",
+          "alts": ["Tava bhūpati mantīhi saddhiṃ dīpaṃ gantvā ariṃ parājesi."]
+        },
+        {
+          "prompt": "I picked up the seeds which were scattered on the ground by you.",
+          "answer": "Tayā bhūmiyaṃ vippakiṇṇāni aṭṭhīni ahaṃ saṃhariṃ.",
+          "alts": ["Ahaṃ tayā bhūmiyaṃ vippakiṇṇāni aṭṭhīni saṃhariṃ."]
+        },
+        {
+          "prompt": "Our teacher who was wise and famous taught us the doctrine.",
+          "answer": "Amhākaṃ paññavā yasavā ācariyo amhe dhammaṃ desesi.",
+          "alts": ["Amhākaṃ yasavā paññavā ācariyo amhe dhammaṃ desesi."]
+        },
+        {
+          "prompt": "A bird taking a fruit by the beak was seen by you.",
+          "answer": "Tayā tuṇḍena phalaṃ gaṇhanto pakkhī diṭṭho.",
+          "alts": ["Tuṇḍena phalaṃ gaṇhanto pakkhī tayā diṭṭho."]
+        }
+      ]
+    },
+    {
+      "id": "c",
+      "kind": "to_english",
+      "optional": true,
+      "instruction": "More practice: translate into English.",
+      "items": [
+        {
+          "prompt": "Kulavantā ca caṇḍālā (outcasts) ca amhesu bhikkhūsu pabbajanti.",
+          "answer": "Men of good family and outcasts are ordained among us monks.",
+          "alts": ["Both the high-born and outcasts are ordained as monks among us.", "Those of good family and outcasts go forth among our monks."]
+        },
+        {
+          "prompt": "Amhākaṃ uyyāne phalavantesu tarūsu vaṇṇavantā pakkhino caranti.",
+          "answer": "Colourful birds move about in the fruitful trees in our park.",
+          "alts": ["In our park, colourful birds fly about in the fruit-bearing trees.", "Brightly coloured birds roam among the fruitful trees of our garden."]
+        },
+        {
+          "prompt": "Uyyānaṃ āgantvā tiṇāni khādantā migā amhe passitvā bhāyitvā aṭaviṃ dhāviṃsu.",
+          "answer": "The deer, which had come to the park and were eating grass, saw us, became frightened and ran into the forest.",
+          "alts": ["Having come to the park and eaten grass, the deer saw us, were afraid and ran to the forest.", "The deer eating grass in the park saw us, took fright and ran off into the forest."]
+        },
+        {
+          "prompt": "Amhākaṃ bhattāro nāvāya udadhiṃ taritvā dīpaṃ pāpuṇiṃsu.",
+          "answer": "Our husbands crossed the ocean by boat and reached the island.",
+          "alts": ["Having crossed the sea in a boat, our husbands reached the island.", "Our husbands arrived at the island after crossing the ocean by ship."]
+        },
+        {
+          "prompt": "Amhaṃ bhūpatayo balavantā jetāro bhavanti.",
+          "answer": "Our kings are powerful victors.",
+          "alts": ["Our kings are strong conquerors.", "Our rulers become mighty victors."]
+        },
+        {
+          "prompt": "Tumhākaṃ nattāro ca mama bhātaro ca sahāyakā abhaviṃsu / ahesuṃ.",
+          "answer": "Your grandsons and my brothers became friends.",
+          "alts": ["Your grandsons and my brothers were companions.", "The grandsons of you and the brothers of mine became friends."]
+        },
+        {
+          "prompt": "Tumhehi āhaṭāni cīvarāni mama mātā bhikkhūnaṃ pūjesi.",
+          "answer": "My mother offered to the monks the robes brought by you.",
+          "alts": ["My mother honoured the monks with the robes you brought.", "The robes brought by you were offered to the monks by my mother."]
+        },
+        {
+          "prompt": "Uyyāne nisinno ahaṃ nattārehi kīḷantaṃ tavaṃ apassiṃ.",
+          "answer": "Sitting in the park, I saw you playing with the grandsons.",
+          "alts": ["I, seated in the garden, saw you playing with the grandsons.", "I was sitting in the park and I saw you playing with the grandsons."]
+        },
+        {
+          "prompt": "Dhaññaṃ minanto ahaṃ tayā saddhiṃ kathetuṃ na sakkomi.",
+          "answer": "I am measuring corn and cannot talk with you.",
+          "alts": ["While I am measuring the corn I cannot speak with you.", "Measuring grain, I am unable to converse with you."]
+        },
+        {
+          "prompt": "Ahaṃ tava na kujjhāmi, tvaṃ me kujjhasi.",
+          "answer": "I am not angry with you; you are angry with me.",
+          "alts": ["I don't get angry at you, but you get angry at me.", "I am not cross with you, yet you are cross with me."]
+        },
+        {
+          "prompt": "Mama dhanavanto bandhavo viññū viduno bhavanti.",
+          "answer": "My rich relatives are wise men.",
+          "alts": ["My wealthy relations are wise.", "My relatives who are rich become wise men."]
+        },
+        {
+          "prompt": "Dīpassa accinā ahaṃ tava chāyaṃ passituṃ sakkomi.",
+          "answer": "By the flame of the lamp I can see your shadow.",
+          "alts": ["I am able to see your shadow by the light of the lamp's flame.", "By means of the lamp's flame I can see your shadow."]
+        },
+        {
+          "prompt": "Amhākaṃ bhūpatayo jetāro hutvā pāsādesu ketavo ussāpesuṃ (hoisted).",
+          "answer": "Our kings, having become victors, hoisted banners on the mansions.",
+          "alts": ["After becoming conquerors, our kings raised flags on the palaces.", "Our rulers, having won, put up banners on the mansions."]
+        },
+        {
+          "prompt": "Bhātuno puttā mama gehe viharantā sippaṃ uggaṇhiṃsu.",
+          "answer": "The brother's sons, living in my house, learnt an art.",
+          "alts": ["The sons of my brother dwelling in my house learnt a craft.", "My nephews who lived in my house learned a skill."]
+        },
+        {
+          "prompt": "Tava duhitā bhikkhuno ovāde ṭhatvā patino kāruṇikā sakhī (friend) ahosi.",
+          "answer": "Your daughter, abiding by the monk's advice, became a compassionate friend to her husband.",
+          "alts": ["Having followed the advice of the monk, your daughter became a kind friend of her husband.", "Standing firm in the monk's counsel, your daughter was a compassionate companion to her husband."]
+        },
+        {
+          "prompt": "Kusalaṃ karontā netāro saggaṃ gantāro bhavissanti.",
+          "answer": "Leaders who do good will go to heaven.",
+          "alts": ["Leaders doing wholesome deeds will be goers to heaven.", "The leaders who do what is good will go to heaven."]
+        },
+        {
+          "prompt": "Sace coro gehaṃ pavisati sīsaṃ bhinditvā nāsetabbo hoti.",
+          "answer": "If a thief enters the house, he has to be destroyed by breaking his head.",
+          "alts": ["If a thief comes into the house, he should be killed after having his head broken.", "When a thief enters a house he is to be done away with, his head being split."]
+        },
+        {
+          "prompt": "Amhākaṃ sattuno hatthesu ca pādesu ca daddu atthi.",
+          "answer": "Our enemy has eczema on his hands and feet.",
+          "alts": ["There is eczema on the hands and feet of our enemy.", "Our foe has a skin disease on his hands and feet."]
+        },
+        {
+          "prompt": "Sīlavantā buddhimantehi saddhiṃ loke manussānaṃ hitasukhāya (for welfare and happiness) nānā kammāni karonti.",
+          "answer": "The virtuous, together with the intelligent, do various works in the world for the welfare and happiness of people.",
+          "alts": ["Virtuous people together with the wise perform many kinds of work in the world for the benefit and happiness of men.", "Along with intelligent people, the virtuous do various deeds for the good and happiness of mankind."]
+        },
+        {
+          "prompt": "Sace susūnaṃ vinetā kāruṇiko hoti, te sotavantā susavo guṇavantā bhavissanti.",
+          "answer": "If the trainer of the young ones is compassionate, those attentive young ones will become virtuous.",
+          "alts": ["If the teacher of the youngsters is kind, those attentive youngsters will become virtuous.", "Should the disciplinarian of the young be compassionate, the attentive young ones will be virtuous."]
+        },
+        {
+          "prompt": "Mayaṃ khīramhā dadhiṃ ca dadhinā sappiṃ ca labhāma.",
+          "answer": "We get curds from milk and ghee from curds.",
+          "alts": ["We obtain curd from milk and ghee from curd.", "From milk we get curds and from curds ghee."]
+        },
+        {
+          "prompt": "Mayaṃ sappiṃ ca madhuṃ ca sammissetvā bhojanaṃ paṭiyādetvā bhuñjissāma.",
+          "answer": "We will mix ghee and honey, prepare a meal and eat.",
+          "alts": ["Having mixed ghee and honey and prepared the food, we will eat.", "After mixing ghee with honey and making the meal ready, we shall eat."]
+        }
+      ]
+    },
+    {
+      "id": "d",
+      "kind": "to_pali",
+      "optional": true,
+      "instruction": "More practice: translate into Pāli.",
+      "items": [
+        {
+          "prompt": "My grandson wishes to become a doctor.",
+          "answer": "Mama nattā vejjo bhavituṃ icchati.",
+          "alts": ["Mama nattā vejjo hotuṃ icchati."]
+        },
+        {
+          "prompt": "You (pl.) saw sages living in caves in the Himalaya mountain.",
+          "answer": "Tumhe himavantasmiṃ pabbate guhāsu vasante isayo apassittha.",
+          "alts": ["Tumhe himavantasmiṃ pabbate guhāsu vasante isī apassittha."]
+        },
+        {
+          "prompt": "May our sons and daughters become rich and virtuous.",
+          "answer": "Amhākaṃ puttā ca dhītaro ca dhanavantā sīlavantā ca bhavantu.",
+          "alts": ["Amhākaṃ puttā ca dhītaro ca sīlavantā dhanavantā ca bhavantu."]
+        },
+        {
+          "prompt": "My grandson will become a disciple of yours.",
+          "answer": "Mama nattā tava sisso bhavissati.",
+          "alts": ["Mama nattā tava sāvako bhavissati."]
+        },
+        {
+          "prompt": "May you be rich and famous.",
+          "answer": "Tumhe dhanavantā yasavantā ca bhavatha.",
+          "alts": ["Tvaṃ dhanavā yasavā ca bhava."]
+        },
+        {
+          "prompt": "The bee (madhukara) is standing on the lotus born ( jāta) in the water.",
+          "answer": "Madhukaro udake jāte padume ṭhito hoti.",
+          "alts": ["Madhukaro udake jāte padume tiṭṭhati."]
+        },
+        {
+          "prompt": "The devoted lay devotee gave a flower to the young girl of good family.",
+          "answer": "Saddhāvā upāsako kulavatiyā dārikāya pupphaṃ adāsi.",
+          "alts": ["Saddhāvā upāsako kulavatiyā kumāriyā pupphaṃ adāsi."]
+        },
+        {
+          "prompt": "The famous young girl has a colourful gem in her hand.",
+          "answer": "Yasavatiyā kumāriyā hatthe vaṇṇavā maṇi atthi.",
+          "alts": ["Yasavatiyā dārikāya hatthe vaṇṇavā maṇi atthi."]
+        },
+        {
+          "prompt": "The radiant sun illuminates the world.",
+          "answer": "Bhānumā suriyo lokaṃ obhāseti.",
+          "alts": ["Bhānumā suriyo lokaṃ obhāsesi."]
+        }
+      ]
+    }
+  ],
+  "reference": [
+    {
+      "label": "ahaṃ · nominative",
+      "ending": "ahaṃ · mayaṃ, amhe",
+      "example": "I · we"
+    },
+    {
+      "label": "ahaṃ · accusative",
+      "ending": "maṃ, mamaṃ · amhe, amhākaṃ, no",
+      "example": "me · us"
+    },
+    {
+      "label": "ahaṃ · instrumental",
+      "ending": "mayā, me · amhehi, no",
+      "example": "by me · by us"
+    },
+    {
+      "label": "ahaṃ · dative / genitive",
+      "ending": "mama, mayhaṃ, me · amhaṃ, amhākaṃ, no",
+      "example": "my · our"
+    },
+    {
+      "label": "ahaṃ · locative",
+      "ending": "mayi · amhesu",
+      "example": "in me · in us"
+    },
+    {
+      "label": "tvaṃ · nominative",
+      "ending": "tvaṃ, tuvaṃ · tumhe",
+      "example": "you · you all"
+    },
+    {
+      "label": "tvaṃ · accusative",
+      "ending": "taṃ, tavaṃ, tuvaṃ · tumhe, tumhākaṃ, vo",
+      "example": "you · you all"
+    },
+    {
+      "label": "tvaṃ · instrumental",
+      "ending": "tvayā, tayā, te · tumhehi, vo",
+      "example": "by you"
+    },
+    {
+      "label": "tvaṃ · dative / genitive",
+      "ending": "tava, tuyhaṃ, te · tumhaṃ, tumhākaṃ, vo",
+      "example": "your"
+    },
+    {
+      "label": "tvaṃ · locative",
+      "ending": "tvayi, tayi · tumhesu",
+      "example": "in you"
+    }
+  ],
+  "summary": "ahaṃ / mayaṃ and tvaṃ / tumhe in every case · long forms mama, tava, amhākaṃ, tumhākaṃ · short forms me, te, no, vo never start a sentence"
+}

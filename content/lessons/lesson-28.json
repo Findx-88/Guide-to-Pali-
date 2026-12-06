@@ -1,0 +1,633 @@
+{
+  "id": "l28",
+  "number": 28,
+  "chapter": 5,
+  "title": "Agent & Relationship Nouns",
+  "subtitle": "satthu and pitu, mātu (-ar stems) · kattu, bhātu, dhītu …",
+  "tags": ["Nouns", "Agent nouns", "Kinship"],
+  "minutes": 30,
+  "published": false,
+  "revision": {
+    "title": "Quick Revision — Lesson XXVII",
+    "summaryHtml": "Masculine nouns in <strong>-u</strong> (<em>garu, bhikkhu, setu, ketu, sattu</em>) and in <strong>-ū</strong> (<em>vidū, pabhū, viññū</em>) are declined like <em>aggi</em>: <strong>-unā, -uno / -ussa, -umhi</strong>; plural <strong>-ū / -avo</strong> (or <strong>-ū / -uno</strong>), <strong>-ūhi, -ūnaṃ, -ūsu</strong>.",
+    "connectionHtml": "<strong>Connection:</strong> A group of masculine nouns has <strong>two stems</strong>: one in <strong>-u</strong> and one in <strong>-ar</strong>. They name the <strong>doer</strong> (<em>kattu</em>) or a <strong>relation</strong> (<em>pitu, bhātu, mātu</em>).",
+    "questions": [
+      {
+        "q": "“The monks are disciples of the Tathāgata”?",
+        "a": "<strong>Bhikkhavo Tathāgatassa sāvakā honti.</strong>"
+      },
+      {
+        "q": "Instrumental singular of <em>garu</em> and <em>setu</em>?",
+        "a": "<strong>garunā, setunā</strong>."
+      },
+      {
+        "q": "Nominative plural of <em>vidū</em>?",
+        "a": "<strong>vidū / viduno</strong>."
+      }
+    ]
+  },
+  "teach": [
+    {
+      "id": "agent",
+      "title": "Agent and relationship nouns",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "eyebrow": "Grammar — Part A",
+          "html": "Agent nouns: <em>satthu / satthar</em>"
+        },
+        {
+          "type": "prose",
+          "html": "Some masculine nouns have <strong>two bases</strong>, one in <strong>-u</strong> and one in <strong>-ar</strong>. They name the <strong>doer</strong> of an action: <em>satthu</em> “teacher” (literally “he who admonishes”), <em>kattu</em> “doer”, <em>dātu</em> “giver”. The nominative singular ends in <strong>-ā</strong>: <em>satthā, kattā, dātā</em>."
+        },
+        {
+          "type": "paradigm",
+          "word": "satthu",
+          "gender": "m"
+        },
+        {
+          "type": "table",
+          "caption": "Agent nouns declined like satthu",
+          "head": ["Pāli", "Meaning", "Pāli", "Meaning"],
+          "rows": [
+            [
+              "<span class=\"pali\">kattu</span>",
+              "doer",
+              "<span class=\"pali\">gantu</span>",
+              "one who goes"
+            ],
+            [
+              "<span class=\"pali\">sotu</span>",
+              "listener",
+              "<span class=\"pali\">dātu</span>",
+              "giver"
+            ],
+            [
+              "<span class=\"pali\">netu</span>",
+              "leader",
+              "<span class=\"pali\">vattu</span>",
+              "speaker"
+            ],
+            [
+              "<span class=\"pali\">jetu</span>",
+              "victor",
+              "<span class=\"pali\">vinetu</span>",
+              "disciplinarian"
+            ],
+            [
+              "<span class=\"pali\">viññātu</span>",
+              "knower",
+              "<span class=\"pali\">bhattu</span>",
+              "husband"
+            ],
+            [
+              "<span class=\"pali\">nattu</span>",
+              "grandson",
+              "",
+              ""
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "html": "<em>Bhattu</em> “husband” and <em>nattu</em> “grandson” name relationships, but they are declined like the agent nouns (<em>satthā</em>), as in Sanskrit: <em>bhattā, bhattāraṃ, bhattārā</em>."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "eyebrow": "Grammar — Part B",
+          "html": "Relationship nouns: <em>pitu</em>, <em>bhātu</em>, <em>mātu</em>"
+        },
+        {
+          "type": "prose",
+          "html": "The nouns for family members are declined somewhat differently. The accusative and instrumental are <em>pitaraṃ, pitarā</em>; the dative and genitive are the short <strong>pitu</strong> (or <em>pituno, pitussa</em>). <em>Bhātu</em> “brother”, and <em>dhītu</em> / <em>duhitu</em> “daughter”, follow <em>pitu</em>."
+        },
+        {
+          "type": "paradigm",
+          "word": "pitu",
+          "gender": "m"
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "html": "The feminine <em>mātu</em> “mother”"
+        },
+        {
+          "type": "paradigm",
+          "word": "mātu",
+          "gender": "f"
+        },
+        {
+          "type": "callout",
+          "html": "<strong>Mātu</strong> is the only feminine noun in this class. Note the <em>-uyā</em> forms alongside the <em>-ar</em> ones: <em>mātarā / mātuyā</em> (instrumental), <em>mātu / mātuyā / mātāya</em> (dative, genitive)."
+        },
+        {
+          "type": "pairs",
+          "items": [
+            {
+              "pali": "Satth<span class=\"decl-ending\">ā</span> bhikkhūnaṃ dhammaṃ deseti.",
+              "english": "The teacher preaches the dhamma to the monks."
+            },
+            {
+              "pali": "Pit<span class=\"decl-ending\">ā</span> dhītaraṃ ādāya vihāraṃ gantvā satthāraṃ vandāpesi.",
+              "english": "The father took his daughter, went to the monastery and had her salute the teacher."
+            },
+            {
+              "pali": "Bhātā pitarā saddhiṃ mātuyā pacitaṃ yāguṃ bhuñji.",
+              "english": "The brother ate with the father the gruel cooked by the mother."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "html": "Common mistakes"
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Satthu dhammaṃ deseti.",
+              "right": "Satthā dhammaṃ deseti.",
+              "why": "The nominative singular is <em>-ā</em>: <em>satthā</em>. <em>Satthu</em> is the dative / genitive (“of the teacher”)."
+            },
+            {
+              "wrong": "Pitā ca mātā ca dhītā passanti.",
+              "right": "Pitā ca mātā ca dhītaraṃ passanti.",
+              "why": "The object takes <em>-aṃ</em>: <em>dhītaraṃ</em>."
+            },
+            {
+              "wrong": "Satthāro dhammaṃ desento.",
+              "right": "Satthāro dhammaṃ desenti.",
+              "why": "<em>Satthāro</em> is plural, so the verb is plural. (<em>Satthā … desento</em> would be singular with a participle.)"
+            },
+            {
+              "wrong": "Bhātu pitarā saddhiṃ gacchati (“the brother goes with the father”).",
+              "right": "Bhātā pitarā saddhiṃ gacchati.",
+              "why": "The subject is nominative <em>bhātā</em>; <em>bhātu</em> means “of the brother”."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "group": "Masculine nouns",
+      "pali": ["kattu"],
+      "english": ["doer"]
+    },
+    {
+      "group": "Masculine nouns",
+      "pali": ["gantu"],
+      "english": ["one who goes"]
+    },
+    {
+      "group": "Masculine nouns",
+      "pali": ["jetu"],
+      "english": ["victor"]
+    },
+    {
+      "group": "Masculine nouns",
+      "pali": ["dātu"],
+      "english": ["giver"]
+    },
+    {
+      "group": "Masculine nouns",
+      "pali": ["netu"],
+      "english": ["leader"]
+    },
+    {
+      "group": "Masculine nouns",
+      "pali": ["pitu"],
+      "english": ["father"]
+    },
+    {
+      "group": "Masculine nouns",
+      "pali": ["bhattu"],
+      "english": ["husband"]
+    },
+    {
+      "group": "Masculine nouns",
+      "pali": ["bhātu"],
+      "english": ["brother"]
+    },
+    {
+      "group": "Masculine nouns",
+      "pali": ["vattu"],
+      "english": ["speaker"]
+    },
+    {
+      "group": "Masculine nouns",
+      "pali": ["viññātu"],
+      "english": ["knowledgeable man"]
+    },
+    {
+      "group": "Masculine nouns",
+      "pali": ["vinetu"],
+      "english": ["disciplinarian"]
+    },
+    {
+      "group": "Masculine nouns",
+      "pali": ["satthu"],
+      "english": ["teacher"]
+    },
+    {
+      "group": "Masculine nouns",
+      "pali": ["sotu"],
+      "english": ["listener"]
+    },
+    {
+      "group": "Masculine nouns",
+      "pali": ["nattu"],
+      "english": ["grandson"]
+    },
+    {
+      "group": "Feminine nouns",
+      "pali": ["duhitu"],
+      "english": ["daughter"]
+    },
+    {
+      "group": "Feminine nouns",
+      "pali": ["dhītu"],
+      "english": ["daughter"]
+    },
+    {
+      "group": "Feminine nouns",
+      "pali": ["mātu"],
+      "english": ["mother"]
+    },
+    {
+      "group": "Neuter nouns",
+      "pali": ["ovāda"],
+      "english": ["advice"]
+    },
+    {
+      "group": "Neuter nouns",
+      "pali": ["modaka"],
+      "english": ["sweetmeat"]
+    },
+    {
+      "group": "Adjectives",
+      "pali": ["kāruṇika"],
+      "english": ["compassionate"]
+    },
+    {
+      "group": "Adjectives",
+      "pali": ["pahūta"],
+      "english": ["much"]
+    },
+    {
+      "group": "Adjectives",
+      "pali": ["pubbaka"],
+      "english": ["ancient"]
+    },
+    {
+      "group": "Verbs",
+      "pali": ["cumbati"],
+      "english": ["kisses"]
+    }
+  ],
+  "examples": [
+    {
+      "pali": "Satth<span class=\"decl-ending\">ā</span> rukkhassa chāyāya nisinno hoti.",
+      "english": "The teacher is seated in the shade of the tree."
+    },
+    {
+      "pali": "Pit<span class=\"decl-ending\">aro</span> dhītaro vandāpesuṃ.",
+      "english": "The fathers had the daughters salute."
+    },
+    {
+      "pali": "Mātar<span class=\"decl-ending\">ā</span> pacitaṃ yāguṃ bhuñjāmi.",
+      "english": "I eat the gruel cooked by (my) mother."
+    },
+    {
+      "pali": "Bhātar<span class=\"decl-ending\">aṃ</span> passāmi.",
+      "english": "I see the brother."
+    },
+    {
+      "pali": "Dāt<span class=\"decl-ending\">āro</span> bhikkhūnaṃ dānaṃ denti.",
+      "english": "The givers give alms to the monks."
+    },
+    {
+      "pali": "Net<span class=\"decl-ending\">u</span> kathaṃ suṇāmi.",
+      "english": "I listen to the leader’s talk."
+    }
+  ],
+  "sentences": [
+    {
+      "type": "sentence",
+      "dir": "p2e",
+      "pali": ["Satthā dhammaṃ deseti."],
+      "english": ["The teacher preaches the dhamma.", "The teacher teaches the doctrine."]
+    },
+    {
+      "type": "sentence",
+      "dir": "p2e",
+      "pali": ["Mātā dhītaraṃ ovadati."],
+      "english": ["The mother admonishes her daughter.", "The mother advises the daughter."]
+    },
+    {
+      "type": "sentence",
+      "dir": "p2e",
+      "pali": ["Pitaro bhātarehi saddhiṃ gāmaṃ gamiṃsu."],
+      "english": ["The fathers went to the village with the brothers.", "The fathers and the brothers went to the village."]
+    },
+    {
+      "type": "sentence",
+      "dir": "p2e",
+      "pali": ["Dātā bhikkhūnaṃ vatthāni deti."],
+      "english": ["The giver gives robes to the monks.", "The donor gives clothes to the monks."]
+    },
+    {
+      "type": "sentence",
+      "dir": "e2p",
+      "pali": ["Pitā bhātaraṃ passati.", "Pitā bhātaraṃ oloketi."],
+      "english": ["The father sees the brother."]
+    },
+    {
+      "type": "sentence",
+      "dir": "e2p",
+      "pali": ["Mātā dhītaraṃ vandāpesi."],
+      "english": ["The mother made the daughter salute."]
+    },
+    {
+      "type": "sentence",
+      "dir": "e2p",
+      "pali": ["Satthāraṃ upasaṅkamiṃ.", "Ahaṃ satthāraṃ upasaṅkamiṃ."],
+      "english": ["I approached the teacher."]
+    },
+    {
+      "type": "sentence",
+      "dir": "e2p",
+      "pali": ["Bhūpati jetā bhavatu.", "Bhūpati jetā hotu."],
+      "english": ["May the king be victorious."]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a",
+      "kind": "to_english",
+      "instruction": "Translate into English. Agent and relationship nouns: satthā, pitā, mātā, bhātā, …",
+      "items": [
+        {
+          "prompt": "Satthā bhikkhūnaṃ dhammaṃ desento rukkhassa chāyāya nisinno hoti.",
+          "answer": "The teacher, preaching the dhamma to the monks, is seated in the shade of the tree.",
+          "alts": ["The teacher is sitting in the shade of the tree, teaching the dhamma to the monks.", "Teaching the doctrine to the monks, the teacher sits in the tree's shade."]
+        },
+        {
+          "prompt": "Puññāni kattāro bhikkhūnaṃ ca tāpasānaṃ ca dānaṃ denti.",
+          "answer": "Those who do meritorious deeds give alms to monks and ascetics.",
+          "alts": ["The doers of merit give alms to monks and ascetics.", "People who make merit give gifts to monks and recluses."]
+        },
+        {
+          "prompt": "Sace satthā dhammaṃ deseyya viññātāro bhavissanti.",
+          "answer": "If the teacher were to preach the dhamma, they will become knowers.",
+          "alts": ["If the teacher teaches the dhamma, there will be those who understand.", "If the teacher preached the doctrine, (the listeners) will be knowledgeable."]
+        },
+        {
+          "prompt": "Bhūpati dīpasmiṃ jetā bhavatu.",
+          "answer": "May the king be victorious in the island.",
+          "alts": ["Let the king be the victor in the island.", "May the king become a conqueror on the island."]
+        },
+        {
+          "prompt": "Pitā dhītaraṃ ādāya vihāraṃ gantvā satthāraṃ vandāpesi.",
+          "answer": "The father took his daughter, went to the monastery and had her salute the teacher.",
+          "alts": ["Having taken his daughter and gone to the monastery, the father made her pay respect to the teacher.", "The father took the daughter to the monastery and got her to worship the teacher."]
+        },
+        {
+          "prompt": "Viññātāro loke manussānaṃ netāro hontu / bhavantu.",
+          "answer": "May the knowledgeable be leaders of men in the world.",
+          "alts": ["Let those who know be the leaders of people in the world.", "May the wise become the guides of men in the world."]
+        },
+        {
+          "prompt": "Bhātā pitarā saddhiṃ mātuyā pacitaṃ yāguṃ bhuñji.",
+          "answer": "The brother ate with the father the gruel cooked by the mother.",
+          "alts": ["The brother, together with the father, ate gruel cooked by the mother.", "The brother had the gruel which the mother cooked, along with his father."]
+        },
+        {
+          "prompt": "Bhattā nattārehi saha kīḷantaṃ kapiṃ disvā hasanto aṭṭhāsi (stood).",
+          "answer": "The husband stood laughing, having seen a monkey playing with the grandsons.",
+          "alts": ["Seeing a monkey playing with the grandsons, the husband stood laughing.", "The husband saw the monkey that was playing with the grandsons and stood there laughing."]
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "kind": "to_pali",
+      "instruction": "Translate into Pāli.",
+      "items": [
+        {
+          "prompt": "Father and mother went with the brother to see the sister.",
+          "answer": "Pitā ca mātā ca bhātarā saddhiṃ bhaginiṃ passituṃ gamiṃsu.",
+          "alts": ["Pitā ca mātā ca bhātarā saddhiṃ bhaginiṃ daṭṭhuṃ gamiṃsu."]
+        },
+        {
+          "prompt": "Evil doers will not live long happily.",
+          "answer": "Pāpakārino dīghajīvino sukhino na bhavissanti.",
+          "alts": ["Pāpakārino sukhino dīghajīvino na bhavissanti."]
+        },
+        {
+          "prompt": "May the king, together with his retinue, become victorious.",
+          "answer": "Bhūpati parisāya saha jetā bhavatu.",
+          "alts": ["Bhūpati parisāya saha jetā hotu."]
+        },
+        {
+          "prompt": "Mother’s brother is the uncle.",
+          "answer": "Mātu bhātā mātulo hoti.",
+          "alts": ["Mātu bhātā mātulo bhavati."]
+        },
+        {
+          "prompt": "The enemies of my brothers tied banners on trees and bamboos.",
+          "answer": "Mama bhātarānaṃ sattavo rukkhesu ca veḷūsu ca ketavo bandhiṃsu.",
+          "alts": ["Mama bhātūnaṃ sattavo rukkhesu ca veḷūsu ca ketavo bandhiṃsu."]
+        },
+        {
+          "prompt": "The house builder gave bamboos to the grandsons.",
+          "answer": "Vaḍḍhakī nattārānaṃ veḷavo adāsi.",
+          "alts": ["Vaḍḍhakī nattūnaṃ veḷavo adāsi."]
+        }
+      ]
+    },
+    {
+      "id": "c",
+      "kind": "to_english",
+      "optional": true,
+      "instruction": "More practice: translate into English.",
+      "items": [
+        {
+          "prompt": "Setuṃ kattāro veḷavo bandhitvā nadiyā tīre ṭhapesuṃ.",
+          "answer": "The makers of the bridge tied the bamboos and placed them on the river bank.",
+          "alts": ["The bridge builders bound bamboos and put them on the bank of the river.", "Having tied bamboos, the builders of the bridge laid them on the river bank."]
+        },
+        {
+          "prompt": "Sindhuṃ taritvā dīpaṃ gantāro sattūhi hatā honti.",
+          "answer": "Those who crossed the sea and went to the island were killed by enemies.",
+          "alts": ["Having crossed the sea, those going to the island are killed by the enemies.", "The travellers to the island, after crossing the ocean, are slain by enemies."]
+        },
+        {
+          "prompt": "Bhariyā bhattu sāṭake rajakena dhovāpesi.",
+          "answer": "The wife had the washerman wash her husband's garments.",
+          "alts": ["The wife got the washerman to wash the cloths of her husband.", "The wife made the launderer wash her husband's clothes."]
+        },
+        {
+          "prompt": "Netuno kathaṃ sotāro uyyāne nisinnā suriyena pīḷitā honti.",
+          "answer": "The listeners to the leader's talk, seated in the park, are oppressed by the sun.",
+          "alts": ["The hearers of the leader's speech who sit in the park are troubled by the sun.", "Sitting in the park, those who listen to the leader's talk are tormented by the sun."]
+        },
+        {
+          "prompt": "Dātārehi dinnāni vatthāni yācakehi na vikkiṇitabbāni honti.",
+          "answer": "Clothes given by donors should not be sold by beggars.",
+          "alts": ["The garments given by the givers must not be sold by the beggars.", "Beggars should not sell the clothes given by donors."]
+        },
+        {
+          "prompt": "Rodantassa nattussa kujjhitvā vanitā taṃ (him) hatthena pahari.",
+          "answer": "The woman, getting angry with the crying grandson, hit him with her hand.",
+          "alts": ["Having become angry with the weeping grandson, the woman struck him with her hand.", "The woman was angry at her crying grandson and slapped him."]
+        },
+        {
+          "prompt": "Vinetuno ovādaṃ (advice) sutvā bandhavo sappurisā abhaviṃsu / ahesuṃ.",
+          "answer": "Having heard the disciplinarian's advice, the relatives became good men.",
+          "alts": ["After hearing the advice of the trainer the kinsmen became virtuous.", "The relations became good men on hearing the instructor's advice."]
+        },
+        {
+          "prompt": "Gehesu ca aṭavīsu ca vasante ākhavo ahayo khādanti.",
+          "answer": "Serpents eat the rats living in houses and forests.",
+          "alts": ["Snakes eat rats that live in houses and in forests.", "The serpents devour the rats dwelling in houses and woods."]
+        },
+        {
+          "prompt": "Nattā mātaraṃ yāguṃ yācanto bhūmiyaṃ patitvā rodati.",
+          "answer": "The grandson, asking his mother for gruel, falls on the ground and cries.",
+          "alts": ["Begging his mother for gruel, the grandson falls to the ground and weeps.", "The grandson asks mother for gruel, falls on the floor and cries."]
+        },
+        {
+          "prompt": "Tumhe bhātarānaṃ ca bhaginīnaṃ ca mā kujjhatha.",
+          "answer": "Do not be angry with brothers and sisters.",
+          "alts": ["Do not get angry with your brothers and sisters.", "You must not be cross with brothers and sisters."]
+        },
+        {
+          "prompt": "Dīpaṃ gantārehi nāvāya sindhu taritabbo hoti.",
+          "answer": "The sea has to be crossed by boat by those who go to the island.",
+          "alts": ["Those going to the island must cross the sea by boat.", "The ocean is to be crossed in a boat by the travellers to the island."]
+        },
+        {
+          "prompt": "Pubbakā (ancient) isayo mantānaṃ (magic spells) kattāro ca mantānaṃ pavattāro (reciters) ca abhaviṃsu / ahesuṃ.",
+          "answer": "The ancient sages were makers of the mantras and reciters of the mantras.",
+          "alts": ["Ancient sages were the composers and reciters of the spells.", "The sages of old were creators and chanters of magic verses."]
+        },
+        {
+          "prompt": "Mattaññū dātāro nattārānaṃ thokaṃ thokaṃ modake (sweets) dadiṃsu / adaṃsu.",
+          "answer": "The moderate donors gave sweets, a little at a time, to the grandsons.",
+          "alts": ["Moderate givers gave the grandsons sweetmeats bit by bit.", "The abstemious givers gave sweets to the grandsons a little at a time."]
+        },
+        {
+          "prompt": "Atthaññū netāro manusse sappurise karontā vinetāro bhavanti.",
+          "answer": "Benevolent leaders, making people good, become disciplinarians.",
+          "alts": ["Leaders who are benevolent and make men good become trainers.", "Kind leaders who make people virtuous become instructors."]
+        },
+        {
+          "prompt": "Mātā dhītaraṃ ovadantī sīsaṃ (head) cumbitvā (kissed) bāhuṃ āmasitvā samassāsesi.",
+          "answer": "The mother, advising her daughter, kissed her head, stroked her arm and comforted her.",
+          "alts": ["Admonishing her daughter, the mother kissed her on the head, touched her arm and consoled her.", "The mother counselled her daughter, kissed her head, caressed her arm and comforted her."]
+        },
+        {
+          "prompt": "Vadaññū brāhmaṇo khudāya pīḷente yācake disvā pahūtaṃ (much) bhojanaṃ (food) dāpesi.",
+          "answer": "The generous brahmin, seeing beggars tormented by hunger, had plenty of food given.",
+          "alts": ["Seeing the beggars oppressed by hunger, the liberal brahmin had much food given.", "The brahmin, a philanthropist, saw beggars suffering from hunger and had abundant food given to them."]
+        },
+        {
+          "prompt": "Sārathinā āhaṭe veḷavo gahetvā vaḍḍhakī sālaṃ māpesi.",
+          "answer": "The carpenter took the bamboos brought by the charioteer and built a hall.",
+          "alts": ["Taking the bamboos brought by the charioteer, the carpenter built a hall.", "The carpenter built a hall with the bamboos the charioteer had brought."]
+        }
+      ]
+    },
+    {
+      "id": "d",
+      "kind": "to_pali",
+      "optional": true,
+      "instruction": "More practice: translate into Pāli.",
+      "items": [
+        {
+          "prompt": "Brother gave food to (my) daughter with a spoon.",
+          "answer": "Bhātā mama dhītuyā kaṭacchunā bhojanaṃ adāsi.",
+          "alts": ["Bhātā mama dhītuyā bhojanaṃ kaṭacchunā adāsi."]
+        },
+        {
+          "prompt": "The Buddha is the teacher of gods and men.",
+          "answer": "Buddho devānaṃ ca manussānaṃ ca satthā hoti.",
+          "alts": ["Buddho devānaṃ ca manussānaṃ ca satthā."]
+        },
+        {
+          "prompt": "May you (pl.) be speakers of the truth.",
+          "answer": "Tumhe saccassa vattāro hotha.",
+          "alts": ["Tumhe saccassa vattāro bhavatha."]
+        },
+        {
+          "prompt": "Good husbands are kind (kāruṇikā) to their wives like gods.",
+          "answer": "Sappurisā bhattāro bhariyānaṃ devā viya kāruṇikā honti.",
+          "alts": ["Sappurisā bhattāro devā viya bhariyānaṃ kāruṇikā honti."]
+        },
+        {
+          "prompt": "Let good men become powerful ministers to govern the island.",
+          "answer": "Sappurisā dīpaṃ pāletuṃ balino mantino bhavantu.",
+          "alts": ["Sappurisā dīpaṃ pāletuṃ balino mantino hontu."]
+        },
+        {
+          "prompt": "The powerful kings were victorious.",
+          "answer": "Balino bhūpatayo jetāro ahesuṃ.",
+          "alts": ["Balino bhūpatayo jetāro abhaviṃsu."]
+        }
+      ]
+    }
+  ],
+  "reference": [
+    {
+      "label": "Nominative singular",
+      "ending": "-ā",
+      "example": "satthā, pitā, mātā"
+    },
+    {
+      "label": "Accusative singular",
+      "ending": "-āraṃ / -araṃ",
+      "example": "satthāraṃ, pitaraṃ"
+    },
+    {
+      "label": "Instrumental / ablative singular",
+      "ending": "-ārā / -arā",
+      "example": "satthārā, pitarā"
+    },
+    {
+      "label": "Dative / genitive singular",
+      "ending": "-u / -uno / -ussa",
+      "example": "satthu, pitu"
+    },
+    {
+      "label": "Locative singular",
+      "ending": "-ari",
+      "example": "satthari, pitari"
+    },
+    {
+      "label": "Nom. / acc. plural",
+      "ending": "-āro / -aro",
+      "example": "satthāro, pitaro"
+    },
+    {
+      "label": "Instr. / abl. plural",
+      "ending": "-ārehi / -ūhi",
+      "example": "satthārehi, satthūhi"
+    },
+    {
+      "label": "Gen. / dat. plural",
+      "ending": "-ārānaṃ / -ūnaṃ",
+      "example": "satthārānaṃ, satthūnaṃ"
+    },
+    {
+      "label": "Locative plural",
+      "ending": "-āresu / -ūsu",
+      "example": "satthāresu, satthūsu"
+    }
+  ],
+  "summary": "Agent nouns (satthā, kattā, dātā, netā, jetā) and relatives (pitā, bhātā, mātā, dhītā, bhattā, nattā) · bases in -u / -ar · nom. -ā, acc. -araṃ, plural -āro / -aro"
+}

@@ -1,0 +1,867 @@
+{
+  "id": "l27",
+  "number": 27,
+  "chapter": 5,
+  "title": "Masculine Nouns in -u and -ū",
+  "subtitle": "garu and vidū · bhikkhu, setu, sabbaññū …",
+  "tags": [
+    "Nouns",
+    "Masculine",
+    "-u nouns",
+    "-ū nouns"
+  ],
+  "minutes": 25,
+  "published": false,
+  "revision": {
+    "title": "Quick Revision — Lesson XXVI",
+    "summaryHtml": "The masculine nouns in <strong>-ī</strong> (<em>pakkhī, hatthī, seṭṭhī, mantī, balī</em>) are declined like <em>aggi</em>, except <strong>-ī</strong> in the nominative, <strong>-inaṃ / -iṃ</strong> in the accusative, and <strong>-ini</strong> in the locative. Plural: <strong>-ī / -ino</strong>.",
+    "connectionHtml": "<strong>Connection:</strong> The masculine nouns in <strong>-u</strong> (<em>garu</em>) and <strong>-ū</strong> (<em>vidū</em>) follow the same pattern as <em>aggi</em> and <em>pakkhī</em>, with <em>-u</em> in place of <em>-i</em>.",
+    "questions": [
+      {
+        "q": "Accusative singular of <em>hatthī</em>?",
+        "a": "<strong>hatthiṃ / hatthinaṃ</strong>."
+      },
+      {
+        "q": "“The banker talked with the minister”?",
+        "a": "<strong>Seṭṭhī mantinā saddhiṃ kathesi.</strong>"
+      },
+      {
+        "q": "Nominative plural of <em>pakkhī</em>?",
+        "a": "<strong>pakkhī / pakkhino</strong>."
+      }
+    ]
+  },
+  "teach": [
+    {
+      "id": "u-masc",
+      "title": "Masculine nouns in -u and -ū",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "eyebrow": "Grammar — Part A",
+          "html": "Declension of <em>garu</em>"
+        },
+        {
+          "type": "prose",
+          "html": "The masculine nouns in <strong>-u</strong> are declined exactly like those in <strong>-i</strong>: short <em>-u</em> in the singular, long <em>-ū</em> in most of the plural, and <em>-avo</em> as the alternative nominative plural."
+        },
+        {
+          "type": "paradigm",
+          "word": "garu",
+          "gender": "m"
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "eyebrow": "Grammar — Part B",
+          "html": "Declension of <em>vidū</em>"
+        },
+        {
+          "type": "prose",
+          "html": "Masculine nouns in <strong>-ū</strong> (mostly adjective-like words for people: “one who knows …”) have a long <em>-ū</em> in the nominative and vocative singular. The rest is like <em>garu</em>. The nominative plural is <strong>vidū / viduno</strong>."
+        },
+        {
+          "type": "paradigm",
+          "word": "vidū",
+          "gender": "m"
+        },
+        {
+          "type": "table",
+          "caption": "Masculine nouns in -u",
+          "head": [
+            "Pāli",
+            "Meaning",
+            "Pāli",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "<span class=\"pali\">bhikkhu</span>",
+              "monk",
+              "<span class=\"pali\">bandhu</span>",
+              "relation"
+            ],
+            [
+              "<span class=\"pali\">taru</span>",
+              "tree",
+              "<span class=\"pali\">bāhu</span>",
+              "arm"
+            ],
+            [
+              "<span class=\"pali\">sindhu</span>",
+              "sea",
+              "<span class=\"pali\">pharasu</span>",
+              "axe"
+            ],
+            [
+              "<span class=\"pali\">pasu</span>",
+              "beast",
+              "<span class=\"pali\">ākhu</span>",
+              "rat"
+            ],
+            [
+              "<span class=\"pali\">ucchu</span>",
+              "sugar cane",
+              "<span class=\"pali\">veḷu</span>",
+              "bamboo"
+            ],
+            [
+              "<span class=\"pali\">kaṭacchu</span>",
+              "spoon",
+              "<span class=\"pali\">sattu</span>",
+              "enemy"
+            ],
+            [
+              "<span class=\"pali\">setu</span>",
+              "bridge",
+              "<span class=\"pali\">ketu</span>",
+              "banner"
+            ],
+            [
+              "<span class=\"pali\">susu</span>",
+              "young one",
+              "<span class=\"pali\">garu</span>",
+              "teacher"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Masculine nouns in -ū",
+          "head": [
+            "Pāli",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "<span class=\"pali\">pabhū</span>",
+              "eminent person"
+            ],
+            [
+              "<span class=\"pali\">sabbaññū</span>",
+              "omniscient one"
+            ],
+            [
+              "<span class=\"pali\">viññū</span>",
+              "wise man"
+            ],
+            [
+              "<span class=\"pali\">vadaññū</span>",
+              "philanthropist"
+            ],
+            [
+              "<span class=\"pali\">atthaññū</span>",
+              "benevolent man"
+            ],
+            [
+              "<span class=\"pali\">mattaññū</span>",
+              "moderate or abstemious man"
+            ]
+          ]
+        },
+        {
+          "type": "pairs",
+          "items": [
+            {
+              "pali": "Bhikkh<span class=\"decl-ending\">avo</span> Tathāgatassa sāvakā honti.",
+              "english": "The monks are disciples of the Tathāgata."
+            },
+            {
+              "pali": "Ammā kaṭacch<span class=\"decl-ending\">unā</span> dārikaṃ odanaṃ bhojāpesi.",
+              "english": "The mother fed the girl rice with a spoon."
+            },
+            {
+              "pali": "Sappurisā viññ<span class=\"decl-ending\">uno</span> bhavanti.",
+              "english": "Good men become wise."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "html": "Common mistakes"
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Bhikkhū odanaṃ bhuñjati.",
+              "right": "Bhikkhu odanaṃ bhuñjati.",
+              "why": "Singular nominative is short <em>-u</em>; the long <em>-ū</em> would be the plural (with a plural verb)."
+            },
+            {
+              "wrong": "Sappurisā viññuno bhavati.",
+              "right": "Sappurisā viññuno bhavanti.",
+              "why": "<em>viññuno</em> is plural, so the verb is plural too: <em>bhavanti</em>."
+            },
+            {
+              "wrong": "Pharasunā rukkhaṃ chindāmi → pharasuṃ",
+              "right": "Pharasunā rukkhaṃ chindāmi.",
+              "why": "“With an axe” is the instrumental <em>-unā</em>; <em>-uṃ</em> is the accusative."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "group": "Masculine nouns",
+      "pali": [
+        "atthaññū"
+      ],
+      "english": [
+        "benevolent person"
+      ]
+    },
+    {
+      "group": "Masculine nouns",
+      "pali": [
+        "ākhu"
+      ],
+      "english": [
+        "mouse"
+      ]
+    },
+    {
+      "group": "Masculine nouns",
+      "pali": [
+        "ucchu"
+      ],
+      "english": [
+        "sugar cane"
+      ]
+    },
+    {
+      "group": "Masculine nouns",
+      "pali": [
+        "kaṭacchu"
+      ],
+      "english": [
+        "spoon"
+      ]
+    },
+    {
+      "group": "Masculine nouns",
+      "pali": [
+        "ketu"
+      ],
+      "english": [
+        "flag"
+      ]
+    },
+    {
+      "group": "Masculine nouns",
+      "pali": [
+        "garu"
+      ],
+      "english": [
+        "teacher"
+      ]
+    },
+    {
+      "group": "Masculine nouns",
+      "pali": [
+        "taru"
+      ],
+      "english": [
+        "tree"
+      ]
+    },
+    {
+      "group": "Masculine nouns",
+      "pali": [
+        "pabhū"
+      ],
+      "english": [
+        "eminent person"
+      ]
+    },
+    {
+      "group": "Masculine nouns",
+      "pali": [
+        "pasu"
+      ],
+      "english": [
+        "animal"
+      ]
+    },
+    {
+      "group": "Masculine nouns",
+      "pali": [
+        "pharasu"
+      ],
+      "english": [
+        "axe"
+      ]
+    },
+    {
+      "group": "Masculine nouns",
+      "pali": [
+        "bandhu"
+      ],
+      "english": [
+        "relative"
+      ]
+    },
+    {
+      "group": "Masculine nouns",
+      "pali": [
+        "bhikkhu"
+      ],
+      "english": [
+        "monk"
+      ]
+    },
+    {
+      "group": "Masculine nouns",
+      "pali": [
+        "mattaññū"
+      ],
+      "english": [
+        "moderate",
+        "abstemious one"
+      ]
+    },
+    {
+      "group": "Masculine nouns",
+      "pali": [
+        "vadaññū"
+      ],
+      "english": [
+        "generous one"
+      ]
+    },
+    {
+      "group": "Masculine nouns",
+      "pali": [
+        "vammika"
+      ],
+      "english": [
+        "anthill"
+      ]
+    },
+    {
+      "group": "Masculine nouns",
+      "pali": [
+        "viññū"
+      ],
+      "english": [
+        "wise man"
+      ]
+    },
+    {
+      "group": "Masculine nouns",
+      "pali": [
+        "vidū"
+      ],
+      "english": [
+        "wise man"
+      ]
+    },
+    {
+      "group": "Masculine nouns",
+      "pali": [
+        "veḷu"
+      ],
+      "english": [
+        "bamboo"
+      ]
+    },
+    {
+      "group": "Masculine nouns",
+      "pali": [
+        "sattu"
+      ],
+      "english": [
+        "enemy"
+      ]
+    },
+    {
+      "group": "Masculine nouns",
+      "pali": [
+        "sabbaññū"
+      ],
+      "english": [
+        "all knowing one"
+      ]
+    },
+    {
+      "group": "Masculine nouns",
+      "pali": [
+        "sindhu"
+      ],
+      "english": [
+        "sea",
+        "ocean"
+      ]
+    },
+    {
+      "group": "Masculine nouns",
+      "pali": [
+        "susu"
+      ],
+      "english": [
+        "young one"
+      ]
+    },
+    {
+      "group": "Masculine nouns",
+      "pali": [
+        "setu"
+      ],
+      "english": [
+        "bridge"
+      ]
+    },
+    {
+      "group": "Adjectives",
+      "pali": [
+        "bahu"
+      ],
+      "english": [
+        "many"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "pali": "Bhikkh<span class=\"decl-ending\">avo</span> dhammaṃ suṇanti.",
+      "english": "The monks listen to the dhamma."
+    },
+    {
+      "pali": "Garu<span class=\"decl-ending\">ṃ</span> upasaṅkamiṃ.",
+      "english": "I approached the teacher."
+    },
+    {
+      "pali": "Setu<span class=\"decl-ending\">mhi</span> ketavo bandhiṃsu.",
+      "english": "They tied banners on the bridge."
+    },
+    {
+      "pali": "Sīhā pas<span class=\"decl-ending\">avo</span> māretvā khādanti.",
+      "english": "Lions kill animals and eat them."
+    },
+    {
+      "pali": "Viññ<span class=\"decl-ending\">ūhi</span> anusāsitā sappurisā bhavanti.",
+      "english": "Instructed by the wise, they become good men."
+    },
+    {
+      "pali": "Pabh<span class=\"decl-ending\">uno</span> atthaññū honti.",
+      "english": "The leaders are benevolent."
+    }
+  ],
+  "sentences": [
+    {
+      "type": "sentence",
+      "dir": "p2e",
+      "pali": [
+        "Bhikkhū vihāre vasanti."
+      ],
+      "english": [
+        "The monks live in the monastery.",
+        "Monks dwell in the monastery."
+      ]
+    },
+    {
+      "type": "sentence",
+      "dir": "p2e",
+      "pali": [
+        "Sattavo setunā dīpaṃ pavisiṃsu."
+      ],
+      "english": [
+        "The enemies entered the island by the bridge.",
+        "The enemies went into the island over the bridge."
+      ]
+    },
+    {
+      "type": "sentence",
+      "dir": "p2e",
+      "pali": [
+        "Ākhavo vammikesu vasanti."
+      ],
+      "english": [
+        "Rats live in the anthills.",
+        "The rats dwell in anthills."
+      ]
+    },
+    {
+      "type": "sentence",
+      "dir": "p2e",
+      "pali": [
+        "Kaṭacchunā yāguṃ bhuñjāmi."
+      ],
+      "english": [
+        "I eat the gruel with a spoon.",
+        "I take gruel with a spoon."
+      ]
+    },
+    {
+      "type": "sentence",
+      "dir": "e2p",
+      "pali": [
+        "Bhikkhu dhammaṃ deseti."
+      ],
+      "english": [
+        "The monk preaches the dhamma."
+      ]
+    },
+    {
+      "type": "sentence",
+      "dir": "e2p",
+      "pali": [
+        "Pharasunā veḷuṃ chindāmi.",
+        "Pharasunā veḷavo chindāmi."
+      ],
+      "english": [
+        "I cut the bamboo with an axe."
+      ]
+    },
+    {
+      "type": "sentence",
+      "dir": "e2p",
+      "pali": [
+        "Sappurisā viññuno honti.",
+        "Sappurisā viññū honti."
+      ],
+      "english": [
+        "Good men are wise."
+      ]
+    },
+    {
+      "type": "sentence",
+      "dir": "e2p",
+      "pali": [
+        "Ketavo setumhi bandhitā honti.",
+        "Ketavo setumhi bandhitā."
+      ],
+      "english": [
+        "The banners are tied on the bridge."
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a",
+      "kind": "to_english",
+      "instruction": "Translate into English. Masculine nouns in -u and -ū: garu, bhikkhu, vidū, …",
+      "items": [
+        {
+          "prompt": "Bhikkhavo Tathāgatassa sāvakā honti.",
+          "answer": "The monks are disciples of the Tathāgata.",
+          "alts": [
+            "Monks are the Tathāgata's disciples.",
+            "The monks are the Buddha's followers."
+          ]
+        },
+        {
+          "prompt": "Bandhavo ammaṃ passituṃ nagaramhā gāmaṃ āgamiṃsu.",
+          "answer": "The relatives came from the city to the village to see my mother.",
+          "alts": [
+            "The relations came to the village from the city to see mother.",
+            "Relatives came from the town to the village in order to see the mother."
+          ]
+        },
+        {
+          "prompt": "Coro āraññe taravo chindituṃ pharasuṃ ādāya gacchi / agami.",
+          "answer": "The thief took an axe and went to the forest to cut trees.",
+          "alts": [
+            "Taking an axe, the thief went to the forest to cut down trees.",
+            "The thief went to the wood with an axe in order to cut the trees."
+          ]
+        },
+        {
+          "prompt": "Sīhā ca dīpayo ca aṭaviyaṃ vasante pasavo māretvā khādanti.",
+          "answer": "Lions and leopards kill and eat the animals living in the forest.",
+          "alts": [
+            "Lions and leopards eat the beasts that live in the forest after killing them.",
+            "Having killed the animals living in the forest, lions and leopards eat them."
+          ]
+        },
+        {
+          "prompt": "Sappurisā viññuno bhavanti.",
+          "answer": "Good men become wise.",
+          "alts": [
+            "Good people are wise.",
+            "Virtuous men become wise men."
+          ]
+        },
+        {
+          "prompt": "Bhūpati mantīhi saddhiṃ sindhuṃ taritvā sattavo paharitvā jinituṃ ussahi.",
+          "answer": "The king, having crossed the sea with his ministers, tried to attack and defeat the enemies.",
+          "alts": [
+            "Having crossed the ocean with the ministers, the king strove to strike and conquer the enemies.",
+            "The king crossed the sea with his ministers and made an effort to attack the enemies and win."
+          ]
+        },
+        {
+          "prompt": "Ammā kaṭacchunā dārikaṃ odanaṃ bhojāpesi.",
+          "answer": "The mother fed the girl rice with a spoon.",
+          "alts": [
+            "Mother gave the girl rice to eat with a spoon.",
+            "The mother had the girl eat rice with a spoon."
+          ]
+        },
+        {
+          "prompt": "Hatthino ca kaṇeruyo ca ucchavo ākaḍḍhitvā khādiṃsu.",
+          "answer": "The elephants and cow-elephants pulled the sugar canes and ate them.",
+          "alts": [
+            "Having pulled sugar canes, the elephants and cow-elephants ate them.",
+            "The elephants and female elephants dragged out sugar cane and ate it."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "kind": "to_pali",
+      "instruction": "Translate into Pāli.",
+      "items": [
+        {
+          "prompt": "Crossing the bridge the enemy has entered the island.",
+          "answer": "Setunā taritvā sattu dīpaṃ pavisi.",
+          "alts": [
+            "Sattu setunā taritvā dīpaṃ pavisi."
+          ]
+        },
+        {
+          "prompt": "You shall not cut bamboos with axes, you may with saws.",
+          "answer": "Tumhe pharasūhi veḷavo na chindeyyātha, kakacehi chindeyyātha.",
+          "alts": [
+            "Tumhe pharasūhi veḷū na chindeyyātha, kakacehi chindeyyātha."
+          ]
+        },
+        {
+          "prompt": "King’s ministers tied banners on the bridge and on trees.",
+          "answer": "Bhūpatino mantino setumhi ca rukkhesu ca ketavo bandhiṃsu.",
+          "alts": [
+            "Bhūpatino mantī setumhi ca rukkhesu ca ketavo bandhiṃsu."
+          ]
+        },
+        {
+          "prompt": "The beasts fed the young ones with rats.",
+          "answer": "Pasavo susavo ākhūhi bhojesuṃ.",
+          "alts": [
+            "Pasavo susū ākhūhi bhojesuṃ."
+          ]
+        },
+        {
+          "prompt": "Wise men became eminent people.",
+          "answer": "Viññuno pabhuno abhaviṃsu.",
+          "alts": [
+            "Viññū pabhū abhaviṃsu."
+          ]
+        },
+        {
+          "prompt": "The monk was a relation of the king who rules the island.",
+          "answer": "Bhikkhu dīpaṃ pālentassa bhūpatino bandhu ahosi.",
+          "alts": [
+            "Bhikkhu dīpaṃ pālentassa bhūpatino bandhu abhavi."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c",
+      "kind": "to_english",
+      "optional": true,
+      "instruction": "More practice: translate into English.",
+      "items": [
+        {
+          "prompt": "Bhūpatissa mantino sattūnaṃ ketavo āhariṃsu.",
+          "answer": "The king's ministers brought the banners of the enemies.",
+          "alts": [
+            "The ministers of the king fetched the enemies' banners.",
+            "The king's ministers brought the enemy's flags."
+          ]
+        },
+        {
+          "prompt": "Setumhi nisinno bandhu taruno sākhaṃ hatthena ākaḍḍhi.",
+          "answer": "The relative sitting on the bridge pulled the branch of the tree with his hand.",
+          "alts": [
+            "Seated on the bridge, the relation pulled the tree's branch by hand.",
+            "The kinsman who sat on the bridge dragged a branch of the tree with his hand."
+          ]
+        },
+        {
+          "prompt": "Uyyāne ropitesu veḷūsu pakkhino nisīditvā gāyanti.",
+          "answer": "Birds sit in the bamboos planted in the park and sing.",
+          "alts": [
+            "The birds sing, sitting on the bamboos planted in the park.",
+            "Having perched on the bamboos planted in the garden, birds sing."
+          ]
+        },
+        {
+          "prompt": "Sace pabhuno atthaññū honti manussā sukhino gāme viharituṃ sakkonti.",
+          "answer": "If the leaders are benevolent, the people can live happily in the village.",
+          "alts": [
+            "If the eminent are kind, men are able to live happily in the village.",
+            "If leaders are benevolent people can dwell happily in the village."
+          ]
+        },
+        {
+          "prompt": "Sabbaññū Tathāgato dhammena manusse anusāsati.",
+          "answer": "The omniscient Tathāgata instructs people with the dhamma.",
+          "alts": [
+            "The all-knowing Tathāgata teaches men through the dhamma.",
+            "The Tathāgata, the omniscient one, advises people by means of the dhamma."
+          ]
+        },
+        {
+          "prompt": "Mattaññū sappurisā dīghajīvino ca sukhino ca bhaveyyuṃ.",
+          "answer": "Moderate good men would be long-lived and happy.",
+          "alts": [
+            "Good men who are moderate would have long life and be happy.",
+            "Abstemious good men would live long and be happy."
+          ]
+        },
+        {
+          "prompt": "Viññūhi anusāsitā mayaṃ kumārā sappurisā bhavituṃ ussahimha.",
+          "answer": "We boys, instructed by the wise, tried to become good men.",
+          "alts": [
+            "Advised by the wise, we boys made an effort to become good men.",
+            "We boys, taught by wise men, strove to be virtuous."
+          ]
+        },
+        {
+          "prompt": "Mayaṃ ravino ālokena ākāse uḍḍente pakkhino passituṃ sakkoma.",
+          "answer": "By the light of the sun we can see the birds flying in the sky.",
+          "alts": [
+            "We are able to see the birds flying in the sky by the sun's light.",
+            "With the sunlight we can see birds that fly in the sky."
+          ]
+        },
+        {
+          "prompt": "Tumhe pabhuno hutvā dhammena jīvituṃ vāyameyyātha.",
+          "answer": "Becoming leaders, you should strive to live righteously.",
+          "alts": [
+            "You should try to live righteously, having become leaders.",
+            "Having become eminent people, you should make an effort to live by the dhamma."
+          ]
+        },
+        {
+          "prompt": "Ahaṃ dhammaṃ desentaṃ bhikkhuṃ jānāmi.",
+          "answer": "I know the monk who is preaching the dhamma.",
+          "alts": [
+            "I know the monk teaching the dhamma.",
+            "I am acquainted with the monk who preaches the dhamma."
+          ]
+        },
+        {
+          "prompt": "Ahayo ākhavo khādantā aṭaviyā vammikesu (anthills) vasanti.",
+          "answer": "Serpents living in the anthills in the forest eat rats.",
+          "alts": [
+            "The snakes live in anthills in the forest, eating rats.",
+            "Eating rats, serpents dwell in the forest's anthills."
+          ]
+        },
+        {
+          "prompt": "Vanitāya sassu bhaginiyā ucchavo ca padumāni ca adadi / adāsi.",
+          "answer": "The woman's mother-in-law gave sugar canes and lotuses to the sister.",
+          "alts": [
+            "The mother-in-law of the woman gave the sister sugar cane and lotuses.",
+            "The woman's husband's mother gave sugar-canes and lotuses to the sister."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d",
+      "kind": "to_pali",
+      "optional": true,
+      "instruction": "More practice: translate into Pāli.",
+      "items": [
+        {
+          "prompt": "The trees cut by the enemy fell into the sea.",
+          "answer": "Sattūhi chinnā rukkhā sindhumhi patiṃsu.",
+          "alts": [
+            "Sattunā chinnā rukkhā sindhumhi patiṃsu."
+          ]
+        },
+        {
+          "prompt": "With the fist the mother hit the dog which was trying to bite the girl.",
+          "answer": "Ammā dārikaṃ vihiṃsituṃ vāyamantaṃ sunakhaṃ muṭṭhinā pahari.",
+          "alts": [
+            "Ammā muṭṭhinā dārikaṃ vihiṃsituṃ vāyamantaṃ sunakhaṃ pahari."
+          ]
+        },
+        {
+          "prompt": "Kings protect recluses, brahmins, men and beasts living in the island.",
+          "answer": "Bhūpatayo dīpe vasante samaṇe ca brāhmaṇe ca manusse ca pasavo ca rakkhanti.",
+          "alts": [
+            "Bhūpatī dīpe vasante samaṇe ca brāhmaṇe ca manusse ca pasavo ca rakkhanti."
+          ]
+        },
+        {
+          "prompt": "Mother’s sister killed a rat with a bamboo.",
+          "answer": "Ammāya bhaginī ākhuṃ veḷunā māresi.",
+          "alts": [
+            "Ammāya bhaginī veḷunā ākhuṃ māresi."
+          ]
+        },
+        {
+          "prompt": "The teacher sent sugar-cane to the tuskers’ young ones.",
+          "answer": "Garu dāṭhīnaṃ susūnaṃ ucchavo pesesi.",
+          "alts": [
+            "Garu dāṭhīnaṃ susūnaṃ ucchū pesesi."
+          ]
+        },
+        {
+          "prompt": "Seeing a monkey trying to enter the house the husband closed the door.",
+          "answer": "Kapiṃ gehaṃ pavisituṃ vāyamantaṃ disvā pati dvāraṃ thakesi.",
+          "alts": [
+            "Pati gehaṃ pavisituṃ vāyamantaṃ kapiṃ disvā dvāraṃ thakesi."
+          ]
+        }
+      ]
+    }
+  ],
+  "reference": [
+    {
+      "label": "Nominative / vocative singular",
+      "ending": "-u · -ū",
+      "example": "garu, vidū"
+    },
+    {
+      "label": "Accusative singular",
+      "ending": "-uṃ",
+      "example": "garuṃ"
+    },
+    {
+      "label": "Instrumental / ablative singular",
+      "ending": "-unā",
+      "example": "garunā"
+    },
+    {
+      "label": "Dative / genitive singular",
+      "ending": "-uno / -ussa",
+      "example": "garuno, garussa"
+    },
+    {
+      "label": "Locative singular",
+      "ending": "-umhi / -usmiṃ",
+      "example": "garumhi"
+    },
+    {
+      "label": "Nom. / acc. plural",
+      "ending": "-ū / -avo · -ū / -uno",
+      "example": "garū, garavo · vidū, viduno"
+    },
+    {
+      "label": "Instr. / abl. plural",
+      "ending": "-ūhi (-ūbhi)",
+      "example": "garūhi"
+    },
+    {
+      "label": "Gen. / dat. plural",
+      "ending": "-ūnaṃ",
+      "example": "garūnaṃ"
+    },
+    {
+      "label": "Locative plural",
+      "ending": "-ūsu",
+      "example": "garūsu"
+    }
+  ],
+  "summary": "Masculine nouns in -u (garu, bhikkhu, setu, ketu, sattu) and -ū (vidū, pabhū, viññū, sabbaññū) · like aggi with -u / -ū · plural -ū / -avo, or -ū / -uno"
+}

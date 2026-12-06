@@ -1,0 +1,140 @@
+{
+  "intro": "Chapter 3 gives the verb its full range: <em>I, you, he, we, you all, they</em>, in the present, the future, the past, and in the moods of wishing and commanding. The ending alone now tells you who acts and when.",
+  "sections": [
+    {
+      "id": "concepts",
+      "title": "Core concepts",
+      "icon": "sparkle",
+      "blocks": [
+        { "type": "prose", "html": "A <strong>finite</strong> verb carries three things in its ending: the <strong>person</strong> (I, you, he), the <strong>number</strong> (one or many) and the <strong>tense or mood</strong> (when, or how). That is why Pāli can drop the pronoun: <em>gacchāmi</em> already means “I go”." },
+        { "type": "table", "caption": "Two tenses, one past, two moods", "head": ["Form", "Sign", "Meaning", "Lesson"], "rows": [
+          ["Present", "the endings <span class=\"decl-ending\">-ti, -nti, -si …</span>", "does, is doing", "XII–XIII"],
+          ["Future", "<span class=\"decl-ending\">-ssa-</span> + present endings", "will do", "XIV"],
+          ["Optative", "<span class=\"decl-ending\">-eyya</span>", "would, should, might; if", "XV"],
+          ["Imperative", "<span class=\"decl-ending\">-tu, -ntu</span>; bare base or <span class=\"decl-ending\">-hi</span>", "let him do! do! may …", "XVI"],
+          ["Past", "<span class=\"decl-ending\">-i, -iṃsu</span>; <span class=\"decl-ending\">-si, -suṃ</span>; optional <span class=\"decl-ending\">a-</span>", "did", "XVII"]
+        ] },
+        { "type": "callout", "html": "Every Pāli verb sits in one of four classes by its base: <strong>-a</strong> (<em>pacati</em>), <strong>-e</strong> (<em>coreti</em>), <strong>-ā / -nā</strong> (<em>kiṇāti</em>), <strong>-o</strong> (<em>karoti</em>). The class decides small details; the endings are the same set throughout." }
+      ]
+    },
+    {
+      "id": "grammar",
+      "title": "Grammar",
+      "icon": "wheel",
+      "blocks": [
+        { "type": "heading", "level": 3, "html": "One verb, five forms — <em>pacati</em>" },
+        { "type": "table", "caption": "pacati “cooks” in every person (3rd person first, as in the book)", "head": ["", "Present", "Future", "Optative", "Imperative", "Past"], "rows": [
+          ["so (he)", "<span class=\"pali\">pacati</span>", "<span class=\"pali\">pacissati</span>", "<span class=\"pali\">paceyya</span>", "<span class=\"pali\">pacatu</span>", "<span class=\"pali\">(a)paci</span>"],
+          ["te (they)", "<span class=\"pali\">pacanti</span>", "<span class=\"pali\">pacissanti</span>", "<span class=\"pali\">paceyyuṃ</span>", "<span class=\"pali\">pacantu</span>", "<span class=\"pali\">(a)paciṃsu</span>"],
+          ["tvaṃ (you)", "<span class=\"pali\">pacasi</span>", "<span class=\"pali\">pacissasi</span>", "<span class=\"pali\">paceyyāsi</span>", "<span class=\"pali\">paca / pacāhi</span>", "<span class=\"pali\">(a)paci</span>"],
+          ["tumhe (you all)", "<span class=\"pali\">pacatha</span>", "<span class=\"pali\">pacissatha</span>", "<span class=\"pali\">paceyyātha</span>", "<span class=\"pali\">pacatha</span>", "<span class=\"pali\">(a)pacittha</span>"],
+          ["ahaṃ (I)", "<span class=\"pali\">pacāmi</span>", "<span class=\"pali\">pacissāmi</span>", "<span class=\"pali\">paceyyāmi</span>", "<span class=\"pali\">pacāmi</span>", "<span class=\"pali\">(a)paciṃ</span>"],
+          ["mayaṃ (we)", "<span class=\"pali\">pacāma</span>", "<span class=\"pali\">pacissāma</span>", "<span class=\"pali\">paceyyāma</span>", "<span class=\"pali\">pacāma</span>", "<span class=\"pali\">(a)pacimha</span>"]
+        ] },
+        { "type": "heading", "level": 3, "html": "The four bases — <em>he</em> in every form" },
+        { "type": "table", "caption": "3rd person singular", "head": ["Base", "Present", "Future", "Optative", "Imperative", "Past"], "rows": [
+          ["-a", "<span class=\"pali\">pacati</span>", "<span class=\"pali\">pacissati</span>", "<span class=\"pali\">paceyya</span>", "<span class=\"pali\">pacatu</span>", "<span class=\"pali\">(a)paci</span>"],
+          ["-e / -aya", "<span class=\"pali\">coreti</span>", "<span class=\"pali\">coressati</span>", "<span class=\"pali\">coreyya</span>", "<span class=\"pali\">coretu</span>", "<span class=\"pali\">coresi / corayi</span>"],
+          ["-ā / -nā", "<span class=\"pali\">kiṇāti</span>", "<span class=\"pali\">kiṇissati</span>", "<span class=\"pali\">kiṇeyya</span>", "<span class=\"pali\">kiṇātu</span>", "<span class=\"pali\">(a)kiṇi</span>"],
+          ["-o", "<span class=\"pali\">karoti</span>", "<span class=\"pali\">karissati</span>", "<span class=\"pali\">kareyya</span>", "<span class=\"pali\">karotu</span>", "<span class=\"pali\">akāsi / (a)kari</span>"]
+        ] },
+        { "type": "heading", "level": 3, "html": "Special verbs — Lesson XIII" },
+        { "type": "conjugation", "word": "atthi", "tense": "pres", "caption": "<span class=\"pali\">atthi</span> “there is” — present only" },
+        { "type": "table", "caption": "hoti / bhavati “is, becomes”", "head": ["", "he / it", "they"], "rows": [
+          ["Present", "<span class=\"pali\">hoti, bhavati</span>", "<span class=\"pali\">honti, bhavanti</span>"],
+          ["Future", "<span class=\"pali\">hessati, bhavissati</span>", "<span class=\"pali\">hessanti, bhavissanti</span>"],
+          ["Optative", "<span class=\"pali\">heyya, bhaveyya</span>", "<span class=\"pali\">heyyuṃ, bhaveyyuṃ</span>"],
+          ["Imperative", "<span class=\"pali\">hotu, bhavatu</span>", "<span class=\"pali\">hontu, bhavantu</span>"],
+          ["Past", "<span class=\"pali\">ahosi</span>", "<span class=\"pali\">ahesuṃ</span>"]
+        ] }
+      ]
+    },
+    {
+      "id": "vocabulary",
+      "title": "Vocabulary",
+      "icon": "book",
+      "blocks": [
+        { "type": "vocab_from_lessons", "lessons": ["l12", "l13", "l14", "l15", "l16", "l17"] }
+      ]
+    },
+    {
+      "id": "sentences",
+      "title": "Sentence structure",
+      "icon": "path",
+      "blocks": [
+        { "type": "steps", "items": [
+          "Find the <strong>subject</strong> and so the <strong>person</strong>: a noun is 3rd person (<em>naro, narā</em>); <em>tvaṃ, tumhe</em> are 2nd; <em>ahaṃ, mayaṃ</em> are 1st.",
+          "Choose the <strong>tense or mood</strong>: now, later, before, a wish, a command.",
+          "Put the verb last with the matching ending: <em>Mayaṃ gāmaṃ gamissāma</em>.",
+          "For “if”, start with <strong>sace / yadi</strong> and put both verbs in the optative: <em>Sace so paceyya, ahaṃ bhuñjeyyāmi</em>.",
+          "To forbid, use <strong>mā</strong> + imperative; to deny a fact, <strong>na</strong> before the verb."
+        ] },
+        { "type": "pairs", "items": [
+          { "pali": "Mayaṃ gāmaṃ gamissāma.", "english": "We will go to the village." },
+          { "pali": "Sace tvaṃ dhammaṃ suṇeyyāsi, sappuriso bhaveyyāsi.", "english": "If you were to hear the dhamma, you would become a good man." },
+          { "pali": "Mā tvaṃ sunakhaṃ āmasāhi.", "english": "Do not touch the dog." }
+        ] }
+      ]
+    },
+    {
+      "id": "rules",
+      "title": "Important rules",
+      "icon": "scroll",
+      "blocks": [
+        { "type": "list", "items": [
+          "The verb <strong>agrees with its subject</strong> in person and number: <em>so gacchati, te gacchanti, ahaṃ gacchāmi</em>.",
+          "Two subjects joined by <em>ca</em> take a plural verb; with <em>ahaṃ</em> among them, the 1st person: <em>ahaṃ ca tvaṃ ca gacchāma</em>.",
+          "The <strong>future</strong> puts <em>-ssa-</em> between the base and the present endings; a base in <em>-a</em> or <em>-ā</em> adds a joining <em>-i-</em> (<em>pacissati, kiṇissati</em>), a base in <em>-e</em> does not (<em>coressati</em>).",
+          "The <strong>optative</strong> is <em>-eyya</em> straight onto the root; only its 3rd person is new (<em>-eyya, -eyyuṃ</em>).",
+          "The <strong>imperative</strong> and present share <em>-tha, -āmi, -āma</em>: the sentence decides.",
+          "The <strong>past</strong> may take the augment <em>a-</em>; it is not a negative.",
+          "Learn the irregular forms as words: <em>gamissati, dassati, ṭhassati, karissati; ahosi, akāsi, adāsi, aṭṭhāsi</em>."
+        ] }
+      ]
+    },
+    {
+      "id": "examples",
+      "title": "Examples",
+      "icon": "speaker",
+      "blocks": [
+        { "type": "pairs", "items": [
+          { "pali": "Ahaṃ bhattaṃ pacāmi, tvaṃ bhuñjasi.", "english": "I cook rice, you eat. (present, 1st and 2nd person)" },
+          { "pali": "Vāṇijā gāmaṃ āgamissanti.", "english": "The merchants will come to the village. (future)" },
+          { "pali": "Yadi mayaṃ nagare vihareyyāma, te pi nagaraṃ āgaccheyyuṃ.", "english": "If we dwell in the city, they too will come to the city. (optative)" },
+          { "pali": "Bhūpālā dhammena dīpaṃ pālentu.", "english": "May the kings rule the island righteously. (imperative)" },
+          { "pali": "Mā corā kassakānaṃ goṇe mārentu.", "english": "Let the thieves not kill the farmers’ oxen. (imperative with mā)" },
+          { "pali": "Samaṇā dhammaṃ desesuṃ.", "english": "The monks preached the dhamma. (past)" }
+        ] }
+      ]
+    },
+    {
+      "id": "mistakes",
+      "title": "Common mistakes",
+      "icon": "target",
+      "blocks": [
+        { "type": "mistakes", "items": [
+          { "wrong": "Ahaṃ gāmaṃ gacchati.", "right": "Ahaṃ gāmaṃ gacchāmi.", "why": "“I” takes the 1st person ending <em>-āmi</em>." },
+          { "wrong": "Coreissati", "right": "Coressati", "why": "A base in <em>-e</em> takes <em>-ssa-</em> without the joining <em>-i-</em>." },
+          { "wrong": "Sace te paceyyanti …", "right": "Sace te paceyyuṃ …", "why": "The optative 3rd plural is <em>-eyyuṃ</em>." },
+          { "wrong": "Na tvaṃ sunakhaṃ āmasāhi.", "right": "Mā tvaṃ sunakhaṃ āmasāhi.", "why": "Commands are forbidden with <em>mā</em>." },
+          { "wrong": "Apaci = “did not cook”", "right": "Apaci = “cooked”", "why": "The past tense’s <em>a-</em> is the augment, not a negative." }
+        ] }
+      ]
+    },
+    {
+      "id": "takeaways",
+      "title": "Key takeaways",
+      "icon": "check",
+      "blocks": [
+        { "type": "takeaways", "items": [
+          "The ending names the person, the number and the tense: the pronoun is optional.",
+          "One set of endings, four bases: <em>-a, -e, -ā/-nā, -o</em>.",
+          "<strong>-ssa-</strong> will · <strong>-eyya</strong> would/should · <strong>-tu</strong> let · <strong>-i, -iṃsu</strong> did.",
+          "<em>Sace / yadi</em> + optative for “if”; <em>mā</em> + imperative for “do not”.",
+          "A few common verbs are irregular — learn <em>atthi, hoti, karoti, dadāti, gacchati, tiṭṭhati</em> by heart.",
+          "Chapter 2’s gerunds, infinitives and participles now combine with every tense."
+        ] }
+      ]
+    }
+  ]
+}

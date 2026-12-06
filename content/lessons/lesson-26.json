@@ -1,0 +1,805 @@
+{
+  "id": "l26",
+  "number": 26,
+  "chapter": 5,
+  "title": "Masculine Nouns in -ī",
+  "subtitle": "pakkhī: like aggi, with -ino forms · hatthī, pāpakārī …",
+  "tags": [
+    "Nouns",
+    "Masculine",
+    "-ī nouns"
+  ],
+  "minutes": 25,
+  "published": false,
+  "revision": {
+    "title": "Quick Revision — Lesson XXV",
+    "summaryHtml": "The masculine nouns in <strong>-i</strong> (<em>aggi, muni, kavi, pati, giri, maṇi</em>) have <strong>-inā, -ino / -issa, -imhi</strong> in the singular and <strong>-ī / -ayo, -īhi, -īnaṃ, -īsu</strong> in the plural: <em>munayo, gahapatayo, atithīnaṃ</em>.",
+    "connectionHtml": "<strong>Connection:</strong> The nouns in <strong>-ī</strong> are almost the same: they differ from <em>aggi</em> only in the nominative, vocative and accusative singular, and in one locative form.",
+    "questions": [
+      {
+        "q": "“The king struck the enemy with a sword”?",
+        "a": "<strong>Bhūpati asinā ariṃ pahari.</strong>"
+      },
+      {
+        "q": "Plural of <em>muni</em>, nominative, in two forms?",
+        "a": "<strong>munī / munayo</strong>."
+      },
+      {
+        "q": "Instrumental singular of <em>aggi</em>?",
+        "a": "<strong>agginā</strong>."
+      }
+    ]
+  },
+  "teach": [
+    {
+      "id": "ii-nouns",
+      "title": "Masculine nouns in -ī",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "eyebrow": "Grammar — Part A",
+          "html": "Declension of <em>pakkhī</em>"
+        },
+        {
+          "type": "prose",
+          "html": "Masculine nouns in <strong>-ī</strong> keep a long vowel in the nominative and are mostly <strong>agent nouns</strong> — the bird, the elephant, the one who does …"
+        },
+        {
+          "type": "paradigm",
+          "word": "pakkhī",
+          "gender": "m"
+        },
+        {
+          "type": "callout",
+          "html": "<strong>Compare with aggi.</strong> This declension differs from <em>aggi</em> only in the nominative, vocative and accusative singular (<em>pakkhī</em>, <em>pakkhinaṃ / pakkhiṃ</em>). The rest agrees, with one extra form: the locative singular <em>pakkhini</em>."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "eyebrow": "Grammar — Part B",
+          "html": "Nouns declined like <em>pakkhī</em>"
+        },
+        {
+          "type": "table",
+          "caption": "Masculine nouns in -ī",
+          "head": [
+            "Pāli",
+            "Meaning",
+            "Pāli",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "<span class=\"pali\">hatthī / karī</span>",
+              "elephant",
+              "<span class=\"pali\">sāmī</span>",
+              "lord, husband"
+            ],
+            [
+              "<span class=\"pali\">seṭṭhī</span>",
+              "banker",
+              "<span class=\"pali\">sukhī</span>",
+              "one who is happy"
+            ],
+            [
+              "<span class=\"pali\">mantī</span>",
+              "minister",
+              "<span class=\"pali\">sikhī</span>",
+              "peacock"
+            ],
+            [
+              "<span class=\"pali\">pāṇī</span>",
+              "living being",
+              "<span class=\"pali\">dāṭhī</span>",
+              "tusker"
+            ],
+            [
+              "<span class=\"pali\">dīghajīvī</span>",
+              "one with long life",
+              "<span class=\"pali\">balī</span>",
+              "powerful one"
+            ],
+            [
+              "<span class=\"pali\">vaḍḍhakī</span>",
+              "carpenter",
+              "<span class=\"pali\">sārathī</span>",
+              "charioteer"
+            ],
+            [
+              "<span class=\"pali\">kuṭṭhī</span>",
+              "leper",
+              "<span class=\"pali\">pāpakārī</span>",
+              "evil doer"
+            ]
+          ]
+        },
+        {
+          "type": "pairs",
+          "items": [
+            {
+              "pali": "Pakkh<span class=\"decl-ending\">ī</span> gāyanto sākhāyaṃ nisīdati.",
+              "english": "The bird, singing, sits on the branch."
+            },
+            {
+              "pali": "Hatth<span class=\"decl-ending\">ino</span> ca kaṇeruyo ca aṭaviyaṃ āhiṇḍanti.",
+              "english": "Elephants and cow-elephants wander in the forest."
+            },
+            {
+              "pali": "Seṭṭh<span class=\"decl-ending\">inā</span> saddhiṃ sappuriso kathesi.",
+              "english": "The good man spoke with the banker."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "html": "<strong>Adjectives from nouns.</strong> Many words in <em>-ī</em> are adjectives made from a noun (<em>sukha → sukhī</em> “one who has happiness”, <em>bala → balī</em> “one who has strength”). They agree with the noun they describe: <em>sukhino puttā</em> “happy sons”."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "html": "Common mistakes"
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Pakkhi gāyanto nisīdati.",
+              "right": "Pakkhī gāyanto nisīdati.",
+              "why": "The nominative singular keeps the long <em>-ī</em>; the short <em>-i</em> belongs to the aggi class."
+            },
+            {
+              "wrong": "Hatthī aṭaviyaṃ āhiṇḍanti. (several elephants)",
+              "right": "Hatthī / hatthino aṭaviyaṃ āhiṇḍanti.",
+              "why": "Both forms are possible as a plural; the verb is plural <em>-nti</em> either way. Do not use <em>-ī</em> with a singular verb for “elephants”."
+            },
+            {
+              "wrong": "Seṭṭhissa saddhiṃ gacchāmi.",
+              "right": "Seṭṭhinā saddhiṃ gacchāmi.",
+              "why": "<em>saddhiṃ</em> (“with”) takes the instrumental, not the genitive."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "group": "Masculine nouns",
+      "pali": [
+        "karī"
+      ],
+      "english": [
+        "elephant"
+      ]
+    },
+    {
+      "group": "Masculine nouns",
+      "pali": [
+        "kuṭṭhī"
+      ],
+      "english": [
+        "leper"
+      ]
+    },
+    {
+      "group": "Masculine nouns",
+      "pali": [
+        "dāṭhī"
+      ],
+      "english": [
+        "tusker"
+      ]
+    },
+    {
+      "group": "Masculine nouns",
+      "pali": [
+        "dīghajīvī"
+      ],
+      "english": [
+        "one with long life"
+      ]
+    },
+    {
+      "group": "Masculine nouns",
+      "pali": [
+        "pakkhī"
+      ],
+      "english": [
+        "bird"
+      ]
+    },
+    {
+      "group": "Masculine nouns",
+      "pali": [
+        "pāṇī"
+      ],
+      "english": [
+        "living being"
+      ]
+    },
+    {
+      "group": "Masculine nouns",
+      "pali": [
+        "balī"
+      ],
+      "english": [
+        "powerful one"
+      ]
+    },
+    {
+      "group": "Masculine nouns",
+      "pali": [
+        "mantī"
+      ],
+      "english": [
+        "minister"
+      ]
+    },
+    {
+      "group": "Masculine nouns",
+      "pali": [
+        "vaḍḍhakī"
+      ],
+      "english": [
+        "carpenter"
+      ]
+    },
+    {
+      "group": "Masculine nouns",
+      "pali": [
+        "sāmī"
+      ],
+      "english": [
+        "husband"
+      ]
+    },
+    {
+      "group": "Masculine nouns",
+      "pali": [
+        "sārathī"
+      ],
+      "english": [
+        "charioteer"
+      ]
+    },
+    {
+      "group": "Masculine nouns",
+      "pali": [
+        "sikhī"
+      ],
+      "english": [
+        "peacock"
+      ]
+    },
+    {
+      "group": "Masculine nouns",
+      "pali": [
+        "sukhī"
+      ],
+      "english": [
+        "happy person"
+      ]
+    },
+    {
+      "group": "Masculine nouns",
+      "pali": [
+        "seṭṭhī"
+      ],
+      "english": [
+        "banker"
+      ]
+    },
+    {
+      "group": "Masculine nouns",
+      "pali": [
+        "hatthī"
+      ],
+      "english": [
+        "elephant"
+      ]
+    },
+    {
+      "group": "Masculine nouns",
+      "pali": [
+        "pāpakārī"
+      ],
+      "english": [
+        "evil doer"
+      ]
+    },
+    {
+      "group": "Neuter nouns",
+      "pali": [
+        "bhojana"
+      ],
+      "english": [
+        "food",
+        "meal"
+      ]
+    },
+    {
+      "group": "Adjectives",
+      "pali": [
+        "sabba"
+      ],
+      "english": [
+        "all"
+      ]
+    },
+    {
+      "group": "Adjectives",
+      "pali": [
+        "mahanta"
+      ],
+      "english": [
+        "great",
+        "big"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "pali": "Pakkh<span class=\"decl-ending\">ī</span> rukkhe vasati.",
+      "english": "The bird lives in the tree."
+    },
+    {
+      "pali": "Hatth<span class=\"decl-ending\">ino</span> aṭaviyaṃ āhiṇḍanti.",
+      "english": "The elephants wander in the forest."
+    },
+    {
+      "pali": "Seṭṭh<span class=\"decl-ending\">inā</span> saddhiṃ kathesi.",
+      "english": "He talked with the banker."
+    },
+    {
+      "pali": "Vaḍḍhak<span class=\"decl-ending\">inā</span> gehaṃ kārāpesi.",
+      "english": "He had the carpenter build a house."
+    },
+    {
+      "pali": "Sappurisā dīghajīv<span class=\"decl-ending\">ino</span> hontu.",
+      "english": "May good men have long life."
+    },
+    {
+      "pali": "Sikhino girimhi naccanti.",
+      "english": "The peacocks dance on the mountain."
+    }
+  ],
+  "sentences": [
+    {
+      "type": "sentence",
+      "dir": "p2e",
+      "pali": [
+        "Pakkhī sākhāyaṃ nisīdati."
+      ],
+      "english": [
+        "The bird sits on the branch.",
+        "A bird is perched on the branch."
+      ]
+    },
+    {
+      "type": "sentence",
+      "dir": "p2e",
+      "pali": [
+        "Hatthino aṭaviyaṃ āhiṇḍanti."
+      ],
+      "english": [
+        "The elephants wander in the forest.",
+        "Elephants roam in the forest."
+      ]
+    },
+    {
+      "type": "sentence",
+      "dir": "p2e",
+      "pali": [
+        "Vaḍḍhakinā gehaṃ kārāpesi."
+      ],
+      "english": [
+        "He had the carpenter build a house.",
+        "He got a house built by the carpenter."
+      ]
+    },
+    {
+      "type": "sentence",
+      "dir": "p2e",
+      "pali": [
+        "Sabbe pāṇino sukhaṃ pariyesanti."
+      ],
+      "english": [
+        "All living beings seek happiness.",
+        "All creatures look for happiness."
+      ]
+    },
+    {
+      "type": "sentence",
+      "dir": "e2p",
+      "pali": [
+        "Seṭṭhī vihāraṃ kārāpesi."
+      ],
+      "english": [
+        "The banker had a monastery built."
+      ]
+    },
+    {
+      "type": "sentence",
+      "dir": "e2p",
+      "pali": [
+        "Sārathinā rathaṃ āhari.",
+        "Sārathi rathaṃ āhari."
+      ],
+      "english": [
+        "The charioteer brought the carriage."
+      ]
+    },
+    {
+      "type": "sentence",
+      "dir": "e2p",
+      "pali": [
+        "Kuṭṭhī vatthāni gaṇhi."
+      ],
+      "english": [
+        "The leper took the clothes."
+      ]
+    },
+    {
+      "type": "sentence",
+      "dir": "e2p",
+      "pali": [
+        "Mantino bhūpatiṃ upasaṅkamiṃsu.",
+        "Mantī bhūpatiṃ upasaṅkamiṃsu."
+      ],
+      "english": [
+        "The ministers approached the king."
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a",
+      "kind": "to_english",
+      "instruction": "Translate into English. Masculine nouns in -ī: pakkhī, hatthī, seṭṭhī, …",
+      "items": [
+        {
+          "prompt": "Pakkhī gāyanto sākhāyaṃ nisīdati.",
+          "answer": "The bird, singing, sits on the branch.",
+          "alts": [
+            "A bird sits on the branch singing.",
+            "Singing, the bird is perched on a branch."
+          ]
+        },
+        {
+          "prompt": "Gāviṃ rajjuyā muñcamānā ammā khette ṭhitā hoti.",
+          "answer": "The mother is standing in the field untying the cow from the rope.",
+          "alts": [
+            "The mother stands in the field releasing the cow from the rope.",
+            "Mother is in the field letting the cow loose from its rope."
+          ]
+        },
+        {
+          "prompt": "Kaññāyo sabhāyaṃ naccantiyo gāyiṃsu.",
+          "answer": "The girls sang, dancing in the hall.",
+          "alts": [
+            "The girls sang while dancing in the assembly hall.",
+            "Dancing in the hall, the girls sang."
+          ]
+        },
+        {
+          "prompt": "Seṭṭhī mahantaṃ (much) dhanaṃ vissajjetvā samaṇānaṃ vihāraṃ kārāpesi.",
+          "answer": "The banker spent a great deal of wealth and had a monastery built for the monks.",
+          "alts": [
+            "Having given away much wealth, the banker got a monastery built for the monks.",
+            "The banker spent much money and caused a monastery to be built for the monks."
+          ]
+        },
+        {
+          "prompt": "Hatthino ca kaṇeruyo ca aṭaviyaṃ āhiṇḍanti.",
+          "answer": "Elephants and cow-elephants wander in the forest.",
+          "alts": [
+            "Elephants and female elephants roam about in the forest.",
+            "The elephants and the cow-elephants walk around in the forest."
+          ]
+        },
+        {
+          "prompt": "Pāpakārī pāpāni paṭicchādetvā sappuriso viya (like) sabhāyaṃ nisinno seṭṭhinā saddhiṃ kathesi.",
+          "answer": "The evil doer, having concealed his evil deeds, sat in the assembly like a good man and talked with the banker.",
+          "alts": [
+            "Hiding his evil deeds, the wrongdoer sat in the hall like a good man and spoke with the banker.",
+            "The evil-doer covered up his misdeeds and conversed with the banker, sitting in the assembly like a good man."
+          ]
+        },
+        {
+          "prompt": "Sappurisā dīghajīvino hontu, puttā sukhino bhavantu.",
+          "answer": "May good men live long and may their sons be happy.",
+          "alts": [
+            "May the good have long life and the sons be happy.",
+            "Let good men be long-lived, let the sons be happy."
+          ]
+        },
+        {
+          "prompt": "Vāṇijo nagaramhā bhaṇḍāni kiṇitvā piṭakesu pakkhipitvā rajjuyā bandhitvā āpaṇaṃ pesesi.",
+          "answer": "The merchant bought goods from the city, put them in baskets, tied them with rope and sent them to the shop.",
+          "alts": [
+            "Having bought goods in the city, packed them in baskets and tied them with rope, the merchant sent them to the shop.",
+            "The merchant bought wares from the city, placed them in baskets, bound them with a rope and dispatched them to the shop."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "kind": "to_pali",
+      "instruction": "Translate into Pāli.",
+      "items": [
+        {
+          "prompt": "Followed by the evil hunter the elephants ran in the forest.",
+          "answer": "Pāpakārinā luddakena anubaddhā hatthino aṭaviyaṃ dhāviṃsu.",
+          "alts": [
+            "Pāpakārinā luddakena anubaddhā hatthī aṭaviyaṃ dhāviṃsu."
+          ]
+        },
+        {
+          "prompt": "The leper took the garments given by the husband.",
+          "answer": "Kuṭṭhī sāminā dinnāni vatthāni gaṇhi.",
+          "alts": [
+            "Sāminā dinnāni vatthāni kuṭṭhī gaṇhi."
+          ]
+        },
+        {
+          "prompt": "Leopards living in the forest do not fear lions living in the caves.",
+          "answer": "Aṭaviyaṃ vasantā dīpayo guhāsu vasante sīhe na bhāyanti.",
+          "alts": [
+            "Aṭaviyaṃ vasantā dīpī guhāsu vasante sīhe na bhāyanti."
+          ]
+        },
+        {
+          "prompt": "Singing a song, the boys danced with the girls in the hall.",
+          "answer": "Gītaṃ gāyantā kumārā kumārīhi saddhiṃ sālāyaṃ nacciṃsu.",
+          "alts": [
+            "Gītaṃ gāyantā kumārā sālāyaṃ kumārīhi saddhiṃ nacciṃsu."
+          ]
+        },
+        {
+          "prompt": "Mothers with their daughters spread lotuses on the flower altar (pupphāsane).",
+          "answer": "Ammāyo dārikāhi saddhiṃ pupphāsane padumāni patthariṃsu.",
+          "alts": [
+            "Ammāyo dārikāhi saha pupphāsane padumāni patthariṃsu."
+          ]
+        },
+        {
+          "prompt": "If the boys drink liquor, the girls will become angry and will not sing.",
+          "answer": "Sace kumārā suraṃ piveyyuṃ, kumāriyo kuddhā bhavissanti na ca gāyissanti.",
+          "alts": [
+            "Sace kumārā suraṃ piveyyuṃ, kumāriyo kuddhā bhavissanti, na gāyissanti."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c",
+      "kind": "to_english",
+      "optional": true,
+      "instruction": "More practice: translate into English.",
+      "items": [
+        {
+          "prompt": "Sārathinā āhaṭe rathe vaḍḍhakī nisinno hoti.",
+          "answer": "The carpenter is seated in the carriage brought by the charioteer.",
+          "alts": [
+            "The carpenter sits in the chariot that the charioteer brought.",
+            "In the carriage fetched by the charioteer the carpenter is sitting."
+          ]
+        },
+        {
+          "prompt": "Sabbe (all) pāṇino dīghajīvino na bhavanti / honti.",
+          "answer": "Not all living beings are long-lived.",
+          "alts": [
+            "All living beings do not have a long life.",
+            "Not every creature lives long."
+          ]
+        },
+        {
+          "prompt": "Ammā vaḍḍhakinā gehaṃ kārāpetvā dārikāhi saha tattha (there) vasi.",
+          "answer": "The mother had the carpenter build a house and lived there with her daughters.",
+          "alts": [
+            "Having got a house built by the carpenter, the mother lived there with her daughters.",
+            "The mother, after having the carpenter build a house, lived in it with the girls."
+          ]
+        },
+        {
+          "prompt": "Mayaṃ maṇayo vatthena veṭhetvā mañjūsāyaṃ nikkhipitvā bhariyānaṃ pesayimha.",
+          "answer": "We wrapped the gems in cloth, put them in a box and sent them to our wives.",
+          "alts": [
+            "Having wrapped the gems in a cloth and placed them in the box, we sent them to the wives.",
+            "We wrapped up the jewels in cloth, laid them in a box and sent (it) to the wives."
+          ]
+        },
+        {
+          "prompt": "Muni pāpakāriṃ pakkosāpetvā dhammaṃ desetvā ovadi.",
+          "answer": "The sage had the evil doer called, preached the dhamma to him and admonished him.",
+          "alts": [
+            "Having summoned the wrongdoer and preached the dhamma, the sage advised him.",
+            "The sage got the evil-doer summoned, taught him the dhamma and counselled him."
+          ]
+        },
+        {
+          "prompt": "Balinā bhūpatino dinnaṃ kariṃ oloketuṃ tumhe sannipatittha.",
+          "answer": "You assembled to look at the elephant given to the king by the powerful man.",
+          "alts": [
+            "You gathered to see the elephant that the strong man gave to the king.",
+            "You came together to view the elephant given to the king by the powerful one."
+          ]
+        },
+        {
+          "prompt": "Ahaṃ seṭṭhī kuṭṭhiṃ pakkosāpetvā bhojanaṃ (food) dāpesiṃ.",
+          "answer": "I, the banker, had the leper called and had food given to him.",
+          "alts": [
+            "I the banker summoned the leper and got food given to him.",
+            "The banker that I am, having had the leper summoned, I had food given."
+          ]
+        },
+        {
+          "prompt": "Sace girimhi sikhino vasanti, te (them) passituṃ ahaṃ giriṃ āruhituṃ ussahissāmi.",
+          "answer": "If peacocks live on the mountain, I will try to climb the mountain to see them.",
+          "alts": [
+            "If there are peacocks living on the mountain, I will make an effort to climb the mountain and see them.",
+            "If peacocks dwell on the mountain, I shall try to go up the mountain to see them."
+          ]
+        },
+        {
+          "prompt": "Bhūpati sappuriso abhavi / ahosi; mantino pāpakārino abhaviṃsu / ahesuṃ.",
+          "answer": "The king was a good man; the ministers were evil doers.",
+          "alts": [
+            "The king was virtuous, but the ministers were wrongdoers.",
+            "The king was a good man and the ministers were evil-doers."
+          ]
+        },
+        {
+          "prompt": "Balinā kārāpitesu pāsādesu seṭṭhino puttā na vasiṃsu.",
+          "answer": "The banker’s sons did not live in the mansions built by the powerful man.",
+          "alts": [
+            "The sons of the banker did not dwell in the palaces which the powerful man had built.",
+            "In the mansions caused to be built by the powerful man the banker’s sons did not live."
+          ]
+        },
+        {
+          "prompt": "Sabbe pāṇino sukhaṃ pariyesamānā jīvanti, kammāni karonti.",
+          "answer": "All living beings live seeking happiness and do deeds.",
+          "alts": [
+            "All creatures live, searching for happiness, and perform actions.",
+            "All beings live seeking happiness and perform deeds."
+          ]
+        },
+        {
+          "prompt": "Sāmī maṇayo ca suvaṇṇaṃ ca kiṇitvā bhariyāya adadi / adāsi.",
+          "answer": "The husband bought gems and gold and gave them to his wife.",
+          "alts": [
+            "Having bought gems and gold, the husband gave them to his wife.",
+            "The husband purchased jewels and gold and gave (them) to the wife."
+          ]
+        },
+        {
+          "prompt": "Asanisaddaṃ (sound of thunder) sutvā girimhi sikhino naccituṃ ārabhiṃsu.",
+          "answer": "Hearing the sound of thunder, the peacocks on the mountain began to dance.",
+          "alts": [
+            "Having heard the thunder, the peacocks on the mountain began dancing.",
+            "The peacocks on the mountain started to dance when they heard the sound of thunder."
+          ]
+        },
+        {
+          "prompt": "Mā balino pāpakārī hontu / bhavantu.",
+          "answer": "May the powerful not be evil doers.",
+          "alts": [
+            "Let not the strong be wrongdoers.",
+            "May powerful people not become evil-doers."
+          ]
+        },
+        {
+          "prompt": "Sappurisā kusalaṃ karontā, manussehi puññaṃ kārentā, sukhino bhavanti.",
+          "answer": "Good men, doing good and getting people to make merit, become happy.",
+          "alts": [
+            "Good men become happy by doing good deeds and having people make merit.",
+            "Virtuous people who do wholesome deeds and cause others to do merit become happy."
+          ]
+        },
+        {
+          "prompt": "Kavi asinā ariṃ pahari; kaviṃ paharituṃ asakkonto ari kuddho ahosi.",
+          "answer": "The poet struck the enemy with a sword; unable to strike the poet, the enemy became angry.",
+          "alts": [
+            "The poet hit the foe with a sword; the enemy, not being able to hit the poet, was angry.",
+            "The poet attacked his enemy with a sword; the enemy, unable to strike the poet, became angry."
+          ]
+        },
+        {
+          "prompt": "Kapayo rukkhesu carantā pupphāni ca chindiṃsu.",
+          "answer": "The monkeys, moving about in the trees, broke off the flowers.",
+          "alts": [
+            "Roaming among the trees, the monkeys plucked the flowers.",
+            "The monkeys wandering in the trees tore off the flowers."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d",
+      "kind": "to_pali",
+      "optional": true,
+      "instruction": "More practice: translate into Pāli.",
+      "items": [
+        {
+          "prompt": "The farmer got angry with the evil doer (use gen.) who harassed the cows grazing in the field.",
+          "answer": "Kassako khette carantiyo gāviyo vihiṃsantassa pāpakārino kuddho ahosi.",
+          "alts": [
+            "Kassako khette carantiyo gāviyo vihiṃsantassa pāpakārissa kuddho ahosi."
+          ]
+        },
+        {
+          "prompt": "The banker got the carpenter to build a mansion for his sons.",
+          "answer": "Seṭṭhī vaḍḍhakinā puttānaṃ pāsādaṃ kārāpesi.",
+          "alts": [
+            "Seṭṭhī vaḍḍhakiṃ puttānaṃ pāsādaṃ kārāpesi."
+          ]
+        },
+        {
+          "prompt": "May the deities protect the good king governing the island righteously.",
+          "answer": "Devatāyo dhammena dīpaṃ pālentaṃ sappurisaṃ bhūpatiṃ rakkhantu.",
+          "alts": [
+            "Dhammena dīpaṃ pālentaṃ sappurisaṃ bhūpatiṃ devatāyo rakkhantu."
+          ]
+        },
+        {
+          "prompt": "May all (sabbe) living beings live long happily.",
+          "answer": "Sabbe pāṇino sukhino dīghajīvino hontu.",
+          "alts": [
+            "Sabbe pāṇino sukhino dīghajīvino bhavantu."
+          ]
+        }
+      ]
+    }
+  ],
+  "reference": [
+    {
+      "label": "Nominative / vocative singular",
+      "ending": "-ī",
+      "example": "pakkhī"
+    },
+    {
+      "label": "Accusative singular",
+      "ending": "-inaṃ / -iṃ",
+      "example": "pakkhinaṃ, pakkhiṃ"
+    },
+    {
+      "label": "Instrumental singular",
+      "ending": "-inā",
+      "example": "pakkhinā"
+    },
+    {
+      "label": "Dative / genitive singular",
+      "ending": "-ino / -issa",
+      "example": "pakkhino, pakkhissa"
+    },
+    {
+      "label": "Locative singular",
+      "ending": "-ini / -imhi / -ismiṃ",
+      "example": "pakkhini"
+    },
+    {
+      "label": "Nom. / acc. plural",
+      "ending": "-ī / -ino",
+      "example": "pakkhī, pakkhino"
+    },
+    {
+      "label": "Instr. / abl. plural",
+      "ending": "-īhi (-ībhi)",
+      "example": "pakkhīhi"
+    },
+    {
+      "label": "Gen. / dat. plural",
+      "ending": "-īnaṃ",
+      "example": "pakkhīnaṃ"
+    },
+    {
+      "label": "Locative plural",
+      "ending": "-īsu",
+      "example": "pakkhīsu"
+    }
+  ],
+  "summary": "Masculine nouns in -ī: pakkhī, hatthī, seṭṭhī, mantī, balī, sāmī · like aggi except nom. -ī, acc. -inaṃ / -iṃ, loc. -ini · plural -ī / -ino"
+}

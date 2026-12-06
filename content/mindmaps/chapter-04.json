@@ -1,0 +1,69 @@
+{
+  "root": {
+    "id": "root", "label": "Feminine nouns & participles", "sub": "gender · agreement · making others act",
+    "detail": "<p>Chapter 4 completes the feminine nouns, gives the verb three participles, and teaches the causative.</p>",
+    "children": [
+      {
+        "id": "fem-a", "label": "Nouns in -ā", "sub": "vanitā · kaññā · ammā", "lesson": "l18",
+        "detail": "<p>The first feminine class: <em>vanitā, vanitaṃ, vanitāya, vanitāyo</em>.</p>",
+        "children": [
+          { "id": "fa-sing", "label": "Singular", "sub": "-ā · -aṃ · -āya", "detail": "<p>One ending, <em>-āya</em>, serves four cases.</p>" },
+          { "id": "fa-plu", "label": "Plural", "sub": "-ā/-āyo · -āhi · -ānaṃ", "detail": "<p>The nominative and accusative plural can be <em>-ā</em> or <em>-āyo</em>.</p>" }
+        ]
+      },
+      {
+        "id": "pp", "label": "Past participle", "sub": "done · -ita · -ta · -na", "lesson": "l19",
+        "detail": "<p><em>pacita, kata, dinna, diṭṭha</em>: it describes the noun that has undergone the action.</p>",
+        "children": [
+          { "id": "pp-pass", "label": "Passive", "sub": "doer in the instrumental", "detail": "<p><em>kumārehi āhaṭāni pupphāni</em>.</p>" },
+          { "id": "pp-act", "label": "Active with motion", "sub": "gato · āgato", "detail": "<p>With verbs of going it is active: <em>gato</em> “gone”.</p>" },
+          { "id": "pp-irr", "label": "Irregular", "sub": "kata · dinna · diṭṭha", "detail": "<p>Learn the common ones as words.</p>" }
+        ]
+      },
+      {
+        "id": "fem-i", "label": "Nouns in -i / -ī", "sub": "bhūmi · nadī", "lesson": "l20",
+        "detail": "<p>Two classes that differ only in the length of the vowel.</p>",
+        "children": [
+          { "id": "fi-sing", "label": "Singular", "sub": "-iṃ · -iyā · -iyaṃ", "detail": "<p><em>bhūmiṃ, bhūmiyā; nadiṃ, nadiyā</em>.</p>" },
+          { "id": "fi-plu", "label": "Plural", "sub": "-ī/-iyo · -īhi · -īnaṃ", "detail": "<p><em>bhūmī / bhūmiyo; nadī / nadiyo</em>.</p>" }
+        ]
+      },
+      {
+        "id": "ptc", "label": "Present participle", "sub": "doing · -nta · -māna", "lesson": "l21",
+        "detail": "<p>On every base: <em>pacanta, coranta / corenta, karonta</em>; feminine <em>-ntī, -mānā</em>.</p>",
+        "children": [
+          { "id": "ptc-f", "label": "Feminine", "sub": "pacantī · pacamānā", "detail": "<p>-ntī is declined like <em>nadī</em>; -mānā like <em>vanitā</em>.</p>" },
+          { "id": "ptc-agr", "label": "Agreement", "sub": "gender · number · case", "detail": "<p><em>bhattaṃ pacantiyā ammāya</em>.</p>" }
+        ]
+      },
+      {
+        "id": "fpp", "label": "Future passive participle", "sub": "to be done · -tabba · -anīya", "lesson": "l22",
+        "detail": "<p><em>pacitabba / pacanīya</em>: must be, should be, fit to be done.</p>",
+        "children": [
+          { "id": "fpp-doer", "label": "The doer", "sub": "instrumental", "detail": "<p><em>kassakena kātabbaṃ kammaṃ</em>.</p>" },
+          { "id": "fpp-irr", "label": "Irregular", "sub": "kātabba · dātabba · daṭṭhabba", "detail": "<p>Learn <em>kātabba, dātabba, daṭṭhabba, pātabba, hantabba</em> as words.</p>" }
+        ]
+      },
+      {
+        "id": "caus", "label": "Causative", "sub": "gets someone to act · -āpe", "lesson": "l23",
+        "detail": "<p><em>pacāpeti, kārāpeti, bhojāpeti</em>: the subject gets another to act.</p>",
+        "children": [
+          { "id": "c-agent", "label": "The agent", "sub": "accusative or instrumental", "detail": "<p><em>ammā bhaginiṃ / bhaginiyā bhattaṃ pacāpeti</em>.</p>" },
+          { "id": "c-e", "label": "Bases in -e", "sub": "coreti → corāpeti", "detail": "<p>Always <em>-āpe</em>.</p>" }
+        ]
+      },
+      {
+        "id": "fem-u", "label": "Nouns in -u", "sub": "dhenu · vadhu · rajju", "lesson": "l24",
+        "detail": "<p>The last feminine class: <em>dhenu, dhenuṃ, dhenuyā, dhenū / dhenuyo</em>.</p>"
+      }
+    ]
+  },
+  "links": [
+    { "from": "fem-a", "to": "ptc-f", "label": "-mānā declines like vanitā" },
+    { "from": "fem-i", "to": "ptc-f", "label": "-ntī declines like nadī" },
+    { "from": "pp-pass", "to": "fpp-doer", "label": "both use the instrumental" },
+    { "from": "pp", "to": "fpp", "label": "done · to be done" },
+    { "from": "caus", "to": "fpp", "label": "kārāpita · kātabba" },
+    { "from": "fem-u", "to": "fem-i", "label": "same pattern as bhūmi" }
+  ]
+}

@@ -1,0 +1,550 @@
+{
+  "id": "l22",
+  "number": 22,
+  "chapter": 4,
+  "title": "The Future Passive Participle",
+  "subtitle": "pacitabba, pacanīya · “must be, should be, fit to be” · -tabba and -anīya",
+  "tags": ["Participles", "Future passive participle", "Passive"],
+  "minutes": 25,
+  "published": false,
+  "revision": {
+    "title": "Quick Revision — Lesson XXI",
+    "summaryHtml": "The present participle takes the feminine <strong>-ntī / -mānā</strong>: <em>pacantī</em> (declined like <em>nadī</em>), <em>pacamānā</em> (like <em>vanitā</em>); <em>corentī, kiṇantī</em>. The participle always agrees with its noun in gender, number and case: <em>bhattaṃ pacantiyā ammāya</em>.",
+    "connectionHtml": "<strong>Connection:</strong> You have met the participle that says what <em>is being done</em> (present) and what <em>has been done</em> (past). The <strong>future passive participle</strong> says what <em>has to be</em> or <em>should be done</em>: <em>kātabbaṃ kammaṃ</em> “the work that should be done”.",
+    "questions": [
+      {
+        "q": "“The girl cooking rice” (kaññā, pacati)?",
+        "a": "<strong>bhattaṃ pacantī kaññā</strong>"
+      },
+      {
+        "q": "“I see the women singing” (itthī)?",
+        "a": "<strong>gāyantiyo itthiyo passāmi</strong>"
+      },
+      {
+        "q": "-ntī is declined like which noun?",
+        "a": "Like <strong>nadī</strong> (feminine nouns in -ī)."
+      }
+    ]
+  },
+  "teach": [
+    {
+      "id": "fpp",
+      "title": "The future passive participle",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "eyebrow": "Grammar — Part A",
+          "html": "Forming it: <em>-tabba</em> and <em>-anīya</em>"
+        },
+        {
+          "type": "prose",
+          "html": "The <strong>future passive participle</strong> (also called the <em>potential participle</em>) is made by adding <strong>-tabba</strong> or <strong>-anīya</strong> to the verb’s base. <em>-tabba</em> usually takes the joining vowel <em>-i-</em>. It means <strong>must be done</strong>, <strong>should be done</strong>, <strong>fit to be done</strong>."
+        },
+        {
+          "type": "table",
+          "caption": "Future passive participles",
+          "head": ["Verb", "-tabba", "-anīya", "Meaning"],
+          "rows": [
+            [
+              "<span class=\"pali\">pacati</span>",
+              "<span class=\"pali\">pacitabba</span>",
+              "<span class=\"pali\">pacanīya</span>",
+              "to be cooked"
+            ],
+            [
+              "<span class=\"pali\">bhuñjati</span>",
+              "<span class=\"pali\">bhuñjitabba</span>",
+              "<span class=\"pali\">bhojanīya</span>",
+              "to be eaten"
+            ],
+            [
+              "<span class=\"pali\">karoti</span>",
+              "<span class=\"pali\">kātabba</span>",
+              "<span class=\"pali\">karaṇīya</span>",
+              "to be done"
+            ],
+            [
+              "<span class=\"pali\">gacchati</span>",
+              "<span class=\"pali\">gantabba</span>",
+              "<span class=\"pali\">gamanīya</span>",
+              "to be gone to"
+            ],
+            [
+              "<span class=\"pali\">dadāti</span>",
+              "<span class=\"pali\">dātabba</span>",
+              "—",
+              "to be given"
+            ],
+            [
+              "<span class=\"pali\">passati</span>",
+              "<span class=\"pali\">daṭṭhabba</span>",
+              "<span class=\"pali\">dassanīya</span>",
+              "to be seen"
+            ],
+            [
+              "<span class=\"pali\">pivati</span>",
+              "<span class=\"pali\">pātabba</span>",
+              "—",
+              "to be drunk"
+            ],
+            [
+              "<span class=\"pali\">hanati</span>",
+              "<span class=\"pali\">hantabba</span>",
+              "—",
+              "to be killed"
+            ],
+            [
+              "<span class=\"pali\">pūjeti</span>",
+              "<span class=\"pali\">pūjetabba</span>",
+              "<span class=\"pali\">pūjanīya</span>",
+              "to be honoured"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "html": "The two endings mean the same. <em>-tabba</em> is the more common; <em>-anīya</em> often turns up in words that have become nouns: <em>khādanīya</em> “hard food”, <em>bhojanīya</em> “soft food”."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "eyebrow": "Grammar — Part B",
+          "html": "Declension and agreement"
+        },
+        {
+          "type": "prose",
+          "html": "The participle is an adjective: declined like nouns in <strong>-a</strong> in the masculine and neuter, and like nouns in <strong>-ā</strong> in the feminine. It agrees with the noun it describes."
+        },
+        {
+          "type": "paradigm",
+          "word": "pacitabba",
+          "participle": true,
+          "gender": "m",
+          "cases": ["nom", "acc", "ins", "gen"]
+        },
+        {
+          "type": "pairs",
+          "items": [
+            {
+              "pali": "Pacit<span class=\"decl-ending\">abbaṃ</span> / pacan<span class=\"decl-ending\">īyaṃ</span> taṇḍulaṃ piṭake ṭhapesi.",
+              "english": "She kept the raw rice, which is to be cooked, in the basket."
+            },
+            {
+              "pali": "Dārikāya bhuñjit<span class=\"decl-ending\">abbaṃ</span> odanaṃ ahaṃ na bhuñjissāmi.",
+              "english": "I will not eat the rice that should be eaten by the girl."
+            },
+            {
+              "pali": "Kassakena kāt<span class=\"decl-ending\">abbaṃ</span> kammaṃ kātuṃ tvaṃ icchasi.",
+              "english": "You wish to do the work that should be done by the farmer."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "html": "<strong>The doer</strong> stands in the instrumental, as with the past participle: <em>upāsakehi vanditabbā samaṇā</em> “monks to be saluted <em>by lay devotees</em>”. The participle can be the main verb too, with or without <em>hoti</em>: <em>Samaṇā vanditabbā honti</em> “monks should be saluted”."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "html": "Common mistakes"
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Dīpā jāletabbaṃ honti.",
+              "right": "Dīpā jāletabbā honti.",
+              "why": "The participle agrees with its noun: <em>dīpā</em> is masculine plural."
+            },
+            {
+              "wrong": "Pāpaṃ kātabbo.",
+              "right": "Pāpaṃ kātabbaṃ.",
+              "why": "<em>Pāpa</em> is neuter here, so the participle is <em>-aṃ</em>."
+            },
+            {
+              "wrong": "Manussā dhammaṃ uggaṇhitabbā honti (“men should learn the dhamma”).",
+              "right": "Manussehi dhammo uggaṇhitabbo hoti.",
+              "why": "The participle is passive: the dhamma is what “should be learnt”, and the men are instrumental."
+            },
+            {
+              "wrong": "Surā na pivitabbā — the verb of the book is pātabba",
+              "right": "Surā na pātabbā.",
+              "why": "Learn the irregular ones as they come: <em>pātabba, daṭṭhabba, kātabba, dātabba, hantabba</em>."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "group": "Neuter nouns",
+      "pali": ["khādanīya"],
+      "english": ["food"]
+    },
+    {
+      "group": "Neuter nouns",
+      "pali": ["taṇḍula"],
+      "english": ["raw rice"]
+    },
+    {
+      "group": "Neuter nouns",
+      "pali": ["bhojanīya"],
+      "english": ["soft food"]
+    },
+    {
+      "group": "Neuter nouns",
+      "pali": ["rasa"],
+      "english": ["taste"]
+    },
+    {
+      "group": "Indeclinables",
+      "pali": ["sammā"],
+      "english": ["well", "right"]
+    },
+    {
+      "group": "Adverbs",
+      "pali": ["tathā"],
+      "english": ["thus"]
+    }
+  ],
+  "examples": [
+    {
+      "pali": "Ammā pacit<span class=\"decl-ending\">abbaṃ</span> / pacan<span class=\"decl-ending\">īyaṃ</span> taṇḍulaṃ piṭake ṭhapesi.",
+      "english": "The mother kept the (raw) rice which is to be cooked in the basket."
+    },
+    {
+      "pali": "Dārikāya bhuñjit<span class=\"decl-ending\">abbaṃ</span> / bhojan<span class=\"decl-ending\">īyaṃ</span> odanaṃ ahaṃ na bhuñjissāmi.",
+      "english": "I will not eat the rice which should be eaten by the girl."
+    },
+    {
+      "pali": "Kassakena kāt<span class=\"decl-ending\">abbaṃ</span> / karaṇ<span class=\"decl-ending\">īyaṃ</span> kammaṃ kātuṃ tvaṃ icchasi.",
+      "english": "You wish to do the work that should be done by the farmer."
+    },
+    {
+      "pali": "Upāsakehi samaṇā vandit<span class=\"decl-ending\">abbā</span> honti.",
+      "english": "Monks should be saluted by lay devotees."
+    },
+    {
+      "pali": "Bhūpālena rakkhit<span class=\"decl-ending\">abbā</span> manussā.",
+      "english": "The people are to be protected by the king."
+    },
+    {
+      "pali": "Pupphāni udakena āsiñcit<span class=\"decl-ending\">abbāni</span> honti.",
+      "english": "The flowers should be sprinkled with water."
+    }
+  ],
+  "sentences": [
+    {
+      "type": "sentence",
+      "dir": "p2e",
+      "pali": ["Dhammo uggaṇhitabbo hoti."],
+      "english": ["The dhamma should be learnt.", "The dhamma must be learned.", "The dhamma is to be learnt."]
+    },
+    {
+      "type": "sentence",
+      "dir": "p2e",
+      "pali": ["Puññāni kātabbāni."],
+      "english": ["Meritorious deeds should be done.", "Good deeds should be done.", "Merits must be made."]
+    },
+    {
+      "type": "sentence",
+      "dir": "p2e",
+      "pali": ["Sunakho yaṭṭhiyā na paharitabbo."],
+      "english": ["The dog should not be hit with a stick.", "The dog must not be struck with a stick."]
+    },
+    {
+      "type": "sentence",
+      "dir": "p2e",
+      "pali": ["Kassakena kasitabbaṃ khettaṃ vāṇijo kiṇāti."],
+      "english": ["The merchant buys the field that is to be ploughed by the farmer.", "The merchant buys the field which should be ploughed by the farmer."]
+    },
+    {
+      "type": "sentence",
+      "dir": "p2e",
+      "pali": ["Surā na pātabbā."],
+      "english": ["Liquor should not be drunk.", "Liquor must not be drunk.", "One should not drink liquor."]
+    },
+    {
+      "type": "sentence",
+      "dir": "e2p",
+      "pali": ["Samaṇā vanditabbā honti.", "Samaṇā vanditabbā."],
+      "english": ["Monks should be saluted."]
+    },
+    {
+      "type": "sentence",
+      "dir": "e2p",
+      "pali": ["Rukkhā na chinditabbā.", "Rukkhā na chinditabbā honti."],
+      "english": ["Trees should not be cut."]
+    },
+    {
+      "type": "sentence",
+      "dir": "e2p",
+      "pali": ["Sīlāni rakkhitabbāni.", "Sīlāni rakkhitabbāni honti.", "Sīlāni rakkhanīyāni."],
+      "english": ["The precepts should be kept."]
+    },
+    {
+      "type": "sentence",
+      "dir": "e2p",
+      "pali": ["Dānaṃ dātabbaṃ.", "Dānaṃ dātabbaṃ hoti."],
+      "english": ["Alms should be given."]
+    },
+    {
+      "type": "sentence",
+      "dir": "e2p",
+      "pali": ["Ācariyo manussehi pūjetabbo.", "Ācariyo manussehi pūjanīyo."],
+      "english": ["The teacher should be honoured by people."]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a",
+      "kind": "to_english",
+      "instruction": "Translate into English. -tabba / -anīya: “must be, should be, fit to be …”.",
+      "items": [
+        {
+          "prompt": "Upāsakehi samaṇā vanditabbā honti.",
+          "answer": "Monks should be saluted by lay devotees.",
+          "alts": ["The monks must be worshipped by the lay devotees.", "Monks are to be revered by lay devotees.", "Lay devotees should pay respect to the monks."]
+        },
+        {
+          "prompt": "Mañjūsāyaṃ nikkhipitabbaṃ suvaṇṇaṃ mā mañcasmiṃ ṭhapehi.",
+          "answer": "Do not put on the bed the gold that should be put in the box.",
+          "alts": ["Do not place on the bed the gold which ought to be kept in the box.", "Do not leave on the bed the gold that is to be put away in the box."]
+        },
+        {
+          "prompt": "Sappurisā pūjanīye pūjenti, asappurisā tathā (likewise) na karonti.",
+          "answer": "Good men honour those who are worthy of honour; wicked men do not do likewise.",
+          "alts": ["Good men honour the honourable ones, bad men do not do so.", "Good men honour those who deserve honour; wicked men do not do the same."]
+        },
+        {
+          "prompt": "Bhūpālena rakkhitabbaṃ dīpaṃ amaccā na sammā (well) pālenti.",
+          "answer": "The ministers do not rule well the island that should be protected by the king.",
+          "alts": ["The ministers do not govern properly the island that is to be protected by the king.", "The ministers do not rule the island that must be protected by the king well."]
+        },
+        {
+          "prompt": "Manussehi dhammo uggaṇhitabbo, saccaṃ adhigantabbaṃ hoti.",
+          "answer": "The dhamma should be learnt by men; the truth should be attained.",
+          "alts": ["Men should learn the dhamma and attain the truth.", "The dhamma must be learned by men and the truth must be realised.", "The dhamma is to be learnt by people; the truth is to be attained."]
+        },
+        {
+          "prompt": "Kumārīhi āhaṭāni pupphāni udakena āsiñcitabbāni honti.",
+          "answer": "The flowers brought by the girls should be sprinkled with water.",
+          "alts": ["The flowers brought by the girls must be sprinkled with water.", "Flowers brought by the girls are to be sprinkled with water."]
+        },
+        {
+          "prompt": "Corena gahitaṃ bhaginiyā dhanaṃ pariyesitabbaṃ hoti.",
+          "answer": "The sister's money taken by the thief must be searched for.",
+          "alts": ["The sister's wealth taken by the thief should be sought.", "The money of the sister, taken by the thief, should be searched for."]
+        },
+        {
+          "prompt": "Uyyāne ropitā rukkhā na chinditabbā honti.",
+          "answer": "Trees planted in the park should not be cut.",
+          "alts": ["The trees planted in the park must not be cut.", "Trees that have been planted in the park are not to be cut down."]
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "kind": "to_pali",
+      "instruction": "Translate into Pāli. Use a future passive participle for “should be …”.",
+      "items": [
+        {
+          "prompt": "At night people should light lamps.",
+          "answer": "Rattiyā manussehi dīpā jāletabbā honti.",
+          "alts": ["Rattiyaṃ manussehi dīpā jāletabbā honti.", "Rattiyā manussehi dīpā jāletabbā."]
+        },
+        {
+          "prompt": "The merchant brought horses to be sold to the farmers.",
+          "answer": "Vāṇijo kassakānaṃ vikkiṇitabbe asse ānesi.",
+          "alts": ["Vāṇijo kassakānaṃ vikkiṇitabbe asse āhari."]
+        },
+        {
+          "prompt": "Objects should be seen with eyes, tastes (rasāni) should be enjoyed with the tongue.",
+          "answer": "Rūpāni nayanehi daṭṭhabbāni honti, rasāni jivhāya bhuñjitabbāni honti.",
+          "alts": ["Rūpāni nayanehi daṭṭhabbāni, rasāni jivhāya bhuñjitabbāni.", "Rūpāni nayanehi dassanīyāni, rasāni jivhāya bhojanīyāni."]
+        },
+        {
+          "prompt": "The dog should not be hit with sticks and stones.",
+          "answer": "Sunakho yaṭṭhīhi ca pāsāṇehi ca na paharitabbo.",
+          "alts": ["Sunakho yaṭṭhīhi ca pāsāṇehi ca na paharitabbo hoti."]
+        },
+        {
+          "prompt": "People in the island should be protected by the king and his ministers.",
+          "answer": "Dīpe manussā bhūpālena amaccehi ca rakkhitabbā.",
+          "alts": ["Dīpe manussā bhūpālena amaccehi ca rakkhitabbā honti."]
+        },
+        {
+          "prompt": "Flowers should not be picked by men walking in the park.",
+          "answer": "Uyyāne carantehi manussehi pupphāni na ocinitabbāni.",
+          "alts": ["Uyyāne carantehi manussehi pupphāni na ocinitabbāni honti."]
+        }
+      ]
+    },
+    {
+      "id": "c",
+      "kind": "to_english",
+      "optional": true,
+      "instruction": "More practice: translate into English.",
+      "items": [
+        {
+          "prompt": "Dhotabbāni dussāni gahetvā yuvatiyo hasamānā pokkharaṇiṃ otariṃsu.",
+          "answer": "Taking the clothes that should be washed, the young women went down into the pond laughing.",
+          "alts": ["The young women, laughing, took the clothes to be washed and went down to the pond.", "Having taken the clothes that have to be washed, the young women went laughing down into the pond."]
+        },
+        {
+          "prompt": "Samaṇehi ovaditabbā kumārā vihāram na gamiṃsu.",
+          "answer": "The boys who should have been advised by the monks did not go to the monastery.",
+          "alts": ["The boys who ought to be admonished by the monks did not go to the monastery.", "The boys that were to be advised by the monks did not go to the monastery."]
+        },
+        {
+          "prompt": "Kassakena kasitabbaṃ khettaṃ vikkiṇituṃ vāṇijo ussahi.",
+          "answer": "The merchant tried to sell the field that should be ploughed by the farmer.",
+          "alts": ["The merchant tried to sell the field which was to be ploughed by the farmer.", "The merchant made an effort to sell the field to be ploughed by the farmer."]
+        },
+        {
+          "prompt": "Āpaṇesu ṭhapitāni vikkiṇitabbāni bhaṇḍāni kiṇituṃ te na icchiṃsu.",
+          "answer": "They did not wish to buy the goods put in the shops to be sold.",
+          "alts": ["They did not want to buy the goods which were kept in the shops for sale.", "They did not wish to buy the goods that were placed in the shops to be sold."]
+        },
+        {
+          "prompt": "Ammā khādanīyāni ca bhojanīyāni ca paṭiyādetvā dārakānaṃ deti.",
+          "answer": "The mother prepares hard food and soft food and gives them to the children.",
+          "alts": ["Having prepared solid and soft food, the mother gives it to the children.", "The mother prepares food, both hard and soft, and gives it to the children."]
+        },
+        {
+          "prompt": "Manussehi dānāni dātabbāni, sīlāni rakkhitabbāni, puññāni kātabbāni.",
+          "answer": "Men should give alms, observe the precepts and do meritorious deeds.",
+          "alts": ["Alms should be given by men, the precepts should be kept, and merit should be made.", "People must give alms, keep the precepts and perform meritorious deeds."]
+        },
+        {
+          "prompt": "Goṇānaṃ dātabbāni tiṇāni kassako khettamhā āhari.",
+          "answer": "The farmer brought from the field the grass to be given to the oxen.",
+          "alts": ["The farmer brought the grass that should be given to the oxen from the field.", "From the field the farmer fetched the grass to be given to the oxen."]
+        },
+        {
+          "prompt": "Migā pānīyaṃ udakaṃ pariyesantā aṭaviyaṃ āhiṇḍiṃsu.",
+          "answer": "The deer roamed in the forest searching for drinking water.",
+          "alts": ["Searching for drinking water, the deer wandered in the forest.", "The deer wandered about in the forest looking for water to drink."]
+        },
+        {
+          "prompt": "Dārikāya dātuṃ phalāni āpaṇāya vā (or) khettamhā vā āharitabbāni honti.",
+          "answer": "Fruits to give to the girl should be brought either from the shop or from the field.",
+          "alts": ["Fruits should be brought from the shop or the field to give to the girl.", "Fruits must be fetched either from the shop or from the field to be given to the girl."]
+        },
+        {
+          "prompt": "Kathetabbaṃ vā akathetabbaṃ vā ajānanto asappuriso mā sabhāyaṃ nisīdatu.",
+          "answer": "Let the wicked man who does not know what should be said and what should not be said not sit in the assembly.",
+          "alts": ["May the wicked man who does not know what is to be spoken or not to be spoken not sit in the assembly.", "Let not the bad man, not knowing what should and should not be spoken, sit in the assembly."]
+        },
+        {
+          "prompt": "Tumhe bhūpālā amaccehi ca paṇḍitehi ca samaṇehi ca anusāsitabbā hotha.",
+          "answer": "You kings should be advised by ministers, wise men and monks.",
+          "alts": ["You kings must be instructed by ministers, wise men and monks.", "You, the kings, are to be admonished by ministers, wise men and monks."]
+        },
+        {
+          "prompt": "Upāsakena puṭṭho pañho paṇḍitena vyākātabbo hoti.",
+          "answer": "The question asked by the lay devotee should be answered by the wise man.",
+          "alts": ["The question asked by the lay devotee must be explained by the wise man.", "The wise man should explain the question asked by the lay devotee."]
+        },
+        {
+          "prompt": "Bhūpālassa uyyāne vasantā migā ca sakuṇā ca luddakehi na hantabbā honti.",
+          "answer": "Deer and birds living in the king's park should not be killed by hunters.",
+          "alts": ["Deer and birds that live in the king's park must not be killed by hunters.", "The deer and the birds dwelling in the king's park are not to be killed by hunters."]
+        },
+        {
+          "prompt": "Kusalaṃ ajānitvā pāpaṃ karontā kumārā na akkositabbā, te samaṇehi ca paṇḍitehi ca sappurisehi ca anusāsitabbā.",
+          "answer": "Boys who do evil not knowing what is good should not be scolded; they should be advised by monks, wise men and good men.",
+          "alts": ["Boys doing evil without knowing the good should not be abused; they should be instructed by monks, the wise and good men.", "Boys who do wrong because they do not know what is good must not be scolded, but must be admonished by monks, wise men and good men."]
+        },
+        {
+          "prompt": "Asappurisā parivajjetabbā, mā tumhe tehi saddhiṃ (with them) gāme āhiṇḍatha.",
+          "answer": "Wicked men should be avoided; do not wander in the village with them.",
+          "alts": ["Bad men must be avoided; do not roam about in the village with them.", "Evil men are to be shunned; do not walk about in the village with them."]
+        },
+        {
+          "prompt": "Surā na pātabbā, sace piveyyātha tumhe gilānā bhavissatha.",
+          "answer": "Liquor should not be drunk; if you drink it, you will become sick.",
+          "alts": ["Liquor must not be drunk; if you drink you will become ill.", "Do not drink liquor; if you were to drink it, you would fall sick."]
+        },
+        {
+          "prompt": "Dhammena jīvantā manussā devehi rakkhitabbā honti.",
+          "answer": "People who live righteously should be protected by the gods.",
+          "alts": ["People living righteously are to be protected by the gods.", "Men who live according to the dhamma must be protected by the deities."]
+        }
+      ]
+    },
+    {
+      "id": "d",
+      "kind": "to_pali",
+      "optional": true,
+      "instruction": "More practice: translate into Pāli.",
+      "items": [
+        {
+          "prompt": "The corn should be measured by the farmer with his wife.",
+          "answer": "Dhaññaṃ kassakena bhariyāya saddhiṃ minitabbaṃ.",
+          "alts": ["Dhaññaṃ kassakena bhariyāya saddhiṃ minitabbaṃ hoti."]
+        },
+        {
+          "prompt": "Men should not do evil.",
+          "answer": "Manussehi pāpaṃ na kātabbaṃ.",
+          "alts": ["Manussehi pāpaṃ na kātabbaṃ hoti.", "Manussehi pāpaṃ na karaṇīyaṃ."]
+        },
+        {
+          "prompt": "Grass and water should be given to oxen and goats.",
+          "answer": "Tiṇaṃ ca udakaṃ ca goṇānaṃ ca ajānaṃ ca dātabbaṃ.",
+          "alts": ["Goṇānaṃ ca ajānaṃ ca tiṇaṃ ca udakaṃ ca dātabbaṃ."]
+        },
+        {
+          "prompt": "The assembly should be addressed by the teacher’s sister.",
+          "answer": "Ācariyassa bhaginiyā parisā āmantetabbā.",
+          "alts": ["Ācariyassa bhaginiyā sabhā āmantetabbā."]
+        },
+        {
+          "prompt": "The lions sleeping in the caves should not be approached by men.",
+          "answer": "Guhāsu sayantā sīhā manussehi na upasaṅkamitabbā.",
+          "alts": ["Guhāsu sayantā sīhā manussehi na upasaṅkamitabbā honti."]
+        },
+        {
+          "prompt": "The mother’s clothes should be washed by the girl.",
+          "answer": "Ammāya vatthāni dārikāya dhovitabbāni.",
+          "alts": ["Ammāya vatthāni dārikāya dhotabbāni.", "Ammāya vatthāni dārikāya dhovitabbāni honti."]
+        }
+      ]
+    }
+  ],
+  "reference": [
+    {
+      "label": "-tabba",
+      "ending": "-itabba / -tabba",
+      "example": "pacitabba, kātabba, dātabba"
+    },
+    {
+      "label": "-anīya",
+      "ending": "-anīya / -aṇīya",
+      "example": "pacanīya, karaṇīya, bhojanīya"
+    },
+    {
+      "label": "Meaning",
+      "ending": "must be, should be, fit to be",
+      "example": "kātabbaṃ kammaṃ"
+    },
+    {
+      "label": "Masculine / neuter",
+      "ending": "like nara / phala",
+      "example": "pacitabbo, pacitabbaṃ"
+    },
+    {
+      "label": "Feminine",
+      "ending": "like vanitā",
+      "example": "pacitabbā"
+    },
+    {
+      "label": "The doer",
+      "ending": "instrumental",
+      "example": "kassakena kātabbaṃ"
+    }
+  ],
+  "summary": "-tabba / -anīya: must be, should be, fit to be done · agrees with its noun · the doer in the instrumental · kātabba, dātabba, daṭṭhabba, pātabba"
+}

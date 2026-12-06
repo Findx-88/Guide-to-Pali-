@@ -1,6 +1,6 @@
 // Mastery quiz: three levels, each drilled until every item is answered correctly.
 import { h, animate, clear, haptic } from '../dom.js';
-import { store, loadLesson, findLesson, applyProgress, refresh } from '../store.js';
+import { store, loadLesson, loadCourseReview, findLesson, applyProgress, refresh } from '../store.js';
 import { sendProgress } from '../api.js';
 import { go } from '../router.js';
 import { icon } from '../ui/icons.js';
@@ -15,10 +15,12 @@ import { requireAccount } from '../session.js';
 
 export default async function quiz({ id, level }, ctx) {
   level = Number(level);
-  if (isGuest()) { requireAccount('Sign in to start the practice rounds and save your progress.'); go(`/lesson/${id}`); return h('div'); }
-  const lesson = await loadLesson(id);
+  const course = id === 'course';                                        // the course-wide review, not one lesson
+  const back = course ? '/learn' : `/lesson/${id}`;
+  if (isGuest()) { requireAccount('Sign in to start the practice rounds and save your progress.'); go(back); return h('div'); }
+  const lesson = course ? await loadCourseReview() : await loadLesson(id);
   const info = levelsAvailable(lesson).find((l) => l.level === level);
-  if (!info?.ok) { go(`/lesson/${id}`); return h('div'); }
+  if (!info?.ok) { go(back); return h('div'); }
   const drill = createDrill(buildLevel(lesson, level));
   let analyse = null;                       // the grammar engine, once its index is ready (see checker.js)
   const same = lessonSynonyms(lesson);
@@ -30,7 +32,7 @@ export default async function quiz({ id, level }, ctx) {
   const footer = h('footer.lesson-foot');
   const root = h('div.lesson-player.quiz', {},
     h('header.lesson-head', {},
-      h('button.icon-btn', { type: 'button', 'aria-label': 'Leave quiz', onclick: () => go(`/lesson/${id}`) }, icon('x', 24)),
+      h('button.icon-btn', { type: 'button', 'aria-label': 'Leave quiz', onclick: () => go(back) }, icon('x', 24)),
       h('div.lesson-meta', {}, h('div.bar', {}, fill), h('span.step-label', {}, `Level ${level} · ${info.name}`))),
     stage, footer);
 
@@ -102,14 +104,14 @@ export default async function quiz({ id, level }, ctx) {
     let res = null;
     try {
       if (words.length) await sendProgress({ type: 'review', results: words });
-      res = await sendProgress({ type: 'quiz', lessonId: id, level });
+      if (!course) res = await sendProgress({ type: 'quiz', lessonId: id, level });
     } catch (e) { toast(e.message, { tone: 'bad' }); }
     if (res) applyProgress(res);
     await refresh().catch(() => {});
     const nextOk = levelsAvailable(lesson).find((l) => l.level > level && l.ok);
     clear(stage).append(h('div.card-step.finish', {}, h('div.finish-badge', {}, icon('check', 44)), h('h2', {}, `Level ${level} cleared`),
       h('p.muted', {}, `${drill.firstTryCorrect} of ${drill.total} right on the first try.`)));
-    footer.append(h('a.btn.btn-ghost', { href: `#/lesson/${id}` }, 'Back to lesson'),
+    footer.append(h('a.btn.btn-ghost', { href: `#${back}` }, course ? 'Back to lessons' : 'Back to lesson'),
       nextOk ? h('a.btn.btn-primary.grow', { href: `#/quiz/${id}/${nextOk.level}` }, `Level ${nextOk.level}: ${nextOk.name}`, icon('arrow', 18)) : h('a.btn.btn-primary.grow', { href: '#/home' }, 'Done'));
     celebrate({ title: `Level ${level} <em>mastered</em>`, subtitle: info.name, xp: res?.xpAwarded || 0, badges: res?.newAchievements || [], cta: 'Continue' });
   }

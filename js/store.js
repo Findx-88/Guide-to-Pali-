@@ -31,6 +31,23 @@ export async function loadLesson(id) {
   return data;
 }
 
+/**
+ * The course-wide review (quiz id "course"): a few words and sentences from every lesson, as one synthetic lesson the
+ * quiz screen can drill. Published lessons only; a local preview also includes the drafts.
+ */
+export async function loadCourseReview(perLessonWords = 5, perLessonSentences = 2) {
+  const local = ['localhost', '127.0.0.1'].includes(location.hostname);
+  const pick = (arr, n) => [...arr].sort(() => Math.random() - 0.5).slice(0, n);
+  const lessons = allLessons().filter((l) => l.published !== false || (local && l.draft));
+  const loaded = await Promise.all(lessons.map((l) => loadLesson(l.id).catch(() => null)));
+  const vocab = [], sentences = [];
+  for (const les of loaded.filter(Boolean)) {
+    vocab.push(...pick((les.vocab || []).filter((v) => v.pali?.length && v.english?.length), perLessonWords));
+    sentences.push(...pick((les.sentences || []).filter((x) => x.pali?.length && x.english?.length), perLessonSentences));
+  }
+  return { id: 'course', title: 'Course review', vocab, sentences, exercises: [] };
+}
+
 export async function loadJson(path) {
   const res = await fetch(path, { cache: 'no-cache' });
   if (!res.ok) throw new Error('Could not load content.');

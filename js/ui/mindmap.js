@@ -33,8 +33,10 @@ export function mindMap(data, { onOpenLesson } = {}) {
   // ── layout: angle slices proportional to visible leaves ──
   const leaves = (n) => (!n._open || !n.children?.length ? 1 : n.children.reduce((a, c) => a + leaves(c), 0));
   function layout() {
+    // More than five main branches: push every ring out so neighbouring boxes on the first ring do not touch.
+    const grow = Math.max(0, (data.root.children?.length || 0) * 30 - RADII[1]);
     (function place(n, a0, a1) {
-      const mid = (a0 + a1) / 2, r = RADII[Math.min(n._depth, RADII.length - 1)];
+      const mid = (a0 + a1) / 2, r = n._depth === 0 ? 0 : RADII[Math.min(n._depth, RADII.length - 1)] + grow;
       n._x = n._depth === 0 ? 0 : Math.cos(mid) * r; n._y = n._depth === 0 ? 0 : Math.sin(mid) * r;
       if (n._open && n.children?.length) {
         const total = leaves(n); let a = a0;

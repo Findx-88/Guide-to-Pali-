@@ -26,7 +26,7 @@
    "flame"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Neuter nouns",
   "bookLessons": [
    29
   ],
@@ -89,7 +89,7 @@
    "unrighteousness"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Masculine nouns",
   "bookLessons": [
    19
   ],
@@ -145,7 +145,7 @@
    "chief"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Masculine nouns",
   "bookLessons": [
    25
   ],
@@ -221,7 +221,7 @@
    "fire"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Masculine nouns",
   "bookLessons": [
    25,
    26,
@@ -306,7 +306,7 @@
    "serpent"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Masculine nouns",
   "bookLessons": [
    25
   ],
@@ -359,7 +359,7 @@
    "today"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Indeclinables",
   "kind": "indeclinable",
   "bookLessons": [
    32
@@ -432,7 +432,7 @@
    "mouse"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Masculine nouns",
   "bookLessons": [
    27
   ],
@@ -448,7 +448,7 @@
    "eye"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Neuter nouns",
   "bookLessons": [
    29
   ],
@@ -582,7 +582,7 @@
    "water"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Neuter nouns",
   "bookLessons": [
    29
   ],
@@ -598,7 +598,7 @@
    "mother"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Feminine nouns",
   "bookLessons": [
    18,
    19,
@@ -649,7 +649,7 @@
    "finger"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Feminine nouns",
   "bookLessons": [
    20
   ],
@@ -700,7 +700,7 @@
    "chases after"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Verbs",
   "root": "anu + badh",
   "bookLessons": [
    18
@@ -723,7 +723,7 @@
    "follows"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Verbs",
   "root": "anu + gam",
   "bookLessons": [
    29
@@ -749,7 +749,7 @@
    "feels compassionate"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Verbs",
   "root": "anu + kamp",
   "bookLessons": [
    29
@@ -849,7 +849,7 @@
    "enemy"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Masculine nouns",
   "bookLessons": [
    25,
    26
@@ -866,7 +866,7 @@
    "informs"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Verbs",
   "root": "ā + ruc",
   "bookLessons": [
    20
@@ -939,7 +939,7 @@
    "thunder"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Feminine nouns",
   "bookLessons": [
    20
   ],
@@ -972,7 +972,7 @@
    "sword"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Masculine nouns",
   "bookLessons": [
    13,
    25,
@@ -1031,7 +1031,7 @@
    "tear"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Neuter nouns",
   "bookLessons": [
    29
   ],
@@ -1047,7 +1047,7 @@
    "forest"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Feminine nouns",
   "bookLessons": [
    20
   ],
@@ -1063,7 +1063,7 @@
    "guest"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Masculine nouns",
   "bookLessons": [
    25,
    30
@@ -1082,7 +1082,7 @@
    "purpose"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Masculine nouns",
   "bookLessons": [
    13,
    29
@@ -1099,7 +1099,7 @@
    "benevolent person"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Masculine nouns",
   "bookLessons": [
    27,
    28
@@ -1180,7 +1180,7 @@
    "bone"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Neuter nouns",
   "bookLessons": [
    29
   ],
@@ -1196,7 +1196,7 @@
    "brings forth"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Verbs",
   "root": "ā + vah",
   "bookLessons": [
    32
@@ -1232,7 +1232,7 @@
    "many"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Adjectives",
   "genders": [
    "m",
    "f",
@@ -1253,7 +1253,7 @@
    "powerful"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Adjectives",
   "genders": [
    "m",
    "f",
@@ -1274,7 +1274,7 @@
    "powerful one"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Masculine nouns",
   "bookLessons": [
    26
   ],
@@ -1291,7 +1291,7 @@
    "ties"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Verbs",
   "root": "badh",
   "bookLessons": [
    24
@@ -1314,7 +1314,7 @@
    "relative"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Masculine nouns",
   "bookLessons": [
    27,
    30
@@ -1331,7 +1331,7 @@
    "having relations"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Adjectives",
   "genders": [
    "m",
    "f",
@@ -1352,7 +1352,7 @@
    "the Buddha"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Masculine nouns",
   "variants": [
    "bhagavantu"
   ],
@@ -1376,7 +1376,7 @@
    "sister"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Feminine nouns",
   "bookLessons": [
    20,
    21,
@@ -1395,7 +1395,7 @@
    "keeps company"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Verbs",
   "root": "bhaj",
   "bookLessons": [
    24
@@ -1431,7 +1431,7 @@
    "breaks"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Verbs",
   "root": "bhañj",
   "bookLessons": [
    24
@@ -1453,7 +1453,7 @@
    "sun"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Masculine nouns",
   "bookLessons": [
    30,
    32
@@ -1475,7 +1475,7 @@
    "radiant"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Adjectives",
   "genders": [
    "m",
    "f",
@@ -1496,7 +1496,7 @@
    "wife"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Feminine nouns",
   "bookLessons": [
    18,
    19,
@@ -1566,7 +1566,7 @@
    "husband"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Masculine nouns",
   "bookLessons": [
    28
   ],
@@ -1583,7 +1583,7 @@
    "brother"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Masculine nouns",
   "bookLessons": [
    28
   ],
@@ -1653,7 +1653,7 @@
    "monk"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Masculine nouns",
   "bookLessons": [
    27,
    29,
@@ -1695,7 +1695,7 @@
    "meal"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Neuter nouns",
   "bookLessons": [
    26,
    28,
@@ -1714,7 +1714,7 @@
    "soft food"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Neuter nouns",
   "bookLessons": [
    22
   ],
@@ -1730,7 +1730,7 @@
    "ground"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Feminine nouns",
   "bookLessons": [
    20
   ],
@@ -1811,7 +1811,7 @@
    "king"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Masculine nouns",
   "bookLessons": [
    25,
    26,
@@ -1850,7 +1850,7 @@
    "Buddha-to-be"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Masculine nouns",
   "bookLessons": [
    29
   ],
@@ -1884,7 +1884,7 @@
    "brahmin woman"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Feminine nouns",
   "bookLessons": [
    20
   ],
@@ -1979,7 +1979,7 @@
    "intelligent"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Adjectives",
   "genders": [
    "m",
    "f",
@@ -2033,7 +2033,7 @@
    "eye"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Neuter nouns",
   "bookLessons": [
    29
   ],
@@ -2049,7 +2049,7 @@
    "having eyes"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Adjectives",
   "genders": [
    "m",
    "f",
@@ -2086,7 +2086,7 @@
    "outcast"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Masculine nouns",
   "bookLessons": [
    31
   ],
@@ -2146,7 +2146,7 @@
    "throws away"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Verbs",
   "root": "chaḍḍ",
   "bookLessons": [
    24
@@ -2182,7 +2182,7 @@
    "shadow"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Feminine nouns",
   "bookLessons": [
    18
   ],
@@ -2317,7 +2317,7 @@
    "kisses"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Verbs",
   "root": "cumb",
   "bookLessons": [
    28
@@ -2456,7 +2456,7 @@
    "eczema"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Feminine nouns",
   "genders": [
    "f",
    "n"
@@ -2478,7 +2478,7 @@
    "curd"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Neuter nouns",
   "bookLessons": [
    29,
    31
@@ -2495,7 +2495,7 @@
    "clever"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Adjectives",
   "genders": [
    "m",
    "f",
@@ -2555,7 +2555,7 @@
    "girl"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Feminine nouns",
   "bookLessons": [
    18,
    19,
@@ -2575,7 +2575,7 @@
    "firewood"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Neuter nouns",
   "bookLessons": [
    29
   ],
@@ -2591,7 +2591,7 @@
    "servant"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Masculine nouns",
   "bookLessons": [
    31
   ],
@@ -2650,7 +2650,7 @@
    "tusker"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Masculine nouns",
   "bookLessons": [
    26
   ],
@@ -2666,7 +2666,7 @@
    "giver"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Masculine nouns",
   "bookLessons": [
    28
   ],
@@ -2722,7 +2722,7 @@
    "deity"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Feminine nouns",
   "bookLessons": [
    18
   ],
@@ -2738,7 +2738,7 @@
    "queen"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Feminine nouns",
   "variants": [
    "devi"
   ],
@@ -2787,7 +2787,7 @@
    "righteous"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Adjectives",
   "genders": [
    "m",
    "f",
@@ -2826,7 +2826,7 @@
    "rich"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Adjectives",
   "genders": [
    "m",
    "f",
@@ -2866,7 +2866,7 @@
    "bow"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Neuter nouns",
   "bookLessons": [
    29
   ],
@@ -2883,7 +2883,7 @@
    "elements"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Feminine nouns",
   "bookLessons": [
    24
   ],
@@ -2922,7 +2922,7 @@
    "cow"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Feminine nouns",
   "bookLessons": [
    24,
    32
@@ -2939,7 +2939,7 @@
    "daughter"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Feminine nouns",
   "bookLessons": [
    28
   ],
@@ -3005,7 +3005,7 @@
    "one with long life"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Masculine nouns",
   "bookLessons": [
    26
   ],
@@ -3041,7 +3041,7 @@
    "leopard"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Masculine nouns",
   "variants": [
    "dīpī"
   ],
@@ -3060,7 +3060,7 @@
    "boat"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Feminine nouns",
   "bookLessons": [
    20,
    21
@@ -3077,7 +3077,7 @@
    "weak"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Adjectives",
   "genders": [
    "m",
    "f",
@@ -3098,7 +3098,7 @@
    "milks"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Verbs",
   "root": "duh",
   "bookLessons": [
    25,
@@ -3116,7 +3116,7 @@
    "daughter"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Feminine nouns",
   "bookLessons": [
    28
   ],
@@ -3133,7 +3133,7 @@
    "suffering"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Adverbs",
   "kind": "adverb",
   "bookLessons": [
    18,
@@ -3288,7 +3288,7 @@
    "householder"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Masculine nouns",
   "bookLessons": [
    25
   ],
@@ -3322,7 +3322,7 @@
    "Ganges river"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Feminine nouns",
   "bookLessons": [
    18
   ],
@@ -3377,7 +3377,7 @@
    "one who goes"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Masculine nouns",
   "bookLessons": [
    28
   ],
@@ -3394,7 +3394,7 @@
    "teacher"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Masculine nouns",
   "bookLessons": [
    27,
    29
@@ -3411,7 +3411,7 @@
    "cow"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Feminine nouns",
   "bookLessons": [
    20,
    25
@@ -3483,7 +3483,7 @@
    "pot"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Neuter nouns",
   "bookLessons": [
    21
   ],
@@ -3515,7 +3515,7 @@
    "mountain"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Masculine nouns",
   "bookLessons": [
    25
   ],
@@ -3549,7 +3549,7 @@
    "neck"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Feminine nouns",
   "bookLessons": [
    18
   ],
@@ -3581,7 +3581,7 @@
    "cave"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Feminine nouns",
   "bookLessons": [
    18
   ],
@@ -3597,7 +3597,7 @@
    "virtuous"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Adjectives",
   "genders": [
    "m",
    "f",
@@ -3733,7 +3733,7 @@
    "elephant"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Masculine nouns",
   "bookLessons": [
    26
   ],
@@ -3749,7 +3749,7 @@
    "Himalaya"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Adjectives",
   "genders": [
    "m",
    "f",
@@ -3775,6 +3775,22 @@
    11
   ],
   "introduced": 11,
+  "source": "book"
+ },
+ {
+  "id": "hita",
+  "lemma": "hita",
+  "pos": "noun",
+  "gender": "n",
+  "meaning": [
+   "welfare"
+  ],
+  "lessons": [],
+  "group": "Neuter nouns",
+  "bookLessons": [
+   31
+  ],
+  "introduced": 31,
   "source": "book"
  },
  {
@@ -3882,7 +3898,7 @@
    "psychic power"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Feminine nouns",
   "bookLessons": [
    20
   ],
@@ -3898,7 +3914,7 @@
    "sage"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Masculine nouns",
   "bookLessons": [
    25,
    30
@@ -3915,7 +3931,7 @@
    "woman"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Feminine nouns",
   "variants": [
    "itthi"
   ],
@@ -4011,7 +4027,7 @@
    "knee"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Neuter nouns",
   "variants": [
    "jaṇṇu"
   ],
@@ -4030,7 +4046,7 @@
    "born"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Adjectives",
   "genders": [
    "m",
    "f",
@@ -4051,7 +4067,7 @@
    "victor"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Masculine nouns",
   "bookLessons": [
    28
   ],
@@ -4107,7 +4123,7 @@
    "tongue"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Feminine nouns",
   "bookLessons": [
    18
   ],
@@ -4123,7 +4139,7 @@
    "when"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Adverbs",
   "kind": "adverb",
   "bookLessons": [
    32
@@ -4140,7 +4156,7 @@
    "sometimes"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Adverbs",
   "kind": "adverb",
   "variants": [
    "karahaci",
@@ -4162,7 +4178,7 @@
    "plantain"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Feminine nouns",
   "bookLessons": [
    20
   ],
@@ -4230,7 +4246,7 @@
    "female elephant"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Feminine nouns",
   "bookLessons": [
    24
   ],
@@ -4246,7 +4262,7 @@
    "girl"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Feminine nouns",
   "bookLessons": [
    18,
    19,
@@ -4265,7 +4281,7 @@
    "monkey"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Masculine nouns",
   "bookLessons": [
    25
   ],
@@ -4281,7 +4297,7 @@
    "elephant"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Masculine nouns",
   "bookLessons": [
    26
   ],
@@ -4364,7 +4380,7 @@
    "compassionate"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Adjectives",
   "genders": [
    "m",
    "f",
@@ -4412,7 +4428,7 @@
    "why"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Adverbs",
   "kind": "adverb",
   "bookLessons": [
    32
@@ -4454,7 +4470,7 @@
    "pit"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Feminine nouns",
   "bookLessons": [
    24,
    32
@@ -4471,7 +4487,7 @@
    "spoon"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Masculine nouns",
   "bookLessons": [
    27
   ],
@@ -4487,7 +4503,7 @@
    "speech"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Feminine nouns",
   "bookLessons": [
    18
   ],
@@ -4503,7 +4519,7 @@
    "how"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Adverbs",
   "kind": "adverb",
   "bookLessons": [
    18,
@@ -4543,7 +4559,7 @@
    "where"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Adverbs",
   "kind": "adverb",
   "bookLessons": [
    32
@@ -4560,7 +4576,7 @@
    "doer"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Masculine nouns",
   "bookLessons": [
    28
   ],
@@ -4577,7 +4593,7 @@
    "poet"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Masculine nouns",
   "bookLessons": [
    25,
    26
@@ -4611,7 +4627,7 @@
    "flag"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Masculine nouns",
   "bookLessons": [
    27
   ],
@@ -4627,7 +4643,7 @@
    "food"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Neuter nouns",
   "bookLessons": [
    22,
    25
@@ -4701,7 +4717,7 @@
    "piece"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Neuter nouns",
   "bookLessons": [
    23
   ],
@@ -4760,7 +4776,7 @@
    "soon"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Adverbs",
   "kind": "adverb",
   "bookLessons": [
    29
@@ -4793,7 +4809,7 @@
    "hunger"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Feminine nouns",
   "bookLessons": [
    18
   ],
@@ -4809,7 +4825,7 @@
    "mat"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Feminine nouns",
   "bookLessons": [
    25,
    30,
@@ -4871,7 +4887,7 @@
    "what?"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Pronouns",
   "kind": "pronoun",
   "bookLessons": [
    32
@@ -4891,7 +4907,7 @@
    "any"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Pronouns",
   "kind": "pronoun",
   "bookLessons": [
    32
@@ -4908,7 +4924,7 @@
    "belly"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Masculine nouns",
   "genders": [
    "m",
    "f"
@@ -4946,7 +4962,7 @@
    "where"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Adverbs",
   "kind": "adverb",
   "bookLessons": [
    31
@@ -4963,7 +4979,7 @@
    "gets angry"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Verbs",
   "root": "krudh",
   "bookLessons": [
    18,
@@ -5005,7 +5021,7 @@
    "nest"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Neuter nouns",
   "bookLessons": [
    25
   ],
@@ -5021,7 +5037,7 @@
    "man of good family"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Adjectives",
   "genders": [
    "m",
    "f",
@@ -5060,7 +5076,7 @@
    "girl"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Feminine nouns",
   "bookLessons": [
    20,
    21,
@@ -5119,7 +5135,7 @@
    "whence"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Adverbs",
   "kind": "adverb",
   "bookLessons": [
    32
@@ -5136,7 +5152,7 @@
    "where"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Adverbs",
   "kind": "adverb",
   "bookLessons": [
    32
@@ -5153,7 +5169,7 @@
    "leper"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Masculine nouns",
   "bookLessons": [
    26
   ],
@@ -5228,7 +5244,7 @@
    "creeper"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Feminine nouns",
   "bookLessons": [
    18
   ],
@@ -5244,7 +5260,7 @@
    "writes"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Verbs",
   "root": "likh",
   "bookLessons": [
    31
@@ -5357,7 +5373,7 @@
    "honey"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Neuter nouns",
   "bookLessons": [
    29
   ],
@@ -5373,7 +5389,7 @@
    "bee"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Masculine nouns",
   "bookLessons": [
    29,
    31
@@ -5410,7 +5426,7 @@
    "big"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Adjectives",
   "genders": [
    "m",
    "f",
@@ -5447,7 +5463,7 @@
    "garland"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Feminine nouns",
   "bookLessons": [
    18
   ],
@@ -5481,7 +5497,7 @@
    "gem"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Masculine nouns",
   "bookLessons": [
    25
   ],
@@ -5497,7 +5513,7 @@
    "box"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Feminine nouns",
   "bookLessons": [
    18
   ],
@@ -5554,7 +5570,7 @@
    "minister"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Masculine nouns",
   "bookLessons": [
    26
   ],
@@ -5590,7 +5606,7 @@
    "builds"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Verbs",
   "root": "mā",
   "bookLessons": [
    24
@@ -5647,7 +5663,7 @@
    "abstemious one"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Masculine nouns",
   "bookLessons": [
    27,
    28
@@ -5664,7 +5680,7 @@
    "mother"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Feminine nouns",
   "bookLessons": [
    28
   ],
@@ -5769,7 +5785,7 @@
    "sweetmeat"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Neuter nouns",
   "bookLessons": [
    28
   ],
@@ -5785,7 +5801,7 @@
    "takes delight"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Verbs",
   "root": "mud",
   "bookLessons": [
    18
@@ -5803,7 +5819,7 @@
    "mouth"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Neuter nouns",
   "bookLessons": [
    29
   ],
@@ -5836,7 +5852,7 @@
    "frees"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Verbs",
   "root": "muc",
   "bookLessons": [
    19,
@@ -5859,7 +5875,7 @@
    "sage"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Masculine nouns",
   "bookLessons": [
    25,
    26
@@ -5876,7 +5892,7 @@
    "fist"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Masculine nouns",
   "bookLessons": [
    25
   ],
@@ -5938,7 +5954,7 @@
    "river"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Feminine nouns",
   "bookLessons": [
    20
   ],
@@ -6008,7 +6024,7 @@
    "a unit of measure"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Feminine nouns",
   "bookLessons": [
    20,
    25
@@ -6026,7 +6042,7 @@
    "salutes"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Verbs",
   "root": "denom, namas",
   "bookLessons": [
    18
@@ -6043,7 +6059,7 @@
    "various"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Indeclinables",
   "kind": "indeclinable",
   "bookLessons": [
    31
@@ -6104,7 +6120,7 @@
    "woman"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Feminine nouns",
   "bookLessons": [
    20
   ],
@@ -6120,7 +6136,7 @@
    "destroys"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Verbs",
   "root": "naś",
   "bookLessons": [
    24
@@ -6138,7 +6154,7 @@
    "there is not"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Indeclinables",
   "kind": "indeclinable",
   "bookLessons": [
    21,
@@ -6157,7 +6173,7 @@
    "grandson"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Masculine nouns",
   "bookLessons": [
    28
   ],
@@ -6174,7 +6190,7 @@
    "new"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Adjectives",
   "genders": [
    "m",
    "f",
@@ -6195,7 +6211,7 @@
    "ship"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Feminine nouns",
   "bookLessons": [
    18
   ],
@@ -6275,7 +6291,7 @@
    "leader"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Masculine nouns",
   "bookLessons": [
    28
   ],
@@ -6292,7 +6308,7 @@
    "treasure"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Masculine nouns",
   "bookLessons": [
    25
   ],
@@ -6308,7 +6324,7 @@
    "takes out"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Verbs",
   "root": "ni + hṛ",
   "bookLessons": [
    20
@@ -6391,7 +6407,7 @@
    "hides"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Verbs",
   "root": "ni+ lī",
   "bookLessons": [
    18
@@ -6426,7 +6442,7 @@
    "hell"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Masculine nouns",
   "bookLessons": [
    21
   ],
@@ -6473,7 +6489,7 @@
    "prevents"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Verbs",
   "root": "ni + vṛ",
   "bookLessons": [
    18
@@ -6568,7 +6584,7 @@
    "luscious"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Adjectives",
   "genders": [
    "m",
    "f",
@@ -6663,7 +6679,7 @@
    "advice"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Neuter nouns",
   "bookLessons": [
    28,
    31,
@@ -6699,7 +6715,7 @@
    "bed room"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Masculine nouns",
   "bookLessons": [
    21
   ],
@@ -6717,7 +6733,7 @@
    "gets ordained"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Verbs",
   "root": "pra + vraj",
   "bookLessons": [
    29
@@ -6746,13 +6762,13 @@
  {
   "id": "pabhāte",
   "lemma": "pabhāte",
-  "pos": "noun",
-  "gender": "n",
+  "pos": "other",
+  "gender": null,
   "meaning": [
    "early morning"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Adverbs",
   "bookLessons": [
    21
   ],
@@ -6768,7 +6784,7 @@
    "eminent person"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Masculine nouns",
   "bookLessons": [
    27
   ],
@@ -6839,7 +6855,7 @@
    "place"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Masculine nouns",
   "bookLessons": [
    32
   ],
@@ -6931,7 +6947,7 @@
    "much"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Adjectives",
   "genders": [
    "m",
    "f",
@@ -6985,7 +7001,7 @@
    "drives"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Verbs",
   "root": "pra + aj",
   "bookLessons": [
    21
@@ -7002,7 +7018,7 @@
    "bird"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Masculine nouns",
   "bookLessons": [
    26,
    30
@@ -7021,7 +7037,7 @@
    "deposits"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Verbs",
   "root": "pra + kṣip",
   "bookLessons": [
    18
@@ -7085,7 +7101,7 @@
    "tempts"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Verbs",
   "root": "pra + lubh",
   "bookLessons": [
    29
@@ -7138,7 +7154,7 @@
    "hand"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Masculine nouns",
   "bookLessons": [
    25
   ],
@@ -7154,7 +7170,7 @@
    "living being"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Masculine nouns",
   "bookLessons": [
    26
   ],
@@ -7186,7 +7202,7 @@
    "cage"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Masculine nouns",
   "genders": [
    "m",
    "n"
@@ -7206,7 +7222,7 @@
    "wisdom"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Feminine nouns",
   "bookLessons": [
    18
   ],
@@ -7238,7 +7254,7 @@
    "wise"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Adjectives",
   "genders": [
    "m",
    "f",
@@ -7278,7 +7294,7 @@
    "evil doer"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Masculine nouns",
   "bookLessons": [
    26
   ],
@@ -7358,7 +7374,7 @@
    "defeats"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Verbs",
   "root": "parā + ji",
   "bookLessons": [
    29
@@ -7375,7 +7391,7 @@
    "retinue"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Feminine nouns",
   "bookLessons": [
    18
   ],
@@ -7408,7 +7424,7 @@
    "accompanies"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Verbs",
   "root": "pari + vṛ",
   "bookLessons": [
    18
@@ -7557,7 +7573,7 @@
    "animal"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Masculine nouns",
   "bookLessons": [
    27
   ],
@@ -7614,7 +7630,7 @@
    "husband"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Masculine nouns",
   "bookLessons": [
    25
   ],
@@ -7631,7 +7647,7 @@
    "hides"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Verbs",
   "root": "prati + chad",
   "bookLessons": [
    20,
@@ -7650,7 +7666,7 @@
    "prepares"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Verbs",
   "root": "prati + yat",
   "bookLessons": [
    18
@@ -7688,7 +7704,7 @@
    "expectation"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Feminine nouns",
   "bookLessons": [
    29,
    32
@@ -7705,7 +7721,7 @@
    "spread"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Verbs",
   "root": "pra + stṛ",
   "bookLessons": [
    24
@@ -7723,7 +7739,7 @@
    "aspires"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Verbs",
   "root": "pra + arth",
   "bookLessons": [
    20,
@@ -7741,7 +7757,7 @@
    "sets in motion"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Verbs",
   "root": "pra + vṛt",
   "bookLessons": [
    29
@@ -7758,7 +7774,7 @@
    "reciter"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Masculine nouns",
   "bookLessons": [
    29,
    32
@@ -7817,7 +7833,7 @@
    "sends"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Verbs",
   "root": "pra + iṣ",
   "bookLessons": [
    20
@@ -7852,7 +7868,7 @@
    "fruitful"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Adjectives",
   "genders": [
    "m",
    "f",
@@ -7873,7 +7889,7 @@
    "axe"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Masculine nouns",
   "bookLessons": [
    27
   ],
@@ -7953,7 +7969,7 @@
    "thirst"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Feminine nouns",
   "bookLessons": [
    18
   ],
@@ -8009,7 +8025,7 @@
    "father"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Masculine nouns",
   "bookLessons": [
    28
   ],
@@ -8068,7 +8084,7 @@
    "is dear"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Verbs",
   "root": "denom. piya",
   "bookLessons": [
    32
@@ -8085,7 +8101,7 @@
    "pond"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Feminine nouns",
   "bookLessons": [
    20
   ],
@@ -8102,7 +8118,7 @@
    "looks after"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Verbs",
   "root": "puṣ",
   "bookLessons": [
    18
@@ -8119,7 +8135,7 @@
    "book"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Neuter nouns",
   "bookLessons": [
    31
   ],
@@ -8135,7 +8151,7 @@
    "ancient"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Adjectives",
   "genders": [
    "m",
    "f",
@@ -8205,7 +8221,7 @@
    "again"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Indeclinables",
   "kind": "indeclinable",
   "bookLessons": [
    20
@@ -8240,7 +8256,7 @@
    "fortunate"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Adjectives",
   "genders": [
    "m",
    "f",
@@ -8350,7 +8366,7 @@
    "children and wife"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Masculine nouns",
   "bookLessons": [
    29
   ],
@@ -8384,7 +8400,7 @@
    "queen"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Feminine nouns",
   "bookLessons": [
    20,
    21,
@@ -8402,7 +8418,7 @@
    "rope"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Feminine nouns",
   "bookLessons": [
    24
   ],
@@ -8441,7 +8457,7 @@
    "taste"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Neuter nouns",
   "bookLessons": [
    22,
    25
@@ -8458,7 +8474,7 @@
    "heap"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Masculine nouns",
   "bookLessons": [
    25
   ],
@@ -8474,7 +8490,7 @@
    "ray"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Feminine nouns",
   "bookLessons": [
    20
   ],
@@ -8509,7 +8525,7 @@
    "night"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Feminine nouns",
   "bookLessons": [
    20
   ],
@@ -8525,7 +8541,7 @@
    "sun"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Masculine nouns",
   "bookLessons": [
    25,
    32
@@ -8635,7 +8651,7 @@
    "all"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Adjectives",
   "genders": [
    "m",
    "f",
@@ -8658,7 +8674,7 @@
    "all knowing one"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Masculine nouns",
   "variants": [
    "sabaññū"
   ],
@@ -8677,7 +8693,7 @@
    "assembly"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Feminine nouns",
   "bookLessons": [
    18
   ],
@@ -8741,7 +8757,7 @@
    "sound"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Masculine nouns",
   "bookLessons": [
    25
   ],
@@ -8757,7 +8773,7 @@
    "faith"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Feminine nouns",
   "bookLessons": [
    18
   ],
@@ -8773,7 +8789,7 @@
    "devoted"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Adjectives",
   "genders": [
    "m",
    "f",
@@ -8836,7 +8852,7 @@
    "enjoys"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Verbs",
   "root": "svad",
   "bookLessons": [
    25
@@ -8940,7 +8956,7 @@
    "entire"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Adjectives",
   "genders": [
    "m",
    "f",
@@ -8980,7 +8996,7 @@
    "branch"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Feminine nouns",
   "bookLessons": [
    18
   ],
@@ -8996,7 +9012,7 @@
    "female friend"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Feminine nouns",
   "bookLessons": [
    31
   ],
@@ -9062,7 +9078,7 @@
    "hall"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Feminine nouns",
   "bookLessons": [
    18
   ],
@@ -9078,7 +9094,7 @@
    "converses"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Verbs",
   "root": "saṃ + lap",
   "bookLessons": [
    18
@@ -9115,7 +9131,7 @@
    "comforts"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Verbs",
   "root": "saṃ + ā + śvas",
   "bookLessons": [
    25,
@@ -9159,7 +9175,7 @@
    "husband"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Masculine nouns",
   "bookLessons": [
    26
   ],
@@ -9176,7 +9192,7 @@
    "succeeds"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Verbs",
   "root": "saṃ + ṛdh",
   "bookLessons": [
    29,
@@ -9195,7 +9211,7 @@
    "right"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Indeclinables",
   "kind": "indeclinable",
   "bookLessons": [
    22,
@@ -9213,7 +9229,7 @@
    "broom"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Feminine nouns",
   "variants": [
    "sammajjani"
   ],
@@ -9232,7 +9248,7 @@
    "sweeps"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Verbs",
   "root": "saṃ + mṛj",
   "bookLessons": [
    24
@@ -9249,7 +9265,7 @@
    "mixes"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Verbs",
   "root": "saṃ + denom. miśra",
   "bookLessons": [
    29
@@ -9275,6 +9291,22 @@
   ],
   "introduced": 7,
   "source": "lesson"
+ },
+ {
+  "id": "saññā",
+  "lemma": "saññā",
+  "pos": "noun",
+  "gender": "f",
+  "meaning": [
+   "perception"
+  ],
+  "lessons": [],
+  "group": "Feminine nouns",
+  "bookLessons": [
+   29
+  ],
+  "introduced": 29,
+  "source": "book"
  },
  {
   "id": "sannipatati",
@@ -9327,7 +9359,7 @@
    "ghee"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Neuter nouns",
   "bookLessons": [
    29
   ],
@@ -9377,7 +9409,7 @@
    "charioteer"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Masculine nouns",
   "bookLessons": [
    26
   ],
@@ -9393,7 +9425,7 @@
    "mother-in-law"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Feminine nouns",
   "bookLessons": [
    24,
    27
@@ -9426,7 +9458,7 @@
    "mindful"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Adjectives",
   "genders": [
    "m",
    "f",
@@ -9447,7 +9479,7 @@
    "thigh"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Neuter nouns",
   "bookLessons": [
    29
   ],
@@ -9463,7 +9495,7 @@
    "teacher"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Masculine nouns",
   "bookLessons": [
    28
   ],
@@ -9480,7 +9512,7 @@
    "enemy"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Masculine nouns",
   "bookLessons": [
    27,
    29
@@ -9538,7 +9570,7 @@
    "banker"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Masculine nouns",
   "variants": [
    "seṭṭhi"
   ],
@@ -9557,7 +9589,7 @@
    "bridge"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Masculine nouns",
   "bookLessons": [
    27
   ],
@@ -9610,7 +9642,7 @@
    "fast"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Adverbs",
   "kind": "adverb",
   "bookLessons": [
    19
@@ -9645,7 +9677,7 @@
    "peacock"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Masculine nouns",
   "bookLessons": [
    26
   ],
@@ -9680,7 +9712,7 @@
    "virtuous"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Adjectives",
   "genders": [
    "m",
    "f",
@@ -9702,7 +9734,7 @@
    "ocean"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Masculine nouns",
   "bookLessons": [
    27,
    28
@@ -9719,7 +9751,7 @@
    "arts and science"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Neuter nouns",
   "bookLessons": [
    23,
    29,
@@ -9755,7 +9787,7 @@
    "pupil"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Masculine nouns",
   "bookLessons": [
    29
   ],
@@ -9854,7 +9886,7 @@
    "attentive"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Adjectives",
   "genders": [
    "m",
    "f",
@@ -9875,7 +9907,7 @@
    "listener"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Masculine nouns",
   "bookLessons": [
    28
   ],
@@ -9937,6 +9969,22 @@
   "source": "book"
  },
  {
+  "id": "sukha",
+  "lemma": "sukha",
+  "pos": "noun",
+  "gender": "n",
+  "meaning": [
+   "happiness"
+  ],
+  "lessons": [],
+  "group": "Neuter nouns",
+  "bookLessons": [
+   31
+  ],
+  "introduced": 31,
+  "source": "book"
+ },
+ {
   "id": "sukhaṃ",
   "lemma": "sukhaṃ",
   "pos": "other",
@@ -9945,7 +9993,7 @@
    "happily"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Adverbs",
   "kind": "adverb",
   "bookLessons": [
    18,
@@ -9967,7 +10015,7 @@
    "happy person"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Masculine nouns",
   "bookLessons": [
    26
   ],
@@ -10057,7 +10105,7 @@
    "liquor"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Feminine nouns",
   "bookLessons": [
    18,
    22
@@ -10090,7 +10138,7 @@
    "young one"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Masculine nouns",
   "bookLessons": [
    27
   ],
@@ -10140,7 +10188,7 @@
    "then"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Adverbs",
   "kind": "adverb",
   "bookLessons": [
    32
@@ -10157,7 +10205,7 @@
    "raw rice"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Neuter nouns",
   "bookLessons": [
    22
   ],
@@ -10216,7 +10264,7 @@
    "tree"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Masculine nouns",
   "bookLessons": [
    27
   ],
@@ -10232,7 +10280,7 @@
    "young woman"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Feminine nouns",
   "variants": [
    "taruṇi"
   ],
@@ -10251,7 +10299,7 @@
    "therefore"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Adverbs",
   "kind": "adverb",
   "bookLessons": [
    32
@@ -10268,7 +10316,7 @@
    "thus"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Adverbs",
   "kind": "adverb",
   "bookLessons": [
    22,
@@ -10306,7 +10354,7 @@
    "therefore"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Adverbs",
   "kind": "adverb",
   "bookLessons": [
    32
@@ -10323,7 +10371,7 @@
    "there"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Adverbs",
   "kind": "adverb",
   "bookLessons": [
    32
@@ -10340,7 +10388,7 @@
    "there"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Adverbs",
   "kind": "adverb",
   "bookLessons": [
    25,
@@ -10360,7 +10408,7 @@
    "until"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Adverbs",
   "kind": "adverb",
   "bookLessons": [
    32
@@ -10377,7 +10425,7 @@
    "oil"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Neuter nouns",
   "bookLessons": [
    21
   ],
@@ -10394,7 +10442,7 @@
    "shuts"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Verbs",
   "root": "sthag",
   "bookLessons": [
    24
@@ -10430,7 +10478,7 @@
    "a little"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Adjectives",
   "genders": [
    "m",
    "f",
@@ -10469,7 +10517,7 @@
    "bank"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Neuter nouns",
   "bookLessons": [
    20,
    21,
@@ -10591,7 +10639,7 @@
    "sugar cane"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Masculine nouns",
   "bookLessons": [
    27
   ],
@@ -10608,7 +10656,7 @@
    "sea"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Masculine nouns",
   "bookLessons": [
    25
   ],
@@ -10710,7 +10758,7 @@
    "smeared"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Adjectives",
   "genders": [
    "m",
    "f",
@@ -10731,7 +10779,7 @@
    "simile"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Feminine nouns",
   "bookLessons": [
    29
   ],
@@ -10840,7 +10888,7 @@
    "reptile"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Masculine nouns",
   "bookLessons": [
    30
   ],
@@ -10966,7 +11014,7 @@
    "or"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Indeclinables",
   "kind": "indeclinable",
   "bookLessons": [
    20,
@@ -10984,7 +11032,7 @@
    "teaches"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Verbs",
   "root": "vac",
   "bookLessons": [
    29
@@ -11001,7 +11049,7 @@
    "generous one"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Masculine nouns",
   "bookLessons": [
    27,
    28
@@ -11018,7 +11066,7 @@
    "carpenter"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Masculine nouns",
   "bookLessons": [
    26,
    28
@@ -11036,7 +11084,7 @@
    "increases"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Verbs",
   "root": "vṛdh",
   "bookLessons": [
    29
@@ -11054,7 +11102,7 @@
    "daughter-in-law"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Feminine nouns",
   "variants": [
    "vadhū"
   ],
@@ -11073,7 +11121,7 @@
    "sand"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Feminine nouns",
   "bookLessons": [
    18
   ],
@@ -11089,7 +11137,7 @@
    "anthill"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Masculine nouns",
   "genders": [
    "m",
    "n"
@@ -11185,7 +11233,7 @@
    "woman"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Feminine nouns",
   "bookLessons": [
    18,
    19,
@@ -11204,7 +11252,7 @@
    "colourful"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Adjectives",
   "genders": [
    "m",
    "f",
@@ -11250,7 +11298,7 @@
    "tank"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Feminine nouns",
   "bookLessons": [
    20,
    32
@@ -11283,7 +11331,7 @@
    "river"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Neuter nouns",
   "bookLessons": [
    29
   ],
@@ -11327,7 +11375,7 @@
    "wealth"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Neuter nouns",
   "bookLessons": [
    29
   ],
@@ -11343,7 +11391,7 @@
    "wind"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Masculine nouns",
   "bookLessons": [
    29
   ],
@@ -11378,7 +11426,7 @@
    "estate"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Neuter nouns",
   "bookLessons": [
    29
   ],
@@ -11394,7 +11442,7 @@
    "speaker"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Masculine nouns",
   "bookLessons": [
    28
   ],
@@ -11412,7 +11460,7 @@
    "tries"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Verbs",
   "root": "vi + ā + yam",
   "bookLessons": [
    18
@@ -11429,7 +11477,7 @@
    "speed"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Adjectives",
   "genders": [
    "m",
    "f",
@@ -11468,7 +11516,7 @@
    "bamboo"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Masculine nouns",
   "bookLessons": [
    27
   ],
@@ -11484,7 +11532,7 @@
    "the Bamboo Grove (a monastery)"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Neuter nouns",
   "bookLessons": [
    31
   ],
@@ -11517,7 +11565,7 @@
    "wraps"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Verbs",
   "root": "veṣṭ",
   "bookLessons": [
    20
@@ -11534,7 +11582,7 @@
    "distributes"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Verbs",
   "root": "vi + bhaj",
   "bookLessons": [
    24,
@@ -11552,7 +11600,7 @@
    "wise man"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Masculine nouns",
   "bookLessons": [
    27
   ],
@@ -11612,7 +11660,7 @@
    "harasses"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Verbs",
   "root": "vi + hīḍ",
   "bookLessons": [
    20
@@ -11629,7 +11677,7 @@
    "paddy"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Masculine nouns",
   "bookLessons": [
    25
   ],
@@ -11646,7 +11694,7 @@
    "harms"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Verbs",
   "root": "vi + hiṃs",
   "bookLessons": [
    24
@@ -11688,7 +11736,7 @@
    "lightning"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Feminine nouns",
   "bookLessons": [
    24
   ],
@@ -11727,7 +11775,7 @@
    "experiences"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Verbs",
   "root": "vid",
   "bookLessons": [
    18
@@ -11744,7 +11792,7 @@
    "disciplinarian"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Masculine nouns",
   "bookLessons": [
    28
   ],
@@ -11761,7 +11809,7 @@
    "knowledgeable man"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Masculine nouns",
   "bookLessons": [
    28
   ],
@@ -11778,7 +11826,7 @@
    "wise man"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Masculine nouns",
   "bookLessons": [
    27,
    31
@@ -11795,7 +11843,7 @@
    "scatters"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Verbs",
   "root": "vi + pra + kṛ",
   "bookLessons": [
    29
@@ -11817,7 +11865,7 @@
    "twenty"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Numbers",
   "kind": "numeral",
   "bookLessons": [
    21
@@ -11834,7 +11882,7 @@
    "spends"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Verbs",
   "root": "vi + sṛj",
   "bookLessons": [
    20
@@ -11895,7 +11943,7 @@
    "sickness"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Masculine nouns",
   "bookLessons": [
    25
   ],
@@ -11911,7 +11959,7 @@
    "explains"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Verbs",
   "root": "vi + ā + kṛ",
   "bookLessons": [
    20
@@ -11997,7 +12045,7 @@
    "when"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Adverbs",
   "kind": "adverb",
   "bookLessons": [
    32
@@ -12032,7 +12080,7 @@
    "gruel"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Feminine nouns",
   "bookLessons": [
    24,
    32
@@ -12049,7 +12097,7 @@
    "famous"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Adjectives",
   "genders": [
    "m",
    "f",
@@ -12070,7 +12118,7 @@
    "because"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Adverbs",
   "kind": "adverb",
   "bookLessons": [
    32
@@ -12087,7 +12135,7 @@
    "in which manner"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Adverbs",
   "kind": "adverb",
   "bookLessons": [
    32
@@ -12104,7 +12152,7 @@
    "since"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Adverbs",
   "kind": "adverb",
   "bookLessons": [
    32
@@ -12121,7 +12169,7 @@
    "where"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Adverbs",
   "kind": "adverb",
   "bookLessons": [
    32
@@ -12138,7 +12186,7 @@
    "where"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Adverbs",
   "kind": "adverb",
   "bookLessons": [
    32
@@ -12155,7 +12203,7 @@
    "walking stick"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Feminine nouns",
   "bookLessons": [
    20
   ],
@@ -12171,7 +12219,7 @@
    "how far"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Adverbs",
   "kind": "adverb",
   "bookLessons": [
    32
@@ -12190,7 +12238,7 @@
    "he who"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Pronouns",
   "kind": "pronoun",
   "bookLessons": [
    32
@@ -12207,7 +12255,7 @@
    "young woman"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Feminine nouns",
   "bookLessons": [
    20,
    21,

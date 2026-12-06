@@ -1,0 +1,63 @@
+{
+  "root": {
+    "id": "root", "label": "Noun classes & adjectives", "sub": "-i · -ī · -u · -ū · -ar · -vantu",
+    "detail": "<p>Chapter 5 completes the noun system: every stem vowel, the neuter forms, the agent and family nouns, and the “having” adjectives.</p>",
+    "children": [
+      {
+        "id": "m-i", "label": "Masculine -i", "sub": "aggi · muni · pati", "lesson": "l25",
+        "detail": "<p>Short <em>-i</em> in the singular, long <em>-ī</em> in the plural: <em>aggi, agginā, aggīhi</em>.</p>",
+        "children": [
+          { "id": "m-i-sing", "label": "Singular", "sub": "-iṃ · -inā · -ino/-issa · -imhi", "detail": "<p><em>Aggiṃ, agginā, aggino / aggissa, aggimhi</em>.</p>" },
+          { "id": "m-i-plu", "label": "Plural", "sub": "-ī/-ayo · -īhi · -īnaṃ · -īsu", "detail": "<p><em>Aggī / aggayo, aggīhi, aggīnaṃ, aggīsu</em>.</p>" }
+        ]
+      },
+      {
+        "id": "m-ii", "label": "Masculine -ī", "sub": "pakkhī · hatthī · seṭṭhī", "lesson": "l26",
+        "detail": "<p>Like <em>aggi</em> except the nominative, accusative and one locative.</p>",
+        "children": [
+          { "id": "m-ii-acc", "label": "Accusative", "sub": "-inaṃ / -iṃ", "detail": "<p><em>Pakkhinaṃ, pakkhiṃ</em>.</p>" },
+          { "id": "m-ii-loc", "label": "Locative", "sub": "-ini extra", "detail": "<p><em>Pakkhini</em> besides <em>pakkhimhi</em>.</p>" }
+        ]
+      },
+      {
+        "id": "m-u", "label": "Masculine -u / -ū", "sub": "garu · bhikkhu · vidū", "lesson": "l27",
+        "detail": "<p>The -u nouns copy the -i nouns, with <em>-u</em> for <em>-i</em>.</p>",
+        "children": [
+          { "id": "m-u-plu", "label": "Plural", "sub": "-ū/-avo", "detail": "<p><em>Garū / garavo</em>; for <em>vidū</em>: <em>vidū / viduno</em>.</p>" }
+        ]
+      },
+      {
+        "id": "agent", "label": "Agent & family", "sub": "satthā · pitā · mātā", "lesson": "l28",
+        "detail": "<p>Two bases, <em>-u</em> and <em>-ar</em>: <em>satthāraṃ</em>, but <em>satthu</em> for “of / to”.</p>",
+        "children": [
+          { "id": "ag-doer", "label": "Doers", "sub": "kattu · dātu · netu · jetu", "detail": "<p>The one who does: <em>kattā, dātā, netā, jetā</em>.</p>" },
+          { "id": "ag-fam", "label": "Family", "sub": "pitu · bhātu · dhītu · mātu", "detail": "<p>Father, brother, daughter, mother.</p>" }
+        ]
+      },
+      {
+        "id": "neut", "label": "Neuter -i / -u", "sub": "aṭṭhi · cakkhu", "lesson": "l29",
+        "detail": "<p>Neuter differs from masculine only in the nominative, vocative and accusative.</p>",
+        "children": [
+          { "id": "ne-plu", "label": "Plural", "sub": "-īni · -ūni", "detail": "<p><em>Aṭṭhīni, cakkhūni</em>.</p>" }
+        ]
+      },
+      {
+        "id": "adj", "label": "Adjectives “having …”", "sub": "-vantu · -mantu", "lesson": "l30",
+        "detail": "<p><em>Guṇavantu, cakkhumantu</em>: three genders.</p>",
+        "children": [
+          { "id": "adj-m", "label": "Masculine", "sub": "-vā · -vanto", "detail": "<p>Like the present participle in <em>-nta</em>.</p>" },
+          { "id": "adj-f", "label": "Feminine", "sub": "-vatī · -matī", "detail": "<p>Declined like <em>nadī</em>.</p>" },
+          { "id": "adj-n", "label": "Neuter", "sub": "-vantaṃ · -vantāni", "detail": "<p>Nominative and accusative only differ.</p>" }
+        ]
+      }
+    ]
+  },
+  "links": [
+    { "from": "m-i", "to": "m-ii", "label": "same set, small differences" },
+    { "from": "m-i", "to": "m-u", "label": "i ↔ u" },
+    { "from": "m-i", "to": "neut", "label": "neuter changes 3 cases" },
+    { "from": "adj-m", "to": "agent", "label": "-ā / -anto in the nominative" },
+    { "from": "adj-f", "to": "m-ii", "label": "-ī class" },
+    { "from": "ne-plu", "to": "m-i-plu", "label": "-īni vs -ī / -ayo" }
+  ]
+}
