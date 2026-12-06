@@ -130,6 +130,13 @@
         "sahāyaka"
       ],
       "fix": "The end list prints 'sahāya (ka)'; Lesson 1 teaches both sahāya and sahāyaka."
+    },
+    "setu": {
+      "code": "m",
+      "genders": [
+        "m"
+      ],
+      "fix": "The end list marks setu neuter; Lesson 27 lists it with masculine nouns in -u."
     }
   },
   "additions": [

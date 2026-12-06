@@ -130,11 +130,11 @@ test('variant spellings find the word', () => {
   assert.equal(top('khaṇati').lemma, 'khaṇati');
 });
 
-test('words whose class is taught later are not given -a endings', () => {
-  const rows = index.rowsById.get('aggi');
-  assert.deepEqual(rows.map((r) => r.form), ['aggi']);
+test('nouns of other patterns are never given -a endings', () => {
   assert.ok(!index.byForm.has('aggio'));
-  assert.deepEqual(index.rowsById.get('kaññā').map((r) => r.form), ['kaññā']);
+  assert.ok(index.rowsById.get('aggi').every((r) => r.classId === 'i-m'));
+  assert.ok(index.rowsById.get('kaññā').every((r) => r.classId === 'ā-f'));
+  assert.deepEqual(index.rowsById.get('pabhāte').map((r) => r.form), ['pabhāte'], 'an adverb in form: no table');
 });
 
 test('atthi: they are = santi', () => {

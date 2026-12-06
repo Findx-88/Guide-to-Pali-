@@ -6494,14 +6494,15 @@
   {
    "lemma": "setu",
    "variants": [],
-   "code": "n",
+   "code": "m",
    "pos": "noun",
    "genders": [
-    "n"
+    "m"
    ],
    "meaning": [
     "bridge"
    ],
+   "fix": "The end list marks setu neuter; Lesson 27 lists it with masculine nouns in -u.",
    "lessons": [
     27
    ],

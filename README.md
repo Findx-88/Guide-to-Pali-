@@ -31,7 +31,7 @@ Learn to read Pāli in a few calm minutes a day. Google sign-in, saved progress 
 
 ## How the vocabulary search stays correct
 
-`content/lexicon.json` is **generated** from the vocabulary in the lesson files (`npm run content:build`), so there is one copy of every word. All forms are produced by `js/engine/morph.js` from the endings the Primer teaches (including `-ebhi` and the locative `-mhi`) and are covered by `tests/morph.test.mjs`. Facts that cannot be guessed (which nouns are neuter, irregular gerunds such as `gantvā`, `disvā`) live in `content/lexicon-overrides.json`.
+`content/lexicon.json` is **generated** from the vocabulary in the lesson files (`npm run content:build`), so there is one copy of every word. All forms are produced by `js/engine/morph.js`. Noun and adjective endings for every pattern the Primer teaches (Lessons 1–30: -a, -ā, -i, -ī, -u, -ū, agent and relationship nouns, -vantu/-mantu in three genders) are copied from the book's tables into `js/engine/paradigms.js`; `tests/paradigms.test.mjs` checks each table cell by cell. Facts that cannot be guessed (which nouns are neuter, which -u nouns are agent nouns like `satthu`, irregular gerunds such as `gantvā`, `disvā`) live in `content/lexicon-overrides.json`.
 
 **The whole book's vocabulary.** `content/vocabulary/verbs.json` and `words.json` hold every word of the Primer's *List of Verbs* and *Pāli Vocabulary* (Lessons 1–32), each tagged with the lesson that teaches it. They are generated once from the PDF:
 

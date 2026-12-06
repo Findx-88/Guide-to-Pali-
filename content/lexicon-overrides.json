@@ -23,5 +23,14 @@
     { "pali": "nisīdati", "english": ["sits"], "lesson": 1 },
     { "pali": "vasati", "english": ["lives", "dwells"], "lesson": 1 },
     { "pali": "āvāṭa", "english": ["pit"], "lesson": 2 }
-  ]
+  ],
+  "_nounClass": "Nouns whose pattern the ending cannot tell (Lesson 28 agent and relationship nouns; Bhagavā). Pattern ids are in js/engine/paradigms.js; base = the word the table is built on.",
+  "nounClass": {
+    "satthu": "agent", "kattu": "agent", "gantu": "agent", "sotu": "agent", "dātu": "agent", "netu": "agent",
+    "vattu": "agent", "jetu": "agent", "vinetu": "agent", "viññātu": "agent", "bhattu": "agent", "nattu": "agent", "pavattu": "agent",
+    "pitu": "rel-m", "bhātu": "rel-m",
+    "mātu": "rel-f", "dhītu": "rel-f", "duhitu": "rel-f",
+    "bhagavā": { "class": "vantu-m", "base": "Bhagavantu" },
+    "bhānumā": { "class": "vantu-m", "base": "bhānumantu" }
+  }
 }

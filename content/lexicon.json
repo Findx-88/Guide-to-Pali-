@@ -1169,7 +1169,11 @@
    32
   ],
   "introduced": 30,
-  "source": "book"
+  "source": "book",
+  "decl": {
+   "class": "vantu-m",
+   "base": "Bhagavantu"
+  }
  },
  {
   "id": "bhaginī",
@@ -1258,7 +1262,11 @@
    32
   ],
   "introduced": 30,
-  "source": "book"
+  "source": "book",
+  "decl": {
+   "class": "vantu-m",
+   "base": "bhānumantu"
+  }
  },
  {
   "id": "bhānumantu",
@@ -1366,7 +1374,8 @@
    28
   ],
   "introduced": 28,
-  "source": "book"
+  "source": "book",
+  "decl": "agent"
  },
  {
   "id": "bhātu",
@@ -1382,7 +1391,8 @@
    28
   ],
   "introduced": 28,
-  "source": "book"
+  "source": "book",
+  "decl": "rel-m"
  },
  {
   "id": "bhavati",
@@ -2318,7 +2328,8 @@
    28
   ],
   "introduced": 28,
-  "source": "book"
+  "source": "book",
+  "decl": "agent"
  },
  {
   "id": "deseti",
@@ -2568,7 +2579,8 @@
    28
   ],
   "introduced": 28,
-  "source": "book"
+  "source": "book",
+  "decl": "rel-f"
  },
  {
   "id": "dhīvara",
@@ -2734,7 +2746,8 @@
    28
   ],
   "introduced": 28,
-  "source": "book"
+  "source": "book",
+  "decl": "rel-f"
  },
  {
   "id": "dukkhaṃ",
@@ -2935,7 +2948,8 @@
    28
   ],
   "introduced": 28,
-  "source": "book"
+  "source": "book",
+  "decl": "agent"
  },
  {
   "id": "garu",
@@ -3525,7 +3539,8 @@
    28
   ],
   "introduced": 28,
-  "source": "book"
+  "source": "book",
+  "decl": "agent"
  },
  {
   "id": "jināti",
@@ -3971,7 +3986,8 @@
    28
   ],
   "introduced": 28,
-  "source": "book"
+  "source": "book",
+  "decl": "agent"
  },
  {
   "id": "kavi",
@@ -4972,7 +4988,8 @@
    28
   ],
   "introduced": 28,
-  "source": "book"
+  "source": "book",
+  "decl": "rel-f"
  },
  {
   "id": "mātula",
@@ -5427,7 +5444,8 @@
    28
   ],
   "introduced": 28,
-  "source": "book"
+  "source": "book",
+  "decl": "agent"
  },
  {
   "id": "nava",
@@ -5534,7 +5552,8 @@
    28
   ],
   "introduced": 28,
-  "source": "book"
+  "source": "book",
+  "decl": "agent"
  },
  {
   "id": "nidhi",
@@ -6858,7 +6877,8 @@
    32
   ],
   "introduced": 29,
-  "source": "book"
+  "source": "book",
+  "decl": "agent"
  },
  {
   "id": "pavisati",
@@ -7086,7 +7106,8 @@
    28
   ],
   "introduced": 28,
-  "source": "book"
+  "source": "book",
+  "decl": "rel-m"
  },
  {
   "id": "pivati",
@@ -8501,7 +8522,8 @@
    28
   ],
   "introduced": 28,
-  "source": "book"
+  "source": "book",
+  "decl": "agent"
  },
  {
   "id": "sattu",
@@ -8584,7 +8606,7 @@
   "id": "setu",
   "lemma": "setu",
   "pos": "noun",
-  "gender": "n",
+  "gender": "m",
   "meaning": [
    "bridge"
   ],
@@ -8883,7 +8905,8 @@
    28
   ],
   "introduced": 28,
-  "source": "book"
+  "source": "book",
+  "decl": "agent"
  },
  {
   "id": "sugata",
@@ -10273,7 +10296,8 @@
    28
   ],
   "introduced": 28,
-  "source": "book"
+  "source": "book",
+  "decl": "agent"
  },
  {
   "id": "vāyamati",
@@ -10588,7 +10612,8 @@
    28
   ],
   "introduced": 28,
-  "source": "book"
+  "source": "book",
+  "decl": "agent"
  },
  {
   "id": "viññātu",
@@ -10604,7 +10629,8 @@
    28
   ],
   "introduced": 28,
-  "source": "book"
+  "source": "book",
+  "decl": "agent"
  },
  {
   "id": "viññū",

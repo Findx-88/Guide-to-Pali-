@@ -6,7 +6,7 @@ import { icon } from '../ui/icons.js';
 import { speakBtn } from '../ui/blocks.js';
 import { attachPali } from '../keyboard/pali-input.js';
 import { stripMarks, canonical } from '../keyboard/map.js';
-import { CASES, CASE_BY_ID, NUMBER_NAME, VERB_ROWS, nounForms, verbForms, buildIndex, search, describe, declinable } from '../engine/morph.js';
+import { CASES, CASE_BY_ID, NUMBER_NAME, GENDER_NAME, VERB_ROWS, PARADIGMS, decline, declensions, verbForms, buildIndex, search, describe, declinable } from '../engine/morph.js';
 
 const POS_LABEL = { noun: 'noun', verb: 'verb', adj: 'adjective', other: 'word' };
 const GENDER_LABEL = { m: 'masculine', f: 'feminine', n: 'neuter' };
@@ -122,8 +122,20 @@ export default async function vocab({ q = '' } = {}) {
       names.length > 1 ? h('small.muted', {}, ' (several readings are possible; context decides)') : null)));
   }
 
+  /** The word's tables (one per gender for adjectives), each with the forms the search matched. */
+  function tablesOf(r) {
+    const hits = r.matches.filter((m) => m.via === 'form');
+    return declensions(r.entry).map((d) => {
+      const t = decline(d.lemma, d.classId);
+      const isHit = (c, n, form) => hits.some((m) => m.row.case === c && m.row.number === n && m.row.form === form && m.row.gender === d.gender && m.row.classId === d.classId);
+      const hit = CASES.some((c) => ['sg', 'pl'].some((n) => t[c.id][n].some((f) => isHit(c.id, n, f.form))));
+      return { ...d, t, isHit, hit };
+    });
+  }
+
   function focusLine(e, focus) {
-    const t = nounForms(e.lemma, e.gender || 'm')[focus.case];
+    const tables = tablesOf({ entry: e, matches: [] });
+    const t = tables[0].t[focus.case];
     const parts = ['sg', 'pl'].filter((n) => !focus.number || focus.number === n).map((n) => h('span', {}, h('small', {}, `${NUMBER_NAME[n]} `), h('span.pali', {}, t[n].map((f) => f.form).join(' / '))));
     return h('p.vfocus', {}, h('strong', {}, CASE_BY_ID[focus.case].name), ': ', parts.flatMap((p, i) => (i ? [' · ', p] : [p])));
   }
@@ -138,22 +150,40 @@ export default async function vocab({ q = '' } = {}) {
       e.root ? h('p.small.muted', {}, 'Root (in Sanskrit): ', h('span.pali', {}, e.root)) : null,
       e.note ? h('p.small.muted', {}, e.note) : null,
       declinable(e) ? nounTable(e, r) : e.pos === 'verb' ? verbTable(e, hits)
-        : e.pos === 'noun' || e.pos === 'adj' ? h('p.small.muted', {}, `Its table of case forms is coming soon${e.introduced ? ` (the book teaches it in Lesson ${roman[e.introduced] || e.introduced})` : ''}.`) : null,
+        : null,
       examples(e));
     return body;
   }
 
   function nounTable(e, r) {
-    const t = nounForms(e.lemma, e.gender || 'm');
-    const hit = (c, n, f) => r.matches.some((m) => m.via === 'form' && m.row.case === c && m.row.number === n && m.row.form === f);
-    const tbl = h('div.tbl-wrap', {}, h('table.tbl.forms', {},
-      h('caption', {}, `${e.lemma} — ${e.meaning[0]} (${e.gender === 'n' ? 'neuter' : 'masculine'} in -a)`),
-      h('thead', {}, h('tr', {}, h('th', {}, 'Case'), h('th', {}, 'Singular'), h('th', {}, 'Plural'))),
-      h('tbody', {}, CASES.map((c) => h('tr', { class: r.focus.case === c.id ? 'focus-row' : '' },
-        h('td', {}, h('strong', {}, c.name), h('small', {}, `${c.job} · L${c.lesson}`)),
-        ...['sg', 'pl'].map((n) => h('td', {}, t[c.id][n].map((f, i) => h('span', { class: 'form' + (hit(c.id, n, f.form) ? ' hit' : '') + (f.archaic ? ' archaic' : ''), title: f.archaic ? 'archaic alternative' : '' }, f.form, i < t[c.id][n].length - 1 ? ' / ' : '')))))))));
-    const wrap = h('div', {}, tbl);
-    if (e.pos === 'adj') wrap.append(h('p.small.muted', {}, `As an adjective it agrees with its noun. Neuter: ${nounForms(e.lemma, 'n').nom.sg[0].form} (nom./acc. sg.), ${nounForms(e.lemma, 'n').nom.pl[0].form} (pl.).`));
+    const tables = tablesOf(r);
+    let shown = Math.max(0, tables.findIndex((x) => x.hit));          // open the table of the form that was searched
+    const holder = h('div');
+    const one = (x) => {
+      const p = PARADIGMS[x.classId];
+      const model = x.lemma.toLowerCase() === p.like.toLowerCase() ? 'the book’s model word' : `declined like ${p.like}`;
+      return h('div.tbl-wrap', {}, h('table.tbl.forms', {},
+        h('caption', {}, `${x.lemma} — ${e.meaning[0]} · ${p.label}, ${model} (Lesson ${roman[p.lesson] || p.lesson})`),
+        h('thead', {}, h('tr', {}, h('th', {}, 'Case'), h('th', {}, 'Singular'), h('th', {}, 'Plural'))),
+        h('tbody', {}, CASES.map((c) => h('tr', { class: r.focus.case === c.id ? 'focus-row' : '' },
+          h('td', {}, h('strong', {}, c.name), h('small', {}, c.job)),
+          ...['sg', 'pl'].map((n) => h('td', {}, x.t[c.id][n].map((f, i) => h('span', { class: 'form' + (x.isHit(c.id, n, f.form) ? ' hit' : '') + (f.archaic ? ' archaic' : ''), title: f.archaic ? 'older form' : '' }, f.form, i < x.t[c.id][n].length - 1 ? ' / ' : '')))))))));
+    };
+    const paint = () => clear(holder).append(one(tables[shown]));
+    const wrap = h('div', {});
+    if (tables.length > 1) {
+      const sameGender = (x) => tables.filter((y) => y.gender === x.gender).length > 1;
+      const tabs = h('div.fchips.vgender', { role: 'tablist', 'aria-label': 'Gender' }, tables.map((x, i) => {
+        const b = h('button.fchip', { type: 'button', role: 'tab', 'aria-selected': String(i === shown), 'aria-pressed': String(i === shown),
+          onclick: () => { shown = i; [...tabs.children].forEach((c, j) => { c.setAttribute('aria-pressed', String(j === i)); c.setAttribute('aria-selected', String(j === i)); }); paint(); } },
+        GENDER_NAME[x.gender][0].toUpperCase() + GENDER_NAME[x.gender].slice(1), sameGender(x) ? ` · ${x.lemma}` : '');
+        return b;
+      }));
+      wrap.append(tabs);
+      if (e.pos === 'adj') wrap.append(h('p.small.muted', {}, 'An adjective takes the gender, number and case of the noun it describes.'));
+    }
+    paint();
+    wrap.append(holder);
     return wrap;
   }
 
@@ -187,7 +217,7 @@ export default async function vocab({ q = '' } = {}) {
     h('div.vsearch', {}, h('div.vsearch-box', {}, icon('book', 20), input, clearBtn)),
     h('div.vfilters', {}, posChips,
       h('div.vfilter-row', {}, h('span.small.muted', {}, 'Highlight case:'), caseChips), lessonSel,
-      h('p.vhint.small.muted', {}, 'Try: ', ...['narasmiṃ', 'gantvā', 'man', 'nara locative', 'phalāni'].flatMap((x, i) => [i ? ' · ' : '', h('button.link', { type: 'button', onclick: () => { input.value = x; state.text = x; clearBtn.hidden = false; run(); } }, x)]))),
+      h('p.vhint.small.muted', {}, 'Try: ', ...['narasmiṃ', 'gantvā', 'man', 'nara locative', 'kaññāyo', 'pitaraṃ', 'guṇavatī'].flatMap((x, i) => [i ? ' · ' : '', h('button.link', { type: 'button', onclick: () => { input.value = x; state.text = x; clearBtn.hidden = false; run(); } }, x)]))),
     summary, results, await alphabet());
   paintChips();
   run();

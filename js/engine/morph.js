@@ -1,8 +1,12 @@
 // Pāli morphology for the vocabulary search. Pure functions (no DOM) so every rule is unit-tested.
-//   • nounForms(): all eight cases × singular/plural for masculine and neuter nouns in -a (the Primer's paradigm)
+//   • declensions()/decline(): all eight cases × singular/plural for every noun pattern of the Primer (Lessons 1–30),
+//     adjectives in all three genders
 //   • verbForms(): present 3rd person, gerund, infinitive, present participle
 //   • buildIndex()/search(): find a word by lemma, English meaning, OR any inflected form
 import { stripMarks, canonical } from '../keyboard/map.js';
+import { PARADIGMS, classFor } from './paradigms.js';
+
+export { PARADIGMS, classFor };
 
 export const CASES = [
   { id: 'nom', name: 'Nominative',   abbr: 'Nom.', lesson: 1, job: 'subject — who does it' },
@@ -16,40 +20,53 @@ export const CASES = [
 ];
 export const CASE_BY_ID = Object.fromEntries(CASES.map((c) => [c.id, c]));
 export const NUMBER_NAME = { sg: 'singular', pl: 'plural' };
-
-// Endings are added to the stem without its final "a" (nara → nar + o). `*` marks an archaic alternative.
-const M_ENDINGS = {
-  nom: { sg: ['o'], pl: ['ā'] },
-  voc: { sg: ['a'], pl: ['ā'] },
-  acc: { sg: ['aṃ'], pl: ['e'] },
-  ins: { sg: ['ena'], pl: ['ehi', 'ebhi*'] },
-  abl: { sg: ['ā', 'amhā', 'asmā'], pl: ['ehi', 'ebhi*'] },
-  dat: { sg: ['āya', 'assa'], pl: ['ānaṃ'] },
-  gen: { sg: ['assa'], pl: ['ānaṃ'] },
-  loc: { sg: ['e', 'amhi', 'asmiṃ'], pl: ['esu'] },
-};
-// Neuter nouns differ only in Nominative, Vocative and Accusative (as taught in Lesson VIII).
-const N_OVERRIDES = {
-  nom: { sg: ['aṃ'], pl: ['āni'] },
-  voc: { sg: ['aṃ'], pl: ['āni'] },
-  acc: { sg: ['aṃ'], pl: ['āni'] },
-};
+export const GENDER_NAME = { m: 'masculine', f: 'feminine', n: 'neuter' };
 
 const caseOrder = CASES.map((c) => c.id);
 const entry = (form, archaic = false) => ({ form, archaic });
 
-/** @returns {{[case:string]: {sg: {form:string, archaic:boolean}[], pl: {form:string, archaic:boolean}[]}}} */
-export function nounForms(lemma, gender = 'm') {
-  const stem = lemma.replace(/a$/, '');
+/** Decline a word by one of the book's patterns (js/engine/paradigms.js). `*` in a pattern marks an older form. */
+export function decline(lemma, classId) {
+  const p = PARADIGMS[classId];
+  if (!p) return null;
+  const stem = lemma.endsWith(p.cut) ? lemma.slice(0, lemma.length - p.cut.length) : lemma;
   const out = {};
   for (const c of caseOrder) {
     out[c] = {};
-    for (const n of ['sg', 'pl']) {
-      const endings = (gender === 'n' && N_OVERRIDES[c]?.[n]) || M_ENDINGS[c][n];
-      out[c][n] = endings.map((e) => (e.endsWith('*') ? entry(stem + e.slice(0, -1), true) : entry(stem + e)));
-    }
+    for (const n of ['sg', 'pl']) out[c][n] = p.table[c][n].map((e) => (e.endsWith('*') ? entry(stem + e.slice(0, -1), true) : entry(stem + e)));
   }
   return out;
+}
+
+/** @returns {{[case:string]: {sg: {form:string, archaic:boolean}[], pl: {form:string, archaic:boolean}[]}} | null} */
+export function nounForms(lemma, gender = 'm', classId = classFor(lemma, gender)) {
+  return classId ? decline(lemma, classId) : null;
+}
+
+/**
+ * Every table a word has: one per gender for adjectives, one for most nouns.
+ * Returns [{ gender, classId, lemma }] — `lemma` is the word the table is built on (guṇavatī for the feminine of guṇavantu).
+ * `e.decl` (from content/lexicon-overrides.json "nounClass") names the pattern when the ending alone cannot tell
+ * (agent and relationship nouns in -u, Bhagavā …).
+ */
+export function declensions(e) {
+  if (e.pos !== 'noun' && e.pos !== 'adj') return [];
+  if (e.decl) {
+    const d = typeof e.decl === 'string' ? { class: e.decl } : e.decl;
+    return [{ gender: PARADIGMS[d.class].gender, classId: d.class, lemma: d.base || e.lemma }];
+  }
+  const lemma = e.lemma;
+  if (e.pos === 'adj') {
+    if (/[vm]antu$/.test(lemma)) {
+      const stem = lemma.slice(0, -4);                              // guṇav
+      return [{ gender: 'm', classId: 'vantu-m', lemma }, { gender: 'f', classId: 'ī-f', lemma: `${stem}atī` },
+        { gender: 'f', classId: 'ī-f', lemma: `${stem}antī` }, { gender: 'n', classId: 'vantu-n', lemma }];
+    }
+    if (/a$/.test(lemma)) return [{ gender: 'm', classId: 'a-m', lemma }, { gender: 'f', classId: 'ā-f', lemma: `${lemma.slice(0, -1)}ā` }, { gender: 'n', classId: 'a-n', lemma }];
+    return ['m', 'n'].map((g) => ({ gender: g, classId: classFor(lemma, g), lemma })).filter((d) => d.classId);
+  }
+  const genders = e.genders || [e.gender || 'm'];
+  return genders.map((g) => ({ gender: g, classId: classFor(lemma, g), lemma })).filter((d) => d.classId);
 }
 
 const uniq = (a) => [...new Set(a.filter(Boolean))];
@@ -87,8 +104,8 @@ export const VERB_ROWS = [
  * lexicon: [{ id, lemma, pos: 'noun'|'verb'|'adj'|'other', gender, meaning: string[], lessons: number[], irregular? }]
  * Every analysis row: { id (entry id), form, kind: 'noun'|'verb', case?, number?, verbForm?, archaic }
  */
-/** True when the engine can decline this word: for now the Primer's -a nouns (Lessons 1–8). */
-export const declinable = (e) => (e.pos === 'noun' || e.pos === 'adj') && /a$/.test(e.lemma) && (e.gender === 'm' || e.gender === 'n');
+/** True when the engine can decline this word (it follows a pattern the Primer teaches). */
+export const declinable = (e) => declensions(e).length > 0;
 
 export function formsOf(e) {
   const variants = (e.variants || []).map((form) => ({ form, kind: 'variant' }));
@@ -96,10 +113,16 @@ export function formsOf(e) {
 }
 
 function inflections(e) {
-  if (declinable(e)) {
-    const t = nounForms(e.lemma, e.gender || 'm');
+  const decls = declensions(e);
+  if (decls.length) {
+    const multi = new Set(decls.map((d) => d.gender)).size > 1;       // adjectives: say which gender a form is
     const rows = [];
-    for (const c of caseOrder) for (const n of ['sg', 'pl']) for (const f of t[c][n]) rows.push({ form: f.form, kind: 'noun', case: c, number: n, archaic: f.archaic });
+    for (const d of decls) {
+      const t = decline(d.lemma, d.classId);
+      for (const c of caseOrder) for (const n of ['sg', 'pl']) for (const f of t[c][n]) {
+        rows.push({ form: f.form, kind: 'noun', case: c, number: n, gender: d.gender, classId: d.classId, archaic: f.archaic, ...(multi ? { showGender: true } : {}) });
+      }
+    }
     return rows;
   }
   if (e.pos === 'verb') {
@@ -207,7 +230,7 @@ export function search(index, rawQuery, { pos = 'all', lesson = 'all', kase = nu
 /** Plain-language description of one analysis: “Locative singular”. */
 export function describe(row) {
   if (!row) return '';
-  if (row.kind === 'noun') return `${CASE_BY_ID[row.case].name} ${NUMBER_NAME[row.number]}`;
+  if (row.kind === 'noun') return `${CASE_BY_ID[row.case].name} ${NUMBER_NAME[row.number]}${row.showGender ? ` ${GENDER_NAME[row.gender]}` : ''}`;
   if (row.kind === 'verb') return VERB_ROWS.find((v) => v.id === row.verbForm)?.label || '';
   return '';
 }

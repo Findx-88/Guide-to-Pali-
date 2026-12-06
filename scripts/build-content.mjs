@@ -128,10 +128,12 @@ for (const b of [...bookVerbs, ...bookWords]) {
   }
 }
 for (const e of lex.values()) e.source = e.lessons.length ? 'lesson' : 'book';
+for (const id of Object.keys(overrides.nounClass || {})) if (!lex.has(id)) fail(`nounClass: ${id} is not in the lexicon`);
 if (errors.length) { console.error('Lexicon build failed:\n - ' + errors.join('\n - ')); process.exit(1); }
 
 for (const e of lex.values()) {
   if (e.pos === 'verb' && overrides.verbs[e.id]) e.irregular = overrides.verbs[e.id];
+  if (overrides.nounClass?.[e.id]) e.decl = overrides.nounClass[e.id];
   if (alsoNeuter.has(e.id)) e.note = 'In other Pāli texts this word can also be neuter.';
   e.lessons.sort((a, b) => a - b);
 }
