@@ -144,6 +144,20 @@
         "m"
       ],
       "fix": "The end list marks setu neuter; Lesson 27 lists it with masculine nouns in -u."
+    },
+    "jāṇu": {
+      "variants": [
+        "jaṇṇu"
+      ],
+      "fix": "Lesson 29 spells it jaṇṇu (jaṇṇūhi)."
+    },
+    "kadāci karahaci": {
+      "lemma": "kadāci",
+      "variants": [
+        "karahaci",
+        "kadāci karahaci"
+      ],
+      "fix": "The end list prints the two words of the idiom as one entry."
     }
   },
   "additions": [
@@ -362,6 +376,112 @@
         "anyone",
         "some",
         "any"
+      ],
+      "lesson": 32
+    },
+    {
+      "lemma": "thoka",
+      "pos": "adj",
+      "code": "adj",
+      "meaning": [
+        "little",
+        "a little"
+      ],
+      "lesson": 19
+    },
+    {
+      "lemma": "adhamma",
+      "pos": "noun",
+      "code": "m",
+      "meaning": [
+        "unrighteousness"
+      ],
+      "lesson": 19
+    },
+    {
+      "lemma": "niraya",
+      "pos": "noun",
+      "code": "m",
+      "meaning": [
+        "hell"
+      ],
+      "lesson": 21
+    },
+    {
+      "lemma": "natthi",
+      "pos": "ind",
+      "code": "ind",
+      "meaning": [
+        "is not",
+        "there is not"
+      ],
+      "lesson": 24
+    },
+    {
+      "lemma": "kulāvaka",
+      "pos": "noun",
+      "code": "n",
+      "meaning": [
+        "nest"
+      ],
+      "lesson": 25
+    },
+    {
+      "lemma": "mahanta",
+      "pos": "adj",
+      "code": "adj",
+      "meaning": [
+        "great",
+        "big"
+      ],
+      "lesson": 26
+    },
+    {
+      "lemma": "attha",
+      "pos": "noun",
+      "code": "m",
+      "meaning": [
+        "meaning",
+        "welfare",
+        "purpose"
+      ],
+      "lesson": 29
+    },
+    {
+      "lemma": "Bodhisatta",
+      "pos": "noun",
+      "code": "m",
+      "meaning": [
+        "the Bodhisatta",
+        "Buddha-to-be"
+      ],
+      "lesson": 29
+    },
+    {
+      "lemma": "Veḷuvana",
+      "pos": "noun",
+      "code": "n",
+      "meaning": [
+        "the Bamboo Grove (a monastery)"
+      ],
+      "lesson": 31
+    },
+    {
+      "lemma": "padesa",
+      "pos": "noun",
+      "code": "m",
+      "meaning": [
+        "region",
+        "place"
+      ],
+      "lesson": 32
+    },
+    {
+      "lemma": "dhammika",
+      "pos": "adj",
+      "code": "adj",
+      "meaning": [
+        "righteous"
       ],
       "lesson": 32
     }

@@ -3,7 +3,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 
-const { buildIndex, search, parseQuery, describeAll, lessonOf } = await import('../js/engine/morph.js');
+const { buildIndex, startIndex, search, parseQuery, describeAll, lessonOf } = await import('../js/engine/morph.js');
 const { englishBases } = await import('../js/engine/english.js');
 const lexicon = JSON.parse(readFileSync(new URL('../content/lexicon.json', import.meta.url), 'utf8'));
 const index = buildIndex(lexicon);
@@ -83,4 +83,40 @@ test('each form names the lesson that teaches it', () => {
   assert.deepEqual(lessons('pacantiyo', 'pacati'), [21]);         // the feminine present participle
   assert.deepEqual(lessons('bhojāpesi', 'bhuñjati'), [23]);
   assert.deepEqual(lessons('mayhaṃ', 'ahaṃ'), [31]);
+});
+
+const split = (q, id) => {
+  const r = search(index, q).find((x) => x.entry.id === id);
+  return r?.matches.filter((m) => m.prefix).map((m) => `${m.prefix.text} + ${m.row.form}`);
+};
+
+test('a- “not” before a participle, gerund or noun form', () => {
+  assert.deepEqual([...new Set(split('asakkonto', 'sakkoti'))], ['a- + sakkonto']);
+  assert.deepEqual(split('ajānitvā', 'jānāti'), ['a- + jānitvā']);
+  assert.ok(split('akathetabbaṃ', 'katheti').length);
+  assert.ok(!search(index, 'apaci').some((r) => r.matches.some((m) => m.prefix)), 'a word found as it stands is not split');
+});
+
+test('compounds: a stem + a declined word', () => {
+  assert.deepEqual(split('manussalokamhā', 'loka'), ['manussa + lokamhā']);
+  assert.deepEqual(split('rathācariyo', 'ācariya'), ['ratha + ācariyo']);      // ratha + ācariyo, the vowels merge
+  assert.deepEqual([...new Set(split('nānākammāni', 'kamma'))], ['nānā + kammāni']);
+  assert.ok(split('bhinnapattassa', 'patta').includes('bhinna + pattassa'));     // a past participle as the first word
+  assert.equal(search(index, 'bhinnapattassa')[0].entry.id, 'patta', 'the noun reading (bowl) comes first');
+});
+
+test('another spelling of a word is declined and conjugated too', () => {
+  assert.ok(search(index, 'jaṇṇūhi').some((r) => r.entry.id === 'jāṇu'));
+  assert.ok(search(index, 'pibāmi').some((r) => r.entry.id === 'pivati'));
+  assert.ok(!index.rowsById.get('dadāti').some((r) => r.form === 'detvā'), 'deti is not conjugated as a regular -e verb');
+  assert.deepEqual(index.rowsById.get('dadāti').filter((r) => r.verbForm === 'pres' && r.person === '3pl' && !r.causative).map((r) => r.form), ['dadanti', 'denti']);
+});
+
+test('the index built in slices ends up the same as the one built at once', async () => {
+  const sliced = startIndex(lexicon, { sliceMs: 2 });
+  assert.equal(sliced.ready, false);
+  await sliced.done;
+  assert.equal(sliced.ready, true);
+  assert.equal(sliced.byForm.size, index.byForm.size);
+  assert.equal(sliced.heads.size, index.heads.size);
 });

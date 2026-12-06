@@ -6,7 +6,7 @@ import { icon } from '../ui/icons.js';
 import { speakBtn } from '../ui/blocks.js';
 import { attachPali } from '../keyboard/pali-input.js';
 import { stripMarks, canonical } from '../keyboard/map.js';
-import { PRONOUNS, CASES, CASE_BY_ID, NUMBER_NAME, GENDER_NAME, VERB_ROWS, TENSES, PERSONS, PRONOUN, CONJUGATIONS, PARADIGMS, decline, declensions, verbForms, buildIndex, search, describeAll, declinable, participleDeclensions, lessonOf, TENSE_BY_ID } from '../engine/morph.js';
+import { PRONOUNS, CASES, CASE_BY_ID, NUMBER_NAME, GENDER_NAME, VERB_ROWS, TENSES, PERSONS, PRONOUN, CONJUGATIONS, PARADIGMS, decline, declensions, verbForms, startIndex, search, describeAll, declinable, participleDeclensions, lessonOf, TENSE_BY_ID } from '../engine/morph.js';
 
 const POS_LABEL = { noun: 'noun', verb: 'verb', adj: 'adjective', other: 'word' };
 const GENDER_LABEL = { m: 'masculine', f: 'feminine', n: 'neuter' };
@@ -14,9 +14,13 @@ const MAX_RESULTS = 40;
 const roman = ['', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII', 'XIII', 'XIV', 'XV', 'XVI', 'XVII', 'XVIII', 'XIX', 'XX',
   'XXI', 'XXII', 'XXIII', 'XXIV', 'XXV', 'XXVI', 'XXVII', 'XXVIII', 'XXIX', 'XXX', 'XXXI', 'XXXII'];
 
+// The form index (about 150,000 forms) is built once, in slices, and kept while the app is open.
+let cachedIndex = null;
+const indexFor = (lexicon) => (cachedIndex?.lexicon === lexicon ? cachedIndex : (cachedIndex = startIndex(lexicon)));
+
 export default async function vocab({ q = '' } = {}) {
   const [lexicon, lessons] = await Promise.all([loadLexicon(), loadAllLessons()]);
-  const index = buildIndex(lexicon);
+  const index = indexFor(lexicon);
   const corpus = buildCorpus(lessons);
   const state = { text: decodeURIComponent(q), pos: 'all', lesson: 'all', kase: null, open: new Set() };
   const allLessons = store.manifest.chapters.flatMap((c) => c.lessons);
@@ -43,6 +47,9 @@ export default async function vocab({ q = '' } = {}) {
   function paintChips() {
     for (const b of [...posChips.children, ...caseChips.children]) b.setAttribute('aria-pressed', String(state[b.dataset.key] === (b.dataset.val === 'null' ? null : b.dataset.val)));
   }
+
+  // Until every form is indexed a search finds dictionary forms, meanings and the lesson words; then it runs again.
+  if (!index.ready) index.done.then(() => { if (state.text.trim() && input.isConnected) run(); });
 
   let timer;
   input.addEventListener('input', () => { clearTimeout(timer); timer = setTimeout(() => { state.text = input.value; clearBtn.hidden = !state.text; run(); }, 130); });
@@ -118,10 +125,22 @@ export default async function vocab({ q = '' } = {}) {
 
   /** “narasmiṃ — locative singular of nara (man)” */
   function matchBanner(e, hits) {
-    const byForm = new Map();
-    for (const m of hits) { if (!byForm.has(m.row.form)) byForm.set(m.row.form, []); byForm.get(m.row.form).push(m.row); }
-    return h('div.vmatch', {}, [...byForm].map(([form, rows]) => [form, describeAll(rows), rows]).map(([form, names, rows]) => h('p', {}, icon('sparkle', 16), h('span.pali.big', {}, form), ' is the ', h('strong', {}, names.join(' · ')), ' of ', h('strong.pali', {}, e.lemma), ' — “', e.meaning[0], '”',
-      names.length > 1 ? h('small.muted', {}, ' (several readings are possible; context decides)') : null, ' ', ...formLessonTags(rows))));
+    const byForm = new Map();                         // one line per form; a split word (a- + form, a compound) gets its own
+    for (const m of hits) {
+      const key = m.prefix ? `${m.prefix.text}+${m.row.form}` : m.row.form;
+      if (!byForm.has(key)) byForm.set(key, { prefix: m.prefix, inner: m.row.form, rows: [] });
+      byForm.get(key).rows.push(m.row);
+    }
+    return h('div.vmatch', {}, [...byForm.values()].map(({ prefix, inner, rows }) => {
+      const names = describeAll(rows);
+      const what = [h('strong', {}, names.join(' · ')), ' of ', h('strong.pali', {}, e.lemma), ' — “', e.meaning[0], '”'];
+      const line = prefix
+        ? [h('span.pali.big', {}, state.text.trim()), ' is ', h('strong.pali', {}, prefix.text), ` (“${prefix.gloss}”) + `, h('span.pali', {}, inner), ', the ', ...what,
+          h('small.muted', {}, prefix.id ? ' (a compound: the first word keeps its stem form)' : ' (a- makes the word negative)')]
+        : [h('span.pali.big', {}, inner), ' is the ', ...what];
+      return h('p', {}, icon('sparkle', 16), ...line,
+        names.length > 1 ? h('small.muted', {}, ' (several readings are possible; context decides)') : null, ' ', ...formLessonTags(rows));
+    }));
   }
 
   /** "taught in Lesson XIV": one tag per lesson that explains this form (dashed when the lesson is not in the app yet). */

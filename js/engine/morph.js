@@ -101,7 +101,7 @@ export function takesAugment(lemma, root) {
 /**
  * Every form of a verb, by the book's tables (js/engine/conjugations.js).
  * `irregular` (content/lexicon-overrides.json "verbs") changes what the pattern gives:
- *   pres3pl · gerund · infinitive · participle (null = none) — as before;
+ *   pres3pl · gerund · infinitive · participle (a -nta form, which also gives -māna; a list of exact forms; null = none);
  *   pp · fpp · causative: lists that replace what the pattern gives ([] = none);
  *   tenses: { fut: { base: ['gamiss'] } | { '3sg': [...], … , also?: true }, aor: {…}, pres: {…}, imp: {…}, opt: {…} }
  *     `base` replaces the future base (gam + iss → gamissati); a person list replaces that person's forms,
@@ -129,6 +129,7 @@ export function verbForms(lemma, irregular = {}, { root = null } = {}) {
   }
   const regular = (key) => (c ? c[key].map((e) => stem + e) : []);
   const participle = irregular.participle === null ? []
+    : Array.isArray(irregular.participle) ? irregular.participle
     : irregular.participle ? [irregular.participle, irregular.participle.replace(/nta$/, 'māna')]
       : c ? c.participle.map((e) => stem + e) : [];
   return {
@@ -182,10 +183,13 @@ function inflections(e) {
   if (decls.length) {
     const multi = new Set(decls.map((d) => d.gender)).size > 1;       // adjectives: say which gender a form is
     const rows = [];
-    for (const d of decls) {
-      const t = decline(d.lemma, d.classId);
+    // Another spelling of the word is declined the same way (jāṇu / jaṇṇu → jaṇṇūhi), when it has the same ending.
+    const spellings = (d) => [d.lemma, ...(d.lemma === e.lemma && !d.classId.startsWith('pron:')
+      ? (e.variants || []).filter((v) => !v.includes(' ') && v.slice(-1) === e.lemma.slice(-1)) : [])];
+    for (const d of decls) for (const lemma of spellings(d)) {
+      const t = decline(lemma, d.classId);
       for (const c of caseOrder) for (const n of ['sg', 'pl']) for (const f of t[c][n]) {
-        rows.push({ form: f.form, kind: 'noun', case: c, number: n, gender: d.gender, classId: d.classId, archaic: f.archaic, ...(multi ? { showGender: true } : {}) });
+        rows.push({ form: f.form, kind: 'noun', case: c, number: n, gender: d.gender, classId: d.classId, archaic: f.archaic, ...(multi ? { showGender: true } : {}), ...(lemma !== d.lemma ? { spelling: lemma } : {}) });
       }
     }
     return rows;
@@ -198,6 +202,9 @@ function inflections(e) {
       const cv = verbForms(caus);
       for (const r of [...verbRows(cv), ...participleRows(cv)]) rows.push({ ...r, causative: caus });
     }
+    // Another spelling of the same pattern (pivati / pibati) is conjugated by it: pibāmi, pibitvā. (deti, the other
+    // form of dadāti, has its own forms in the overrides.)
+    for (const v of (e.variants || []).filter((x) => verbClass(x) === verbClass(e.lemma))) for (const r of verbRows(verbForms(v, {}, { root: e.root }))) rows.push({ ...r, spelling: v });
     return rows;
   }
   return [{ form: e.lemma, kind: 'other' }];   // indeclinables, and nouns whose class is taught later (Phase 2)
@@ -225,19 +232,64 @@ function participleRows(v) {
   return rows;
 }
 
-export function buildIndex(lexicon) {
-  const byForm = new Map();                    // stripped form → analyses[]
-  const rowsById = new Map();
-  for (const e of lexicon) {
-    const rows = formsOf(e).map((r) => ({ ...r, id: e.id }));
-    rowsById.set(e.id, rows);
-    for (const r of rows) {
-      const k = stripMarks(r.form);
-      if (!byForm.has(k)) byForm.set(k, []);
-      byForm.get(k).push(r);
+function emptyIndex(lexicon) {
+  const memo = new Map();                      // many forms repeat across words: strip each once
+  const strip = (f) => { let k = memo.get(f); if (k === undefined) memo.set(f, (k = stripMarks(f))); return k; };
+  return { lexicon, byForm: new Map(), rowsById: new Map(), heads: new Map(), byId: new Map(lexicon.map((e) => [e.id, e])), strip, ready: false };
+}
+
+function indexEntry(ix, e) {
+  const rows = formsOf(e);
+  for (const r of rows) {
+    r.id = e.id;
+    const k = ix.strip(r.form);
+    let list = ix.byForm.get(k);
+    if (!list) ix.byForm.set(k, (list = []));
+    list.push(r);
+  }
+  ix.rowsById.set(e.id, rows);
+}
+
+function finishIndex(ix) {
+  // The first member of a compound is a word's stem: a noun or adjective (manussa-), an indeclinable (nānā-) or a past participle (bhinna-).
+  const addHead = (stem, head) => { const k = ix.strip(stem); if (k.length >= 3) ix.heads.set(k, [...(ix.heads.get(k) || []), head]); };
+  for (const e of ix.lexicon) {
+    if (['noun', 'adj'].includes(e.pos) || e.kind === 'indeclinable') addHead(e.lemma.toLowerCase(), { text: e.lemma, gloss: e.meaning[0], id: e.id });
+    for (const r of ix.rowsById.get(e.id) || []) {
+      if (r.verbForm === 'pp' && !r.causative) addHead(r.form, { text: r.form, gloss: `past participle of ${e.lemma}`, id: e.id });
     }
   }
-  return { lexicon, byForm, rowsById, byId: new Map(lexicon.map((e) => [e.id, e])) };
+  ix.ready = true;
+  return ix;
+}
+
+/** The whole index at once (tests, scripts). */
+export function buildIndex(lexicon) {
+  const ix = emptyIndex(lexicon);
+  for (const e of lexicon) indexEntry(ix, e);
+  finishIndex(ix);
+  ix.done = Promise.resolve(ix);
+  return ix;
+}
+
+/**
+ * The index built in small slices so the page stays responsive (about 150,000 forms). It can be searched at once:
+ * words already indexed are found by any form, the rest by dictionary form and meaning. `index.done` resolves
+ * when every form is in. Words taught in the app's lessons are indexed first.
+ */
+export function startIndex(lexicon, { sliceMs = 10 } = {}) {
+  const ix = emptyIndex(lexicon);
+  const order = [...lexicon].sort((a, b) => (b.lessons.length > 0) - (a.lessons.length > 0));
+  const clock = () => (typeof performance !== 'undefined' ? performance.now() : Date.now());
+  ix.done = (async () => {
+    let t = clock();
+    for (const e of order) {
+      indexEntry(ix, e);
+      if (clock() - t > sliceMs) { await new Promise((r) => setTimeout(r)); t = clock(); }
+    }
+    return finishIndex(ix);
+  })();
+  return ix;
 }
 
 const CASE_WORDS = {
@@ -301,6 +353,35 @@ export function rowFits(row, f) {
   if (!f.causative && row.causative && (f.tense || f.verbForm || f.ptc)) return false;   // "gacchati future" means gacchati itself
   return true;
 }
+const DECLINED = (r) => r.kind === 'noun' || r.kind === 'participle';
+const NON_FINITE = (r) => DECLINED(r) || ['gerund', 'infinitive', ...PTC_IDS].includes(r.verbForm);
+
+/**
+ * A word not found as it stands may be two words joined:
+ *   • a- / an- "not" + a declined or non-finite form: asakkonto = a + sakkonto, ajānitvā = a + jānitvā;
+ *   • a compound: a stem + a declined noun, manussalokamhā = manussa + lokamhā, rathācariyo = ratha + ācariyo.
+ * Returns [{ row, prefix: { text, gloss, id? }, inner }] with `row` the analysis of the second part.
+ */
+export function splitWord(index, q) {
+  const out = [];
+  if (q.length < 5) return out;
+  const neg = q.startsWith('an') && /^an[aeiou]/.test(q) ? q.slice(2) : q.startsWith('a') ? q.slice(1) : null;
+  for (const r of (neg && index.byForm.get(neg)) || []) if (NON_FINITE(r)) out.push({ row: r, prefix: { text: 'a-', gloss: 'not' }, inner: r.form });
+  if (out.length) return out;
+  for (let i = q.length - 3; i >= 3; i--) {
+    const tail = q.slice(i);
+    const tails = (index.byForm.get(tail) || []).filter(DECLINED);
+    if (!tails.length) continue;
+    // ratha + ācariyo is written rathācariyo: the stem's last vowel merges with the next word's first
+    const headStems = [q.slice(0, i), ...(/^[aeiou]/.test(tail) ? [`${q.slice(0, i)}a`] : [])];
+    for (const stem of headStems) for (const head of index.heads.get(stem) || []) {
+      for (const r of tails) out.push({ row: r, prefix: head, inner: r.form });
+    }
+    if (out.length) return out;                       // the longest second part wins
+  }
+  return out;
+}
+
 const hasGrammar = (f) => Boolean(f.case || f.number || f.tense || f.person || f.gender || f.ptc || f.verbForm || f.causative);
 
 /**
@@ -317,7 +398,7 @@ export function search(index, rawQuery, { pos = 'all', lesson = 'all', kase = nu
   const found = new Map();
   const add = (id, match, rank) => {
     const cur = found.get(id) || { entry: index.byId.get(id), matches: [], rank: 99 };
-    const same = (a, b) => a.via === b.via && ['form', 'case', 'number', 'gender', 'verbForm', 'person', 'ptc', 'stem', 'causative'].every((k) => a.row?.[k] === b.row?.[k]);
+    const same = (a, b) => a.via === b.via && ['form', 'case', 'number', 'gender', 'verbForm', 'person', 'ptc', 'stem', 'causative'].every((k) => a.row?.[k] === b.row?.[k]) && a.prefix?.text === b.prefix?.text;
     if (match && !cur.matches.some((m) => same(m, match))) cur.matches.push(match);
     cur.rank = Math.min(cur.rank, rank);
     found.set(id, cur);
@@ -336,6 +417,8 @@ export function search(index, rawQuery, { pos = 'all', lesson = 'all', kase = nu
       else if (!exactRows.length && stripMarks(lemma) === q) continue;                      // "nara" typed without marks: not "narā"
       else add(r.id, { row: r, via: 'form' }, 0);
     }
+    // a split word; in a compound the second word is usually a noun, so noun readings come first (bhinna + patta “bowl”)
+    if (!rows.length) for (const s of splitWord(index, q)) add(s.row.id, { row: s.row, via: 'form', prefix: s.prefix, inner: s.inner }, s.row.kind === 'noun' ? 0 : 0.5);
     for (const e of index.lexicon) {
       const lem = stripMarks(e.lemma);
       const spellings = [lem, ...(e.variants || []).map(stripMarks)];

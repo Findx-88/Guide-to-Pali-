@@ -991,16 +991,22 @@
    "introduced": 32
   },
   {
-   "lemma": "kadāci karahaci",
-   "variants": [],
+   "lemma": "kadāci",
+   "variants": [
+    "karahaci",
+    "kadāci karahaci"
+   ],
    "code": "adv",
    "pos": "adv",
    "genders": [],
    "meaning": [
     "sometimes"
    ],
-   "lessons": [],
-   "introduced": null
+   "fix": "The end list prints the two words of the idiom as one entry.",
+   "lessons": [
+    30
+   ],
+   "introduced": 30
   },
   {
    "lemma": "kapi",
@@ -1893,6 +1899,7 @@
    "meaning": [
     "knee"
    ],
+   "fix": "Lesson 29 spells it jaṇṇu (jaṇṇūhi).",
    "lessons": [
     29
    ],
@@ -7054,6 +7061,196 @@
     "anyone",
     "some",
     "any"
+   ],
+   "lessons": [
+    32
+   ],
+   "introduced": 32
+  },
+  {
+   "variants": [],
+   "code": "adj",
+   "pos": "adj",
+   "genders": [
+    "m",
+    "f",
+    "n"
+   ],
+   "lemma": "thoka",
+   "meaning": [
+    "little",
+    "a little"
+   ],
+   "lessons": [
+    19
+   ],
+   "introduced": 19
+  },
+  {
+   "variants": [],
+   "code": "m",
+   "pos": "noun",
+   "genders": [
+    "m"
+   ],
+   "lemma": "adhamma",
+   "meaning": [
+    "unrighteousness"
+   ],
+   "lessons": [
+    19
+   ],
+   "introduced": 19
+  },
+  {
+   "variants": [],
+   "code": "m",
+   "pos": "noun",
+   "genders": [
+    "m"
+   ],
+   "lemma": "niraya",
+   "meaning": [
+    "hell"
+   ],
+   "lessons": [
+    21
+   ],
+   "introduced": 21
+  },
+  {
+   "variants": [],
+   "code": "ind",
+   "pos": "ind",
+   "genders": [],
+   "lemma": "natthi",
+   "meaning": [
+    "is not",
+    "there is not"
+   ],
+   "lessons": [
+    21,
+    24,
+    32
+   ],
+   "introduced": 24
+  },
+  {
+   "variants": [],
+   "code": "n",
+   "pos": "noun",
+   "genders": [
+    "n"
+   ],
+   "lemma": "kulāvaka",
+   "meaning": [
+    "nest"
+   ],
+   "lessons": [
+    25
+   ],
+   "introduced": 25
+  },
+  {
+   "variants": [],
+   "code": "adj",
+   "pos": "adj",
+   "genders": [
+    "m",
+    "f",
+    "n"
+   ],
+   "lemma": "mahanta",
+   "meaning": [
+    "great",
+    "big"
+   ],
+   "lessons": [
+    26
+   ],
+   "introduced": 26
+  },
+  {
+   "variants": [],
+   "code": "m",
+   "pos": "noun",
+   "genders": [
+    "m"
+   ],
+   "lemma": "attha",
+   "meaning": [
+    "meaning",
+    "welfare",
+    "purpose"
+   ],
+   "lessons": [
+    13,
+    29
+   ],
+   "introduced": 29
+  },
+  {
+   "variants": [],
+   "code": "m",
+   "pos": "noun",
+   "genders": [
+    "m"
+   ],
+   "lemma": "Bodhisatta",
+   "meaning": [
+    "the Bodhisatta",
+    "Buddha-to-be"
+   ],
+   "lessons": [
+    29
+   ],
+   "introduced": 29
+  },
+  {
+   "variants": [],
+   "code": "n",
+   "pos": "noun",
+   "genders": [
+    "n"
+   ],
+   "lemma": "Veḷuvana",
+   "meaning": [
+    "the Bamboo Grove (a monastery)"
+   ],
+   "lessons": [
+    31
+   ],
+   "introduced": 31
+  },
+  {
+   "variants": [],
+   "code": "m",
+   "pos": "noun",
+   "genders": [
+    "m"
+   ],
+   "lemma": "padesa",
+   "meaning": [
+    "region",
+    "place"
+   ],
+   "lessons": [
+    32
+   ],
+   "introduced": 32
+  },
+  {
+   "variants": [],
+   "code": "adj",
+   "pos": "adj",
+   "genders": [
+    "m",
+    "f",
+    "n"
+   ],
+   "lemma": "dhammika",
+   "meaning": [
+    "righteous"
    ],
    "lessons": [
     32

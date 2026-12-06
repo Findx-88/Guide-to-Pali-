@@ -1,5 +1,7 @@
 # Plan: every word in the Pāli Primer, searchable in every form
 
+> **Status: done** (Phases 1–7, December 2026). Exercise-word coverage 98.3% (`scripts/check-coverage.mjs`); 99 tests. Beyond the plan: negated forms (a- + form) and two-word compounds are analysed too.
+
 Goal: put **all the vocabulary of Lily de Silva's *Pāli Primer* (Lessons 1–32)** in the Vocabulary page, and make **every grammatical form** of every word findable. Search `gato` → *past participle of gacchati, masculine nominative singular, "gone"*. Search `gamissati` → *future, 3rd singular of gacchati*. Search `kaññāyo` → *nominative/accusative plural of kaññā*. The same idea as English *go → going, went, gone*, done for Pāli nouns, verbs, adjectives and pronouns.
 
 ---

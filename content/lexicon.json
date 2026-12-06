@@ -81,6 +81,22 @@
   "source": "book"
  },
  {
+  "id": "adhamma",
+  "lemma": "adhamma",
+  "pos": "noun",
+  "gender": "m",
+  "meaning": [
+   "unrighteousness"
+  ],
+  "lessons": [],
+  "group": "Book list",
+  "bookLessons": [
+   19
+  ],
+  "introduced": 19,
+  "source": "book"
+ },
+ {
   "id": "adhigacchati",
   "lemma": "adhigacchati",
   "pos": "verb",
@@ -692,7 +708,8 @@
   "source": "book",
   "irregular": {
    "pp": [
-    "anubaddha"
+    "anubaddha",
+    "anubandhita"
    ]
   }
  },
@@ -888,6 +905,10 @@
    ],
    "pp": [
     "āruḷha"
+   ],
+   "causative": [
+    "āropeti",
+    "āruhāpeti"
    ]
   }
  },
@@ -1046,6 +1067,25 @@
    30
   ],
   "introduced": 25,
+  "source": "book"
+ },
+ {
+  "id": "attha",
+  "lemma": "attha",
+  "pos": "noun",
+  "gender": "m",
+  "meaning": [
+   "meaning",
+   "welfare",
+   "purpose"
+  ],
+  "lessons": [],
+  "group": "Book list",
+  "bookLessons": [
+   13,
+   29
+  ],
+  "introduced": 29,
   "source": "book"
  },
  {
@@ -1257,7 +1297,8 @@
   "source": "book",
   "irregular": {
    "pp": [
-    "baddha"
+    "baddha",
+    "bandhita"
    ]
   }
  },
@@ -1796,6 +1837,23 @@
   "source": "lesson"
  },
  {
+  "id": "bodhisatta",
+  "lemma": "Bodhisatta",
+  "pos": "noun",
+  "gender": "m",
+  "meaning": [
+   "the Bodhisatta",
+   "Buddha-to-be"
+  ],
+  "lessons": [],
+  "group": "Book list",
+  "bookLessons": [
+   29
+  ],
+  "introduced": 29,
+  "source": "book"
+ },
+ {
   "id": "brāhmaṇa",
   "lemma": "brāhmaṇa",
   "pos": "noun",
@@ -2303,8 +2361,48 @@
    "infinitive": [
     "dātuṃ"
    ],
-   "participle": "dadanta",
+   "participle": [
+    "dadanta",
+    "dadamāna",
+    "denta"
+   ],
    "tenses": {
+    "pres": {
+     "also": true,
+     "3sg": [
+      "deti"
+     ],
+     "2sg": [
+      "desi"
+     ],
+     "1sg": [
+      "demi"
+     ],
+     "3pl": [
+      "denti"
+     ],
+     "2pl": [
+      "detha"
+     ],
+     "1pl": [
+      "dema"
+     ]
+    },
+    "imp": {
+     "also": true,
+     "3sg": [
+      "detu"
+     ],
+     "2sg": [
+      "dehi"
+     ],
+     "3pl": [
+      "dentu"
+     ],
+     "2pl": [
+      "detha"
+     ]
+    },
     "fut": {
      "base": [
       "dadiss",
@@ -2673,6 +2771,27 @@
   ],
   "introduced": 2,
   "source": "lesson"
+ },
+ {
+  "id": "dhammika",
+  "lemma": "dhammika",
+  "pos": "adj",
+  "gender": "m",
+  "meaning": [
+   "righteous"
+  ],
+  "lessons": [],
+  "group": "Book list",
+  "genders": [
+   "m",
+   "f",
+   "n"
+  ],
+  "bookLessons": [
+   32
+  ],
+  "introduced": 32,
+  "source": "book"
  },
  {
   "id": "dhana",
@@ -3131,6 +3250,14 @@
      "3pl": [
       "agamiṃsu",
       "gamiṃsu"
+     ],
+     "2pl": [
+      "agamittha",
+      "gamittha"
+     ],
+     "1pl": [
+      "agamimha",
+      "gamimha"
      ]
     }
    },
@@ -3999,8 +4126,8 @@
   "source": "book"
  },
  {
-  "id": "kadāci karahaci",
-  "lemma": "kadāci karahaci",
+  "id": "kadāci",
+  "lemma": "kadāci",
   "pos": "other",
   "gender": null,
   "meaning": [
@@ -4009,8 +4136,14 @@
   "lessons": [],
   "group": "Book list",
   "kind": "adverb",
-  "bookLessons": [],
-  "introduced": null,
+  "variants": [
+   "karahaci",
+   "kadāci karahaci"
+  ],
+  "bookLessons": [
+   30
+  ],
+  "introduced": 30,
   "source": "book"
  },
  {
@@ -4857,6 +4990,22 @@
   "source": "lesson"
  },
  {
+  "id": "kulāvaka",
+  "lemma": "kulāvaka",
+  "pos": "noun",
+  "gender": "n",
+  "meaning": [
+   "nest"
+  ],
+  "lessons": [],
+  "group": "Book list",
+  "bookLessons": [
+   25
+  ],
+  "introduced": 25,
+  "source": "book"
+ },
+ {
   "id": "kulavantu",
   "lemma": "kulavantu",
   "pos": "adj",
@@ -5242,6 +5391,28 @@
   ],
   "introduced": 3,
   "source": "lesson"
+ },
+ {
+  "id": "mahanta",
+  "lemma": "mahanta",
+  "pos": "adj",
+  "gender": "m",
+  "meaning": [
+   "great",
+   "big"
+  ],
+  "lessons": [],
+  "group": "Book list",
+  "genders": [
+   "m",
+   "f",
+   "n"
+  ],
+  "bookLessons": [
+   26
+  ],
+  "introduced": 26,
+  "source": "book"
  },
  {
   "id": "makkaṭa",
@@ -5814,6 +5985,9 @@
    ],
    "pp": [
     "nahāta"
+   ],
+   "causative": [
+    "nahāpeti"
    ]
   }
  },
@@ -5941,6 +6115,26 @@
   "root": "naś",
   "bookLessons": [
    24
+  ],
+  "introduced": 24,
+  "source": "book"
+ },
+ {
+  "id": "natthi",
+  "lemma": "natthi",
+  "pos": "other",
+  "gender": null,
+  "meaning": [
+   "is not",
+   "there is not"
+  ],
+  "lessons": [],
+  "group": "Book list",
+  "kind": "indeclinable",
+  "bookLessons": [
+   21,
+   24,
+   32
   ],
   "introduced": 24,
   "source": "book"
@@ -6211,6 +6405,22 @@
    19
   ],
   "introduced": 13,
+  "source": "book"
+ },
+ {
+  "id": "niraya",
+  "lemma": "niraya",
+  "pos": "noun",
+  "gender": "m",
+  "meaning": [
+   "hell"
+  ],
+  "lessons": [],
+  "group": "Book list",
+  "bookLessons": [
+   21
+  ],
+  "introduced": 21,
   "source": "book"
  },
  {
@@ -6608,6 +6818,23 @@
   ],
   "introduced": 3,
   "source": "lesson"
+ },
+ {
+  "id": "padesa",
+  "lemma": "padesa",
+  "pos": "noun",
+  "gender": "m",
+  "meaning": [
+   "region",
+   "place"
+  ],
+  "lessons": [],
+  "group": "Book list",
+  "bookLessons": [
+   32
+  ],
+  "introduced": 32,
+  "source": "book"
  },
  {
   "id": "paduma",
@@ -8785,7 +9012,9 @@
    "pres3pl": "sakkonti",
    "gerund": [],
    "infinitive": [],
-   "participle": null,
+   "participle": [
+    "sakkonta"
+   ],
    "pp": [],
    "fpp": [],
    "causative": []
@@ -10177,6 +10406,28 @@
   "source": "book"
  },
  {
+  "id": "thoka",
+  "lemma": "thoka",
+  "pos": "adj",
+  "gender": "m",
+  "meaning": [
+   "little",
+   "a little"
+  ],
+  "lessons": [],
+  "group": "Book list",
+  "genders": [
+   "m",
+   "f",
+   "n"
+  ],
+  "bookLessons": [
+   19
+  ],
+  "introduced": 19,
+  "source": "book"
+ },
+ {
   "id": "tiṇa",
   "lemma": "tiṇa",
   "pos": "noun",
@@ -11208,6 +11459,22 @@
   "source": "book"
  },
  {
+  "id": "veḷuvana",
+  "lemma": "Veḷuvana",
+  "pos": "noun",
+  "gender": "n",
+  "meaning": [
+   "the Bamboo Grove (a monastery)"
+  ],
+  "lessons": [],
+  "group": "Book list",
+  "bookLessons": [
+   31
+  ],
+  "introduced": 31,
+  "source": "book"
+ },
+ {
   "id": "vetana",
   "lemma": "vetana",
   "pos": "noun",
@@ -11516,7 +11783,12 @@
    29
   ],
   "introduced": 29,
-  "source": "book"
+  "source": "book",
+  "irregular": {
+   "pp": [
+    "vippakiṇṇa"
+   ]
+  }
  },
  {
   "id": "vīsati",
@@ -11632,6 +11904,20 @@
    "infinitive": [
     "vyākātuṃ"
    ],
+   "tenses": {
+    "aor": {
+     "also": true,
+     "3sg": [
+      "vyākāsi"
+     ],
+     "2sg": [
+      "vyākāsi"
+     ],
+     "3pl": [
+      "vyākaṃsu"
+     ]
+    }
+   },
    "pp": [
     "vyākata"
    ],
