@@ -1,0 +1,177 @@
+{
+  "id": "l12",
+  "number": 12,
+  "chapter": 3,
+  "title": "Conjugation of Verbs — I",
+  "subtitle": "I, you, he, we, they · the present tense in all six persons · pacāmi, pacasi, pacati",
+  "tags": ["Conjugation", "Present tense", "Pronouns"],
+  "minutes": 20,
+  "published": false,
+  "revision": {
+    "title": "Quick Revision — Lesson XI",
+    "summaryHtml": "The <strong>present participle</strong> (<em>pacanta / pacamāna</em>, “cooking”) works like an adjective: it agrees with its noun in gender, number and case. <em>Vejjo bhattaṃ pacantaṃ purisaṃ passati</em> = “The doctor sees the man <strong>who is cooking</strong> rice.”",
+    "connectionHtml": "<strong>Connection:</strong> So far every finite verb has been “he” or “they”: <em>pacati</em>, <em>pacanti</em>. This lesson adds “you” and “I” — six persons in all, each with its own ending.",
+    "questions": [
+      { "q": "“The man who is cooking” as the subject: <em>pacanto</em> or <em>pacantaṃ</em>?", "a": "<strong>pacanto</strong> puriso — Nominative, like the noun." },
+      { "q": "<em>Pacanti</em> or <em>pacanto</em>: which one is a verb, “they cook”?", "a": "<strong>pacanti</strong>. <em>Pacanto</em> is the participle, “cooking”." },
+      { "q": "Which two endings make a present participle?", "a": "<strong>-nta</strong> and <strong>-māna</strong>: pacanta, pacamāna." }
+    ]
+  },
+  "teach": [
+    {
+      "id": "conjugation",
+      "title": "The Present Tense",
+      "blocks": [
+        { "type": "heading", "level": 2, "eyebrow": "Grammar — Part A", "html": "Six persons, one <em>verb</em>" },
+        { "type": "prose", "html": "A Pāli verb tells you <strong>who</strong> does the action by its ending. There are three <strong>persons</strong> — the one spoken about (he, they), the one spoken to (you) and the speaker (I, we) — each singular and plural. The book lists them in this order: <strong>3rd, 2nd, 1st</strong>." },
+        { "type": "rule", "title": "The endings of the present tense", "formulas": [
+          "pac + <em>ati</em> = pacati (he cooks) <span style='opacity:.4'>|</span> pac + <em>anti</em> = pacanti (they cook)",
+          "pac + <em>asi</em> = pacasi (you cook) <span style='opacity:.4'>|</span> pac + <em>atha</em> = pacatha (you all cook)",
+          "pac + <em>āmi</em> = pacāmi (I cook) <span style='opacity:.4'>|</span> pac + <em>āma</em> = pacāma (we cook)"
+        ] },
+        { "type": "conjugation", "word": "pacati", "tense": "pres" },
+        { "type": "callout", "html": "The <strong>1st person</strong> has a long <em>ā</em>: pac<strong>ā</strong>mi, pac<strong>ā</strong>ma. The 2nd and 3rd keep the short <em>a</em>." },
+        { "type": "heading", "level": 2, "eyebrow": "Grammar — Part B", "html": "The <em>pronouns</em>" },
+        { "type": "table", "caption": "The subject pronouns used with each person", "head": ["Person", "Singular", "Plural"], "rows": [
+          ["3rd", "<span class=\"pali\">so</span> — he", "<span class=\"pali\">te</span> — they"],
+          ["2nd", "<span class=\"pali\">tvaṃ</span> — you", "<span class=\"pali\">tumhe</span> — you (all)"],
+          ["1st", "<span class=\"pali\">ahaṃ</span> — I", "<span class=\"pali\">mayaṃ</span> — we"]
+        ] },
+        { "type": "prose", "html": "English has one “you”; Pāli has two. <em>Tvaṃ pacasi</em> is said to one person, <em>tumhe pacatha</em> to several. The exercises mark them “you (sg.)” and “you (pl.)”." },
+        { "type": "callout", "html": "The pronoun can be <strong>left out</strong>: the ending already says who. <em>Gāmaṃ gacchāmi</em> alone means “I go to the village”. The book writes such pronouns in brackets: <em>(Te) pacanti</em>." },
+        { "type": "heading", "level": 2, "eyebrow": "Every verb you know", "html": "The same endings <em>everywhere</em>" },
+        { "type": "prose", "html": "Every verb in <em>-ati</em> from Lessons 1–11 follows <em>pacati</em>: passati → pass<strong>āmi</strong>, pass<strong>asi</strong>; gacchati → gacch<strong>āma</strong>, gacch<strong>atha</strong>. The gerunds, infinitives and participles you have learnt combine with all six persons:" },
+        { "type": "pairs", "items": [
+          { "pali": "Ahaṃ vihāraṃ gantvā samaṇe vand<span class=\"decl-ending\">āmi</span>.", "english": "Having gone to the monastery, I worship the monks." },
+          { "pali": "Tumhe phalāni khādituṃ rukkhaṃ āruh<span class=\"decl-ending\">atha</span>.", "english": "You (pl.) climb the tree to eat fruits." }
+        ] },
+        { "type": "conjugation", "word": "gacchati", "tense": "pres", "pronouns": false },
+        { "type": "heading", "level": 3, "html": "Common mistakes" },
+        { "type": "mistakes", "items": [
+          { "wrong": "Ahaṃ bhattaṃ pacati.", "right": "Ahaṃ bhattaṃ pacāmi.", "why": "<em>Ahaṃ</em> is the 1st person: the verb must end in <em>-āmi</em>." },
+          { "wrong": "Tumhe gāmaṃ gacchanti.", "right": "Tumhe gāmaṃ gacchatha.", "why": "<em>-nti</em> is “they”. “You (pl.)” takes <em>-tha</em>." },
+          { "wrong": "Mayaṃ dhammaṃ suṇāmi.", "right": "Mayaṃ dhammaṃ suṇāma.", "why": "<em>Mayaṃ</em> is plural: <em>-āma</em>, not <em>-āmi</em>." }
+        ] }
+      ]
+    }
+  ],
+  "vocab": [
+    { "group": "Pronouns", "pali": ["ahaṃ"], "english": ["I"] },
+    { "group": "Pronouns", "pali": ["tvaṃ"], "english": ["you"] },
+    { "group": "Pronouns", "pali": ["so"], "english": ["he"] }
+  ],
+  "examples": [
+    { "pali": "So bhattaṃ pac<span class=\"decl-ending\">ati</span>.", "english": "He cooks rice." },
+    { "pali": "Tvaṃ bhattaṃ pac<span class=\"decl-ending\">asi</span>.", "english": "You (sg.) cook rice." },
+    { "pali": "Ahaṃ bhattaṃ pac<span class=\"decl-ending\">āmi</span>.", "english": "I cook rice." },
+    { "pali": "Te bhattaṃ pac<span class=\"decl-ending\">anti</span>.", "english": "They cook rice." },
+    { "pali": "Tumhe bhattaṃ pac<span class=\"decl-ending\">atha</span>.", "english": "You (pl.) cook rice." },
+    { "pali": "Mayaṃ bhattaṃ pac<span class=\"decl-ending\">āma</span>.", "english": "We cook rice." },
+    { "pali": "Gāmaṃ gacch<span class=\"decl-ending\">āmi</span>.", "english": "I go to the village. (No pronoun: the ending says “I”.)" }
+  ],
+  "sentences": [
+    { "type": "sentence", "dir": "p2e", "pali": ["Ahaṃ bhattaṃ pacāmi."], "english": ["I cook rice."] },
+    { "type": "sentence", "dir": "p2e", "pali": ["Tvaṃ gāmaṃ gacchasi."], "english": ["You go to the village."] },
+    { "type": "sentence", "dir": "p2e", "pali": ["Mayaṃ dhammaṃ suṇāma."], "english": ["We hear the doctrine.", "We listen to the doctrine.", "We hear the Dhamma."] },
+    { "type": "sentence", "dir": "p2e", "pali": ["Tumhe phalāni khādatha."], "english": ["You eat fruits.", "You eat fruit.", "You all eat fruits."] },
+    { "type": "sentence", "dir": "p2e", "pali": ["Te samaṇaṃ vandanti."], "english": ["They worship the monk.", "They salute the monk."] },
+    { "type": "sentence", "dir": "e2p", "pali": ["Mayaṃ vihāraṃ gacchāma."], "english": ["We go to the monastery."] },
+    { "type": "sentence", "dir": "e2p", "pali": ["Tvaṃ udakaṃ pivasi."], "english": ["You (sg.) drink water."] },
+    { "type": "sentence", "dir": "e2p", "pali": ["Ahaṃ sakuṇe passāmi."], "english": ["I see the birds."] },
+    { "type": "sentence", "dir": "e2p", "pali": ["Tumhe uyyāne nisīdatha."], "english": ["You (pl.) sit in the park."] },
+    { "type": "sentence", "dir": "e2p", "pali": ["So pattaṃ dhovati."], "english": ["He washes the bowl."] }
+  ],
+  "exercises": [
+    {
+      "id": "a",
+      "kind": "to_english",
+      "instruction": "Translate into English. Read the verb’s ending first: it tells you who.",
+      "items": [
+        { "prompt": "Tvaṃ mittehi saddhiṃ rathena āpaṇamhā bhaṇḍāni āharasi.", "answer": "You bring goods from the shop by chariot with friends.", "alts": ["You bring goods from the shop by cart with friends.", "With friends you bring goods from the shop by chariot.", "You bring goods from the market by chariot with friends.", "You bring goods from the market by cart with friends."] },
+        { "prompt": "Ahaṃ udakamhā padumāni āharitvā vāṇijassa dadāmi.", "answer": "Having brought lotuses from the water, I give them to the merchant.", "alts": ["Having brought lotuses from the water I give to the merchant.", "I bring lotuses from the water and give them to the merchant.", "Having brought lotuses from the water, I give them to the trader."] },
+        { "prompt": "Tumhe samaṇānaṃ dātuṃ cīvarāni pariyesatha.", "answer": "You search for robes to give to the monks.", "alts": ["You seek robes to give to the monks.", "You look for robes to give to the monks."] },
+        { "prompt": "Mayaṃ sagge uppajjituṃ ākaṅkhamānā sīlāni rakkhāma.", "answer": "Wishing to be born in heaven, we observe the precepts.", "alts": ["Hoping to be born in heaven we observe the precepts.", "Wishing to be born in heaven we keep the precepts.", "Wishing to be born in heaven we protect our virtues.", "Wishing to be born in heaven we observe the virtues."] },
+        { "prompt": "Te dhammaṃ adhigantuṃ ussahantānaṃ samaṇānaṃ dānaṃ dadanti.", "answer": "They give alms to the monks who are trying to understand the doctrine.", "alts": ["They give alms to the monks trying to understand the doctrine.", "They give alms to the monks who strive to understand the doctrine.", "They give alms to the monks who are trying to understand the truth."] },
+        { "prompt": "So araññamhi uppatante sakuṇe passituṃ pabbataṃ āruhati.", "answer": "He climbs the mountain to see the birds flying up in the forest.", "alts": ["He climbs the mountain to see the birds flying in the forest.", "He climbs the mountain to see the birds that fly up in the forest."] },
+        { "prompt": "Mayaṃ sugatassa sāvake vandituṃ vihārasmiṃ sannipatāma.", "answer": "We assemble in the monastery to worship the disciples of the Buddha.", "alts": ["We assemble in the monastery to worship the Buddha's disciples.", "We gather in the monastery to worship the disciples of the Buddha.", "We assemble in the monastery to salute the disciples of the Buddha."] },
+        { "prompt": "Āgacchantaṃ tāpasaṃ disvā so bhattaṃ āharituṃ gehaṃ pavisati.", "answer": "Seeing the ascetic who is coming, he enters the house to bring rice.", "alts": ["Having seen the ascetic coming, he enters the house to bring rice.", "Seeing the coming ascetic he enters the house to bring rice.", "Having seen the ascetic who is coming he enters the house to fetch rice."] }
+      ]
+    },
+    {
+      "id": "b",
+      "kind": "to_pali",
+      "grammar": { "tense": "pres" },
+      "instruction": "Translate into Pāli. Pick the ending for the person: -āmi, -asi, -ati, -āma, -atha, -anti.",
+      "items": [
+        { "prompt": "I call the child who is stroking the dog’s body.", "answer": "Ahaṃ sunakhassa kāyaṃ āmasantaṃ dārakaṃ pakkosāmi.", "alts": ["Ahaṃ kukkurassa kāyaṃ āmasantaṃ dārakaṃ pakkosāmi."] },
+        { "prompt": "We try to learn the truth speaking with the monks who assemble in the monastery.", "answer": "Mayaṃ vihāre sannipatantehi samaṇehi saddhiṃ bhāsantā saccaṃ uggaṇhituṃ ussahāma.", "alts": ["Mayaṃ vihāre sannipatantehi samaṇehi saddhiṃ bhāsamānā saccaṃ uggaṇhituṃ ussahāma.", "Mayaṃ vihāre sannipatantehi samaṇehi saddhiṃ bhāsantā dhammaṃ uggaṇhituṃ ussahāma."] },
+        { "prompt": "Sitting in the park you (pl.) eat fruits with friends.", "answer": "Tumhe uyyāne nisīditvā mittehi saddhiṃ phalāni khādatha.", "alts": ["Tumhe uyyāne nisīdantā mittehi saddhiṃ phalāni khādatha.", "Tumhe uyyāne nisīdamānā mittehi saddhiṃ phalāni khādatha."] },
+        { "prompt": "You (sg.) drink milk seated on a chair.", "answer": "Tvaṃ āsane nisīditvā khīraṃ pivasi.", "alts": ["Tvaṃ āsane nisīdanto khīraṃ pivasi.", "Tvaṃ āsane nisīdamāno khīraṃ pivasi."] },
+        { "prompt": "We set out from home to go and see the deer roaming in the forest.", "answer": "Mayaṃ araññe āhiṇḍante mige gantvā passituṃ gehamhā nikkhamāma.", "alts": ["Mayaṃ araññe carante mige gantvā passituṃ gehamhā nikkhamāma."] },
+        { "prompt": "I wish to understand the doctrine.", "answer": "Ahaṃ dhammaṃ adhigantuṃ icchāmi.", "alts": ["Ahaṃ dhammaṃ adhigantuṃ ākaṅkhāmi."] }
+      ]
+    },
+    {
+      "id": "c",
+      "kind": "to_english",
+      "optional": true,
+      "instruction": "More practice: translate into English.",
+      "items": [
+        { "prompt": "Ahaṃ udakaṃ oruyha brāhmaṇassa dussāni dhovāmi.", "answer": "Having gone down into the water, I wash the brahmin's clothes.", "alts": ["Having descended into the water I wash the clothes of the brahmin.", "Getting down into the water I wash the brahmin's clothes.", "Having gone down into the water I wash the clothes of the brahmin."] },
+        { "prompt": "Tvaṃ gehassa dvāraṃ vivaritvā pānīyaṃ pattamhā ādāya pivasi.", "answer": "Having opened the door of the house, you take drinking water from the bowl and drink it.", "alts": ["Opening the door of the house you take drinking water from the bowl and drink.", "Having opened the door of the house and taken drinking water from the bowl, you drink.", "Having opened the door of the house, you take drinking water from the bowl and drink."] },
+        { "prompt": "Ahaṃ hiraññaṃ pariyesanto dīpamhi āvāṭe khaṇāmi.", "answer": "Searching for gold, I dig pits on the island.", "alts": ["Seeking gold I dig pits on the island.", "Looking for gold I dig pits on the island.", "Searching for gold I dig holes on the island."] },
+        { "prompt": "Phalāni khādantā tumhe rukkhehi oruhatha.", "answer": "Eating fruits, you climb down from the trees.", "alts": ["You climb down from the trees eating fruits.", "Eating fruits you come down from the trees.", "Eating fruit you climb down from the trees."] },
+        { "prompt": "Pāsāṇasmiṃ ṭhatvā tvaṃ candaṃ passituṃ ussahasi.", "answer": "Standing on the rock, you try to see the moon.", "alts": ["Having stood on the rock you try to see the moon.", "Standing on a rock you try to see the moon."] },
+        { "prompt": "Mayaṃ manussalokamhā cavitvā sagge uppajjituṃ ākaṅkhāma.", "answer": "Having passed away from the human world, we hope to be born in heaven.", "alts": ["Having passed away from the human world we wish to be born in heaven.", "Having departed from the world of men we hope to be born in heaven.", "We wish to pass away from the human world and be born in heaven."] },
+        { "prompt": "Tumhe araññe vasante mige sarehi vijjhituṃ icchatha.", "answer": "You wish to shoot with arrows the deer living in the forest.", "alts": ["You want to shoot the deer living in the forest with arrows.", "You wish to shoot the deer living in the forest with arrows.", "You wish to shoot the deer that live in the forest with arrows."] },
+        { "prompt": "Mayaṃ uyyāne carantā sunakhehi saddhiṃ kīḷante dārake passāma.", "answer": "Walking in the park, we see the children playing with the dogs.", "alts": ["Wandering in the park we see the children playing with the dogs.", "Walking in the park we see children playing with dogs."] },
+        { "prompt": "Tvaṃ rukkhamūle nisīditvā ācariyassa dātuṃ vatthaṃ sibbasi.", "answer": "Sitting at the foot of the tree, you sew a cloth to give to the teacher.", "alts": ["Having sat at the foot of the tree you sew a cloth to give to the teacher.", "Sitting under the tree you sew a cloth to give to the teacher.", "Sitting at the foot of the tree you sew a garment to give to the teacher."] },
+        { "prompt": "Mayaṃ puññaṃ icchantā samaṇānaṃ dānaṃ dadāma.", "answer": "Wishing for merit, we give alms to the monks.", "alts": ["Desiring merit we give alms to the monks.", "Wanting merit we give alms to the monks."] },
+        { "prompt": "Tumhe saccaṃ adhigantuṃ ārabhatha.", "answer": "You begin to understand the truth.", "alts": ["You start to understand the truth.", "You undertake to understand the truth."] },
+        { "prompt": "Tvaṃ gītaṃ gāyanto rodantaṃ dārakaṃ rakkhasi.", "answer": "Singing a song, you look after the crying child.", "alts": ["Singing a song you protect the crying child.", "You look after the crying child singing a song.", "Singing a song you look after the child who is crying."] },
+        { "prompt": "Mayaṃ hasantehi kumārehi saha uyyāne naccāma.", "answer": "We dance in the park with the laughing boys.", "alts": ["We dance in the park with the boys who are laughing.", "With the laughing boys we dance in the park."] },
+        { "prompt": "So pānīyaṃ pivitvā pattaṃ bhinditvā mātulamhā bhāyati.", "answer": "Having drunk the water and broken the bowl, he is afraid of his uncle.", "alts": ["Having drunk water and broken the bowl he is afraid of the uncle.", "Having drunk the drinking water and broken the bowl, he fears the uncle.", "He drinks water, breaks the bowl and is afraid of the uncle."] },
+        { "prompt": "Pāsādaṃ upasaṅkamantaṃ samaṇaṃ disvā bhūpālassa cittaṃ pasīdati.", "answer": "Seeing the monk approaching the palace, the king's mind is pleased.", "alts": ["Having seen the monk approaching the palace, the king's mind is pleased.", "Seeing the monk who is approaching the palace the mind of the king is pleased.", "Seeing the monk approaching the palace the king's heart is pleased."] },
+        { "prompt": "Mayaṃ araññaṃ pavisitvā ajānaṃ paṇṇāni saṃharāma.", "answer": "Having entered the forest, we collect leaves for the goats.", "alts": ["Entering the forest we collect leaves for the goats.", "We enter the forest and collect leaves for the goats."] },
+        { "prompt": "Khettaṃ rakkhanto so āvāṭe khaṇante varāhe disvā pāsāṇehi paharati.", "answer": "Guarding the field, he sees the pigs digging pits and strikes them with stones.", "alts": ["Guarding the field, seeing the pigs digging pits, he strikes them with stones.", "Protecting the field, having seen the pigs digging pits, he strikes them with stones.", "Guarding the field and seeing the pigs digging holes he hits them with stones."] }
+      ]
+    },
+    {
+      "id": "d",
+      "kind": "to_pali",
+      "optional": true,
+      "grammar": { "tense": "pres" },
+      "instruction": "More practice: translate into Pāli.",
+      "items": [
+        { "prompt": "Standing on the mountain we see the moonlight falling on the sea.", "answer": "Pabbate ṭhatvā mayaṃ samudde patantaṃ candālokaṃ passāma.", "alts": ["Pabbate tiṭṭhantā mayaṃ samudde patantaṃ candālokaṃ passāma."] },
+        { "prompt": "I drag the farmer’s cart away from the road.", "answer": "Ahaṃ kassakassa sakaṭaṃ maggamhā ākaḍḍhāmi.", "alts": [] },
+        { "prompt": "You (pl.) sit on the seats, I bring drinking water from the house.", "answer": "Tumhe āsanesu nisīdatha, ahaṃ gehamhā pānīyaṃ āharāmi.", "alts": [] },
+        { "prompt": "We wander in the fields looking at the birds eating seeds.", "answer": "Mayaṃ bījāni khādante sakuṇe olokentā khettesu carāma.", "alts": ["Mayaṃ bījāni khādante sakuṇe olokentā khettesu āhiṇḍāma."] },
+        { "prompt": "I advise the wicked man who kills pigs.", "answer": "Ahaṃ sūkare mārentaṃ asappurisaṃ ovadāmi.", "alts": ["Ahaṃ varāhe mārentaṃ asappurisaṃ ovadāmi."] },
+        { "prompt": "You (sg.) get frightened seeing the snake approaching the house.", "answer": "Tvaṃ gehaṃ upasaṅkamantaṃ sappaṃ disvā bhāyasi.", "alts": [] },
+        { "prompt": "I ask questions from the men who come out of the forest.", "answer": "Ahaṃ araññamhā nikkhamante manusse pañhe pucchāmi.", "alts": ["Ahaṃ araññamhā nikkhamante nare pañhe pucchāmi."] },
+        { "prompt": "Seeing the crying child we call the doctor going on the road.", "answer": "Rodantaṃ dārakaṃ disvā mayaṃ magge gacchantaṃ vejjaṃ pakkosāma.", "alts": [] },
+        { "prompt": "I protect virtues, give alms to the monks and live in the house with children.", "answer": "Ahaṃ sīlāni rakkhāmi, samaṇānaṃ dānaṃ dadāmi, dārakehi saddhiṃ gehe ca vasāmi.", "alts": ["Ahaṃ sīlāni rakkhitvā samaṇānaṃ dānaṃ datvā dārakehi saddhiṃ gehe vasāmi."] },
+        { "prompt": "Good men who fear evil deeds are born in heaven.", "answer": "Pāpamhā bhāyantā sappurisā sagge uppajjanti.", "alts": ["Pāpakammamhā bhāyantā sappurisā sagge uppajjanti."] },
+        { "prompt": "Expecting to get profit we bring goods from the city.", "answer": "Lābhaṃ labhituṃ ākaṅkhamānā mayaṃ nagaramhā bhaṇḍāni āharāma.", "alts": ["Lābhaṃ labhituṃ ākaṅkhantā mayaṃ nagaramhā bhaṇḍāni āharāma."] },
+        { "prompt": "We stand under the tree and sprinkle water on the flowers.", "answer": "Mayaṃ rukkhamūle ṭhatvā pupphesu udakaṃ āsiñcāma.", "alts": [] },
+        { "prompt": "I wash the bowls with water and give (them) to the doctor.", "answer": "Ahaṃ udakena patte dhovitvā vejjassa dadāmi.", "alts": [] },
+        { "prompt": "Searching for the truth I give up the house and enter the monastery.", "answer": "Saccaṃ pariyesanto ahaṃ gehaṃ pajahitvā vihāraṃ pavisāmi.", "alts": [] },
+        { "prompt": "Wishing to see the monks you (pl.) assemble in the park.", "answer": "Samaṇe passituṃ icchantā tumhe uyyāne sannipatatha.", "alts": ["Samaṇe passituṃ ākaṅkhamānā tumhe uyyāne sannipatatha."] },
+        { "prompt": "I see a fruit falling from the crow’s beak.", "answer": "Ahaṃ kākassa tuṇḍamhā patantaṃ phalaṃ passāmi.", "alts": [] },
+        { "prompt": "You (sg.) cross the sea and bring a horse from the island.", "answer": "Tvaṃ samuddaṃ taritvā dīpamhā assaṃ āharasi.", "alts": [] },
+        { "prompt": "I set out from home to bring a lamp from the market.", "answer": "Ahaṃ āpaṇamhā dīpaṃ āharituṃ gehamhā nikkhamāmi.", "alts": [] },
+        { "prompt": "Having taken a basket I go to the field to collect corn.", "answer": "Ahaṃ piṭakaṃ ādāya dhaññaṃ saṃharituṃ khettaṃ gacchāmi.", "alts": ["Ahaṃ piṭakaṃ gahetvā dhaññaṃ saṃharituṃ khettaṃ gacchāmi."] }
+      ]
+    }
+  ],
+  "reference": [
+    { "label": "3rd sg. (he)", "ending": "-ati", "example": "pacati" },
+    { "label": "2nd sg. (you)", "ending": "-asi", "example": "pacasi" },
+    { "label": "1st sg. (I)", "ending": "-āmi", "example": "pacāmi" },
+    { "label": "3rd pl. (they)", "ending": "-anti", "example": "pacanti" },
+    { "label": "2nd pl. (you)", "ending": "-atha", "example": "pacatha" },
+    { "label": "1st pl. (we)", "ending": "-āma", "example": "pacāma" }
+  ],
+  "summary": "The present tense in all six persons · pacāmi, pacasi, pacati · ahaṃ, tvaṃ, so and their plurals"
+}

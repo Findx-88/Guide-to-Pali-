@@ -55,7 +55,7 @@ for (const l of lessons) {
       if (!it.prompt) fail(`${exId} item ${i + 1}: empty prompt`);
       if (!it.answer) { if (isLive(l)) fail(`${exId} item ${i + 1}: empty answer`); else (todo[l.id] ??= []).push(i + 1); }
     });
-    return { id: exId, kind: e.kind, items: e.items.length };
+    return { id: exId, kind: e.kind, items: e.items.length, ...(e.optional ? { optional: true } : {}) };
   });
   if (!l.teach?.length && !l.vocab?.length) fail(`${l.id}: no teaching content`);
   ch.lessons.push({

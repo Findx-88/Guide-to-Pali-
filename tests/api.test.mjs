@@ -95,19 +95,34 @@ test('logout invalidates the session', async () => {
 });
 
 test('finishing every lesson completes both chapters and unlocks their achievements', async () => {
+  // only what learners can reach: published chapters and lessons (drafts and planned chapters are in the manifest too)
+  const live = manifest.chapters.filter((c) => c.published).map((c) => ({ ...c, lessons: c.lessons.filter((l) => l.published) }));
   const r = await call('/api/auth/dev', 'POST', { email: `full${Date.now()}@example.com`, name: 'Full Run', timezone: 'UTC' }, null);
   const tok = r.body.token;
   let chapterDone = [];
-  for (const ch of manifest.chapters) for (const l of ch.lessons) for (const ex of l.exercises) {
+  for (const ch of live) for (const l of ch.lessons) for (const ex of l.exercises) {
     const res = await call('/api/progress', 'POST', { type: 'exercise', exerciseId: ex.id, correct: ex.items }, tok);
     assert.equal(res.status, 200, `${ex.id}`);
     if (res.body.chapterCompleted) chapterDone.push(res.body.chapterCompleted);
   }
-  assert.deepEqual(chapterDone, manifest.chapters.map((c) => c.id), 'each chapter reported complete exactly once');
+  assert.deepEqual(chapterDone, live.map((c) => c.id), 'each chapter reported complete exactly once');
   const s = await call('/api/state', 'GET', null, tok);
-  const total = manifest.chapters.reduce((n, c) => n + c.lessons.length, 0);
-  for (const c of manifest.chapters) assert.equal(s.body.chapters[c.id].done, c.lessons.length);
+  const total = live.reduce((n, c) => n + c.lessons.length, 0);
+  for (const c of live) assert.equal(s.body.chapters[c.id].done, c.lessons.length);
   assert.ok(s.body.achievements.chapter_one && s.body.achievements.chapter_two && s.body.achievements.perfect_10);
   assert.equal(s.body.resume.lessonId, null, 'nothing left to resume');
   assert.ok(s.body.stats.level > 1, `level up after ${total} lessons`);
+});
+
+test('“More practice” exercises (optional) are not needed to complete a lesson', async (t) => {
+  const lesson = manifest.chapters.flatMap((c) => c.lessons).find((l) => l.exercises.some((e) => e.optional));
+  if (!lesson) return t.skip('no lesson with optional exercises yet');
+  const r = await call('/api/auth/dev', 'POST', { email: `opt${Date.now()}@example.com`, name: 'Optional', timezone: 'UTC' }, null);
+  const tok = r.body.token;
+  for (const ex of lesson.exercises.filter((e) => !e.optional)) {
+    const res = await call('/api/progress', 'POST', { type: 'exercise', exerciseId: ex.id, correct: ex.items }, tok);
+    assert.equal(res.status, 200, ex.id);
+  }
+  const s = await call('/api/state', 'GET', null, tok);
+  assert.equal(s.body.lessons[lesson.id]?.status, 'completed', `${lesson.id} is complete without its optional exercises`);
 });

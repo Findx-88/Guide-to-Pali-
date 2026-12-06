@@ -107,7 +107,7 @@ export default async function lessonPage({ id }, ctx) {
       return;
     }
     statusBox.append(h('p.lstatus-title', {}, 'To complete this lesson, score 60% on each exercise:'),
-      h('div.lstatus-items', {}, (lesson.exercises || []).map((ex) => {
+      h('div.lstatus-items', {}, (lesson.exercises || []).filter((ex) => !ex.optional).map((ex) => {      // “More practice” is not required
         const r = store.state.exercises[`${id}.${ex.id}`];
         const need = Math.ceil(ex.items.length * 0.6);
         const ok = r && r.best >= need;
@@ -220,7 +220,7 @@ export default async function lessonPage({ id }, ctx) {
       } else if (res.levelUp) toast(`Level ${res.levelUp} reached`, { icon: 'star' });
     }
 
-    const node = h('section.lsec.exsec', {}, h('div.exhead', {}, h('div', {}, h('p.eyebrow', {}, `Exercise ${ex.id.toUpperCase()}`), h('p.exinstr', {}, ex.instruction)), h('p.exscore', {}, 'Score: ', score)),
+    const node = h('section.lsec.exsec', {}, h('div.exhead', {}, h('div', {}, h('p.eyebrow', {}, `Exercise ${ex.id.toUpperCase()}${ex.optional ? ' · optional' : ''}`), h('p.exinstr', {}, ex.instruction)), h('p.exscore', {}, 'Score: ', score)),
       h('div.exlist', {}, rows.map((r) => r.row)),
       h('div.exactions', {}, h('button.btn.btn-primary', { type: 'button', onclick: checkAll }, 'Check all'), h('button.btn.btn-ghost', { type: 'button', onclick: reset }, 'Reset')), status);
     if (prevBest) status.textContent = `Your best: ${prevBest.best} / ${prevBest.total}`;

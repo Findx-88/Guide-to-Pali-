@@ -46,6 +46,7 @@ for (const l of lessons) {
     for (const e of l.exercises || []) {
       assert.ok(['to_english', 'to_pali'].includes(e.kind), `${e.id}: kind ${e.kind}`);
       assert.ok(e.items.length, `${e.id}: has items`);
+      assert.ok(e.optional === undefined || e.optional === true, `${e.id}: optional is true or left out`);
       for (const it of e.items) {
         assert.ok(it.prompt, `${e.id}: every item has a prompt`);
         assert.ok(Array.isArray(it.alts ?? []), `${e.id}: alts is a list`);

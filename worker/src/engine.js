@@ -105,7 +105,9 @@ async function maybeCompleteLesson(ctx, lessonId) {
     `SELECT e.id, e.item_count, r.best_correct, r.total FROM exercises e
      LEFT JOIN exercise_results r ON r.exercise_id = e.id AND r.user_id = ? WHERE e.lesson_id = ?`
   ).bind(ctx.userId, lessonId).all();
-  const done = results.length > 0 && results.every((e) => e.total > 0 && e.best_correct / e.total >= PASS_RATIO);
+  // "More practice" sets (optional in the manifest) earn XP but are not needed to complete the lesson.
+  const required = results.filter((e) => !exerciseIndex.get(e.id)?.optional);
+  const done = required.length > 0 && required.every((e) => e.total > 0 && e.best_correct / e.total >= PASS_RATIO);
   if (!done) return;
 
   await ctx.db.prepare("UPDATE lesson_progress SET status = 'completed', completed_at = datetime('now') WHERE user_id = ? AND lesson_id = ?")

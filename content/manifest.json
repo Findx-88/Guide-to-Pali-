@@ -1,5 +1,5 @@
 {
-  "version": "e7726dd2bea6",
+  "version": "30d0ec403ab2",
   "chapters": [
     {
       "id": "ch1",
@@ -349,7 +349,49 @@
       "published": false,
       "recap": null,
       "mindmap": null,
-      "lessons": []
+      "lessons": [
+        {
+          "id": "l12",
+          "number": 12,
+          "title": "Conjugation of Verbs — I",
+          "subtitle": "I, you, he, we, they · the present tense in all six persons · pacāmi, pacasi, pacati",
+          "summary": "The present tense in all six persons · pacāmi, pacasi, pacati · ahaṃ, tvaṃ, so and their plurals",
+          "minutes": 20,
+          "xp": 50,
+          "published": false,
+          "tags": [
+            "Conjugation",
+            "Present tense",
+            "Pronouns"
+          ],
+          "file": "content/lessons/lesson-12.json",
+          "vocab": 3,
+          "exercises": [
+            {
+              "id": "l12.a",
+              "kind": "to_english",
+              "items": 8
+            },
+            {
+              "id": "l12.b",
+              "kind": "to_pali",
+              "items": 6
+            },
+            {
+              "id": "l12.c",
+              "kind": "to_english",
+              "items": 17,
+              "optional": true
+            },
+            {
+              "id": "l12.d",
+              "kind": "to_pali",
+              "items": 19,
+              "optional": true
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "ch4",

@@ -10,7 +10,7 @@
 //   • the title, summary and chapter from content/roadmap.json, and `published: false`;
 //   • the vocabulary the book introduces in this lesson (content/vocabulary/words.json, verbs.json), one entry per word;
 //   • every exercise sentence of the book, as items with empty answers: the first 8 / 6 as Exercises A and B, the rest
-//     as "More practice" (C and D). Trim or move them as the lesson needs;
+//     as "More practice" (C and D, `optional`: they earn XP but are not needed to complete the lesson);
 //   • `_book`: the book's explanation and examples as plain lines, to rewrite into `teach` and `examples`, then delete.
 // The build accepts empty answers in a draft and counts them; a lesson cannot be published until every one is written.
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
@@ -71,8 +71,8 @@ function draft(book) {
   const exercises = [
     { id: 'a', kind: 'to_english', instruction: 'Translate into English.', items: items(book.toEnglish.slice(0, 8)) },
     { id: 'b', kind: 'to_pali', instruction: 'Translate into Pāli.', items: items(book.toPali.slice(0, 6)) },
-    { id: 'c', kind: 'to_english', instruction: 'More practice: translate into English.', items: items(book.toEnglish.slice(8)) },
-    { id: 'd', kind: 'to_pali', instruction: 'More practice: translate into Pāli.', items: items(book.toPali.slice(6)) },
+    { id: 'c', kind: 'to_english', optional: true, instruction: 'More practice: translate into English.', items: items(book.toEnglish.slice(8)) },
+    { id: 'd', kind: 'to_pali', optional: true, instruction: 'More practice: translate into Pāli.', items: items(book.toPali.slice(6)) },
   ].filter((e) => e.items.length);
 
   return {

@@ -51,7 +51,7 @@ Your original site files are kept for reference in `legacy/` (local only, not de
 
 The plan for Lessons 12–32 is in `docs/plan-book-lessons.md`. One lesson at a time:
 
-1. **Start from the book**: `node scripts/scaffold-lesson.mjs 18 primer.txt` writes a draft `content/lessons/lesson-18.json` (`"published": false`) with the title and chapter from `content/roadmap.json`, the words the book introduces in that lesson, and every exercise sentence of the book as an item with an empty answer (8 + 6 as Exercises A and B, the rest as “More practice” C and D). The book's explanation is kept in `_book` to rewrite into `teach`, then deleted.
+1. **Start from the book**: `node scripts/scaffold-lesson.mjs 18 primer.txt` writes a draft `content/lessons/lesson-18.json` (`"published": false`) with the title and chapter from `content/roadmap.json`, the words the book introduces in that lesson, and every exercise sentence of the book as an item with an empty answer (8 + 6 as Exercises A and B, the rest as “More practice” C and D, marked `"optional": true`: they earn XP but are not needed to complete the lesson). The book's explanation is kept in `_book` to rewrite into `teach`, then deleted.
 2. **Write it**: `teach` blocks are `heading, prose, callout, rule, table, list, mistakes, pairs`, plus two tables the engine draws, so they always match the Vocabulary page and the tests:
    `{ "type": "paradigm", "word": "vanitā" }` (options: `gender`, `cases`, `participle: true`, `class`) and
    `{ "type": "conjugation", "word": "pacati", "tense": "fut" }` (`pres`, `fut`, `opt`, `imp`, `aor`).
