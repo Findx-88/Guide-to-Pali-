@@ -1,0 +1,196 @@
+{
+  "id": "l14",
+  "number": 14,
+  "chapter": 3,
+  "title": "The Future Tense",
+  "subtitle": "-ssa- + the present endings · pacissati, coressati, kiṇissati · gamissati, dassati, ṭhassati, karissati",
+  "tags": ["Conjugation", "Future tense", "Tense"],
+  "minutes": 20,
+  "published": false,
+  "revision": {
+    "title": "Quick Revision — Lesson XIII",
+    "summaryHtml": "Verbs have different <strong>bases</strong>: <em>paca-</em> (pacati), <em>core-</em> (coreti), <em>kiṇā-</em> (kiṇāti), <em>karo-</em> (karoti). The six endings stay the same: <em>-ti, -si, -mi, -nti, -tha, -ma</em>. <em>Atthi</em> “there is” and <em>hoti</em> “is, becomes” both mean “to be”.",
+    "connectionHtml": "<strong>Connection:</strong> The future tense uses <em>those same six endings</em>. Only a sign, <strong>-ssa-</strong>, comes between the base and the ending: <em>paca + ssa + ti</em> → <em>pacissati</em> “he will cook”.",
+    "questions": [
+      { "q": "“I plant” (ropeti)?", "a": "<strong>ropemi</strong> — the base in <em>-e</em> keeps its <em>e</em>." },
+      { "q": "“They buy” (kiṇāti)?", "a": "<strong>kiṇanti</strong> — short <em>a</em> before <em>-nti</em>." },
+      { "q": "“There are good men in the world.”", "a": "<strong>Loke sappurisā santi.</strong>" }
+    ]
+  },
+  "teach": [
+    {
+      "id": "future",
+      "title": "The Future Tense",
+      "blocks": [
+        { "type": "heading", "level": 2, "eyebrow": "Grammar — Part A", "html": "Will <em>do</em>: the sign -ssa-" },
+        { "type": "prose", "html": "The future tense is made by adding <strong>-ssa-</strong> to the root or base, with — or in some verbs without — the joining vowel <strong>-i-</strong>. Then come the present-tense endings you already know." },
+        { "type": "rule", "title": "Forming the future", "formulas": [
+          "pac + <em>i</em> + <em>ssa</em> + ti = <strong>pacissati</strong> he will cook",
+          "kiṇ + <em>i</em> + <em>ssa</em> + ti = <strong>kiṇissati</strong> he will buy",
+          "core + <em>ssa</em> + ti = <strong>coressati</strong> he will steal <span style='opacity:.4'>|</span> a base in <em>-e</em> needs no <em>-i-</em>"
+        ] },
+        { "type": "conjugation", "word": "pacati", "tense": "fut" },
+        { "type": "callout", "html": "Read the six endings after <em>-ssa-</em> exactly as in the present: pacissa<strong>ti</strong>, pacissa<strong>si</strong>, pacissā<strong>mi</strong>, pacissa<strong>nti</strong>, pacissa<strong>tha</strong>, pacissā<strong>ma</strong>. The 1st person again has a long <em>ā</em>." },
+        { "type": "conjugation", "word": "coreti", "tense": "fut" },
+        { "type": "conjugation", "word": "kiṇāti", "tense": "fut", "pronouns": false },
+        { "type": "heading", "level": 2, "eyebrow": "Grammar — Part B", "html": "Futures to <em>learn</em>" },
+        { "type": "prose", "html": "A few common verbs build their future on a different form of the root. Learn these by heart:" },
+        { "type": "table", "caption": "Irregular futures", "head": ["Present", "Future", "Meaning"], "rows": [
+          ["<span class=\"pali\">gacchati</span>", "<span class=\"pali\">gamissati</span>", "he will go"],
+          ["<span class=\"pali\">āgacchati</span>", "<span class=\"pali\">āgamissati</span>", "he will come"],
+          ["<span class=\"pali\">dadāti</span>", "<span class=\"pali\">dadissati / dassati</span>", "he will give"],
+          ["<span class=\"pali\">tiṭṭhati</span>", "<span class=\"pali\">ṭhassati</span>", "he will stand"],
+          ["<span class=\"pali\">karoti</span>", "<span class=\"pali\">karissati</span>", "he will do"],
+          ["<span class=\"pali\">hoti / bhavati</span>", "<span class=\"pali\">hessati / bhavissati</span>", "he will be, become"]
+        ] },
+        { "type": "conjugation", "word": "dadāti", "tense": "fut", "pronouns": false },
+        { "type": "pairs", "items": [
+          { "pali": "Ahaṃ vihāraṃ <span class=\"decl-ending\">gamissāmi</span>.", "english": "I will go to the monastery." },
+          { "pali": "Mayaṃ sappurisā <span class=\"decl-ending\">bhavissāma</span>.", "english": "We will become good men." }
+        ] },
+        { "type": "heading", "level": 3, "html": "Common mistakes" },
+        { "type": "mistakes", "items": [
+          { "wrong": "So bhattaṃ pacassati.", "right": "So bhattaṃ pacissati.", "why": "A base in <em>-a</em> takes the joining <em>-i-</em>: pac + <strong>i</strong> + ssati." },
+          { "wrong": "Coro dhanaṃ coreissati.", "right": "Coro dhanaṃ coressati.", "why": "A base in <em>-e</em> adds <em>-ssa-</em> directly: core + ssati." },
+          { "wrong": "Ahaṃ gāmaṃ gacchissāmi.", "right": "Ahaṃ gāmaṃ gamissāmi.", "why": "The future of <em>gacchati</em> is built on <em>gam-</em>." },
+          { "wrong": "Mayaṃ dānaṃ dassāmi.", "right": "Mayaṃ dānaṃ dassāma.", "why": "<em>Mayaṃ</em> is plural: <em>-āma</em>, as in the present." }
+        ] }
+      ]
+    }
+  ],
+  "vocab": [
+    { "group": "Masculine nouns from the exercises", "pali": ["canda"], "english": ["moon"] },
+    { "group": "Masculine nouns from the exercises", "pali": ["suriya"], "english": ["sun"] },
+    { "group": "Masculine nouns from the exercises", "pali": ["loka"], "english": ["world"] },
+    { "group": "Masculine nouns from the exercises", "pali": ["deva"], "english": ["deity", "god"] },
+    { "group": "Masculine nouns from the exercises", "pali": ["dūta"], "english": ["messenger"] },
+    { "group": "Masculine nouns from the exercises", "pali": ["paṇḍita"], "english": ["wise man", "sage"] },
+    { "group": "Masculine nouns from the exercises", "pali": ["kāya"], "english": ["body"] },
+    { "group": "Neuter nouns from the exercises", "pali": ["pānīya"], "english": ["drinking water"] },
+    { "group": "Neuter nouns from the exercises", "pali": ["rukkhamūla"], "english": ["foot of a tree"] },
+    { "group": "Verbs from the exercises", "pali": ["viharati"], "english": ["dwells", "lives"] },
+    { "group": "Verbs from the exercises", "pali": ["ovadati"], "english": ["advises"] },
+    { "group": "Verbs from the exercises", "pali": ["anusāsati"], "english": ["admonishes", "instructs"] },
+    { "group": "Verbs from the exercises", "pali": ["akkosati"], "english": ["scolds"] },
+    { "group": "Verbs from the exercises", "pali": ["adhigacchati"], "english": ["understands", "attains"] },
+    { "group": "Verbs from the exercises", "pali": ["pasīdati"], "english": ["is pleased"] },
+    { "group": "Verbs from the exercises", "pali": ["uppajjati"], "english": ["is born", "arises"] },
+    { "group": "Verbs from the exercises", "pali": ["naccati"], "english": ["dances"] },
+    { "group": "Verbs from the exercises", "pali": ["āmasati"], "english": ["touches", "strokes"] },
+    { "group": "Indeclinables from the exercises", "pali": ["saha"], "english": ["with"] }
+  ],
+  "examples": [
+    { "pali": "So bhattaṃ pac<span class=\"decl-ending\">issati</span>.", "english": "He will cook rice." },
+    { "pali": "Tvaṃ bhattaṃ pac<span class=\"decl-ending\">issasi</span>.", "english": "You (sg.) will cook rice." },
+    { "pali": "Ahaṃ bhattaṃ pac<span class=\"decl-ending\">issāmi</span>.", "english": "I will cook rice." },
+    { "pali": "Te bhattaṃ pac<span class=\"decl-ending\">issanti</span>.", "english": "They will cook rice." },
+    { "pali": "Tumhe bhattaṃ pac<span class=\"decl-ending\">issatha</span>.", "english": "You (pl.) will cook rice." },
+    { "pali": "Mayaṃ bhattaṃ pac<span class=\"decl-ending\">issāma</span>.", "english": "We will cook rice." },
+    { "pali": "Coro dhanaṃ core<span class=\"decl-ending\">ssati</span>.", "english": "The thief will steal the wealth." },
+    { "pali": "Udento suriyo lokaṃ obhāse<span class=\"decl-ending\">ssati</span>.", "english": "The rising sun will illuminate the world." }
+  ],
+  "sentences": [
+    { "type": "sentence", "dir": "p2e", "pali": ["Ahaṃ gāmaṃ gamissāmi."], "english": ["I will go to the village."] },
+    { "type": "sentence", "dir": "p2e", "pali": ["Tvaṃ bhattaṃ pacissasi."], "english": ["You will cook rice."] },
+    { "type": "sentence", "dir": "p2e", "pali": ["Te dhammaṃ suṇissanti."], "english": ["They will hear the dhamma.", "They will listen to the dhamma.", "They will hear the doctrine."] },
+    { "type": "sentence", "dir": "p2e", "pali": ["Mayaṃ samaṇānaṃ dānaṃ dassāma."], "english": ["We will give alms to the monks."] },
+    { "type": "sentence", "dir": "p2e", "pali": ["So rukkhamūle ṭhassati."], "english": ["He will stand at the foot of the tree.", "He will stand under the tree."] },
+    { "type": "sentence", "dir": "e2p", "pali": ["Ahaṃ puññaṃ karissāmi."], "english": ["I will do merit."] },
+    { "type": "sentence", "dir": "e2p", "pali": ["Tumhe bhaṇḍāni kiṇissatha."], "english": ["You (pl.) will buy goods."] },
+    { "type": "sentence", "dir": "e2p", "pali": ["Coro dhanaṃ coressati."], "english": ["The thief will steal the wealth."] },
+    { "type": "sentence", "dir": "e2p", "pali": ["Mayaṃ uyyāne rukkhe ropessāma."], "english": ["We will plant trees in the park."] },
+    { "type": "sentence", "dir": "e2p", "pali": ["Te vihāraṃ āgamissanti."], "english": ["They will come to the monastery."] }
+  ],
+  "exercises": [
+    {
+      "id": "a",
+      "kind": "to_english",
+      "instruction": "Translate into English. Look for -ssa- in the verb: it means “will”.",
+      "items": [
+        { "prompt": "So pabbatamhā udentaṃ candaṃ passituṃ pāsādaṃ āruhissati.", "answer": "He will climb up to the palace to see the moon rising from the mountain.", "alts": ["He will climb the palace to see the moon rising from the mountain.", "To see the moon rising from the mountain he will climb up to the palace.", "He will go up to the palace to see the moon rising from the mountain."] },
+        { "prompt": "Bhūpālo corehi dīpaṃ rakkhituṃ amaccehi saha mantessati.", "answer": "The king will take counsel with the ministers to protect the island from thieves.", "alts": ["The king will discuss with the ministers to protect the island from the thieves.", "The king will consult the ministers to protect the island from thieves.", "To protect the island from thieves the king will take counsel with the ministers."] },
+        { "prompt": "Ahaṃ samuddaṃ taritvā dīpaṃ pāpuṇitvā bhaṇḍāni vikkiṇissāmi.", "answer": "Having crossed the sea and reached the island, I will sell goods.", "alts": ["Having crossed the sea and reached the island I will sell the goods.", "I will cross the sea, reach the island and sell goods.", "Having crossed the ocean and reached the island I will sell goods."] },
+        { "prompt": "Tumhe vihāraṃ upasaṅkamantā magge pupphāni vikkiṇante manusse passissatha.", "answer": "Approaching the monastery, you will see people selling flowers on the road.", "alts": ["Approaching the monastery you will see the men selling flowers on the road.", "While approaching the monastery you will see people selling flowers on the way."] },
+        { "prompt": "Udakaṃ otaritvā vatthāni dhovanto kassako nahāyitvā gehaṃ āgamissati.", "answer": "Having gone down into the water and washing clothes, the farmer will bathe and come home.", "alts": ["The farmer who has gone down into the water and is washing clothes will bathe and come home.", "Having descended into the water, washing the clothes, the farmer will bathe and come home.", "Having gone down into the water, washing clothes, the farmer will bathe and come back home."] },
+        { "prompt": "Gāme viharanto tvaṃ nagaraṃ gantvā rathaṃ ānessasi.", "answer": "Living in the village, you will go to the city and bring a chariot.", "alts": ["Living in the village you will go to the city and bring a cart.", "Dwelling in the village, having gone to the city, you will bring a chariot."] },
+        { "prompt": "Puññaṃ kātuṃ icchantā tumhe sappurisā pāpamitte ovadissatha.", "answer": "Wishing to do merit, you good men will advise your evil friends.", "alts": ["Wishing to do good deeds you good men will advise evil friends.", "You good men, wishing to make merit, will advise your bad friends.", "Wishing to do merit you good men will advise the evil friends."] },
+        { "prompt": "Dhammaṃ sotuṃ uyyāne nisīdantānaṃ upāsakānaṃ ahaṃ pānīyaṃ dassāmi.", "answer": "I will give drinking water to the lay devotees sitting in the park to listen to the dhamma.", "alts": ["I will give drinking water to the lay devotees who sit in the park to hear the doctrine.", "I will give water to the lay devotees sitting in the park to listen to the dhamma."] }
+      ]
+    },
+    {
+      "id": "b",
+      "kind": "to_pali",
+      "grammar": { "tense": "fut" },
+      "instruction": "Translate into Pāli. Every verb here is in the future: base + (i)ssa + ending.",
+      "items": [
+        { "prompt": "Having learnt the dhamma from the Buddha I will live righteously (dhammena) in the world.", "answer": "Buddhamhā dhammaṃ uggaṇhitvā ahaṃ loke dhammena jīvissāmi.", "alts": ["Buddhamhā dhammaṃ uggaṇhitvā ahaṃ loke dhammena viharissāmi.", "Buddhamhā dhammaṃ uggaṇhitvā ahaṃ loke dhammena vasissāmi."] },
+        { "prompt": "I will advise the king to rule the island righteously with his ministers.", "answer": "Ahaṃ amaccehi saha dhammena dīpaṃ pāletuṃ bhūpālaṃ ovadissāmi.", "alts": ["Ahaṃ amaccehi saddhiṃ dhammena dīpaṃ pāletuṃ bhūpālaṃ ovadissāmi."] },
+        { "prompt": "Keeping the garment on the seat the child will enter the water to bathe.", "answer": "Āsane vatthaṃ ṭhapetvā dārako nahāyituṃ udakaṃ otarissati.", "alts": ["Āsane vatthaṃ ṭhapetvā dārako nahāyituṃ udakaṃ pavisissati."] },
+        { "prompt": "Having heard the doctrine you (pl.) will become pleased with the Tathāgata.", "answer": "Dhammaṃ sutvā tumhe Tathāgate pasīdissatha.", "alts": ["Dhammaṃ suṇitvā tumhe Tathāgate pasīdissatha."] },
+        { "prompt": "They who are walking in the forest collecting fruits will desire to drink water.", "answer": "Araññe phalāni ocinantā carantā te pānīyaṃ pivituṃ icchissanti.", "alts": ["Araññe phalāni ocinantā carantā te udakaṃ pivituṃ icchissanti."] },
+        { "prompt": "Farmers approaching the city will look at vehicles running on the road.", "answer": "Nagaraṃ upasaṅkamantā kassakā magge dhāvante rathe olokessanti.", "alts": [] }
+      ]
+    },
+    {
+      "id": "c",
+      "kind": "to_english",
+      "optional": true,
+      "instruction": "More practice: translate into English. Some verbs here are present, some future.",
+      "items": [
+        { "prompt": "Mayaṃ bhūpālā dhammena dīpe pālessāma.", "answer": "We kings will rule the islands righteously.", "alts": ["We, the kings, will govern the islands righteously.", "As kings we will rule the islands righteously."] },
+        { "prompt": "Rukkhaṃ pātetvā phalāni khādituṃ icchantaṃ asappurisaṃ ahaṃ akkosāmi.", "answer": "I scold the wicked man who wishes to fell the tree and eat the fruits.", "alts": ["I scold the wicked man who wants to fell the tree and eat the fruits.", "I scold the wicked man wishing to fell the tree and eat the fruits."] },
+        { "prompt": "Dānaṃ dadamānā sīlaṃ rakkhantā mayaṃ samaṇehi dhammaṃ uggaṇhissāma.", "answer": "Giving alms and observing the precepts, we will learn the dhamma from the monks.", "alts": ["Giving alms and keeping the precepts we will learn the dhamma from the monks.", "Giving alms and observing virtue we will learn the doctrine from the monks."] },
+        { "prompt": "Dhāvantamhā sakaṭamhā patantaṃ dārakaṃ disvā tvaṃ vejjaṃ ānesi.", "answer": "Seeing the child falling from the moving cart, you bring the doctor.", "alts": ["Having seen the child falling from the running cart you bring the doctor.", "Seeing the child fall from the moving cart you bring a doctor."] },
+        { "prompt": "Saccaṃ adhigantuṃ ussahanto tāpaso Tathāgataṃ passituṃ ākaṅkhati.", "answer": "Trying to understand the truth, the ascetic hopes to see the Tathāgata.", "alts": ["Trying to understand the truth the ascetic hopes to see the Tathagata.", "Trying to understand the truth the hermit wishes to see the Buddha.", "Trying to understand the truth, the ascetic wishes to see the Tathāgata."] },
+        { "prompt": "Buddhe pasīditvā upāsako devaputto hutvā saggaloke uppajjati.", "answer": "Having been pleased with the Buddha, the lay devotee is born in the heavenly world as a god.", "alts": ["Being pleased with the Buddha, the lay devotee becomes a god and is born in the heavenly world.", "Having become pleased with the Buddha the lay devotee is born in the heavenly world as a deity."] },
+        { "prompt": "Udentaṃ suriyaṃ disvā brāhmaṇo gehā nikkhamma vandati.", "answer": "Seeing the rising sun, the brahmin comes out of the house and worships it.", "alts": ["Having seen the rising sun the brahmin leaves the house and worships it.", "Seeing the rising sun the brahmin goes out of the house and salutes it."] },
+        { "prompt": "Dīpaṃ pappotuṃ ākaṅkhamānā mayaṃ samuddaṃ tarituṃ nāvikaṃ pariyesāma.", "answer": "Hoping to reach the island, we look for a sailor to cross the sea.", "alts": ["Wishing to reach the island we search for a sailor to cross the sea.", "Hoping to reach the island we seek a sailor to cross the ocean."] },
+        { "prompt": "Amaccassa dūtaṃ pahiṇituṃ icchanto bhūpālo ahaṃ asmi.", "answer": "I am the king who wishes to send a messenger to the minister.", "alts": ["I am a king wishing to send a messenger to the minister.", "I am the king who wants to send a messenger to the minister."] },
+        { "prompt": "Puññakammāni karontānaṃ vāṇijānaṃ dhanaṃ atthi.", "answer": "The merchants who do meritorious deeds have wealth.", "alts": ["There is wealth for the merchants who do meritorious deeds.", "Merchants doing meritorious deeds have wealth."] },
+        { "prompt": "Mayaṃ gītāni gāyante naccante kumāre olokessāma.", "answer": "We will look at the boys singing songs and dancing.", "alts": ["We will watch the boys who sing songs and dance.", "We will look at the boys who are singing songs and dancing."] },
+        { "prompt": "Pāpaṃ parivajjetvā kusalaṃ karonte sappurise devā pūjessanti.", "answer": "The gods will honour the good men who avoid evil and do good.", "alts": ["The deities will honour the good men who avoid evil and do good.", "Gods will honour good men who, having avoided evil, do good."] },
+        { "prompt": "Saccaṃ bhāsantā asappurise anusāsantā paṇḍitā upāsakā bhavissanti.", "answer": "Speaking the truth and admonishing wicked men, the wise men will become lay devotees.", "alts": ["The wise men who speak the truth and admonish wicked men will become lay devotees."] },
+        { "prompt": "Tvaṃ dhaññena pattaṃ pūretvā ācariyassa dassasi.", "answer": "Having filled the bowl with grain, you will give it to the teacher.", "alts": ["You will fill the bowl with grain and give it to the teacher.", "Having filled the bowl with corn you will give it to the teacher."] },
+        { "prompt": "Rukkhamūle nisīditvā cīvaraṃ sibbantaṃ samaṇaṃ ahaṃ upasaṅkamissāmi.", "answer": "I will approach the monk who is sitting at the foot of the tree sewing a robe.", "alts": ["I will approach the monk sitting at the foot of the tree and sewing a robe.", "I will go up to the monk who sits under the tree sewing a robe."] },
+        { "prompt": "Ahaṃ sayantassa puttassa kāyaṃ āmasanto mañcasmiṃ nisīdāmi.", "answer": "Stroking the body of my sleeping son, I sit on the bed.", "alts": ["Touching the body of the sleeping son I sit on the bed.", "I sit on the bed stroking the body of my sleeping son."] },
+        { "prompt": "Uyyānesu rukkhe ropetuṃ samaṇā manusse anusāsanti.", "answer": "The monks advise people to plant trees in the parks.", "alts": ["The monks admonish people to plant trees in the parks.", "Monks instruct the people to plant trees in parks."] }
+      ]
+    },
+    {
+      "id": "d",
+      "kind": "to_pali",
+      "optional": true,
+      "instruction": "More practice: translate into Pāli. Use the future for “will”, the present otherwise.",
+      "items": [
+        { "prompt": "The rising sun will illuminate the world.", "answer": "Udento suriyo lokaṃ obhāsessati.", "alts": [] },
+        { "prompt": "The trees in the park will bathe in the light of the moon.", "answer": "Uyyāne rukkhā candassa ālokena nahāyissanti.", "alts": [] },
+        { "prompt": "You (sg.) will be pleased seeing your sons asking questions from the wise man.", "answer": "Paṇḍitaṃ pañhe pucchante putte disvā tvaṃ pasīdissasi.", "alts": [] },
+        { "prompt": "The children will like to see the parrots eating fruits on the trees.", "answer": "Dārakā rukkhesu phalāni khādante suke passituṃ icchissanti.", "alts": ["Dārakā rukkhesu phalāni khādante suke passituṃ ākaṅkhissanti."] },
+        { "prompt": "We are doctors coming from the island, you are teachers going to the island.", "answer": "Mayaṃ dīpamhā āgacchantā vejjā homa, tumhe dīpaṃ gacchantā ācariyā hotha.", "alts": ["Mayaṃ dīpamhā āgacchantā vejjā asma, tumhe dīpaṃ gacchantā ācariyā attha."] },
+        { "prompt": "He will take money and go to the shop to buy goods.", "answer": "So mūlaṃ gahetvā bhaṇḍāni kiṇituṃ āpaṇaṃ gamissati.", "alts": ["So mūlaṃ ādāya bhaṇḍāni kiṇituṃ āpaṇaṃ gamissati."] },
+        { "prompt": "Having filled the bowl with drinking water the child will give it to the beggar eating rice.", "answer": "Pānīyena pattaṃ pūretvā dārako bhattaṃ bhuñjantassa yācakassa dassati.", "alts": ["Pānīyena pattaṃ pūretvā dārako bhattaṃ bhuñjantassa yācakassa dadissati."] },
+        { "prompt": "Men wishing to get merit will plant trees for people in the world.", "answer": "Puññaṃ labhituṃ icchantā narā loke manussānaṃ rukkhe ropessanti.", "alts": [] },
+        { "prompt": "Searching for wealth wicked men will oppress farmers living righteously in villages.", "answer": "Dhanaṃ pariyesantā asappurisā gāmesu dhammena jīvante kassake pīḷessanti.", "alts": [] },
+        { "prompt": "There are fruits on the trees in the mountains.", "answer": "Pabbatesu rukkhesu phalāni santi.", "alts": [] },
+        { "prompt": "Good men doing meritorious deeds will learn the dhamma from monks.", "answer": "Puññakammāni karontā sappurisā samaṇehi dhammaṃ uggaṇhissanti.", "alts": [] },
+        { "prompt": "Wise men instruct kings governing the islands.", "answer": "Paṇḍitā dīpe pālente bhūpāle anusāsanti.", "alts": ["Paṇḍitā dīpe pālente bhūpāle ovadanti."] },
+        { "prompt": "You (sg.) will buy fish from fishermen coming from the sea.", "answer": "Tvaṃ samuddamhā āgacchantehi dhīvarehi macche kiṇissasi.", "alts": [] },
+        { "prompt": "Wishing to learn the dhamma we approach the Buddha.", "answer": "Dhammaṃ uggaṇhituṃ icchantā mayaṃ Buddhaṃ upasaṅkamāma.", "alts": [] },
+        { "prompt": "Seeing the jackal coming to the park the children will get frightened.", "answer": "Uyyānaṃ āgacchantaṃ sigālaṃ disvā dārakā bhāyissanti.", "alts": [] },
+        { "prompt": "They will go to see the king coming to the village with the ministers.", "answer": "Te amaccehi saha gāmaṃ āgacchantaṃ bhūpālaṃ passituṃ gamissanti.", "alts": [] },
+        { "prompt": "You (sg.) are a good man who lives righteously.", "answer": "Tvaṃ dhammena jīvanto sappuriso asi.", "alts": ["Tvaṃ dhammena jīvanto sappuriso hosi."] },
+        { "prompt": "I see a parrot picking a fruit with its beak.", "answer": "Ahaṃ tuṇḍena phalaṃ ocinantaṃ sukaṃ passāmi.", "alts": [] },
+        { "prompt": "We will become good men practising virtue.", "answer": "Sīlaṃ rakkhantā mayaṃ sappurisā bhavissāma.", "alts": ["Sīlaṃ rakkhantā mayaṃ sappurisā hessāma."] }
+      ]
+    }
+  ],
+  "reference": [
+    { "label": "Base in -a", "ending": "-issati", "example": "pacissati" },
+    { "label": "Base in -e", "ending": "-essati", "example": "coressati" },
+    { "label": "Base in -nā", "ending": "-issati", "example": "kiṇissati" },
+    { "label": "1st sg. / pl.", "ending": "-ssāmi / -ssāma", "example": "pacissāmi" },
+    { "label": "gacchati", "ending": "gamissati", "example": "ṭhassati, karissati" },
+    { "label": "dadāti", "ending": "dassati", "example": "dadissati" }
+  ],
+  "summary": "-ssa- with the present endings · pacissati, coressati, kiṇissati · gamissati, dassati, ṭhassati, karissati, bhavissati"
+}

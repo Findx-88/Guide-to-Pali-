@@ -86,6 +86,7 @@ for (const l of lessons.slice().sort((a, b) => a.number - b.number)) {
       let pos = 'other';
       if (/\bverbs?\b/.test(group) || (lemma.endsWith('ti') && !/\b(adverbs?|indeclinables?)\b/.test(group))) pos = 'verb';   // not “adverbs”
       else if (/\badjectives?\b/.test(group)) pos = 'adj';
+      else if (/\b(indeclinables?|adverbs?|pronouns?|particles?)\b/.test(group)) pos = 'other';   // saha is not a noun in -a
       else if (/\bnouns?\b/.test(group) || lemma.endsWith('a')) pos = 'noun';
       const gender = pos === 'verb' || pos === 'other' ? null
         : group.includes('feminine') ? 'f' : neuter.has(id) || group.includes('neuter') || l.id === 'l08' ? 'n' : 'm';

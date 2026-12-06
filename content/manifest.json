@@ -1,5 +1,5 @@
 {
-  "version": "70ba99ede9a1",
+  "version": "238667f8fccb",
   "chapters": [
     {
       "id": "ch1",
@@ -428,6 +428,47 @@
               "id": "l13.d",
               "kind": "to_pali",
               "items": 24,
+              "optional": true
+            }
+          ]
+        },
+        {
+          "id": "l14",
+          "number": 14,
+          "title": "The Future Tense",
+          "subtitle": "-ssa- + the present endings · pacissati, coressati, kiṇissati · gamissati, dassati, ṭhassati, karissati",
+          "summary": "-ssa- with the present endings · pacissati, coressati, kiṇissati · gamissati, dassati, ṭhassati, karissati, bhavissati",
+          "minutes": 20,
+          "xp": 50,
+          "published": false,
+          "tags": [
+            "Conjugation",
+            "Future tense",
+            "Tense"
+          ],
+          "file": "content/lessons/lesson-14.json",
+          "vocab": 19,
+          "exercises": [
+            {
+              "id": "l14.a",
+              "kind": "to_english",
+              "items": 8
+            },
+            {
+              "id": "l14.b",
+              "kind": "to_pali",
+              "items": 6
+            },
+            {
+              "id": "l14.c",
+              "kind": "to_english",
+              "items": 17,
+              "optional": true
+            },
+            {
+              "id": "l14.d",
+              "kind": "to_pali",
+              "items": 19,
               "optional": true
             }
           ]
