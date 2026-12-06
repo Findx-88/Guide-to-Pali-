@@ -6,7 +6,7 @@ import { icon } from '../ui/icons.js';
 import { speakBtn } from '../ui/blocks.js';
 import { attachPali } from '../keyboard/pali-input.js';
 import { stripMarks, canonical } from '../keyboard/map.js';
-import { CASES, CASE_BY_ID, NUMBER_NAME, GENDER_NAME, VERB_ROWS, PARADIGMS, decline, declensions, verbForms, buildIndex, search, describe, declinable } from '../engine/morph.js';
+import { CASES, CASE_BY_ID, NUMBER_NAME, GENDER_NAME, VERB_ROWS, TENSES, PERSONS, PRONOUN, CONJUGATIONS, PARADIGMS, decline, declensions, verbForms, buildIndex, search, describe, declinable } from '../engine/morph.js';
 
 const POS_LABEL = { noun: 'noun', verb: 'verb', adj: 'adjective', other: 'word' };
 const GENDER_LABEL = { m: 'masculine', f: 'feminine', n: 'neuter' };
@@ -142,14 +142,13 @@ export default async function vocab({ q = '' } = {}) {
 
   function detail(r) {
     const e = r.entry;
-    const hits = new Set(r.matches.filter((m) => m.via === 'form').map((m) => `${m.row.case}|${m.row.number}|${m.row.form}|${m.row.verbForm || ''}`));
     const body = h('div.vdetail', {},
       h('div.vtop', {}, speakBtn(e.lemma, 20), h('p.muted', {}, (e.lessons.length ? e.lessons : [e.introduced].filter(Boolean)).map((n) => { const li = lessonInfo(n); return li ? h('a.lesson-link', { href: `#/lesson/${li.id}` }, `Lesson ${roman[n] || n}`) : `Lesson ${roman[n] || n} of the Primer (coming soon)`; })
         .flatMap((x, i) => (i ? [' · ', x] : [x])))),
       e.variants?.length ? h('p.small.muted', {}, 'Also written ', ...e.variants.flatMap((v, i) => [i ? ', ' : '', h('span.pali', {}, v)])) : null,
       e.root ? h('p.small.muted', {}, 'Root (in Sanskrit): ', h('span.pali', {}, e.root)) : null,
       e.note ? h('p.small.muted', {}, e.note) : null,
-      declinable(e) ? nounTable(e, r) : e.pos === 'verb' ? verbTable(e, hits)
+      declinable(e) ? nounTable(e, r) : e.pos === 'verb' ? verbTable(e, r)
         : null,
       examples(e));
     return body;
@@ -187,16 +186,41 @@ export default async function vocab({ q = '' } = {}) {
     return wrap;
   }
 
-  function verbTable(e, hits) {
-    const v = verbForms(e.lemma, e.irregular || {});
-    const rowsData = VERB_ROWS.map((vr) => {
-      const forms = vr.id === 'pres-sg' ? v.present.sg : vr.id === 'pres-pl' ? v.present.pl : vr.id === 'participle' ? v.participle : v[vr.id];
-      return { vr, forms };
-    });
-    return h('div.tbl-wrap', {}, h('table.tbl.forms', {}, h('caption', {}, `${e.lemma} — ${e.meaning.join(', ')} (verb)`),
+  function verbTable(e, r) {
+    const v = verbForms(e.lemma, e.irregular || {}, { root: e.root });
+    const hits = r.matches.filter((m) => m.via === 'form' && m.row.kind === 'verb');
+    const isHit = (verbForm, person, form) => hits.some((m) => m.row.verbForm === verbForm && (m.row.person || null) === (person || null) && m.row.form === form);
+    const formList = (forms, verbForm, person) => (forms.length
+      ? forms.map((f, i) => h('span', { class: 'form' + (isHit(verbForm, person, f) ? ' hit' : '') }, f, i < forms.length - 1 ? ' / ' : ''))
+      : h('span.muted', {}, '—'));
+    const tenses = TENSES.filter((t) => PERSONS.some((p) => v.finite[t.id][p].length));
+    let shown = Math.max(0, tenses.findIndex((t) => hits.some((m) => m.row.verbForm === t.id)));
+    const holder = h('div');
+    const grid = (t) => {
+      const person = (n) => (num) => `${n}${num === 'sg' ? 'sg' : 'pl'}`;
+      return h('div.tbl-wrap', {}, h('table.tbl.forms', {},
+        h('caption', {}, `${e.lemma} — ${t.name} (${t.hint}) · Lesson ${roman[t.lesson] || t.lesson}`),
+        h('thead', {}, h('tr', {}, h('th', {}, 'Person'), h('th', {}, 'Singular'), h('th', {}, 'Plural'))),
+        h('tbody', {}, ['3', '2', '1'].map((n) => h('tr', {},
+          h('td', {}, h('strong', {}, `${n === '3' ? '3rd' : n === '2' ? '2nd' : '1st'} person`), h('small', {}, `${PRONOUN[person(n)('sg')]} / ${PRONOUN[person(n)('pl')]}`)),
+          ...['sg', 'pl'].map((num) => h('td', {}, formList(v.finite[t.id][person(n)(num)], t.id, person(n)(num)))))))));
+    };
+    const paint = () => clear(holder).append(grid(tenses[shown]));
+    const wrap = h('div', {});
+    if (tenses.length) {
+      const tabs = h('div.fchips.vtense', { role: 'tablist', 'aria-label': 'Tense' }, tenses.map((t, i) => h('button.fchip', {
+        type: 'button', role: 'tab', 'aria-selected': String(i === shown), 'aria-pressed': String(i === shown),
+        onclick: () => { shown = i; [...tabs.children].forEach((c, j) => { c.setAttribute('aria-pressed', String(j === i)); c.setAttribute('aria-selected', String(j === i)); }); paint(); },
+      }, t.name)));
+      wrap.append(tabs, holder);
+      paint();
+    }
+    if (v.class) wrap.append(h('p.small.muted', {}, `Conjugated like ${CONJUGATIONS[v.class].like} (${CONJUGATIONS[v.class].label}).`));
+    wrap.append(h('div.tbl-wrap', {}, h('table.tbl.forms', {}, h('caption', {}, 'Other forms'),
       h('thead', {}, h('tr', {}, h('th', {}, 'Form'), h('th', {}, 'Pāli'))),
-      h('tbody', {}, rowsData.map(({ vr, forms }) => h('tr', {}, h('td', {}, h('strong', {}, vr.label), h('small', {}, `${vr.hint} · L${vr.lesson}`)),
-        h('td', {}, forms.length ? forms.map((f, i) => h('span', { class: 'form' + ([...hits].some((k) => k.endsWith(`|${f}|${vr.id}`)) ? ' hit' : '') }, f, i < forms.length - 1 ? ' / ' : '')) : h('span.muted', {}, '—')))))));
+      h('tbody', {}, VERB_ROWS.map((vr) => h('tr', {}, h('td', {}, h('strong', {}, vr.label), h('small', {}, `${vr.hint} · Lesson ${roman[vr.lesson]}`)),
+        h('td', {}, formList(v[vr.id], vr.id, null))))))));
+    return wrap;
   }
 
   function examples(e) {
@@ -217,7 +241,7 @@ export default async function vocab({ q = '' } = {}) {
     h('div.vsearch', {}, h('div.vsearch-box', {}, icon('book', 20), input, clearBtn)),
     h('div.vfilters', {}, posChips,
       h('div.vfilter-row', {}, h('span.small.muted', {}, 'Highlight case:'), caseChips), lessonSel,
-      h('p.vhint.small.muted', {}, 'Try: ', ...['narasmiṃ', 'gantvā', 'man', 'nara locative', 'kaññāyo', 'pitaraṃ', 'guṇavatī'].flatMap((x, i) => [i ? ' · ' : '', h('button.link', { type: 'button', onclick: () => { input.value = x; state.text = x; clearBtn.hidden = false; run(); } }, x)]))),
+      h('p.vhint.small.muted', {}, 'Try: ', ...['narasmiṃ', 'gantvā', 'man', 'nara locative', 'kaññāyo', 'pitaraṃ', 'gamissati', 'ahosi'].flatMap((x, i) => [i ? ' · ' : '', h('button.link', { type: 'button', onclick: () => { input.value = x; state.text = x; clearBtn.hidden = false; run(); } }, x)]))),
     summary, results, await alphabet());
   paintChips();
   run();

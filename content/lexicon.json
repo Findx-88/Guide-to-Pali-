@@ -49,7 +49,12 @@
    7
   ],
   "introduced": 5,
-  "source": "book"
+  "source": "book",
+  "irregular": {
+   "gerund": [
+    "ādāya"
+   ]
+  }
  },
  {
   "id": "addhā",
@@ -84,7 +89,22 @@
    11
   ],
   "introduced": 11,
-  "source": "book"
+  "source": "book",
+  "irregular": {
+   "gerund": [
+    "adhigantvā"
+   ],
+   "infinitive": [
+    "adhigantuṃ"
+   ],
+   "tenses": {
+    "fut": {
+     "base": [
+      "adhigamiss"
+     ]
+    }
+   }
+  }
  },
  {
   "id": "adhipati",
@@ -133,7 +153,26 @@
    ],
    "infinitive": [
     "āgantuṃ"
-   ]
+   ],
+   "tenses": {
+    "fut": {
+     "base": [
+      "āgamiss"
+     ]
+    },
+    "aor": {
+     "also": true,
+     "3sg": [
+      "āgami"
+     ],
+     "1sg": [
+      "āgamiṃ"
+     ],
+     "3pl": [
+      "āgamiṃsu"
+     ]
+    }
+   }
   }
  },
  {
@@ -979,10 +1018,41 @@
   "introduced": 13,
   "source": "book",
   "irregular": {
-   "pres3pl": "santi",
    "gerund": [],
    "infinitive": [],
-   "participle": null
+   "participle": null,
+   "tenses": {
+    "pres": {
+     "3sg": [
+      "atthi"
+     ],
+     "2sg": [
+      "asi"
+     ],
+     "1sg": [
+      "asmi",
+      "amhi"
+     ],
+     "3pl": [
+      "santi"
+     ],
+     "2pl": [
+      "attha"
+     ],
+     "1pl": [
+      "asma",
+      "amha"
+     ]
+    },
+    "imp": {
+     "3sg": [
+      "atthu"
+     ],
+     "3pl": [
+      "santu"
+     ]
+    }
+   }
   }
  },
  {
@@ -2106,7 +2176,36 @@
    "infinitive": [
     "dātuṃ"
    ],
-   "participle": "dadanta"
+   "participle": "dadanta",
+   "tenses": {
+    "fut": {
+     "base": [
+      "dadiss",
+      "dass"
+     ]
+    },
+    "aor": {
+     "also": true,
+     "3sg": [
+      "adāsi"
+     ],
+     "2sg": [
+      "adāsi"
+     ],
+     "1sg": [
+      "adāsiṃ"
+     ],
+     "3pl": [
+      "adaṃsu"
+     ],
+     "2pl": [
+      "adattha"
+     ],
+     "1pl": [
+      "adamha"
+     ]
+    }
+   }
   }
  },
  {
@@ -2863,7 +2962,27 @@
    ],
    "infinitive": [
     "gantuṃ"
-   ]
+   ],
+   "tenses": {
+    "fut": {
+     "base": [
+      "gamiss"
+     ]
+    },
+    "aor": {
+     "also": true,
+     "3sg": [
+      "agami"
+     ],
+     "1sg": [
+      "agamiṃ"
+     ],
+     "3pl": [
+      "agamiṃsu",
+      "gamiṃsu"
+     ]
+    }
+   }
   }
  },
  {
@@ -2932,7 +3051,17 @@
    19
   ],
   "introduced": 13,
-  "source": "book"
+  "source": "book",
+  "irregular": {
+   "gerund": [
+    "gahetvā",
+    "gaṇhitvā"
+   ],
+   "infinitive": [
+    "gahetuṃ",
+    "gaṇhituṃ"
+   ]
+  }
  },
  {
   "id": "gantu",
@@ -3351,7 +3480,43 @@
    32
   ],
   "introduced": 13,
-  "source": "book"
+  "source": "book",
+  "irregular": {
+   "gerund": [
+    "hutvā"
+   ],
+   "infinitive": [
+    "hotuṃ"
+   ],
+   "tenses": {
+    "fut": {
+     "base": [
+      "hess",
+      "bhaviss"
+     ]
+    },
+    "aor": {
+     "3sg": [
+      "ahosi"
+     ],
+     "2sg": [
+      "ahosi"
+     ],
+     "1sg": [
+      "ahosiṃ"
+     ],
+     "3pl": [
+      "ahesuṃ"
+     ],
+     "2pl": [
+      "ahuvattha"
+     ],
+     "1pl": [
+      "ahumha"
+     ]
+    }
+   }
+  }
  },
  {
   "id": "icchati",
@@ -3483,7 +3648,17 @@
    19
   ],
   "introduced": 13,
-  "source": "book"
+  "source": "book",
+  "irregular": {
+   "gerund": [
+    "ñatvā",
+    "jānitvā"
+   ],
+   "infinitive": [
+    "ñātuṃ",
+    "jānituṃ"
+   ]
+  }
  },
  {
   "id": "jāṇu",
@@ -3780,7 +3955,39 @@
    23
   ],
   "introduced": 14,
-  "source": "book"
+  "source": "book",
+  "irregular": {
+   "gerund": [
+    "katvā",
+    "karitvā"
+   ],
+   "infinitive": [
+    "kātuṃ"
+   ],
+   "tenses": {
+    "aor": {
+     "also": true,
+     "3sg": [
+      "akāsi"
+     ],
+     "2sg": [
+      "akāsi"
+     ],
+     "1sg": [
+      "akāsiṃ"
+     ],
+     "3pl": [
+      "akaṃsu"
+     ],
+     "2pl": [
+      "akattha"
+     ],
+     "1pl": [
+      "akamha"
+     ]
+    }
+   }
+  }
  },
  {
   "id": "kāruṇika",
@@ -4557,7 +4764,8 @@
     "labhitvā"
    ],
    "infinitive": [
-    "laddhuṃ"
+    "laddhuṃ",
+    "labhituṃ"
    ]
   }
  },
@@ -5586,7 +5794,13 @@
    20
   ],
   "introduced": 20,
-  "source": "book"
+  "source": "book",
+  "irregular": {
+   "gerund": [
+    "nīharetvā",
+    "nīharitvā"
+   ]
+  }
  },
  {
   "id": "nikkhamati",
@@ -5848,7 +6062,13 @@
    10
   ],
   "introduced": 2,
-  "source": "book"
+  "source": "book",
+  "irregular": {
+   "gerund": [
+    "oruyha",
+    "oruhitvā"
+   ]
+  }
  },
  {
   "id": "otarati",
@@ -6130,7 +6350,7 @@
   ],
   "lessons": [],
   "group": "Book list",
-  "root": "hā",
+  "root": "pa + hā",
   "bookLessons": [
    5,
    8,
@@ -6138,7 +6358,13 @@
    19
   ],
   "introduced": 5,
-  "source": "book"
+  "source": "book",
+  "irregular": {
+   "gerund": [
+    "pahāya",
+    "pajahitvā"
+   ]
+  }
  },
  {
   "id": "pājeti",
@@ -6454,7 +6680,7 @@
   ],
   "lessons": [],
   "group": "Book list",
-  "root": "see pāpuṇāti",
+  "root": "pa + āp (see pāpuṇāti)",
   "bookLessons": [
    13
   ],
@@ -6477,7 +6703,17 @@
    19
   ],
   "introduced": 19,
-  "source": "book"
+  "source": "book",
+  "irregular": {
+   "gerund": [
+    "patvā",
+    "pāpuṇitvā"
+   ],
+   "infinitive": [
+    "pāpuṇituṃ",
+    "pappotuṃ"
+   ]
+  }
  },
  {
   "id": "parājeti",
@@ -6657,7 +6893,8 @@
     "passitvā"
    ],
    "infinitive": [
-    "daṭṭhuṃ"
+    "daṭṭhuṃ",
+    "passituṃ"
    ]
   }
  },
@@ -6903,7 +7140,17 @@
    31
   ],
   "introduced": 5,
-  "source": "lesson"
+  "source": "lesson",
+  "irregular": {
+   "tenses": {
+    "aor": {
+     "also": true,
+     "3sg": [
+      "pāvisi"
+     ]
+    }
+   }
+  }
  },
  {
   "id": "peseti",
@@ -9034,7 +9281,17 @@
    19
   ],
   "introduced": 13,
-  "source": "book"
+  "source": "book",
+  "irregular": {
+   "gerund": [
+    "sutvā",
+    "suṇitvā"
+   ],
+   "infinitive": [
+    "sotuṃ",
+    "suṇituṃ"
+   ]
+  }
  },
  {
   "id": "sura",
@@ -9475,7 +9732,34 @@
    19
   ],
   "introduced": 7,
-  "source": "book"
+  "source": "book",
+  "irregular": {
+   "gerund": [
+    "ṭhatvā"
+   ],
+   "infinitive": [
+    "ṭhātuṃ"
+   ],
+   "tenses": {
+    "fut": {
+     "base": [
+      "ṭhass"
+     ]
+    },
+    "aor": {
+     "also": true,
+     "3sg": [
+      "aṭṭhāsi"
+     ],
+     "1sg": [
+      "aṭṭhāsiṃ"
+     ],
+     "3pl": [
+      "aṭṭhaṃsu"
+     ]
+    }
+   }
+  }
  },
  {
   "id": "tuṇḍa",
@@ -10770,7 +11054,12 @@
    20
   ],
   "introduced": 20,
-  "source": "book"
+  "source": "book",
+  "irregular": {
+   "infinitive": [
+    "vyākātuṃ"
+   ]
+  }
  },
  {
   "id": "yācaka",

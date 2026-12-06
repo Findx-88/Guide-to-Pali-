@@ -33,6 +33,13 @@
       "variants": [
         "khanati"
       ]
+    },
+    "pajahati": {
+      "root": "pa + hā",
+      "fix": "The end list gives only the root (hā); the prefix pa- matters for the past tense (pajahi, not apajahi)."
+    },
+    "pappoti": {
+      "root": "pa + āp (see pāpuṇāti)"
     }
   },
   "words": {

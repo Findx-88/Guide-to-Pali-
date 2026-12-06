@@ -1,12 +1,14 @@
 // Pāli morphology for the vocabulary search. Pure functions (no DOM) so every rule is unit-tested.
 //   • declensions()/decline(): all eight cases × singular/plural for every noun pattern of the Primer (Lessons 1–30),
 //     adjectives in all three genders
-//   • verbForms(): present 3rd person, gerund, infinitive, present participle
+//   • verbForms(): present, future, optative, imperative and past in all six persons (Lessons 12–17),
+//     gerund, infinitive, present participle
 //   • buildIndex()/search(): find a word by lemma, English meaning, OR any inflected form
 import { stripMarks, canonical } from '../keyboard/map.js';
 import { PARADIGMS, classFor } from './paradigms.js';
+import { CONJUGATIONS, TENSES, TENSE_BY_ID, PERSONS, PERSON_NAME, PRONOUN, verbClass } from './conjugations.js';
 
-export { PARADIGMS, classFor };
+export { PARADIGMS, classFor, CONJUGATIONS, TENSES, TENSE_BY_ID, PERSONS, PERSON_NAME, PRONOUN, verbClass };
 
 export const CASES = [
   { id: 'nom', name: 'Nominative',   abbr: 'Nom.', lesson: 1, job: 'subject — who does it' },
@@ -71,29 +73,57 @@ export function declensions(e) {
 
 const uniq = (a) => [...new Set(a.filter(Boolean))];
 
-/**
- * Verb forms. `irregular` (from content/lexicon-overrides.json) replaces what the regular pattern would give.
- * Regular -ati verbs: pacati → pacanti · pacitvā · pacituṃ · pacanta / pacamāna.
- */
-export function verbForms(lemma, irregular = {}) {
-  const regular = lemma.endsWith('ati');
-  const stem = regular ? lemma.slice(0, -3) : null;           // pac-
-  const base = lemma.replace(/ti$/, '');                      // paca-
-  const pl = irregular.pres3pl ? [irregular.pres3pl] : [regular ? `${stem}anti` : lemma.replace(/ti$/, 'nti')];
-  const gerund = irregular.gerund ?? (regular ? [`${stem}itvā`] : []);
-  const infinitive = irregular.infinitive ?? (regular ? [`${stem}ituṃ`] : []);
-  const participle = irregular.participle === null ? [] : [irregular.participle ?? `${base}nta`].map((p) => p);
-  return {
-    present: { sg: [lemma], pl },
-    gerund: uniq(gerund),
-    infinitive: uniq(infinitive),
-    participle: participle.length ? uniq([participle[0], participle[0].replace(/nta$/, 'māna')]) : [],
-  };
+/** True when a past-tense form may take the a- augment (Lesson 17): the verb has no prefix (pacati → apaci;
+ *  āharati → āhari) and starts with a consonant. Prefixes come from the book's root note, e.g. "ā + hṛ". */
+export function takesAugment(lemma, root) {
+  if (!root || /\+/.test(root) || /denom/.test(root)) return false;
+  return !/^[aāiīuūeo]/i.test(lemma);
 }
 
+/**
+ * Every form of a verb, by the book's tables (js/engine/conjugations.js).
+ * `irregular` (content/lexicon-overrides.json "verbs") changes what the pattern gives:
+ *   pres3pl · gerund · infinitive · participle (null = none) — as before;
+ *   tenses: { fut: { base: ['gamiss'] } | { '3sg': [...], … , also?: true }, aor: {…}, pres: {…}, imp: {…}, opt: {…} }
+ *     `base` replaces the future base (gam + iss → gamissati); a person list replaces that person's forms,
+ *     or with also: true adds to them.
+ * Returns { class, finite: { pres|fut|opt|imp|aor: { '3sg': string[], … } }, gerund, infinitive, participle,
+ *           present: { sg, pl } (3rd person, kept for older callers) }.
+ */
+export function verbForms(lemma, irregular = {}, { root = null } = {}) {
+  const cls = verbClass(lemma);
+  const c = cls && CONJUGATIONS[cls];
+  const stem = c ? lemma.slice(0, -c.cut.length) : null;
+  const finite = {};
+  for (const t of TENSES) {
+    const over = irregular.tenses?.[t.id] || {};
+    const table = {};
+    for (const p of PERSONS) {
+      let forms = c ? c[t.id][p].map((e) => stem + e) : [];
+      if (t.id === 'fut' && over.base) forms = over.base.flatMap((b) => FUT_TAIL[p].map((e) => b + e));
+      if (t.id === 'aor' && c && cls !== 'e' && takesAugment(lemma, root)) forms = forms.flatMap((f) => [`a${f}`, f]);
+      if (t.id === 'pres' && p === '3pl' && irregular.pres3pl) forms = [irregular.pres3pl];
+      if (over[p]) forms = over.also ? [...forms, ...over[p]] : over[p];
+      table[p] = uniq(forms);
+    }
+    finite[t.id] = table;
+  }
+  const participle = irregular.participle === null ? []
+    : irregular.participle ? [irregular.participle, irregular.participle.replace(/nta$/, 'māna')]
+      : c ? c.participle.map((e) => stem + e) : [];
+  return {
+    class: cls,
+    finite,
+    present: { sg: finite.pres['3sg'], pl: finite.pres['3pl'] },
+    gerund: uniq(irregular.gerund ?? (c ? c.gerund.map((e) => stem + e) : [])),
+    infinitive: uniq(irregular.infinitive ?? (c ? c.infinitive.map((e) => stem + e) : [])),
+    participle: uniq(participle),
+  };
+}
+const FUT_TAIL = { '3sg': ['ati'], '2sg': ['asi'], '1sg': ['āmi'], '3pl': ['anti'], '2pl': ['atha'], '1pl': ['āma'] };
+
+/** The non-finite forms, shown under the tense tables. */
 export const VERB_ROWS = [
-  { id: 'pres-sg', label: 'Present, 3rd singular', hint: 'he / she / it …s', lesson: 1 },
-  { id: 'pres-pl', label: 'Present, 3rd plural', hint: 'they …', lesson: 1 },
   { id: 'gerund', label: 'Gerund', hint: 'having …ed', lesson: 9 },
   { id: 'infinitive', label: 'Infinitive', hint: 'to …', lesson: 10 },
   { id: 'participle', label: 'Present participle', hint: '… -ing (agrees with its noun)', lesson: 11 },
@@ -126,10 +156,9 @@ function inflections(e) {
     return rows;
   }
   if (e.pos === 'verb') {
-    const v = verbForms(e.lemma, e.irregular || {});
+    const v = verbForms(e.lemma, e.irregular || {}, { root: e.root });
     const rows = [];
-    v.present.sg.forEach((f) => rows.push({ form: f, kind: 'verb', verbForm: 'pres-sg' }));
-    v.present.pl.forEach((f) => rows.push({ form: f, kind: 'verb', verbForm: 'pres-pl' }));
+    for (const t of TENSES) for (const p of PERSONS) for (const f of v.finite[t.id][p]) rows.push({ form: f, kind: 'verb', verbForm: t.id, person: p });
     v.gerund.forEach((f) => rows.push({ form: f, kind: 'verb', verbForm: 'gerund' }));
     v.infinitive.forEach((f) => rows.push({ form: f, kind: 'verb', verbForm: 'infinitive' }));
     v.participle.forEach((f) => rows.push({ form: f, kind: 'verb', verbForm: 'participle' }));
@@ -187,7 +216,8 @@ export function search(index, rawQuery, { pos = 'all', lesson = 'all', kase = nu
   const found = new Map();
   const add = (id, match, rank) => {
     const cur = found.get(id) || { entry: index.byId.get(id), matches: [], rank: 99 };
-    if (match && !cur.matches.some((m) => m.row?.form === match.row?.form && m.via === match.via && m.row?.case === match.row?.case && m.row?.number === match.row?.number)) cur.matches.push(match);
+    const same = (a, b) => a.via === b.via && ['form', 'case', 'number', 'gender', 'verbForm', 'person'].every((k) => a.row?.[k] === b.row?.[k]);
+    if (match && !cur.matches.some((m) => same(m, match))) cur.matches.push(match);
     cur.rank = Math.min(cur.rank, rank);
     found.set(id, cur);
   };
@@ -231,6 +261,9 @@ export function search(index, rawQuery, { pos = 'all', lesson = 'all', kase = nu
 export function describe(row) {
   if (!row) return '';
   if (row.kind === 'noun') return `${CASE_BY_ID[row.case].name} ${NUMBER_NAME[row.number]}${row.showGender ? ` ${GENDER_NAME[row.gender]}` : ''}`;
-  if (row.kind === 'verb') return VERB_ROWS.find((v) => v.id === row.verbForm)?.label || '';
+  if (row.kind === 'verb') {
+    if (TENSE_BY_ID[row.verbForm]) return `${TENSE_BY_ID[row.verbForm].name}, ${PERSON_NAME[row.person]}`;
+    return VERB_ROWS.find((v) => v.id === row.verbForm)?.label || '';
+  }
   return '';
 }

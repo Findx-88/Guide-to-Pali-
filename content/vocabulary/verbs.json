@@ -1230,11 +1230,12 @@
   {
    "lemma": "pajahati",
    "variants": [],
-   "root": "hā",
+   "root": "pa + hā",
    "meaning": [
     "rejects",
     "abandons"
    ],
+   "fix": "The end list gives only the root (hā); the prefix pa- matters for the past tense (pajahi, not apajahi).",
    "lessons": [
     5,
     8,
@@ -1316,7 +1317,7 @@
   {
    "lemma": "pappoti",
    "variants": [],
-   "root": "see pāpuṇāti",
+   "root": "pa + āp (see pāpuṇāti)",
    "meaning": [
     "attains"
    ],
