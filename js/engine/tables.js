@@ -59,7 +59,7 @@ export function paradigmTable(lexicon, block) {
   };
 }
 
-const BASE_NAME = { a: '-a', e: '-e / -aya', ā: '-nā', o: '-o' };
+const BASE_NAME = { a: '-a', e: '-e / -aya', ā: '-ā / -nā', o: '-o' };
 const PERSON_ROWS = [['3', '3rd person', 'so', 'te'], ['2', '2nd person', 'tvaṃ', 'tumhe'], ['1', '1st person', 'ahaṃ', 'mayaṃ']];
 
 /**

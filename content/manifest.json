@@ -1,5 +1,5 @@
 {
-  "version": "238667f8fccb",
+  "version": "f754d04eb4ea",
   "chapters": [
     {
       "id": "ch1",
@@ -469,6 +469,47 @@
               "id": "l14.d",
               "kind": "to_pali",
               "items": 19,
+              "optional": true
+            }
+          ]
+        },
+        {
+          "id": "l15",
+          "number": 15,
+          "title": "The Optative",
+          "subtitle": "If, would, should, might · -eyya: paceyya, paceyyuṃ · sace, yadi, ca, pi, na, viya",
+          "summary": "If, would, should, might · -eyya on every base: paceyya, coreyya, kiṇeyya, kareyya · sace, yadi, ca, pi, na, viya",
+          "minutes": 20,
+          "xp": 50,
+          "published": false,
+          "tags": [
+            "Conjugation",
+            "Optative",
+            "Mood"
+          ],
+          "file": "content/lessons/lesson-15.json",
+          "vocab": 8,
+          "exercises": [
+            {
+              "id": "l15.a",
+              "kind": "to_english",
+              "items": 8
+            },
+            {
+              "id": "l15.b",
+              "kind": "to_pali",
+              "items": 6
+            },
+            {
+              "id": "l15.c",
+              "kind": "to_english",
+              "items": 12,
+              "optional": true
+            },
+            {
+              "id": "l15.d",
+              "kind": "to_pali",
+              "items": 14,
               "optional": true
             }
           ]

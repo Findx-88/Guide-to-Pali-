@@ -1,0 +1,173 @@
+{
+  "id": "l15",
+  "number": 15,
+  "chapter": 3,
+  "title": "The Optative",
+  "subtitle": "If, would, should, might · -eyya: paceyya, paceyyuṃ · sace, yadi, ca, pi, na, viya",
+  "tags": ["Conjugation", "Optative", "Mood"],
+  "minutes": 20,
+  "published": false,
+  "revision": {
+    "title": "Quick Revision — Lesson XIV",
+    "summaryHtml": "The future adds <strong>-ssa-</strong> to the base, then the present endings: <em>pac-i-ssati</em> “he will cook”, <em>core-ssati</em> “he will steal”. Some verbs have a future of their own: <em>gamissati, dassati, ṭhassati, karissati</em>.",
+    "connectionHtml": "<strong>Connection:</strong> The future says what <em>will</em> happen. The <strong>optative</strong> says what <em>would, should</em> or <em>might</em> happen — and what would happen <em>if</em>: <em>Sace so paceyya, ahaṃ bhuñjeyyāmi</em> “If he would cook, I would eat.”",
+    "questions": [
+      { "q": "“I will go” (gacchati)?", "a": "<strong>gamissāmi</strong>" },
+      { "q": "“We will give” (dadāti)?", "a": "<strong>dassāma</strong> or dadissāma" },
+      { "q": "Why <em>coressati</em> and not <em>coreissati</em>?", "a": "A base in <em>-e</em> takes <em>-ssa-</em> <strong>without</strong> the joining <em>-i-</em>." }
+    ]
+  },
+  "teach": [
+    {
+      "id": "optative",
+      "title": "The Optative",
+      "blocks": [
+        { "type": "heading", "level": 2, "eyebrow": "Grammar — Part A", "html": "Would, should, <em>if</em>: the sign -eyya" },
+        { "type": "prose", "html": "The <strong>optative</strong> (also called the <em>potential mood</em>) expresses what is <strong>possible</strong> or <strong>advisable</strong>: ideas carried in English by <em>if, would, should, might</em>. It is formed by adding <strong>-eyya</strong> to the verb’s base before the endings." },
+        { "type": "rule", "title": "Forming the optative", "formulas": [
+          "pac + <em>eyya</em> = <strong>paceyya</strong> (if) he would cook <span style='opacity:.4'>|</span> pac + <em>eyyuṃ</em> = <strong>paceyyuṃ</strong> (if) they would cook",
+          "2nd and 1st person: <em>-eyyā-</em> + the present endings: paceyyā<strong>si</strong>, paceyyā<strong>mi</strong>, paceyyā<strong>tha</strong>, paceyyā<strong>ma</strong>"
+        ] },
+        { "type": "conjugation", "word": "pacati", "tense": "opt" },
+        { "type": "callout", "html": "Only the 3rd person is new: <em>-eyya</em> (he) and <em>-eyyuṃ</em> (they). The 2nd and 1st persons end just like the present tense: <em>-si, -mi, -tha, -ma</em>." },
+        { "type": "prose", "html": "The <em>-eyya</em> goes straight onto the root, whatever the base: <em>core-ti</em> → <em>coreyya</em>, <em>kiṇā-ti</em> → <em>kiṇeyya</em>, <em>karo-ti</em> → <em>kareyya</em>, <em>bhavati</em> → <em>bhaveyya</em> (also <em>heyya</em>)." },
+        { "type": "conjugation", "word": "coreti", "tense": "opt", "pronouns": false },
+        { "type": "heading", "level": 2, "eyebrow": "How it is used", "html": "Conditions and <em>advice</em>" },
+        { "type": "pairs", "items": [
+          { "pali": "Sace so bhattaṃ pac<span class=\"decl-ending\">eyya</span>, ahaṃ bhuñj<span class=\"decl-ending\">eyyāmi</span>.", "english": "If he would cook rice, I would eat. (a condition: both verbs optative)" },
+          { "pali": "Tumhe pāpaṃ parivajj<span class=\"decl-ending\">eyyātha</span>.", "english": "You should avoid evil. (advice)" },
+          { "pali": "Addhā so Buddhassa sāvako bhav<span class=\"decl-ending\">eyya</span>.", "english": "Certainly he might become a disciple of the Buddha. (probability)" }
+        ] },
+        { "type": "callout", "html": "In an “if” sentence the book puts <strong>both</strong> verbs in the optative. English often uses “will” in the second half: <em>If they cook rice, we will eat</em>. Either is accepted in the exercises." },
+        { "type": "heading", "level": 2, "eyebrow": "Grammar — Part B", "html": "Six useful <em>particles</em>" },
+        { "type": "table", "caption": "Particles never change their form", "head": ["Particle", "Meaning", "Where it goes"], "rows": [
+          ["<span class=\"pali\">sace / yadi</span>", "if", "at the start of the clause"],
+          ["<span class=\"pali\">ca</span>", "and", "after each word it joins: <em>mige ca makkaṭe ca</em>"],
+          ["<span class=\"pali\">pi</span>", "too, also", "after the word it stresses: <em>ahaṃ pi</em> “I too”"],
+          ["<span class=\"pali\">na</span>", "not", "before the verb: <em>na āgaccheyyuṃ</em>"],
+          ["<span class=\"pali\">viya</span>", "like, as", "after the word compared: <em>sīho viya</em> “like a lion”"],
+          ["<span class=\"pali\">addhā</span>", "certainly", "at the start of the clause"]
+        ] },
+        { "type": "heading", "level": 3, "html": "Common mistakes" },
+        { "type": "mistakes", "items": [
+          { "wrong": "Sace te bhattaṃ paceyyanti …", "right": "Sace te bhattaṃ paceyyuṃ …", "why": "The 3rd person plural of the optative is <em>-eyyuṃ</em>, not <em>-nti</em>." },
+          { "wrong": "Sace so gāmaṃ gaccheyyāsi …", "right": "Sace so gāmaṃ gaccheyya …", "why": "<em>So</em> is 3rd person: <em>-eyya</em>. <em>-eyyāsi</em> is “you”." },
+          { "wrong": "Ahaṃ rukkhe ropeeyyāmi.", "right": "Ahaṃ rukkhe ropeyyāmi.", "why": "<em>-eyya</em> replaces the <em>-e</em> of the base: rop + eyyāmi." },
+          { "wrong": "Ahaṃ na pi gacchāmi.", "right": "Ahaṃ pi na gacchāmi.", "why": "<em>Pi</em> follows the word it stresses (“I too”); <em>na</em> stands before the verb." }
+        ] }
+      ]
+    }
+  ],
+  "vocab": [
+    { "group": "Particles", "pali": ["sace"], "english": ["if"] },
+    { "group": "Particles", "pali": ["yadi"], "english": ["if"] },
+    { "group": "Particles", "pali": ["ca"], "english": ["and"] },
+    { "group": "Particles", "pali": ["pi"], "english": ["too", "also"] },
+    { "group": "Particles", "pali": ["na"], "english": ["not"] },
+    { "group": "Particles", "pali": ["viya"], "english": ["like", "similar"] },
+    { "group": "Particles", "pali": ["addhā"], "english": ["certainly", "indeed"] },
+    { "group": "Adjectives", "pali": ["pipāsita"], "english": ["thirsty"] }
+  ],
+  "examples": [
+    { "pali": "Sace so bhattaṃ pac<span class=\"decl-ending\">eyya</span>, ahaṃ bhuñj<span class=\"decl-ending\">eyyāmi</span>.", "english": "If he would cook rice, I would eat." },
+    { "pali": "Sace tvaṃ icch<span class=\"decl-ending\">eyyāsi</span>, ahaṃ coraṃ pucch<span class=\"decl-ending\">eyyāmi</span>.", "english": "If you would like, I would question the thief." },
+    { "pali": "Yadi ahaṃ nagare vihar<span class=\"decl-ending\">eyyāmi</span>, so pi nagaraṃ āgacch<span class=\"decl-ending\">eyya</span>.", "english": "If I dwell in the city, he too would come to the city." },
+    { "pali": "Sace te bhattaṃ pac<span class=\"decl-ending\">eyyuṃ</span>, mayaṃ bhuñj<span class=\"decl-ending\">eyyāma</span>.", "english": "If they cook rice, we will eat." },
+    { "pali": "Sace tumhe icch<span class=\"decl-ending\">eyyātha</span>, mayaṃ core pucch<span class=\"decl-ending\">eyyāma</span>.", "english": "If you so wish, we will question the thieves." },
+    { "pali": "Yadi mayaṃ nagare vihar<span class=\"decl-ending\">eyyāma</span>, te pi nagaraṃ āgacch<span class=\"decl-ending\">eyyuṃ</span>.", "english": "If we dwell in the city, they too will come to the city." }
+  ],
+  "sentences": [
+    { "type": "sentence", "dir": "p2e", "pali": ["Sace so gaccheyya, ahaṃ pi gaccheyyāmi."], "english": ["If he would go, I too would go.", "If he goes, I too will go.", "If he goes I will go too.", "If he went, I would go too."] },
+    { "type": "sentence", "dir": "p2e", "pali": ["Tvaṃ pāpaṃ na kareyyāsi."], "english": ["You should not do evil.", "You would not do evil."] },
+    { "type": "sentence", "dir": "p2e", "pali": ["Mayaṃ sīlaṃ rakkheyyāma."], "english": ["We should observe the precepts.", "We should keep the precepts.", "We would observe the precepts."] },
+    { "type": "sentence", "dir": "p2e", "pali": ["Dārako sīho viya dhāvati."], "english": ["The child runs like a lion.", "The boy runs like a lion."] },
+    { "type": "sentence", "dir": "p2e", "pali": ["Ahaṃ ca tvaṃ ca gāmaṃ gacchāma."], "english": ["You and I go to the village.", "I and you go to the village."] },
+    { "type": "sentence", "dir": "e2p", "pali": ["Sace tvaṃ paceyyāsi, ahaṃ bhuñjeyyāmi."], "english": ["If you (sg.) would cook, I would eat."] },
+    { "type": "sentence", "dir": "e2p", "pali": ["Te dānaṃ dadeyyuṃ."], "english": ["They should give alms."] },
+    { "type": "sentence", "dir": "e2p", "pali": ["Mayaṃ pi āgaccheyyāma."], "english": ["We too would come."] },
+    { "type": "sentence", "dir": "e2p", "pali": ["Sace te rukkhe ropeyyuṃ, mayaṃ phalāni bhuñjeyyāma."], "english": ["If they would plant trees, we would eat fruits."] },
+    { "type": "sentence", "dir": "e2p", "pali": ["Tumhe mige na māreyyātha."], "english": ["You (pl.) should not kill the deer."] }
+  ],
+  "exercises": [
+    {
+      "id": "a",
+      "kind": "to_english",
+      "instruction": "Translate into English. -eyya means “would, should, might”; with sace / yadi it means “if”.",
+      "items": [
+        { "prompt": "Sace tvaṃ dhammaṃ suṇeyyāsi, addhā (certainly) tvaṃ Buddhassa sāvako bhaveyyāsi.", "answer": "If you were to hear the dhamma, you would certainly become a disciple of the Buddha.", "alts": ["If you hear the dhamma, certainly you will become a disciple of the Buddha.", "If you would listen to the dhamma, certainly you would become a disciple of the Buddha.", "If you hear the doctrine, you would certainly become a disciple of the Buddha.", "If you hear the dhamma you would certainly become the Buddha's disciple."] },
+        { "prompt": "Yadi te gītāni gāyituṃ uggaṇheyyuṃ, ahaṃ pi uggaṇheyyāmi.", "answer": "If they learn to sing songs, I too would learn.", "alts": ["If they would learn to sing songs, I would learn too.", "If they learn to sing songs I will learn too.", "If they were to learn to sing songs, I would also learn."] },
+        { "prompt": "Sace tvaṃ bījāni pahiṇeyyāsi, kassako tāni (them) khette vapeyya.", "answer": "If you send the seeds, the farmer would sow them in the field.", "alts": ["If you would send seeds, the farmer would sow them in the field.", "If you send seeds, the farmer will sow them in the field.", "If you send the seeds the farmer will sow them in the field."] },
+        { "prompt": "Sace tumhe padumāni ocineyyātha, kumārā tāni Buddhassa pūjeyyuṃ.", "answer": "If you pick lotuses, the boys would offer them to the Buddha.", "alts": ["If you would pick lotuses, the boys would offer them to the Buddha.", "If you pick lotuses the boys will offer them to the Buddha."] },
+        { "prompt": "Sace tvaṃ mūlaṃ gaṇheyyāsi, ahaṃ dussaṃ ādadeyyāmi.", "answer": "If you take the money, I would take the cloth.", "alts": ["If you would take the money, I would take the cloth.", "If you take the money I will take the cloth."] },
+        { "prompt": "Yadi mayaṃ bhūpālena saha manteyyāma amaccā na āgaccheyyuṃ.", "answer": "If we were to take counsel with the king, the ministers would not come.", "alts": ["If we take counsel with the king, the ministers would not come.", "If we discuss with the king the ministers will not come.", "If we would consult the king, the ministers would not come."] },
+        { "prompt": "Sace tumhe rukkhe ropeyyātha dārakā phalāni bhuñjeyyuṃ.", "answer": "If you plant trees, the children would eat the fruits.", "alts": ["If you would plant trees, the children would eat fruits.", "If you plant trees the children will eat the fruits."] },
+        { "prompt": "Sace mayaṃ sappurisā bhaveyyāma, puttā pi sappurisā bhaveyyuṃ.", "answer": "If we were good men, our sons too would be good men.", "alts": ["If we become good men, the sons too would become good men.", "If we are good men our sons will also be good men.", "If we were good men, the sons too would be good men."] }
+      ]
+    },
+    {
+      "id": "b",
+      "kind": "to_pali",
+      "grammar": { "tense": "opt" },
+      "instruction": "Translate into Pāli. Put both verbs of an “if” sentence in the optative.",
+      "items": [
+        { "prompt": "If you (sg.) cover the evil deeds your sons do, they will become thieves.", "answer": "Sace tvaṃ puttānaṃ pāpakammāni chādeyyāsi, te corā bhaveyyuṃ.", "alts": ["Sace tvaṃ puttānaṃ pāpakammāni chādeyyāsi, te corā bhavissanti."] },
+        { "prompt": "If you (pl.) want to become good men, (you should) avoid evil.", "answer": "Sace tumhe sappurisā bhavituṃ iccheyyātha, pāpaṃ parivajjeyyātha.", "alts": [] },
+        { "prompt": "If we look with our eyes we will see objects in the world, if we look with our minds we will see good and evil.", "answer": "Sace mayaṃ nayanehi olokeyyāma, loke rūpāni passeyyāma, sace mayaṃ cittena olokeyyāma, kusalaṃ ca akusalaṃ ca passeyyāma.", "alts": ["Sace mayaṃ nayanehi olokeyyāma, loke rūpāni passissāma, sace mayaṃ cittena olokeyyāma, kusalaṃ ca akusalaṃ ca passissāma."] },
+        { "prompt": "If you (sg.) start singing a song, the children will start dancing.", "answer": "Sace tvaṃ gītaṃ gāyituṃ ārabheyyāsi, dārakā naccituṃ ārabheyyuṃ.", "alts": ["Sace tvaṃ gītaṃ gāyituṃ ārabheyyāsi, dārakā naccituṃ ārabhissanti."] },
+        { "prompt": "If we depart from the human world we will not fear to be born in the human world.", "answer": "Sace mayaṃ manussalokamhā caveyyāma, manussaloke uppajjituṃ na bhāyeyyāma.", "alts": ["Sace mayaṃ manussalokamhā caveyyāma, manussaloke uppajjituṃ na bhāyissāma."] },
+        { "prompt": "If gods are born in the human world they will do meritorious deeds.", "answer": "Sace devā manussaloke uppajjeyyuṃ, puññakammāni kareyyuṃ.", "alts": ["Sace devā manussaloke uppajjeyyuṃ, puññakammāni karissanti."] }
+      ]
+    },
+    {
+      "id": "c",
+      "kind": "to_english",
+      "optional": true,
+      "instruction": "More practice: translate into English.",
+      "items": [
+        { "prompt": "Sace bhūpālā dhammena dīpe pāleyyuṃ, mayaṃ bhūpālesu pasīdeyyāma.", "answer": "If the kings ruled the islands righteously, we would be pleased with the kings.", "alts": ["If the kings would rule the islands righteously, we would be pleased with the kings.", "If kings govern the islands righteously we will be pleased with the kings."] },
+        { "prompt": "Sace kassako goṇaṃ vikkiṇeyya, vāṇijo taṃ kiṇeyya.", "answer": "If the farmer sells the ox, the merchant would buy it.", "alts": ["If the farmer would sell the ox, the merchant would buy it.", "If the farmer sells the ox the merchant will buy it."] },
+        { "prompt": "Sace manusse pīḷentā asappurisā gāmaṃ āgaccheyyuṃ ahaṃ te ovadeyyāmi.", "answer": "If wicked men who oppress people come to the village, I would advise them.", "alts": ["If the wicked men oppressing people would come to the village, I would advise them.", "If wicked men oppressing people come to the village, I will advise them."] },
+        { "prompt": "Yadi amaccā pāpaṃ parivajjeyyuṃ, manussā pāpaṃ na kareyyuṃ.", "answer": "If the ministers avoided evil, the people would not do evil.", "alts": ["If the ministers would avoid evil, people would not do evil.", "If the ministers avoid evil the people will not do evil."] },
+        { "prompt": "Sace tumhe pabbataṃ āruheyyātha, āhiṇḍante mige ca rukkhesu carante makkaṭe ca uḍḍente sakuṇe ca passeyyātha.", "answer": "If you climb the mountain, you would see deer roaming, monkeys moving about in the trees and birds flying.", "alts": ["If you would climb the mountain, you would see roaming deer, monkeys moving in the trees and flying birds.", "If you climb the mountain you will see the deer roaming, the monkeys moving in the trees and the birds flying."] },
+        { "prompt": "Sace tvaṃ pattena pānīyaṃ āneyyāsi pipāsito (thirsty) so piveyya.", "answer": "If you bring drinking water in a bowl, he, being thirsty, would drink.", "alts": ["If you bring drinking water in a bowl, the thirsty man would drink.", "If you would bring drinking water in a bowl, he being thirsty would drink it.", "If you bring drinking water in a bowl the thirsty man will drink it."] },
+        { "prompt": "Kusalakammāni katvā tumhe manussaloke uppajjituṃ ussaheyyātha.", "answer": "Having done good deeds, you should try to be born in the human world.", "alts": ["Having done wholesome deeds you should try to be born in the world of men.", "Doing good deeds you should try to be born in the human world."] },
+        { "prompt": "Sace so vejjo bhaveyya, ahaṃ taṃ (him) rodantaṃ dārakaṃ passituṃ āneyyāmi.", "answer": "If he were a doctor, I would bring him to see the crying child.", "alts": ["If he is a doctor I would bring him to see the crying child.", "If he is a doctor I will bring him to see the child who is crying."] },
+        { "prompt": "Yadi putto pāpaṃ kareyya ahaṃ taṃ (him) ovadeyyāmi.", "answer": "If my son did evil, I would advise him.", "alts": ["If the son would do evil, I would advise him.", "If the son does evil, I will advise him.", "If my son does evil I would advise him."] },
+        { "prompt": "Sace amacco paṇḍitaṃ ācariyaṃ āneyya mayaṃ dhammaṃ uggaṇheyyāma.", "answer": "If the minister brought a wise teacher, we would learn the dhamma.", "alts": ["If the minister would bring the wise teacher, we would learn the dhamma.", "If the minister brings a wise teacher we will learn the doctrine."] },
+        { "prompt": "Sace ahaṃ hatthena suvaṃ phusituṃ ussaheyyāmi so gehā uppateyya.", "answer": "If I were to try to touch the parrot with my hand, it would fly away from the house.", "alts": ["If I try to touch the parrot with my hand, it would fly up from the house.", "If I try to touch the parrot with the hand it will fly away from the house."] },
+        { "prompt": "Yadi so vejjaṃ pakkosituṃ iccheyya ahaṃ taṃ (him) āneyyāmi.", "answer": "If he wished to call the doctor, I would bring him.", "alts": ["If he would like to call the doctor, I would bring him.", "If he wants to call the doctor I will bring him."] }
+      ]
+    },
+    {
+      "id": "d",
+      "kind": "to_pali",
+      "optional": true,
+      "instruction": "More practice: translate into Pāli.",
+      "items": [
+        { "prompt": "If you (sg.) search for the truth you will approach the Buddha living in the monastery.", "answer": "Sace tvaṃ saccaṃ pariyeseyyāsi, vihāre viharantaṃ Buddhaṃ upasaṅkameyyāsi.", "alts": ["Sace tvaṃ saccaṃ pariyeseyyāsi, vihāre viharantaṃ Buddhaṃ upasaṅkamissasi."] },
+        { "prompt": "If you (sg.) admonish the merchant he will become a good man.", "answer": "Sace tvaṃ vāṇijaṃ anusāseyyāsi, so sappuriso bhaveyya.", "alts": ["Sace tvaṃ vāṇijaṃ ovadeyyāsi, so sappuriso bhaveyya.", "Sace tvaṃ vāṇijaṃ anusāseyyāsi, so sappuriso bhavissati."] },
+        { "prompt": "If I invite the monk he will come home to preach the dhamma.", "answer": "Sace ahaṃ samaṇaṃ nimanteyyāmi, so dhammaṃ desetuṃ gehaṃ āgaccheyya.", "alts": ["Sace ahaṃ samaṇaṃ nimanteyyāmi, so dhammaṃ desetuṃ gehaṃ āgamissati."] },
+        { "prompt": "If you (sg.) are a good man you will not kill oxen roaming in the forest.", "answer": "Sace tvaṃ sappuriso bhaveyyāsi, araññe āhiṇḍante goṇe na māreyyāsi.", "alts": [] },
+        { "prompt": "If you (sg.) do work in the field you will get wealth and corn.", "answer": "Sace tvaṃ khette kammaṃ kareyyāsi, dhanaṃ ca dhaññaṃ ca labheyyāsi.", "alts": ["Sace tvaṃ khette kammaṃ kareyyāsi, dhanaṃ ca dhaññaṃ ca labhissasi."] },
+        { "prompt": "If the king wishes to govern the island righteously he will discuss with wise men and ministers.", "answer": "Sace bhūpālo dhammena dīpaṃ pāletuṃ iccheyya, paṇḍitehi ca amaccehi ca saddhiṃ manteyya.", "alts": ["Sace bhūpālo dhammena dīpaṃ pāletuṃ iccheyya, paṇḍitehi ca amaccehi ca saha manteyya."] },
+        { "prompt": "If you (sg.) work in the field you will see farmers ploughing.", "answer": "Sace tvaṃ khette kammaṃ kareyyāsi, kasante kassake passeyyāsi.", "alts": [] },
+        { "prompt": "I see boys playing in the park with a monkey.", "answer": "Ahaṃ uyyāne makkaṭena saddhiṃ kīḷante kumāre passāmi.", "alts": [] },
+        { "prompt": "If they want to see birds singing they will go to the park.", "answer": "Sace te gāyante sakuṇe passituṃ iccheyyuṃ, uyyānaṃ gaccheyyuṃ.", "alts": ["Sace te gāyante sakuṇe passituṃ iccheyyuṃ, uyyānaṃ gamissanti."] },
+        { "prompt": "If you (sg.) listen to the dhamma you will be able to live righteously.", "answer": "Sace tvaṃ dhammaṃ suṇeyyāsi, dhammena jīvituṃ sakkeyyāsi.", "alts": ["Sace tvaṃ dhammaṃ suṇeyyāsi, dhammena jīvituṃ sakkissasi."] },
+        { "prompt": "If you (sg.) avoid evil friends (pāpamitte) you will become a good man.", "answer": "Sace tvaṃ pāpamitte parivajjeyyāsi, sappuriso bhaveyyāsi.", "alts": [] },
+        { "prompt": "If the minister is not a good man we will not approach him.", "answer": "Sace amacco sappuriso na bhaveyya, mayaṃ taṃ na upasaṅkameyyāma.", "alts": [] },
+        { "prompt": "If there are fruits on the tree I will climb to pick them (tāni).", "answer": "Sace rukkhe phalāni bhaveyyuṃ, ahaṃ tāni ocinituṃ āruheyyāmi.", "alts": ["Sace rukkhe phalāni santi, ahaṃ tāni ocinituṃ āruheyyāmi."] },
+        { "prompt": "If I pick fruits you (sg.) will eat them with friends.", "answer": "Sace ahaṃ phalāni ocineyyāmi, tvaṃ tāni mittehi saddhiṃ khādeyyāsi.", "alts": ["Sace ahaṃ phalāni ocineyyāmi, tvaṃ tāni mittehi saddhiṃ bhuñjeyyāsi."] }
+      ]
+    }
+  ],
+  "reference": [
+    { "label": "3rd sg. (he)", "ending": "-eyya", "example": "paceyya" },
+    { "label": "2nd sg. (you)", "ending": "-eyyāsi", "example": "paceyyāsi" },
+    { "label": "1st sg. (I)", "ending": "-eyyāmi", "example": "paceyyāmi" },
+    { "label": "3rd pl. (they)", "ending": "-eyyuṃ", "example": "paceyyuṃ" },
+    { "label": "2nd pl. (you)", "ending": "-eyyātha", "example": "paceyyātha" },
+    { "label": "1st pl. (we)", "ending": "-eyyāma", "example": "paceyyāma" }
+  ],
+  "summary": "If, would, should, might · -eyya on every base: paceyya, coreyya, kiṇeyya, kareyya · sace, yadi, ca, pi, na, viya"
+}

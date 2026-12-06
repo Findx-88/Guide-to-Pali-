@@ -68,11 +68,11 @@
   "pos": "other",
   "gender": null,
   "meaning": [
-   "indeed",
-   "certainly"
+   "certainly",
+   "indeed"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Particles",
   "kind": "indeclinable",
   "bookLessons": [
    15
@@ -2000,7 +2000,7 @@
    "and"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Particles",
   "kind": "indeclinable",
   "bookLessons": [
    15,
@@ -5891,7 +5891,7 @@
    "not"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Particles",
   "kind": "indeclinable",
   "bookLessons": [
    15,
@@ -7912,7 +7912,7 @@
    "also"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Particles",
   "kind": "indeclinable",
   "bookLessons": [
    15,
@@ -7968,7 +7968,7 @@
    "thirsty"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Adjectives",
   "genders": [
    "m",
    "f",
@@ -8710,7 +8710,7 @@
    "if"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Particles",
   "kind": "indeclinable",
   "bookLessons": [
    15,
@@ -11874,7 +11874,7 @@
    "similar"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Particles",
   "kind": "indeclinable",
   "bookLessons": [
    15,
@@ -12013,7 +12013,7 @@
    "if"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Particles",
   "kind": "indeclinable",
   "bookLessons": [
    15,
