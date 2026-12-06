@@ -49,7 +49,8 @@ function bookLesson(text, number) {
     // A numbered line out of sequence is a section of the book's explanation printed in the middle of the exercise
     // (Lesson 13's "7. The two verbs bhavati / hoti …"): it is explanation until the exercise's next item number.
     else if (item || aside) { explanation.push(l); aside = true; }
-    else if (list.length) list[list.length - 1] += ` ${l}`;       // a sentence wrapped onto the next line
+    // a sentence wrapped onto the next line; a word hyphenated at the line end (upa- / saṅkamantaṃ) is joined
+    else if (list.length) list[list.length - 1] = /\p{L}-$/u.test(list[list.length - 1]) ? list[list.length - 1].slice(0, -1) + l : `${list[list.length - 1]} ${l}`;
   }
   const tidy = (s) => s.replace(/\s+/g, ' ').replace(/\s+([.,?!])/g, '$1').trim();
   return { explanation, toEnglish: toEnglish.map(tidy), toPali: toPali.map(tidy) };

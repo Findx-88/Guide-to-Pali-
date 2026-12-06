@@ -164,11 +164,11 @@ wrap-ups (Chapters 3–6), and the close. Lessons 12–15 are drafts waiting for
 **Engine readiness.** A probe of every to-English sentence in Lessons 16–32 against the engine finds 21 unread words
 out of ~2,700. They are almost all book typos or PDF splits, fixed in the prompt as for Lessons 13 and 15
 (*sappurese, hattesu, pokkaraṇiyā, manusssānaṃ, tuhme, āhiṇḍfituṃ, anatarāmagge*; *ṭṭho, ṭhetvā, ṭhetha, ṭṭhāsi*
-are split words to rejoin from the book). The real gaps are small:
+are split words to rejoin from the book). The *saṅkam-* words the probe also flagged in 17, 21, 24 and 25 were
+*upa-saṅkam-* hyphenated across a line; the scaffold now joins such words (done in Lesson 17). The real gaps are small:
 
 | Gap | Lessons | Fix |
 |---|---|---|
-| *saṅkamati* “to go across, pass over” is not in the lexicon | 17, 21, 24, 25 | add it to `content/vocabulary/verbs.json` in Lesson 17 |
 | compounds *hitasukhāya*, *aniccasaññaṃ* | 29, 31 | lexicon entries or a gloss in the prompt |
 | *dadhimhā* (dadhi, neuter -i) | 31 | check *dadhi* is in the lexicon; add with `i-n` if not |
 | `splitWord` tries the shortest second part first (*candālokaṃ* → canda + lokaṃ) | any compound | longest-match first; one engine test |
@@ -198,8 +198,8 @@ are split words to rejoin from the book). The real gaps are small:
 
 | Step | Lesson / task | Book | Notes |
 |---|---|---|---|
-| B5 | **16 The Imperative** | 1 word; 16 + 15 items | -tu/-ntu, -hi/-a/-tha, -mi/-ma; *mā* + imperative for “do not”; tables *pacati*, *coreti* (imp) |
-| B6 | **17 The Past Tense** | 0 words; 21 + 14 items | -i/-iṃsu, -o/-ittha, -iṃ/-imha; optional *a-* augment (both accepted); *ahosi, adāsi, akāsi*; add *saṅkamati* |
+| B5 ✓ | **16 The Imperative** | 1 word; 16 + 15 items | -tu/-ntu, -hi/-a/-tha, -mi/-ma; *mā* + imperative for “do not”; tables *pacati*, *coreti* (imp) |
+| B6 ✓ | **17 The Past Tense** | 0 words; 25 + 10 items | -i/-iṃsu, -ittha, -iṃ/-imha; -esi / -ayi for -e bases; optional *a-* augment (both accepted); *ahosi, akāsi, adāsi, aṭṭhāsi* — drafted |
 | B7 | Chapter 3 wrap-up | — | recap “Verb Conjugations, Tenses & Moods”, mind map of the five tenses/moods, `chapter_three`; publish 12–17; merge |
 
 ### Phase C — Chapter 4: Feminine Nouns & Further Participles (branch `chapter-4`, Lessons 18–24)

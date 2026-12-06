@@ -1,0 +1,167 @@
+{
+  "id": "l17",
+  "number": 17,
+  "chapter": 3,
+  "title": "The Past Tense",
+  "subtitle": "What happened · (a)paci, (a)paciṃsu · coresi, corayiṃsu · the augment a-",
+  "tags": ["Conjugation", "Past tense", "Aorist"],
+  "minutes": 25,
+  "published": false,
+  "revision": {
+    "title": "Quick Revision — Lesson XVI",
+    "summaryHtml": "The imperative gives commands, requests and blessings: <em>pacatu</em> “let him cook”, <em>pacantu</em> “let them cook”, <em>paca / pacāhi</em> “cook!”, <em>pacatha</em> “cook! (pl.)”. <em>Mā</em> forbids: <em>mā gaccha</em> “do not go”.",
+    "connectionHtml": "<strong>Connection:</strong> You can now say what happens, will happen, would happen and should happen. The last tense of the chapter says what <strong>happened</strong>: <em>Samaṇo dhammaṃ desesi</em> “the monk preached the dhamma”.",
+    "questions": [
+      { "q": "“Let them go” (gacchati)?", "a": "<strong>gacchantu</strong>" },
+      { "q": "“Steal!” to one person (coreti)?", "a": "<strong>corehi</strong>" },
+      { "q": "“Do not kill the deer” to many?", "a": "<strong>Mā mige māretha.</strong>" }
+    ]
+  },
+  "teach": [
+    {
+      "id": "past",
+      "title": "The Past Tense",
+      "blocks": [
+        { "type": "heading", "level": 2, "eyebrow": "Grammar — Part A", "html": "Bases in -a: <em>(a)paci</em>" },
+        { "type": "prose", "html": "The past tense (the <em>aorist</em>) tells of an action that is over: “he cooked”, “they went”. For verbs with a base in <strong>-a</strong> the base drops its <em>-a</em> and takes the endings <strong>-i, -iṃsu</strong> and so on." },
+        { "type": "rule", "title": "The past endings, base in -a", "formulas": [
+          "3rd person: pac + <em>i</em> = <strong>paci</strong> he cooked <span style='opacity:.4'>|</span> pac + <em>iṃsu</em> = <strong>paciṃsu</strong> they cooked",
+          "2nd person: <strong>paci</strong> you cooked <span style='opacity:.4'>|</span> <strong>pacittha</strong> you (pl.) cooked",
+          "1st person: <strong>paciṃ</strong> I cooked <span style='opacity:.4'>|</span> <strong>pacimha</strong> we cooked"
+        ] },
+        { "type": "conjugation", "word": "pacati", "tense": "aor" },
+        { "type": "callout", "html": "The <strong>a-</strong> in <em>apaci, apaciṃsu</em> is <strong>not</strong> the negative prefix “un-, not”. It is the <em>augment</em>, an optional mark of the past: <em>apaci</em> and <em>paci</em> both mean “he cooked”. Both are accepted in the exercises." },
+        { "type": "callout", "html": "<em>Paci</em> is both “he cooked” and “you cooked”. The pronoun or the subject shows which: <em>so paci, tvaṃ paci</em>." },
+        { "type": "prose", "html": "Verbs whose base ends in <strong>-nā</strong> take the same endings: <em>kiṇāti</em> → <em>(a)kiṇi</em> “he bought”, <em>vikkiṇiṃsu</em> “they sold”, <em>ociniṃsu</em> “they picked”." },
+        { "type": "conjugation", "word": "kiṇāti", "tense": "aor", "pronouns": false },
+        { "type": "heading", "level": 2, "eyebrow": "Grammar — Part B", "html": "Bases in -e: <em>coresi</em> or <em>corayi</em>" },
+        { "type": "prose", "html": "A base in <strong>-e</strong> has two sets of endings: <em>-si, -suṃ</em> straight onto the <em>-e</em> (<em>core-si</em>), or <em>-i, -iṃsu</em> onto the longer base in <em>-aya</em> (<em>coray-i</em>). It takes no augment." },
+        { "type": "conjugation", "word": "coreti", "tense": "aor" },
+        { "type": "pairs", "items": [
+          { "pali": "Samaṇo dhammaṃ des<span class=\"decl-ending\">esi</span>.", "english": "The monk preached the dhamma." },
+          { "pali": "Samaṇā dhammaṃ des<span class=\"decl-ending\">esuṃ</span> / des<span class=\"decl-ending\">ayiṃsu</span>.", "english": "The monks preached the dhamma." },
+          { "pali": "Mayaṃ dīpe jāl<span class=\"decl-ending\">ayimha</span>.", "english": "We lit lamps." }
+        ] },
+        { "type": "heading", "level": 2, "eyebrow": "Good to know", "html": "Four <em>irregular</em> pasts" },
+        { "type": "prose", "html": "A few common verbs have a past of their own. The exercises use <em>aṭṭhāsi</em> “he stood”; the others are worth knowing now, because they are everywhere in Pāli texts." },
+        { "type": "table", "caption": "Irregular pasts (the regular forms <em>akari, adadi</em> are also correct)", "head": ["Verb", "he / she", "they", "I"], "rows": [
+          ["<span class=\"pali\">hoti</span> to be", "<span class=\"pali\">ahosi</span>", "<span class=\"pali\">ahesuṃ</span>", "<span class=\"pali\">ahosiṃ</span>"],
+          ["<span class=\"pali\">karoti</span> to do", "<span class=\"pali\">akāsi</span>", "<span class=\"pali\">akaṃsu</span>", "<span class=\"pali\">akāsiṃ</span>"],
+          ["<span class=\"pali\">dadāti</span> to give", "<span class=\"pali\">adāsi</span>", "<span class=\"pali\">adaṃsu</span>", "<span class=\"pali\">adāsiṃ</span>"],
+          ["<span class=\"pali\">tiṭṭhati</span> to stand", "<span class=\"pali\">aṭṭhāsi</span>", "<span class=\"pali\">aṭṭhaṃsu</span>", "<span class=\"pali\">aṭṭhāsiṃ</span>"]
+        ] },
+        { "type": "heading", "level": 3, "html": "Common mistakes" },
+        { "type": "mistakes", "items": [
+          { "wrong": "Apaci = “he did not cook”", "right": "Apaci = “he cooked”", "why": "The <em>a-</em> here is the augment of the past, not a negative. “Not” is <em>na</em>: <em>na paci</em>." },
+          { "wrong": "Te bhattaṃ paci.", "right": "Te bhattaṃ paciṃsu.", "why": "<em>Te</em> is plural: <em>-iṃsu</em>." },
+          { "wrong": "Ahaṃ pabbataṃ āruhi.", "right": "Ahaṃ pabbataṃ āruhiṃ.", "why": "“I” takes <em>-iṃ</em>; <em>āruhi</em> is “he / you climbed”." },
+          { "wrong": "Corā goṇe coreiṃsu.", "right": "Corā goṇe coresuṃ / corayiṃsu.", "why": "A base in <em>-e</em> takes <em>-suṃ</em>, or <em>-iṃsu</em> on the <em>-aya</em> base." }
+        ] }
+      ]
+    }
+  ],
+  "vocab": [],
+  "examples": [
+    { "pali": "Bhūpālo dīpe car<span class=\"decl-ending\">i</span> / acar<span class=\"decl-ending\">i</span>.", "english": "The king wandered in the island." },
+    { "pali": "Samaṇo dhammaṃ des<span class=\"decl-ending\">esi</span>.", "english": "The monk preached the dhamma." },
+    { "pali": "Tvaṃ bhaṇḍāni vikkiṇ<span class=\"decl-ending\">i</span>.", "english": "You sold goods." },
+    { "pali": "Tvaṃ pupphāni pūj<span class=\"decl-ending\">esi</span>.", "english": "You offered the flowers." },
+    { "pali": "Ahaṃ pabbataṃ āruh<span class=\"decl-ending\">iṃ</span>.", "english": "I climbed the mountain." },
+    { "pali": "Ahaṃ dīpaṃ jāl<span class=\"decl-ending\">esiṃ</span> / jāl<span class=\"decl-ending\">ayiṃ</span>.", "english": "I lit the lamp." },
+    { "pali": "Bhūpālā dīpesu car<span class=\"decl-ending\">iṃsu</span> / acar<span class=\"decl-ending\">iṃsu</span>.", "english": "Kings wandered in the islands." },
+    { "pali": "Samaṇā dhammaṃ des<span class=\"decl-ending\">esuṃ</span> / des<span class=\"decl-ending\">ayiṃsu</span>.", "english": "Monks preached the dhamma." },
+    { "pali": "Tumhe bhaṇḍāni vikkiṇ<span class=\"decl-ending\">ittha</span>.", "english": "You (pl.) sold goods." },
+    { "pali": "Tumhe pupphāni pūj<span class=\"decl-ending\">ayittha</span>.", "english": "You (pl.) offered flowers." },
+    { "pali": "Mayaṃ pabbate āruh<span class=\"decl-ending\">imha</span>.", "english": "We climbed mountains." },
+    { "pali": "Mayaṃ dīpe jāl<span class=\"decl-ending\">ayimha</span>.", "english": "We lit lamps." }
+  ],
+  "sentences": [
+    { "type": "sentence", "dir": "p2e", "pali": ["Samaṇo dhammaṃ desesi."], "english": ["The monk preached the dhamma.", "The monk taught the dhamma.", "The monk preached the doctrine."] },
+    { "type": "sentence", "dir": "p2e", "pali": ["Mayaṃ pabbataṃ āruhimha."], "english": ["We climbed the mountain.", "We climbed a mountain."] },
+    { "type": "sentence", "dir": "p2e", "pali": ["Te gāmaṃ agamiṃsu."], "english": ["They went to the village."] },
+    { "type": "sentence", "dir": "p2e", "pali": ["Kumāro dvāraṃ vivaritvā aṭṭhāsi."], "english": ["The boy opened the door and stood.", "Having opened the door, the boy stood.", "The boy stood after opening the door."] },
+    { "type": "sentence", "dir": "p2e", "pali": ["Ahaṃ puttassa udakaṃ adāsiṃ."], "english": ["I gave water to my son.", "I gave water to the son.", "I gave the son water."] },
+    { "type": "sentence", "dir": "e2p", "pali": ["Ahaṃ bhattaṃ apaciṃ.", "Ahaṃ bhattaṃ paciṃ."], "english": ["I cooked rice."] },
+    { "type": "sentence", "dir": "e2p", "pali": ["Te nagaraṃ agamiṃsu.", "Te nagaraṃ gamiṃsu.", "Te nagaraṃ agacchiṃsu.", "Te nagaraṃ gacchiṃsu."], "english": ["They went to the city."] },
+    { "type": "sentence", "dir": "e2p", "pali": ["Mayaṃ dīpe jālayimha."], "english": ["We lit lamps."] },
+    { "type": "sentence", "dir": "e2p", "pali": ["Samaṇo dhammaṃ desesi.", "Samaṇo dhammaṃ desayi."], "english": ["The monk preached the dhamma."] },
+    { "type": "sentence", "dir": "e2p", "pali": ["Tumhe bhaṇḍāni vikkiṇittha."], "english": ["You (pl.) sold goods."] }
+  ],
+  "exercises": [
+    {
+      "id": "a",
+      "kind": "to_english",
+      "instruction": "Translate into English. -i, -iṃsu, -esi, -esuṃ: the past tense; the a- in front is optional.",
+      "items": [
+        { "prompt": "Kassako khettaṃ kasitvā nahāyituṃ udakaṃ otari.", "answer": "Having ploughed the field, the farmer went down into the water to bathe.", "alts": ["The farmer ploughed the field and went down into the water to bathe.", "After ploughing the field the farmer got into the water to bathe.", "Having ploughed the field, the farmer descended into the water to bathe."] },
+        { "prompt": "Uggaṇhantānaṃ dārakānaṃ dātuṃ ācariyā kusumāni āhariṃsu.", "answer": "The teachers brought flowers to give to the children who were learning.", "alts": ["Teachers brought flowers to give to the learning children.", "The teachers brought flowers to give to the children who are studying.", "The teachers brought flowers to give to the children learning."] },
+        { "prompt": "Upāsakā āsanehi uṭṭhahitvā dhammaṃ desetuṃ upasaṅkamantaṃ samaṇaṃ vandiṃsu.", "answer": "The lay devotees rose from their seats and saluted the monk who was approaching to preach the dhamma.", "alts": ["Having risen from their seats, the lay devotees worshipped the monk approaching to preach the dhamma.", "The devotees got up from the seats and saluted the monk coming to preach the dhamma.", "Rising from their seats, the lay devotees saluted the monk who was coming to preach the dhamma."] },
+        { "prompt": "Nagaresu kammāni katvā vetane labhituṃ ākaṅkhamānā narā gāmehi nikkhamiṃsu.", "answer": "Men who wished to work in the cities and earn wages left the villages.", "alts": ["Wishing to do work in the cities and get wages, men left the villages.", "Men desiring to work in cities and receive wages went out of the villages.", "Men left the villages, wishing to do work in the cities and get wages."] },
+        { "prompt": "Ācariyo āsanaṃ dussena chādetvā samaṇaṃ nisīdituṃ nimantesi.", "answer": "The teacher covered the seat with a cloth and invited the monk to sit.", "alts": ["Having covered the seat with a cloth, the teacher invited the monk to sit down.", "The teacher covered the seat with cloth and invited the monk to sit down."] },
+        { "prompt": "Kumāro dvāraṃ vivaritvā rukkhamhā oruhante vānare passamāno aṭṭhāsi (stood).", "answer": "The boy opened the door and stood watching the monkeys coming down from the tree.", "alts": ["Having opened the door, the boy stood looking at the monkeys descending from the tree.", "The boy opened the door and stood seeing the monkeys climbing down from the tree.", "Having opened the door, the boy stood watching the monkeys coming down from the tree."] },
+        { "prompt": "Paṇḍito goṇe coretvā akusalaṃ karonte nare pakkositvā ovadi.", "answer": "The wise man called the men who were doing wrong by stealing oxen and advised them.", "alts": ["The wise man summoned the men doing evil by stealing oxen and admonished them.", "Having called the men who stole oxen and did wrong, the wise man advised them.", "The wise man called and advised the men who were stealing oxen and doing evil."] },
+        { "prompt": "Yācakassa puttā rukkhehi patantāni phalāni saṃharitvā āpaṇasmiṃ vikkiṇiṃsu.", "answer": "The beggar's sons collected the fruits falling from the trees and sold them in the market.", "alts": ["The sons of the beggar gathered the fruits falling from the trees and sold them at the market.", "Having collected the fruits falling from the trees, the beggar's sons sold them in the market.", "The beggar's sons gathered fruits falling from trees and sold them in the shop."] }
+      ]
+    },
+    {
+      "id": "b",
+      "kind": "to_pali",
+      "grammar": { "tense": "aor" },
+      "instruction": "Translate into Pāli. Put the main verb in the past tense.",
+      "items": [
+        { "prompt": "The child sprinkled the lotuses with water and honoured the Buddha with them.", "answer": "Dārako padumāni udakena āsiñcitvā Buddhassa pūjesi.", "alts": ["Dārako padumāni udakena āsiñcitvā tehi Buddhaṃ pūjesi.", "Dārako padumāni udakena āsiñcitvā Buddhassa pūjayi."] },
+        { "prompt": "Having received the pay the men went to the market and bought goods.", "answer": "Vetanaṃ labhitvā narā āpaṇaṃ gantvā bhaṇḍāni kiṇiṃsu.", "alts": ["Vetanāni labhitvā narā āpaṇaṃ gantvā bhaṇḍāni kiṇiṃsu.", "Vetane labhitvā narā āpaṇaṃ gantvā bhaṇḍāni kiṇiṃsu."] },
+        { "prompt": "The fisherman brought fish from the sea and sold them to the farmers.", "answer": "Dhīvaro samuddamhā macche ānetvā kassakānaṃ vikkiṇi.", "alts": [] },
+        { "prompt": "The parrots and the crows flew into the sky from the trees.", "answer": "Suvā ca kākā ca rukkhehi ākāsaṃ uppatiṃsu.", "alts": ["Suvā ca kākā ca rukkhamhā ākāsaṃ uppatiṃsu."] },
+        { "prompt": "I spoke to the people sitting in the park having assembled to see the king.", "answer": "Ahaṃ bhūpālaṃ passituṃ sannipatitvā uyyāne nisīdante manusse āmantesiṃ.", "alts": ["Ahaṃ bhūpālaṃ passituṃ sannipatitvā uyyāne nisīdantehi manussehi saddhiṃ bhāsiṃ."] },
+        { "prompt": "We got frightened seeing a serpent enter the house.", "answer": "Gehaṃ pavisantaṃ sappaṃ disvā mayaṃ bhāyimha.", "alts": ["Mayaṃ gehaṃ pavisantaṃ sappaṃ disvā bhāyimha."] }
+      ]
+    },
+    {
+      "id": "c",
+      "kind": "to_english",
+      "optional": true,
+      "instruction": "More practice: translate into English.",
+      "items": [
+        { "prompt": "Kassako dhaññaṃ minitvā vāṇijassa vikkiṇituṃ pahiṇi.", "answer": "The farmer measured the grain and sent it to sell to the merchant.", "alts": ["Having measured the corn, the farmer sent it to be sold to the merchant.", "The farmer measured the paddy and sent it to sell to the merchant."] },
+        { "prompt": "Dhammaṃ uggaṇhitvā samaṇo bhavituṃ ākaṅkhamāno amacco ācariyaṃ pariyesamāno Buddhaṃ upasaṅkami.", "answer": "The minister, wishing to learn the dhamma and become a monk, approached the Buddha in search of a teacher.", "alts": ["Wishing to learn the dhamma and become a monk, the minister approached the Buddha while looking for a teacher.", "The minister who wished to learn the dhamma and become a monk went to the Buddha searching for a teacher."] },
+        { "prompt": "Sace tumhe gāmaṃ pāpuṇeyyātha mitte olokeyyātha.", "answer": "If you reach the village, you should visit your friends.", "alts": ["If you reach the village you would see your friends.", "If you would reach the village, you would look at the friends.", "If you were to reach the village, you would visit your friends."] },
+        { "prompt": "Paṇḍitamhā pañhe pucchitvā saccaṃ jānituṃ mātulo ussahi.", "answer": "The uncle asked the wise man questions and tried to know the truth.", "alts": ["Having asked questions of the wise man, the uncle tried to learn the truth.", "The uncle tried to know the truth by asking questions from the wise man."] },
+        { "prompt": "Pāsāṇamhi ṭhatvā ajaṃ khādantaṃ sīhaṃ disvā vānarā bhāyiṃsu.", "answer": "Standing on the rock, the monkeys saw a lion eating a goat and were frightened.", "alts": ["Seeing the lion standing on the rock and eating a goat, the monkeys were frightened.", "Having stood on a rock and seen a lion eating a goat, the monkeys got frightened.", "The monkeys stood on the rock, saw the lion eating the goat and were afraid."] },
+        { "prompt": "Rukkhamūle nisīditvā gītāni gāyantānaṃ kumārānaṃ kāyesu paṇṇāni ca pupphāni ca patiṃsu.", "answer": "Leaves and flowers fell on the bodies of the boys who were sitting at the foot of the tree singing songs.", "alts": ["Leaves and flowers fell on the bodies of the boys singing songs, sitting at the foot of the tree.", "Leaves and flowers fell on the boys who sat at the foot of the tree singing songs."] },
+        { "prompt": "Tumhe dhanaṃ saṃharamānā mā samuddaṃ taritvā dīpaṃ gacchatha.", "answer": "Do not cross the ocean and go to the island collecting wealth.", "alts": ["Do not cross the sea and go to the island to gather wealth.", "You, gathering wealth, do not cross the ocean and go to the island."] },
+        { "prompt": "Āpaṇasmiṃ bhaṇḍāni vikkiṇantassa vāṇijassa ratho atthi.", "answer": "The merchant who sells goods in the market has a carriage.", "alts": ["There is a carriage for the merchant selling goods in the shop.", "The merchant selling goods in the market has a chariot.", "The merchant selling goods in the market has a carriage."] },
+        { "prompt": "Ahaṃ puttassa dātuṃ dussaṃ sibbanto gītaṃ gāyiṃ.", "answer": "I sang a song while sewing a cloth to give to my son.", "alts": ["Sewing a cloth to give to the son, I sang a song.", "I sang a song sewing cloth to give to my son."] },
+        { "prompt": "Sūkarā ca sunakhā ca khette āvāṭe khaṇiṃsu.", "answer": "The pigs and dogs dug pits in the field.", "alts": ["Pigs and dogs dug holes in the field.", "The pigs and the dogs dug pits in the field."] },
+        { "prompt": "Purisā rukkhamūle nisīditvā tāpasena bhāsamānaṃ suṇiṃsu.", "answer": "The men sat at the foot of the tree and listened to the hermit speaking.", "alts": ["Sitting at the foot of the tree, the men listened to what the hermit was saying.", "Having sat at the foot of the tree, the men listened to the hermit speaking."] },
+        { "prompt": "Luddakena saddhiṃ vane āhiṇḍante putte āmantetvā kassakā akkosiṃsu.", "answer": "The farmers called their sons who were roaming in the forest with the hunter and scolded them.", "alts": ["Having called the sons roaming in the forest with the hunter, the farmers scolded them.", "The farmers called and scolded the sons wandering in the forest with the hunter."] },
+        { "prompt": "Mā tvaṃ suvaṇṇapattaṃ vikkiṇitvā khagge kiṇāhi.", "answer": "Do not sell the golden bowl and buy swords.", "alts": ["Don't sell the gold bowl to buy swords.", "Do not buy swords after selling the golden bowl."] },
+        { "prompt": "So bhaṇḍāni ca khettaṃ ca goṇe ca puttānaṃ datvā gehaṃ pahāya samaṇo bhavituṃ cintesi.", "answer": "He gave his goods, field and oxen to his sons and thought of leaving home to become a monk.", "alts": ["Having given the goods, the field and the oxen to the sons, he thought to leave home and become a monk.", "He gave goods, field and oxen to his sons, and leaving home, thought of becoming a monk."] },
+        { "prompt": "Dhammena jīvantā sappurisā mige na māresuṃ.", "answer": "Good men living righteously did not kill deer.", "alts": ["The good men who lived righteously did not kill the deer.", "Good men, living righteously, did not kill animals."] },
+        { "prompt": "Ahaṃ sopānaṃ āruhiṃ, te sopānamhā oruhiṃsu.", "answer": "I climbed the stairs; they came down the stairs.", "alts": ["I climbed up the stairway, they descended from the stairway.", "I went up the stairs and they came down the stairs."] },
+        { "prompt": "Sahāyakā udakaṃ otaritvā nahāyantā padumāni ociniṃsu.", "answer": "The friends went down into the water and, while bathing, picked lotuses.", "alts": ["Having entered the water, the friends picked lotuses while bathing.", "The friends got into the water and picked lotuses while bathing."] }
+      ]
+    },
+    {
+      "id": "d",
+      "kind": "to_pali",
+      "optional": true,
+      "instruction": "More practice: translate into Pāli. These use the moods of Lessons 15 and 16 too.",
+      "items": [
+        { "prompt": "If you (sg.) go to bathe, wash the clothes of the children.", "answer": "Sace tvaṃ nahāyituṃ gaccheyyāsi, dārakānaṃ vatthāni dhovāhi.", "alts": ["Sace tvaṃ nahāyituṃ gaccheyyāsi, dārakānaṃ dussāni dhovāhi."] },
+        { "prompt": "Do not scold the children playing under the tree with the dog.", "answer": "Rukkhamūle sunakhena saddhiṃ kīḷante dārake mā akkosāhi.", "alts": ["Rukkhamūle sunakhena saddhiṃ kīḷante dārake mā akkosatha.", "Mā rukkhamūle sunakhena saddhiṃ kīḷante dārake akkosāhi."] },
+        { "prompt": "I gave water to my son eating rice together with his friend.", "answer": "Ahaṃ mittena saddhiṃ bhattaṃ bhuñjantassa puttassa udakaṃ adāsiṃ.", "alts": ["Ahaṃ mittena saddhiṃ bhattaṃ bhuñjantassa puttassa pānīyaṃ adāsiṃ.", "Ahaṃ mittena saddhiṃ bhattaṃ bhuñjantassa puttassa udakaṃ dadiṃ."] },
+        { "prompt": "Do not do evil, do good to enter heaven after departing from the human world.", "answer": "Mā pāpaṃ karohi, manussalokamhā cavitvā saggaṃ pavisituṃ kusalaṃ karohi.", "alts": ["Mā pāpaṃ karotha, manussalokamhā cavitvā saggaṃ pavisituṃ kusalaṃ karotha."] }
+      ]
+    }
+  ],
+  "reference": [
+    { "label": "3rd sg. (he)", "ending": "-i / -esi", "example": "(a)paci, coresi" },
+    { "label": "2nd sg. (you)", "ending": "-i / -esi", "example": "(a)paci, coresi" },
+    { "label": "1st sg. (I)", "ending": "-iṃ / -esiṃ", "example": "(a)paciṃ, coresiṃ" },
+    { "label": "3rd pl. (they)", "ending": "-iṃsu / -esuṃ", "example": "(a)paciṃsu, coresuṃ" },
+    { "label": "2nd pl. (you)", "ending": "-ittha / -ayittha", "example": "(a)pacittha, corayittha" },
+    { "label": "1st pl. (we)", "ending": "-imha / -ayimha", "example": "(a)pacimha, corayimha" }
+  ],
+  "summary": "What happened · (a)paci, (a)paciṃsu, (a)paciṃ · coresi / corayi, coresuṃ / corayiṃsu · ahosi, akāsi, adāsi, aṭṭhāsi"
+}

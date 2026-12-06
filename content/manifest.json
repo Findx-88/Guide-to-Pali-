@@ -1,5 +1,5 @@
 {
-  "version": "a0dce37b30dc",
+  "version": "9a88cad53755",
   "chapters": [
     {
       "id": "ch1",
@@ -551,6 +551,47 @@
               "id": "l16.d",
               "kind": "to_pali",
               "items": 9,
+              "optional": true
+            }
+          ]
+        },
+        {
+          "id": "l17",
+          "number": 17,
+          "title": "The Past Tense",
+          "subtitle": "What happened · (a)paci, (a)paciṃsu · coresi, corayiṃsu · the augment a-",
+          "summary": "What happened · (a)paci, (a)paciṃsu, (a)paciṃ · coresi / corayi, coresuṃ / corayiṃsu · ahosi, akāsi, adāsi, aṭṭhāsi",
+          "minutes": 25,
+          "xp": 50,
+          "published": false,
+          "tags": [
+            "Conjugation",
+            "Past tense",
+            "Aorist"
+          ],
+          "file": "content/lessons/lesson-17.json",
+          "vocab": 0,
+          "exercises": [
+            {
+              "id": "l17.a",
+              "kind": "to_english",
+              "items": 8
+            },
+            {
+              "id": "l17.b",
+              "kind": "to_pali",
+              "items": 6
+            },
+            {
+              "id": "l17.c",
+              "kind": "to_english",
+              "items": 17,
+              "optional": true
+            },
+            {
+              "id": "l17.d",
+              "kind": "to_pali",
+              "items": 4,
               "optional": true
             }
           ]
