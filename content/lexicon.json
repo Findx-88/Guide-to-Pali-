@@ -5308,10 +5308,11 @@
   "pos": "other",
   "gender": null,
   "meaning": [
-   "do not"
+   "do not",
+   "let not"
   ],
   "lessons": [],
-  "group": "Book list",
+  "group": "Indeclinables",
   "kind": "indeclinable",
   "bookLessons": [
    16,

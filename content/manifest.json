@@ -1,5 +1,5 @@
 {
-  "version": "f754d04eb4ea",
+  "version": "a0dce37b30dc",
   "chapters": [
     {
       "id": "ch1",
@@ -510,6 +510,47 @@
               "id": "l15.d",
               "kind": "to_pali",
               "items": 14,
+              "optional": true
+            }
+          ]
+        },
+        {
+          "id": "l16",
+          "number": 16,
+          "title": "The Imperative",
+          "subtitle": "Commands, requests and blessings · pacatu, paca / pacāhi, pacantu · mā “do not”",
+          "summary": "Commands, requests, blessings · pacatu, paca / pacāhi, pacantu · corehi, karohi · mā “do not”",
+          "minutes": 20,
+          "xp": 50,
+          "published": false,
+          "tags": [
+            "Conjugation",
+            "Imperative",
+            "Mood"
+          ],
+          "file": "content/lessons/lesson-16.json",
+          "vocab": 1,
+          "exercises": [
+            {
+              "id": "l16.a",
+              "kind": "to_english",
+              "items": 8
+            },
+            {
+              "id": "l16.b",
+              "kind": "to_pali",
+              "items": 6
+            },
+            {
+              "id": "l16.c",
+              "kind": "to_english",
+              "items": 7,
+              "optional": true
+            },
+            {
+              "id": "l16.d",
+              "kind": "to_pali",
+              "items": 9,
               "optional": true
             }
           ]

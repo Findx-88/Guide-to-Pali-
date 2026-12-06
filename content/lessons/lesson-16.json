@@ -1,0 +1,152 @@
+{
+  "id": "l16",
+  "number": 16,
+  "chapter": 3,
+  "title": "The Imperative",
+  "subtitle": "Commands, requests and blessings · pacatu, paca / pacāhi, pacantu · mā “do not”",
+  "tags": ["Conjugation", "Imperative", "Mood"],
+  "minutes": 20,
+  "published": false,
+  "revision": {
+    "title": "Quick Revision — Lesson XV",
+    "summaryHtml": "The optative adds <strong>-eyya</strong> to the root: <em>paceyya</em> “he would cook”, <em>paceyyuṃ</em> “they would cook”, <em>paceyyāsi, paceyyāmi</em>. With <em>sace / yadi</em> it makes “if” sentences; on its own it gives advice: <em>pāpaṃ parivajjeyyātha</em> “you should avoid evil”.",
+    "connectionHtml": "<strong>Connection:</strong> The optative <em>advises</em> — “you should go”. The <strong>imperative</strong> <em>tells</em> or <em>wishes</em> — “go!”, “let him go”, “may the king rule well”.",
+    "questions": [
+      { "q": "“If they would come” (āgacchati)?", "a": "<strong>sace te āgaccheyyuṃ</strong>" },
+      { "q": "“You (sg.) should not do evil”?", "a": "<strong>Tvaṃ pāpaṃ na kareyyāsi.</strong>" },
+      { "q": "Where does <em>pi</em> “too” go?", "a": "<strong>After</strong> the word it stresses: <em>ahaṃ pi</em> “I too”." }
+    ]
+  },
+  "teach": [
+    {
+      "id": "imperative",
+      "title": "The Imperative",
+      "blocks": [
+        { "type": "heading", "level": 2, "eyebrow": "Grammar — Part A", "html": "Commands, requests, <em>blessings</em>" },
+        { "type": "prose", "html": "The <strong>imperative</strong> expresses a command, a request, a blessing, a prayer or a wish. In English it is the bare verb (“<em>cook!</em>”) or a phrase with <em>let</em> or <em>may</em>: “<em>let him cook</em>”, “<em>may the king rule well</em>”." },
+        { "type": "rule", "title": "The imperative endings", "formulas": [
+          "3rd person: paca + <em>tu</em> = <strong>pacatu</strong> let him cook <span style='opacity:.4'>|</span> paca + <em>ntu</em> = <strong>pacantu</strong> let them cook",
+          "2nd singular: the bare base <strong>paca</strong>, or <strong>pacāhi</strong> — cook!",
+          "2nd plural and 1st person: the same as the present — <strong>pacatha, pacāmi, pacāma</strong>"
+        ] },
+        { "type": "conjugation", "word": "pacati", "tense": "imp" },
+        { "type": "callout", "html": "Three of the six forms look just like the present tense: <em>pacatha, pacāmi, pacāma</em>. The sentence tells you which is meant: <em>Mayaṃ dhammaṃ uggaṇhāma</em> is “we learn the dhamma” or “let us learn the dhamma”." },
+        { "type": "prose", "html": "Bases in <em>-e</em> and <em>-o</em> keep their vowel and take <em>-hi</em> in the 2nd singular: <em>corehi</em> “steal!”, <em>karohi</em> “do!”. <em>Dadāti</em> has two sets: <em>dadātu / detu</em>, <em>dadāhi / dehi</em>." },
+        { "type": "conjugation", "word": "coreti", "tense": "imp", "pronouns": false },
+        { "type": "conjugation", "word": "karoti", "tense": "imp", "pronouns": false },
+        { "type": "heading", "level": 2, "eyebrow": "Grammar — Part B", "html": "<em>Mā</em> — do not" },
+        { "type": "prose", "html": "A command is forbidden with the particle <strong>mā</strong>, not <em>na</em>. <em>Mā</em> usually stands at the start of the sentence, and the verb stays in the imperative." },
+        { "type": "pairs", "items": [
+          { "pali": "Mā tumhe saccaṃ parivajj<span class=\"decl-ending\">etha</span>.", "english": "Do not avoid the truth." },
+          { "pali": "Mā te uyyānamhi pupphāni ocin<span class=\"decl-ending\">antu</span>.", "english": "Let them not pick flowers in the park." },
+          { "pali": "Putta, mā tvaṃ pāpamitte upasaṅkam<span class=\"decl-ending\">a</span>.", "english": "Son, do not go near evil friends." }
+        ] },
+        { "type": "callout", "html": "Calling someone is the <strong>vocative</strong> (Lesson 8): <em>Putta</em> “son!”, <em>Dāraka</em> “child!”, <em>Upāsaka</em> “lay devotee!”, plural <em>Puttā</em> “sons!”. It often comes first in an imperative sentence." },
+        { "type": "heading", "level": 3, "html": "Common mistakes" },
+        { "type": "mistakes", "items": [
+          { "wrong": "Te vāṇijānaṃ bhattaṃ pacatu.", "right": "Te vāṇijānaṃ bhattaṃ pacantu.", "why": "<em>Te</em> is plural: <em>-ntu</em>. <em>-tu</em> is for one person." },
+          { "wrong": "So rathena nagaraṃ gacchāhi.", "right": "So rathena nagaraṃ gacchatu.", "why": "<em>Gacchāhi</em> is “you go!”; for “let him go” use the 3rd person <em>-tu</em>." },
+          { "wrong": "Na tvaṃ sunakhaṃ āmasāhi.", "right": "Mā tvaṃ sunakhaṃ āmasāhi.", "why": "A command is forbidden with <em>mā</em>, not <em>na</em>." },
+          { "wrong": "Tvaṃ dīpaṃ jālāhi.", "right": "Tvaṃ dīpaṃ jālehi.", "why": "A base in <em>-e</em> keeps its <em>-e</em>: jāle + hi." }
+        ] }
+      ]
+    }
+  ],
+  "vocab": [
+    { "group": "Indeclinables", "pali": ["mā"], "english": ["do not", "let not"] }
+  ],
+  "examples": [
+    { "pali": "So vāṇijānaṃ bhattaṃ pac<span class=\"decl-ending\">atu</span>.", "english": "Let him cook rice for the merchants." },
+    { "pali": "Tvaṃ rathena nagaraṃ gacch<span class=\"decl-ending\">a</span> / gacch<span class=\"decl-ending\">āhi</span>.", "english": "You go to the city in the carriage." },
+    { "pali": "Ahaṃ dhammaṃ uggaṇh<span class=\"decl-ending\">āmi</span>.", "english": "Let me learn the dhamma." },
+    { "pali": "Te vāṇijānaṃ bhattaṃ pac<span class=\"decl-ending\">antu</span>.", "english": "Let them cook rice for the merchants." },
+    { "pali": "Tumhe rathena nagaraṃ gacch<span class=\"decl-ending\">atha</span>.", "english": "You (pl.) go to the city in the carriage." },
+    { "pali": "Mayaṃ dhammaṃ uggaṇh<span class=\"decl-ending\">āma</span>.", "english": "Let us learn the dhamma." },
+    { "pali": "Mā tumhe saccaṃ parivajj<span class=\"decl-ending\">etha</span>.", "english": "Do not avoid the truth." },
+    { "pali": "Mā te uyyānamhi pupphāni ocin<span class=\"decl-ending\">antu</span>.", "english": "Let them not pick flowers in the park." }
+  ],
+  "sentences": [
+    { "type": "sentence", "dir": "p2e", "pali": ["Bhūpālo dhammena dīpaṃ pāletu."], "english": ["May the king rule the island righteously.", "Let the king rule the island righteously.", "May the king govern the island righteously.", "Let the king govern the island righteously."] },
+    { "type": "sentence", "dir": "p2e", "pali": ["Dāraka, gehaṃ gacchāhi."], "english": ["Child, go home.", "Child, go to the house.", "Boy, go home."] },
+    { "type": "sentence", "dir": "p2e", "pali": ["Mā corā goṇe mārentu."], "english": ["Let the thieves not kill the oxen.", "May the thieves not kill the oxen.", "Let not the thieves kill the oxen."] },
+    { "type": "sentence", "dir": "p2e", "pali": ["Mayaṃ vihāraṃ gacchāma."], "english": ["Let us go to the monastery.", "We go to the monastery."] },
+    { "type": "sentence", "dir": "p2e", "pali": ["Putta, mā sunakhaṃ āmasāhi."], "english": ["Son, do not touch the dog.", "Son, don't touch the dog."] },
+    { "type": "sentence", "dir": "e2p", "pali": ["So bhattaṃ pacatu."], "english": ["Let him cook rice."] },
+    { "type": "sentence", "dir": "e2p", "pali": ["Te dānaṃ dadantu.", "Te dānaṃ dentu."], "english": ["Let them give alms."] },
+    { "type": "sentence", "dir": "e2p", "pali": ["Tvaṃ pupphāni ocināhi."], "english": ["You (sg.) pick the flowers!"] },
+    { "type": "sentence", "dir": "e2p", "pali": ["Mā tumhe rukkhe chindatha."], "english": ["Do not cut the trees (said to many)."] },
+    { "type": "sentence", "dir": "e2p", "pali": ["Kumārā, pabbataṃ āruhatha."], "english": ["Boys, climb the mountain!"] }
+  ],
+  "exercises": [
+    {
+      "id": "a",
+      "kind": "to_english",
+      "instruction": "Translate into English. -tu / -ntu: “let him / let them, may …”; mā: “do not”.",
+      "items": [
+        { "prompt": "Bhūpālā dhammena dīpaṃ pālentu.", "answer": "May the kings rule the island righteously.", "alts": ["Let the kings rule the island righteously.", "May the kings govern the island righteously.", "Let the kings govern the island righteously.", "May kings rule the island righteously."] },
+        { "prompt": "Mā manusso bhāyatu, sace so saccaṃ jānāti, bhāsatu.", "answer": "Let the man not be afraid; if he knows the truth, let him speak.", "alts": ["Let the man not fear, if he knows the truth let him speak.", "May the man not be afraid; if he knows the truth, let him tell it.", "Let not the man be afraid, if he knows the truth let him speak."] },
+        { "prompt": "Tumhe pāpaṃ karonte putte ovadatha.", "answer": "Advise your sons who are doing evil.", "alts": ["You advise the sons doing evil.", "Admonish the sons who do evil.", "You advise the sons who are doing evil.", "Advise the sons doing evil."] },
+        { "prompt": "Sugato dhammaṃ desetu, sāvakā ca upāsakā ca vihārasmiṃ nisīdanti.", "answer": "May the Buddha preach the dhamma; the disciples and lay devotees are sitting in the monastery.", "alts": ["Let the Sugata preach the dhamma, the disciples and the lay devotees sit in the monastery.", "May the Buddha preach the doctrine; disciples and lay devotees sit in the monastery.", "Let the Buddha preach the dhamma, the disciples and lay devotees are seated in the monastery."] },
+        { "prompt": "Mā te pāpakammāni katvā manussalokamhā cavitvā narake (in purgatory) uppajjantu.", "answer": "May they not, having done evil deeds and departed from the human world, be born in purgatory.", "alts": ["Having done evil deeds, may they not depart from the human world and be born in hell.", "Let them not do evil deeds, depart from the human world and be born in purgatory.", "May they not do evil deeds and, departing from the human world, be born in hell."] },
+        { "prompt": "Mā corā kassakānaṃ goṇe mārentu.", "answer": "Let the thieves not kill the farmers' oxen.", "alts": ["May the thieves not kill the oxen of the farmers.", "Let not the thieves kill the oxen of the farmers.", "Let thieves not kill the farmers' oxen."] },
+        { "prompt": "Mā tvaṃ sunakhaṃ āmasāhi, so taṃ (you) ḍaseyya.", "answer": "Do not touch the dog, it might bite you.", "alts": ["Don't touch the dog; it may bite you.", "You do not touch the dog, he would bite you.", "Do not touch the dog, he might bite you."] },
+        { "prompt": "Tumhe dīpe jāletvā vihārasmiṃ rūpāni oloketha.", "answer": "Light the lamps and look at the images in the monastery.", "alts": ["Having lit the lamps, look at the statues in the monastery.", "You light the lamps and look at the images in the monastery.", "Having lit the lamps, you look at the images in the monastery."] }
+      ]
+    },
+    {
+      "id": "b",
+      "kind": "to_pali",
+      "grammar": { "tense": "imp" },
+      "instruction": "Translate into Pāli. Use the imperative; forbid with mā.",
+      "items": [
+        { "prompt": "May the king ruling the island protect the people righteously.", "answer": "Dīpaṃ pālento bhūpālo dhammena manusse rakkhatu.", "alts": ["Bhūpālo dīpaṃ pālento dhammena manusse rakkhatu."] },
+        { "prompt": "Let the children playing in the park collect falling leaves.", "answer": "Uyyāne kīḷantā dārakā patantāni paṇṇāni ocinantu.", "alts": [] },
+        { "prompt": "Let the farmers and merchants assemble in the king’s park.", "answer": "Kassakā ca vāṇijā ca bhūpālassa uyyāne sannipatantu.", "alts": [] },
+        { "prompt": "Let the sons climb the mountain to see lions, deer and birds.", "answer": "Puttā sīhe ca mige ca sakuṇe ca passituṃ pabbataṃ āruhantu.", "alts": [] },
+        { "prompt": "Do not cut trees in forests if you (pl.) wish to protect deer.", "answer": "Sace tumhe mige rakkhituṃ iccheyyātha, araññesu rukkhe mā chindatha.", "alts": ["Sace mige rakkhituṃ iccheyyātha, araññesu rukkhe mā chindatha.", "Sace tumhe mige rakkhituṃ iccheyyātha, vanesu rukkhe mā chindatha."] },
+        { "prompt": "Let the child not come down the stairway, he will fall.", "answer": "Mā dārako sopānamhā otaratu, so patissati.", "alts": ["Mā dārako sopānā otaratu, so patissati.", "Mā dārako sopānamhā otaratu, so pateyya."] }
+      ]
+    },
+    {
+      "id": "c",
+      "kind": "to_english",
+      "optional": true,
+      "instruction": "More practice: translate into English.",
+      "items": [
+        { "prompt": "Tumhe asappurise āmantetvā dhammena jīvituṃ anusāsatha.", "answer": "Call the wicked men and admonish them to live righteously.", "alts": ["Having addressed the wicked men, advise them to live righteously.", "You call the bad men and instruct them to live righteously.", "Having called the wicked men, admonish them to live righteously."] },
+        { "prompt": "Putta, mā tvaṃ pāpamitte upasaṅkama.", "answer": "Son, do not approach evil friends.", "alts": ["Son, don't go near bad friends.", "Son, do not associate with evil friends.", "Son, do not go near evil friends."] },
+        { "prompt": "Sace tumhe saccaṃ bhāsituṃ ussaheyyātha, tumhe sappurisā bhaveyyātha.", "answer": "If you try to speak the truth, you would become good men.", "alts": ["If you would try to speak the truth, you would be good men.", "If you try to speak the truth you will become good men."] },
+        { "prompt": "Sace tvaṃ pāsāṇe khipeyyāsi, kākā ca sakuṇā ca ākāsaṃ uppateyyuṃ.", "answer": "If you throw stones, the crows and birds would fly up into the sky.", "alts": ["If you would throw stones, crows and birds would fly into the sky.", "If you throw stones the crows and the birds will fly up to the sky."] },
+        { "prompt": "Mā dāraka pānīyaṃ pivitvā pattaṃ bhinda.", "answer": "Child, do not break the bowl after drinking the water.", "alts": ["Child, having drunk the water, do not break the bowl.", "Child, don't break the bowl after drinking water.", "Boy, having drunk the water, do not break the bowl."] },
+        { "prompt": "Mā suvaṇṇaṃ coretvā gacchantā corā samuddaṃ tarantu.", "answer": "May the thieves who are going away having stolen the gold not cross the ocean.", "alts": ["Let the thieves going away with stolen gold not cross the sea.", "Let the thieves who stole the gold and are going not cross the ocean.", "May the thieves, going after stealing the gold, not cross the sea."] },
+        { "prompt": "Upāsaka, mā putte akkosāhi, samaṇehi saddhiṃ mantetvā putte anusāsāhi.", "answer": "Lay devotee, do not scold your sons; consult the monks and advise your sons.", "alts": ["Lay devotee, don't abuse the sons; having discussed with the monks, admonish the sons.", "Devotee, do not scold the sons, consult with the monks and instruct the sons."] }
+      ]
+    },
+    {
+      "id": "d",
+      "kind": "to_pali",
+      "optional": true,
+      "instruction": "More practice: translate into Pāli.",
+      "items": [
+        { "prompt": "Let the farmer plough the fields and sow seeds, let him not kill goats.", "answer": "Kassako khettāni kasatu, bījāni vapatu, aje mā māretu.", "alts": ["Kassako khettāni kasatu, bījāni ca vapatu, aje mā māretu."] },
+        { "prompt": "Let the parrots fly taking fruits with their beaks.", "answer": "Suvā tuṇḍehi phalāni gahetvā uppatantu.", "alts": [] },
+        { "prompt": "Sons, do not commit sins, live righteously.", "answer": "Puttā, mā pāpāni karotha, dhammena jīvatha.", "alts": ["Puttā, mā pāpaṃ karotha, dhammena jīvatha."] },
+        { "prompt": "May the disciples of the Buddha get alms and robes.", "answer": "Buddhassa sāvakā dānaṃ ca cīvarāni ca labhantu.", "alts": [] },
+        { "prompt": "Let the children come out of the house and see the moon rising from the mountain.", "answer": "Dārakā gehamhā nikkhamitvā pabbatamhā udentaṃ candaṃ passantu.", "alts": ["Dārakā gehā nikkhamitvā pabbatamhā udentaṃ candaṃ passantu."] },
+        { "prompt": "Boys, do not go and kill deer in the forest with the hunter.", "answer": "Kumārā, luddakena saddhiṃ araññaṃ gantvā mige mā māretha.", "alts": ["Kumārā, mā luddakena saddhiṃ araññaṃ gantvā mige māretha."] },
+        { "prompt": "You (pl.) run home and bring water for the farmers ploughing the field.", "answer": "Tumhe gehaṃ dhāvitvā khettaṃ kasantānaṃ kassakānaṃ pānīyaṃ ānetha.", "alts": [] },
+        { "prompt": "Do not ask questions from the king’s messenger.", "answer": "Bhūpālassa dūtaṃ pañhe mā pucchatha.", "alts": ["Bhūpālassa dūtaṃ pañhe mā puccha.", "Mā bhūpālassa dūtaṃ pañhe pucchatha."] },
+        { "prompt": "You lay devotees should try to avoid evil and do good deeds.", "answer": "Upāsakā, tumhe pāpaṃ parivajjetuṃ ca puññakammāni kātuṃ ca ussahatha.", "alts": ["Upāsakā, tumhe pāpaṃ parivajjetuṃ ca kusalakammāni kātuṃ ca ussahatha."] }
+      ]
+    }
+  ],
+  "reference": [
+    { "label": "3rd sg. (let him)", "ending": "-tu", "example": "pacatu" },
+    { "label": "2nd sg. (you!)", "ending": "— / -āhi", "example": "paca, pacāhi" },
+    { "label": "1st sg. (let me)", "ending": "-āmi", "example": "pacāmi" },
+    { "label": "3rd pl. (let them)", "ending": "-ntu", "example": "pacantu" },
+    { "label": "2nd pl. (you!)", "ending": "-tha", "example": "pacatha" },
+    { "label": "1st pl. (let us)", "ending": "-āma", "example": "pacāma" }
+  ],
+  "summary": "Commands, requests, blessings · pacatu, paca / pacāhi, pacantu · corehi, karohi · mā “do not”"
+}
