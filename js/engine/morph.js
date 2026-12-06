@@ -87,8 +87,16 @@ export const VERB_ROWS = [
  * lexicon: [{ id, lemma, pos: 'noun'|'verb'|'adj'|'other', gender, meaning: string[], lessons: number[], irregular? }]
  * Every analysis row: { id (entry id), form, kind: 'noun'|'verb', case?, number?, verbForm?, archaic }
  */
+/** True when the engine can decline this word: for now the Primer's -a nouns (Lessons 1–8). */
+export const declinable = (e) => (e.pos === 'noun' || e.pos === 'adj') && /a$/.test(e.lemma) && (e.gender === 'm' || e.gender === 'n');
+
 export function formsOf(e) {
-  if (e.pos === 'noun' || e.pos === 'adj') {
+  const variants = (e.variants || []).map((form) => ({ form, kind: 'variant' }));
+  return [...inflections(e), ...variants];
+}
+
+function inflections(e) {
+  if (declinable(e)) {
     const t = nounForms(e.lemma, e.gender || 'm');
     const rows = [];
     for (const c of caseOrder) for (const n of ['sg', 'pl']) for (const f of t[c][n]) rows.push({ form: f.form, kind: 'noun', case: c, number: n, archaic: f.archaic });
@@ -104,7 +112,7 @@ export function formsOf(e) {
     v.participle.forEach((f) => rows.push({ form: f, kind: 'verb', verbForm: 'participle' }));
     return rows;
   }
-  return [{ form: e.lemma, kind: 'other' }];
+  return [{ form: e.lemma, kind: 'other' }];   // indeclinables, and nouns whose class is taught later (Phase 2)
 }
 
 export function buildIndex(lexicon) {
@@ -168,27 +176,30 @@ export function search(index, rawQuery, { pos = 'all', lesson = 'all', kase = nu
     const exactRows = rows.filter((r) => canonical(r.form).toLowerCase() === qExact);
     for (const r of exactRows.length ? exactRows : rows) {
       const lemma = index.byId.get(r.id).lemma;
-      if (canonical(lemma).toLowerCase() === qExact) add(r.id, { via: 'lemma' }, 1);      // the dictionary word itself
+      if (r.kind === 'variant' || r.kind === 'other') add(r.id, { via: 'lemma' }, 1);   // another spelling of the word itself
+      else if (canonical(lemma).toLowerCase() === qExact) add(r.id, { via: 'lemma' }, 1);      // the dictionary word itself
       else if (!exactRows.length && stripMarks(lemma) === q) continue;                      // "nara" typed without marks: not "narā"
       else add(r.id, { row: r, via: 'form' }, 0);
     }
     for (const e of index.lexicon) {
       const lem = stripMarks(e.lemma);
-      if (lem === q) add(e.id, { via: 'lemma' }, 1);
-      else if (lem.startsWith(q)) add(e.id, { via: 'lemma' }, 2);
+      const spellings = [lem, ...(e.variants || []).map(stripMarks)];
+      if (spellings.includes(q)) add(e.id, { via: 'lemma' }, 1);
+      else if (spellings.some((s) => s.startsWith(q))) add(e.id, { via: 'lemma' }, 2);
       else if (e.meaning.some((m) => new RegExp(`(^|[^a-z])${q.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}`).test(m.toLowerCase()))) add(e.id, { via: 'meaning' }, 3);
       else if (lem.includes(q) && q.length > 2) add(e.id, { via: 'lemma' }, 4);
     }
   } else if (focusCase) {
-    for (const e of index.lexicon) if (e.pos === 'noun' || e.pos === 'adj') add(e.id, { via: 'lemma' }, 5);
+    for (const e of index.lexicon) if (declinable(e)) add(e.id, { via: 'lemma' }, 5);
   } else {
     for (const e of index.lexicon) add(e.id, { via: 'lemma' }, 6);
   }
 
   let results = [...found.values()];
   if (pos !== 'all') results = results.filter((r) => r.entry.pos === pos);
-  if (lesson !== 'all') results = results.filter((r) => r.entry.lessons.includes(Number(lesson)));
-  if (qCase && q) results = results.filter((r) => r.entry.pos === 'noun' || r.entry.pos === 'adj' || r.matches.some((m) => m.via === 'form'));
+  if (lesson === 'book') results = results.filter((r) => !r.entry.lessons.length);
+  else if (lesson !== 'all') results = results.filter((r) => r.entry.lessons.includes(Number(lesson)));
+  if (qCase && q) results = results.filter((r) => declinable(r.entry) || r.matches.some((m) => m.via === 'form'));
   results.sort((a, b) => a.rank - b.rank || a.entry.lemma.localeCompare(b.entry.lemma, 'pi'));
   return results.map((r) => ({ ...r, focus: { case: focusCase, number: qNumber } }));
 }

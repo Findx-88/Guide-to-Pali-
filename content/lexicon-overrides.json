@@ -11,6 +11,7 @@
     "pivati":     { "gerund": ["pivitvā"], "infinitive": ["pātuṃ", "pivituṃ"] },
     "dadāti":     { "pres3pl": "dadanti", "gerund": ["datvā", "daditvā"], "infinitive": ["dātuṃ"], "participle": "dadanta" },
     "sakkoti":    { "pres3pl": "sakkonti", "gerund": [], "infinitive": [], "participle": null },
+    "atthi":      { "pres3pl": "santi", "gerund": [], "infinitive": [], "participle": null },
     "āruhati":    { "gerund": ["āruyha", "āruhitvā"], "infinitive": ["āruhituṃ"] },
     "nikkhamati": { "gerund": ["nikkhamitvā", "nikkhamma"], "infinitive": ["nikkhamituṃ"] },
     "uṭṭhahati":  { "gerund": ["uṭṭhahitvā", "uṭṭhāya"], "infinitive": ["uṭṭhahituṃ"] },

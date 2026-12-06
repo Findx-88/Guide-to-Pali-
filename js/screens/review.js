@@ -16,7 +16,9 @@ const LEVELS = { new: '🌱 New', learning: '🌿 Learning', familiar: '🌳 Fam
 const ROMAN = ['', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII'];
 
 export default async function flashcards({ lesson: lessonParam } = {}, ctx) {
-  const [lexicon, { words }] = await Promise.all([loadLexicon(), getToken() ? api('/api/vocab') : { words: [] }]);
+  const [fullLexicon, { words }] = await Promise.all([loadLexicon(), getToken() ? api('/api/vocab') : { words: [] }]);
+  // Only words of lessons that are in the app; the book's later words join when their lesson is published.
+  const lexicon = fullLexicon.filter((e) => e.lessons.length);
   const prog = Object.fromEntries(words.map((w) => [w.word, w]));
   const today = store.state.today.date;
   const allLessonsList = store.manifest.chapters.flatMap((c) => c.lessons);

@@ -33,6 +33,15 @@ Learn to read Pāli in a few calm minutes a day. Google sign-in, saved progress 
 
 `content/lexicon.json` is **generated** from the vocabulary in the lesson files (`npm run content:build`), so there is one copy of every word. All forms are produced by `js/engine/morph.js` from the endings the Primer teaches (including `-ebhi` and the locative `-mhi`) and are covered by `tests/morph.test.mjs`. Facts that cannot be guessed (which nouns are neuter, irregular gerunds such as `gantvā`, `disvā`) live in `content/lexicon-overrides.json`.
 
+**The whole book's vocabulary.** `content/vocabulary/verbs.json` and `words.json` hold every word of the Primer's *List of Verbs* and *Pāli Vocabulary* (Lessons 1–32), each tagged with the lesson that teaches it. They are generated once from the PDF:
+
+```bash
+python -I scripts/extract-primer.py "E36- Pali Primer Lily de Silva -English.pdf" primer.txt   # decodes the old Pāli font
+node scripts/parse-primer-lists.mjs primer.txt                                                  # writes content/vocabulary/*.json
+```
+
+Fix spellings, meanings or lesson tags in `content/vocabulary/corrections.json` (never in the generated files), then re-run both commands and `npm run content:build`. Words of lessons not yet in the app are searchable (tagged “L18 · soon”) but stay out of Flashcards until their lesson is published. The plan for generating all their grammatical forms is in `docs/plan-full-vocabulary.md`.
+
 Your original site files are kept for reference in `legacy/` (local only, not deployed, not committed).
 
 ## Adding content (no code changes)

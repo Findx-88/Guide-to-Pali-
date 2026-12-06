@@ -90,6 +90,46 @@ for (const x of overrides.extraLessons) {
   if (e) { if (!e.lessons.includes(x.lesson)) e.lessons.push(x.lesson); e.lessons.sort((a, b) => a - b); }
   else fail(`lexicon extraLessons: ${x.pali} is not in any lesson`);
 }
+// ───────── The Primer's own word lists (content/vocabulary, from scripts/parse-primer-lists.mjs) ─────────
+// Every word of the book's 32 lessons. `lessons` stays "app lessons that teach it" (flashcards, filters);
+// `introduced` / `bookLessons` say where the book teaches it, so words of lessons not yet in the app can be searched.
+const POS_FROM_BOOK = { noun: 'noun', adj: 'adj', verb: 'verb', ind: 'other', adv: 'other', pron: 'other', num: 'other' };
+const KIND_FROM_BOOK = { ind: 'indeclinable', adv: 'adverb', pron: 'pronoun', num: 'numeral' };
+const bookVerbs = read('content/vocabulary/verbs.json').verbs.map((v) => ({ ...v, pos: 'verb' }));
+const bookWords = read('content/vocabulary/words.json').words;
+const bare = (w) => strip(w).normalize('NFD').replace(/\p{M}/gu, '');
+const claimed = new Map();                                     // id → the book word that filled it
+for (const b of [...bookVerbs, ...bookWords]) {
+  const spellings = [b.lemma, ...(b.variants || [])];
+  const ids = spellings.map(strip);
+  // A lesson may list the word under a variant (pibati / pivati), or list two variants as two words
+  // (sahāya, sahāyaka): the book facts go to every entry that exists.
+  let targets = ids.filter((x) => lex.has(x));
+  const pos = POS_FROM_BOOK[b.pos];
+  if (!targets.length) {
+    lex.set(ids[0], { id: ids[0], lemma: b.lemma, pos, gender: pos === 'noun' ? b.genders[0] : pos === 'adj' ? 'm' : null, meaning: [], lessons: [], group: 'Book list' });
+    targets = [ids[0]];
+  }
+  for (const id of targets) {
+    if (claimed.has(id)) fail(`book words ${claimed.get(id)} and ${b.lemma} both map to ${id}`);
+    claimed.set(id, b.lemma);
+    const e = lex.get(id);
+    // The lesson spelled the word without its marks (khanati): show the book's spelling but keep the id,
+    // because saved flashcard progress is keyed by it.
+    if (strip(e.lemma) !== strip(b.lemma) && bare(e.lemma) === bare(b.lemma)) e.lemma = b.lemma;
+    for (const m of b.meaning) if (!e.meaning.some((x) => x.toLowerCase() === m.toLowerCase())) e.meaning.push(m);
+    if (KIND_FROM_BOOK[b.pos]) e.kind = KIND_FROM_BOOK[b.pos];
+    const variants = spellings.filter((x) => strip(x) !== strip(e.lemma) && !lex.has(strip(x)));
+    if (variants.length) e.variants = [...new Set([...(e.variants || []), ...variants])];
+    if (b.genders?.length > 1) e.genders = b.genders;
+    if (b.root) e.root = b.root;
+    e.bookLessons = b.lessons;
+    e.introduced = e.lessons.length ? Math.min(e.lessons[0], b.introduced ?? Infinity) : b.introduced;
+  }
+}
+for (const e of lex.values()) e.source = e.lessons.length ? 'lesson' : 'book';
+if (errors.length) { console.error('Lexicon build failed:\n - ' + errors.join('\n - ')); process.exit(1); }
+
 for (const e of lex.values()) {
   if (e.pos === 'verb' && overrides.verbs[e.id]) e.irregular = overrides.verbs[e.id];
   if (alsoNeuter.has(e.id)) e.note = 'In other Pāli texts this word can also be neuter.';
@@ -97,7 +137,7 @@ for (const e of lex.values()) {
 }
 const lexicon = [...lex.values()].sort((a, b) => a.lemma.localeCompare(b.lemma, 'pi'));
 writeFileSync('content/lexicon.json', JSON.stringify(lexicon, null, 1) + '\n');
-console.log(`lexicon: ${lexicon.length} words (${lexicon.filter((e) => e.pos === 'noun').length} nouns, ${lexicon.filter((e) => e.pos === 'verb').length} verbs, ${lexicon.filter((e) => e.pos === 'adj').length} adjectives)`);
+console.log(`lexicon: ${lexicon.length} words, ${lexicon.filter((e) => e.source === 'book').length} from the book list only (${lexicon.filter((e) => e.pos === 'noun').length} nouns, ${lexicon.filter((e) => e.pos === 'verb').length} verbs, ${lexicon.filter((e) => e.pos === 'adj').length} adjectives)`);
 
 const body = { chapters: manifestChapters, achievements };
 const version = createHash('sha256').update(JSON.stringify(body)).digest('hex').slice(0, 12);

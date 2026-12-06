@@ -53,7 +53,8 @@ test('searching an inflected form identifies word, meaning and case', () => {
 test('diacritics are optional in the search box', () => {
   assert.equal(search(index, 'narasmim')[0].entry.id, 'nara');
   assert.equal(search(index, 'kumaro')[0].entry.id, 'kumāra');
-  assert.equal(search(index, 'bhikkhu').length, 0);
+  assert.equal(search(index, 'bhikkhu')[0].entry.introduced, 27, 'bhikkhu now comes from the book list (Lesson 27)');
+  assert.equal(search(index, 'kanna')[0].entry.id, 'kaññā');
 });
 
 test('ambiguous forms list every analysis', () => {
@@ -95,4 +96,48 @@ test('every lexicon word produces at least one form and no empty strings', () =>
     for (const r of rows) assert.ok(r.form && !/undefined/.test(r.form), `${e.id}: ${r.form}`);
   }
   assert.equal(CASES.length, 8);
+});
+
+// ───────── The Primer's full word lists (content/vocabulary → lexicon) ─────────
+const top = (q) => search(index, q)[0]?.entry;
+
+test('every word of the book lists is in the lexicon (Lessons 1–32)', () => {
+  const book = [
+    ...JSON.parse(readFileSync(new URL('../content/vocabulary/verbs.json', import.meta.url), 'utf8')).verbs,
+    ...JSON.parse(readFileSync(new URL('../content/vocabulary/words.json', import.meta.url), 'utf8')).words,
+  ];
+  assert.ok(book.length > 580, `book lists hold ${book.length} words`);
+  const known = new Set(lexicon.flatMap((e) => [e.lemma, ...(e.variants || [])].map((w) => w.toLowerCase())));
+  const missing = book.filter((b) => ![b.lemma, ...b.variants].some((w) => known.has(w.toLowerCase()))).map((b) => b.lemma);
+  assert.deepEqual(missing, []);
+});
+
+test('book-only words: found by lemma and English, tagged with the lesson that teaches them', () => {
+  assert.equal(top('kaññā').id, 'kaññā');
+  assert.equal(top('kaññā').introduced, 18);
+  assert.deepEqual(top('kaññā').lessons, [], 'not in an app lesson yet, so kept out of flashcards');
+  assert.equal(top('aggi').introduced, 25);
+  assert.ok(search(index, 'elephant').some((r) => r.entry.id === 'hatthī'));
+  assert.equal(top('satthu').gender, 'm');
+});
+
+test('variant spellings find the word', () => {
+  assert.equal(top('pibati').id, 'pivati');
+  assert.equal(top('dadāti').id, 'dadāti');
+  assert.equal(top('deti').id, 'dadāti');
+  assert.equal(top('itthi').id, 'itthī');
+  assert.equal(top('khaṇati').id, 'khanati', 'saved progress id kept; book spelling shown');
+  assert.equal(top('khaṇati').lemma, 'khaṇati');
+});
+
+test('words whose class is taught later are not given -a endings', () => {
+  const rows = index.rowsById.get('aggi');
+  assert.deepEqual(rows.map((r) => r.form), ['aggi']);
+  assert.ok(!index.byForm.has('aggio'));
+  assert.deepEqual(index.rowsById.get('kaññā').map((r) => r.form), ['kaññā']);
+});
+
+test('atthi: they are = santi', () => {
+  const e = lexicon.find((x) => x.id === 'atthi');
+  assert.deepEqual(verbForms(e.lemma, e.irregular).present.pl, ['santi']);
 });

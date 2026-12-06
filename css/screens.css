@@ -143,6 +143,7 @@ kbd { font-family: var(--font-ui); font-size: .75rem; padding: 2px 7px; border-r
 .vlemma { font-family: var(--font-display); font-size: 1.7rem; font-weight: 500; color: var(--ink); line-height: 1.1; }
 .vtags { grid-column: 1; display: flex; flex-wrap: wrap; gap: 5px; }
 .vtag { font-family: var(--font-ui); font-size: .66rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; padding: 2px 8px; border-radius: var(--r-pill); background: var(--parchment-dark); color: var(--ink-muted); } .vtag.lesson { background: var(--saffron-pale); color: var(--saffron); }
+.vtag.soon { background: transparent; color: var(--ink-muted); border: 1px dashed var(--ink-muted); }
 .vmeaning { grid-column: 1; font-style: italic; color: var(--ink-soft); }
 .vchev { grid-row: 1 / span 3; grid-column: 2; color: var(--ink-muted); transition: transform .3s var(--ease); } .vcard.open .vchev { transform: rotate(90deg); }
 .vmatch { padding: 10px 16px; background: var(--saffron-pale); border-top: 1px solid var(--border); } .vmatch p { margin: 4px 0; display: flex; flex-wrap: wrap; align-items: center; gap: 6px; font-family: var(--font-ui); font-size: .9rem; } .vmatch .icon { color: var(--saffron); } .vmatch .big { font-size: 1.25rem; font-family: var(--font-read); }

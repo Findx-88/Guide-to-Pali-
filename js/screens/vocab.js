@@ -6,18 +6,22 @@ import { icon } from '../ui/icons.js';
 import { speakBtn } from '../ui/blocks.js';
 import { attachPali } from '../keyboard/pali-input.js';
 import { stripMarks, canonical } from '../keyboard/map.js';
-import { CASES, CASE_BY_ID, NUMBER_NAME, VERB_ROWS, nounForms, verbForms, buildIndex, search, describe } from '../engine/morph.js';
+import { CASES, CASE_BY_ID, NUMBER_NAME, VERB_ROWS, nounForms, verbForms, buildIndex, search, describe, declinable } from '../engine/morph.js';
 
 const POS_LABEL = { noun: 'noun', verb: 'verb', adj: 'adjective', other: 'word' };
-const GENDER_LABEL = { m: 'masculine', n: 'neuter' };
+const GENDER_LABEL = { m: 'masculine', f: 'feminine', n: 'neuter' };
 const MAX_RESULTS = 40;
-const roman = ['', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII'];
+const roman = ['', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII', 'XIII', 'XIV', 'XV', 'XVI', 'XVII', 'XVIII', 'XIX', 'XX',
+  'XXI', 'XXII', 'XXIII', 'XXIV', 'XXV', 'XXVI', 'XXVII', 'XXVIII', 'XXIX', 'XXX', 'XXXI', 'XXXII'];
 
 export default async function vocab({ q = '' } = {}) {
   const [lexicon, lessons] = await Promise.all([loadLexicon(), loadAllLessons()]);
   const index = buildIndex(lexicon);
   const corpus = buildCorpus(lessons);
   const state = { text: decodeURIComponent(q), pos: 'all', lesson: 'all', kase: null, open: new Set() };
+  const allLessons = store.manifest.chapters.flatMap((c) => c.lessons);
+  const lessonInfo = (n) => allLessons.find((l) => l.number === n && l.published);
+  const bookOnly = lexicon.filter((e) => !e.lessons.length).length;
 
   const input = attachPali(h('input.vocab-input', { type: 'search', value: state.text, placeholder: 'Search a Pāli word, any form of it, or English…', 'aria-label': 'Search vocabulary', enterkeyhint: 'search' }));
   const clearBtn = h('button.icon-btn.clear', { type: 'button', 'aria-label': 'Clear search', hidden: !state.text, onclick: () => { input.value = ''; state.text = ''; input.focus(); run(); } }, icon('x', 20));
@@ -33,7 +37,8 @@ export default async function vocab({ q = '' } = {}) {
   const caseChips = chips(CASES.map((c) => [c.id, c.abbr.replace('.', '')]), 'kase', null);
   const lessonSel = h('select.sel.vocab-lesson', { 'aria-label': 'Filter by lesson', onchange: (e) => { state.lesson = e.target.value; run(); } },
     h('option', { value: 'all' }, 'All lessons'),
-    ...store.manifest.chapters.flatMap((c) => c.lessons.filter((l) => l.published).map((l) => h('option', { value: l.number }, `Lesson ${roman[l.number] || l.number} · ${l.title}`))));
+    ...store.manifest.chapters.flatMap((c) => c.lessons.filter((l) => l.published).map((l) => h('option', { value: l.number }, `Lesson ${roman[l.number] || l.number} · ${l.title}`))),
+    h('option', { value: 'book' }, 'Later lessons (from the book)'));
 
   function paintChips() {
     for (const b of [...posChips.children, ...caseChips.children]) b.setAttribute('aria-pressed', String(state[b.dataset.key] === (b.dataset.val === 'null' ? null : b.dataset.val)));
@@ -47,7 +52,9 @@ export default async function vocab({ q = '' } = {}) {
     const list = search(index, state.text, { pos: state.pos, lesson: state.lesson, kase: state.kase });
     clear(results);
     if (!hasQuery && !state.kase) {
-      summary.textContent = `${list.length} words from ${lessons.length} lessons. Tap a word to see all its forms.`;
+      summary.textContent = state.lesson === 'all'
+        ? `${list.length} words: ${list.length - bookOnly} from the ${lessons.length} lessons here, ${bookOnly} more from later lessons of the Primer. Tap a word to see its forms.`
+        : `${list.length} words. Tap a word to see its forms.`;
       results.append(...browse(list));
       return;
     }
@@ -63,10 +70,15 @@ export default async function vocab({ q = '' } = {}) {
   // Browse: grouped by lesson, like the original glossary.
   function browse(list) {
     const groups = new Map();
-    for (const r of list) for (const n of r.entry.lessons.slice(0, 1)) { if (!groups.has(n)) groups.set(n, []); groups.get(n).push(r); }
+    for (const r of list) {
+      const n = r.entry.lessons[0] ?? r.entry.introduced ?? 99;      // book-only words sit under the lesson that will teach them
+      if (!groups.has(n)) groups.set(n, []);
+      groups.get(n).push(r);
+    }
     return [...groups.keys()].sort((a, b) => a - b).map((n) => {
-      const info = store.manifest.chapters.flatMap((c) => c.lessons).find((l) => l.number === n);
-      return h('section.vgroup', {}, h('div.vgroup-title', {}, h('h2', {}, `Lesson ${roman[n] || n}`), h('span', {}, info?.title || '')),
+      const info = lessonInfo(n);
+      const title = n === 99 ? 'Other words in the book' : `Lesson ${roman[n] || n}`;
+      return h('section.vgroup', {}, h('div.vgroup-title', {}, h('h2', {}, title), h('span', {}, info?.title || (n === 99 ? '' : 'Coming soon'))),
         h('div.vgrid', {}, groups.get(n).map((r) => card(r, { open: state.open.has(r.entry.id), compact: true }))));
     });
   }
@@ -76,17 +88,31 @@ export default async function vocab({ q = '' } = {}) {
     const formHits = r.matches.filter((m) => m.via === 'form');
     const el = h('article.vcard' + (open ? '.open' : '') + (compact ? '.compact' : ''), { dataset: { id: e.id } });
     const head = h('button.vcard-head', { type: 'button', 'aria-expanded': String(open), onclick: () => { const o = el.classList.toggle('open'); head.setAttribute('aria-expanded', String(o)); o ? state.open.add(e.id) : state.open.delete(e.id); if (o && !el.querySelector('.vdetail')) el.append(detail(r)); } },
-      h('span.vlemma', {}, e.lemma), h('span.vtags', {}, h('span.vtag', {}, posText(e)), ...e.lessons.map((n) => h('span.vtag.lesson', {}, `L${n}`))),
+      h('span.vlemma', {}, e.lemma), h('span.vtags', {}, h('span.vtag', {}, posText(e)), ...lessonTags(e)),
       h('span.vmeaning', {}, e.meaning.join(', ')), icon('chevron', 18, 'vchev'));
     el.append(head);
     if (formHits.length) el.append(matchBanner(e, formHits));
-    if (r.focus.case && (e.pos === 'noun' || e.pos === 'adj')) el.append(focusLine(e, r.focus));
+    if (r.focus.case && declinable(e)) el.append(focusLine(e, r.focus));
     if (open) el.append(detail(r));
     if (animateIn) animate(el, [{ opacity: 0, transform: 'translateY(10px)' }, { opacity: 1, transform: 'none' }], { duration: 300 });
     return el;
   }
 
-  const posText = (e) => (e.pos === 'noun' || e.pos === 'adj') && e.gender ? `${GENDER_LABEL[e.gender]} ${POS_LABEL[e.pos]}` : POS_LABEL[e.pos];
+  const posText = (e) => {
+    if (e.kind) return e.kind;
+    const genders = e.genders || (e.gender ? [e.gender] : []);
+    return e.pos === 'noun' && genders.length ? `${genders.map((g) => GENDER_LABEL[g]).join(' / ')} ${POS_LABEL[e.pos]}` : (e.pos === 'adj' ? 'adjective' : POS_LABEL[e.pos]);
+  };
+
+  /** "L3" for lessons in the app; "L18 · soon" for a word whose lesson is only in the book so far.
+   *  Book words of lessons already in the app are tagged with that lesson but stay out of Flashcards
+   *  (they are not in the lesson's own word list). */
+  function lessonTags(e) {
+    if (e.lessons.length) return e.lessons.map((n) => h('span.vtag.lesson', {}, `L${n}`));
+    if (!e.introduced) return [h('span.vtag.soon', { title: 'In the Primer’s word list' }, 'Book list')];
+    if (lessonInfo(e.introduced)) return [h('span.vtag.lesson', { title: `Used in Lesson ${e.introduced} of the Primer` }, `L${e.introduced}`)];
+    return [h('span.vtag.lesson.soon', { title: `Taught in Lesson ${e.introduced} of the Primer, coming soon` }, `L${e.introduced} · soon`)];
+  }
 
   /** “narasmiṃ — locative singular of nara (man)” */
   function matchBanner(e, hits) {
@@ -106,10 +132,13 @@ export default async function vocab({ q = '' } = {}) {
     const e = r.entry;
     const hits = new Set(r.matches.filter((m) => m.via === 'form').map((m) => `${m.row.case}|${m.row.number}|${m.row.form}|${m.row.verbForm || ''}`));
     const body = h('div.vdetail', {},
-      h('div.vtop', {}, speakBtn(e.lemma, 20), h('p.muted', {}, e.lessons.map((n) => { const li = store.manifest.chapters.flatMap((c) => c.lessons).find((l) => l.number === n); return li ? h('a.lesson-link', { href: `#/lesson/${li.id}` }, `Lesson ${roman[n] || n}`) : `Lesson ${n}`; })
+      h('div.vtop', {}, speakBtn(e.lemma, 20), h('p.muted', {}, (e.lessons.length ? e.lessons : [e.introduced].filter(Boolean)).map((n) => { const li = lessonInfo(n); return li ? h('a.lesson-link', { href: `#/lesson/${li.id}` }, `Lesson ${roman[n] || n}`) : `Lesson ${roman[n] || n} of the Primer (coming soon)`; })
         .flatMap((x, i) => (i ? [' · ', x] : [x])))),
+      e.variants?.length ? h('p.small.muted', {}, 'Also written ', ...e.variants.flatMap((v, i) => [i ? ', ' : '', h('span.pali', {}, v)])) : null,
+      e.root ? h('p.small.muted', {}, 'Root (in Sanskrit): ', h('span.pali', {}, e.root)) : null,
       e.note ? h('p.small.muted', {}, e.note) : null,
-      e.pos === 'noun' || e.pos === 'adj' ? nounTable(e, r) : e.pos === 'verb' ? verbTable(e, hits) : null,
+      declinable(e) ? nounTable(e, r) : e.pos === 'verb' ? verbTable(e, hits)
+        : e.pos === 'noun' || e.pos === 'adj' ? h('p.small.muted', {}, `Its table of case forms is coming soon${e.introduced ? ` (the book teaches it in Lesson ${roman[e.introduced] || e.introduced})` : ''}.`) : null,
       examples(e));
     return body;
   }

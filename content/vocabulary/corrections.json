@@ -1,0 +1,314 @@
+{
+  "_readme": "Hand fixes applied by scripts/parse-primer-lists.mjs after it reads the Primer's end lists. verbs/words: book-list lemma -> fields to overwrite (keep the book's spelling in variants). additions: words a lesson teaches that the end lists leave out. lessons: lemma -> extra lesson numbers.",
+  "verbs": {
+    "nisidati": {
+      "lemma": "nisīdati",
+      "variants": [
+        "nisidati"
+      ],
+      "fix": "End list prints nisidati; the lessons spell it nisīdati."
+    },
+    "pivati": {
+      "variants": [
+        "pibati"
+      ]
+    },
+    "rakkhati": {
+      "meaning": [
+        "protects",
+        "observes",
+        "practices virtue"
+      ],
+      "fix": "The end list wraps 'practices virtue' onto the next entry."
+    },
+    "vāceti": {
+      "meaning": [
+        "teaches"
+      ]
+    },
+    "vippakirati": {
+      "root": "vi + pra + kṛ"
+    },
+    "khaṇati": {
+      "variants": [
+        "khanati"
+      ]
+    }
+  },
+  "words": {
+    "Gangā": {
+      "lemma": "gaṅgā",
+      "variants": [
+        "Gaṅgā"
+      ],
+      "fix": "End list prints Gangā; Lesson 18 spells it gaṅgā."
+    },
+    "itthi": {
+      "lemma": "itthī",
+      "variants": [
+        "itthi"
+      ],
+      "fix": "Lesson 20 lists it as itthī (feminine in -ī)."
+    },
+    "taruṇi": {
+      "lemma": "taruṇī",
+      "variants": [
+        "taruṇi"
+      ],
+      "fix": "Lesson 20 lists it as taruṇī."
+    },
+    "devi": {
+      "lemma": "devī",
+      "variants": [
+        "devi"
+      ],
+      "fix": "Lesson 20 lists it as devī."
+    },
+    "seṭṭhi": {
+      "lemma": "seṭṭhī",
+      "variants": [
+        "seṭṭhi"
+      ],
+      "fix": "Lesson 26 lists it with masculine nouns in -ī."
+    },
+    "dīpī": {
+      "lemma": "dīpi",
+      "variants": [
+        "dīpī"
+      ],
+      "fix": "Lesson 25 lists it with masculine nouns in -i."
+    },
+    "vadhū": {
+      "lemma": "vadhu",
+      "variants": [
+        "vadhū"
+      ],
+      "fix": "Lesson 24 lists it with feminine nouns in -u."
+    },
+    "sammajjanī": {
+      "variants": [
+        "sammajjani"
+      ]
+    },
+    "sabaññū": {
+      "lemma": "sabbaññū",
+      "variants": [
+        "sabaññū"
+      ],
+      "fix": "Misprint in the end list; Lesson 27 spells it sabbaññū."
+    },
+    "Bhagavā": {
+      "variants": [
+        "bhagavantu"
+      ]
+    },
+    "kaṇeru": {
+      "meaning": [
+        "cow elephant",
+        "female elephant"
+      ]
+    },
+    "vadhu": {
+      "meaning": [
+        "wife",
+        "daughter-in-law"
+      ]
+    },
+    "sassu": {
+      "meaning": [
+        "mother-in-law"
+      ]
+    },
+    "sikhī": {
+      "meaning": [
+        "peacock"
+      ],
+      "fix": "Misprint 'peacook' in the end list."
+    },
+    "sahāya": {
+      "variants": [
+        "sahāyaka"
+      ],
+      "fix": "The end list prints 'sahāya (ka)'; Lesson 1 teaches both sahāya and sahāyaka."
+    }
+  },
+  "additions": [
+    {
+      "lemma": "kassaka",
+      "pos": "noun",
+      "code": "m",
+      "meaning": [
+        "farmer"
+      ],
+      "lesson": 1
+    },
+    {
+      "lemma": "vejja",
+      "pos": "noun",
+      "code": "m",
+      "meaning": [
+        "doctor"
+      ],
+      "lesson": 5
+    },
+    {
+      "lemma": "kuddāla",
+      "pos": "noun",
+      "code": "m",
+      "meaning": [
+        "hoe"
+      ],
+      "lesson": 5
+    },
+    {
+      "lemma": "vanitā",
+      "pos": "noun",
+      "code": "f",
+      "meaning": [
+        "woman"
+      ],
+      "lesson": 18
+    },
+    {
+      "lemma": "dārikā",
+      "pos": "noun",
+      "code": "f",
+      "meaning": [
+        "girl"
+      ],
+      "lesson": 18
+    },
+    {
+      "lemma": "pāpakārī",
+      "pos": "noun",
+      "code": "m",
+      "meaning": [
+        "evil doer"
+      ],
+      "lesson": 26
+    },
+    {
+      "lemma": "nattu",
+      "pos": "noun",
+      "code": "m",
+      "meaning": [
+        "grandson"
+      ],
+      "lesson": 28
+    },
+    {
+      "lemma": "dhanavantu",
+      "pos": "adj",
+      "code": "adj",
+      "meaning": [
+        "rich"
+      ],
+      "lesson": 30
+    },
+    {
+      "lemma": "sotavantu",
+      "pos": "adj",
+      "code": "adj",
+      "meaning": [
+        "attentive"
+      ],
+      "lesson": 30
+    },
+    {
+      "lemma": "sīlavantu",
+      "pos": "adj",
+      "code": "adj",
+      "meaning": [
+        "virtuous"
+      ],
+      "lesson": 30
+    },
+    {
+      "lemma": "saddhāvantu",
+      "pos": "adj",
+      "code": "adj",
+      "meaning": [
+        "devoted"
+      ],
+      "lesson": 30
+    },
+    {
+      "lemma": "satimantu",
+      "pos": "adj",
+      "code": "adj",
+      "meaning": [
+        "mindful"
+      ],
+      "lesson": 30
+    },
+    {
+      "lemma": "cakkhumantu",
+      "pos": "adj",
+      "code": "adj",
+      "meaning": [
+        "having eyes"
+      ],
+      "lesson": 30
+    },
+    {
+      "lemma": "paññavantu",
+      "pos": "adj",
+      "code": "adj",
+      "meaning": [
+        "wise"
+      ],
+      "lesson": 30
+    },
+    {
+      "lemma": "puññavantu",
+      "pos": "adj",
+      "code": "adj",
+      "meaning": [
+        "fortunate"
+      ],
+      "lesson": 30
+    },
+    {
+      "lemma": "phalavantu",
+      "pos": "adj",
+      "code": "adj",
+      "meaning": [
+        "fruitful"
+      ],
+      "lesson": 30
+    },
+    {
+      "lemma": "bhānumantu",
+      "pos": "adj",
+      "code": "adj",
+      "meaning": [
+        "sun",
+        "radiant"
+      ],
+      "lesson": 30
+    },
+    {
+      "lemma": "buddhimantu",
+      "pos": "adj",
+      "code": "adj",
+      "meaning": [
+        "intelligent"
+      ],
+      "lesson": 30
+    },
+    {
+      "lemma": "bandhumantu",
+      "pos": "adj",
+      "code": "adj",
+      "meaning": [
+        "having relations"
+      ],
+      "lesson": 30
+    }
+  ],
+  "lessons": {
+    "paṭicchādeti": [
+      20
+    ]
+  }
+}
