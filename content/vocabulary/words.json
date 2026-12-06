@@ -6984,6 +6984,81 @@
     30
    ],
    "introduced": 30
+  },
+  {
+   "variants": [],
+   "code": "pron",
+   "pos": "pron",
+   "genders": [],
+   "lemma": "yo",
+   "meaning": [
+    "who",
+    "which",
+    "he who"
+   ],
+   "lessons": [
+    32
+   ],
+   "introduced": 32
+  },
+  {
+   "variants": [],
+   "code": "pron",
+   "pos": "pron",
+   "genders": [],
+   "lemma": "so",
+   "meaning": [
+    "he",
+    "she",
+    "it",
+    "that"
+   ],
+   "lessons": [
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    20,
+    21,
+    32
+   ],
+   "introduced": 32
+  },
+  {
+   "variants": [],
+   "code": "pron",
+   "pos": "pron",
+   "genders": [],
+   "lemma": "ko",
+   "meaning": [
+    "who?",
+    "which?",
+    "what?"
+   ],
+   "lessons": [
+    32
+   ],
+   "introduced": 32
+  },
+  {
+   "variants": [],
+   "code": "pron",
+   "pos": "pron",
+   "genders": [],
+   "lemma": "koci",
+   "meaning": [
+    "someone",
+    "anyone",
+    "some",
+    "any"
+   ],
+   "lessons": [
+    32
+   ],
+   "introduced": 32
   }
  ]
 }

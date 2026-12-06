@@ -4721,6 +4721,45 @@
   }
  },
  {
+  "id": "ko",
+  "lemma": "ko",
+  "pos": "other",
+  "gender": null,
+  "meaning": [
+   "who?",
+   "which?",
+   "what?"
+  ],
+  "lessons": [],
+  "group": "Book list",
+  "kind": "pronoun",
+  "bookLessons": [
+   32
+  ],
+  "introduced": 32,
+  "source": "book"
+ },
+ {
+  "id": "koci",
+  "lemma": "koci",
+  "pos": "other",
+  "gender": null,
+  "meaning": [
+   "someone",
+   "anyone",
+   "some",
+   "any"
+  ],
+  "lessons": [],
+  "group": "Book list",
+  "kind": "pronoun",
+  "bookLessons": [
+   32
+  ],
+  "introduced": 32,
+  "source": "book"
+ },
+ {
   "id": "kucchi",
   "lemma": "kucchi",
   "pos": "noun",
@@ -9480,6 +9519,35 @@
   "source": "book"
  },
  {
+  "id": "so",
+  "lemma": "so",
+  "pos": "other",
+  "gender": null,
+  "meaning": [
+   "he",
+   "she",
+   "it",
+   "that"
+  ],
+  "lessons": [],
+  "group": "Book list",
+  "kind": "pronoun",
+  "bookLessons": [
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   20,
+   21,
+   32
+  ],
+  "introduced": 32,
+  "source": "book"
+ },
+ {
   "id": "soṇa",
   "lemma": "soṇa",
   "pos": "noun",
@@ -11801,6 +11869,25 @@
   "lessons": [],
   "group": "Book list",
   "kind": "adverb",
+  "bookLessons": [
+   32
+  ],
+  "introduced": 32,
+  "source": "book"
+ },
+ {
+  "id": "yo",
+  "lemma": "yo",
+  "pos": "other",
+  "gender": null,
+  "meaning": [
+   "who",
+   "which",
+   "he who"
+  ],
+  "lessons": [],
+  "group": "Book list",
+  "kind": "pronoun",
   "bookLessons": [
    32
   ],

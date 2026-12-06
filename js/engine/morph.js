@@ -4,12 +4,14 @@
 //   • verbForms(): present, future, optative, imperative and past in all six persons (Lessons 12–17),
 //     gerund, infinitive, the three participles (Lessons 11, 19, 21, 22) and the causative (Lesson 23)
 //   • participleDeclensions(): a participle declined in three genders, like an adjective
+//   • pronouns (Lessons 31–32): ahaṃ, tvaṃ, yo, so, ko, koci, written out in full in js/engine/pronouns.js
 //   • buildIndex()/search(): find a word by lemma, English meaning, OR any inflected form
 import { stripMarks, canonical } from '../keyboard/map.js';
 import { PARADIGMS, classFor } from './paradigms.js';
+import { PRONOUNS } from './pronouns.js';
 import { CONJUGATIONS, TENSES, TENSE_BY_ID, PERSONS, PERSON_NAME, PRONOUN, PARTICIPLES, verbClass } from './conjugations.js';
 
-export { PARADIGMS, classFor, CONJUGATIONS, TENSES, TENSE_BY_ID, PERSONS, PERSON_NAME, PRONOUN, PARTICIPLES, verbClass };
+export { PRONOUNS, PARADIGMS, classFor, CONJUGATIONS, TENSES, TENSE_BY_ID, PERSONS, PERSON_NAME, PRONOUN, PARTICIPLES, verbClass };
 const PTC_BY_ID = Object.fromEntries(PARTICIPLES.map((p) => [p.id, p]));
 
 export const CASES = [
@@ -31,6 +33,9 @@ const entry = (form, archaic = false) => ({ form, archaic });
 
 /** Decline a word by one of the book's patterns (js/engine/paradigms.js). `*` in a pattern marks an older form. */
 export function decline(lemma, classId) {
+  const pron = pronounTable(classId);
+  if (pron) return Object.fromEntries(caseOrder.map((c) => [c, Object.fromEntries(['sg', 'pl'].map((n) => [n,
+    pron[c][n].map((f) => (f.endsWith('*') ? entry(f.slice(0, -1), true) : entry(f)))]))]));
   const p = PARADIGMS[classId];
   if (!p) return null;
   const stem = lemma.endsWith(p.cut) ? lemma.slice(0, lemma.length - p.cut.length) : lemma;
@@ -40,6 +45,13 @@ export function decline(lemma, classId) {
     for (const n of ['sg', 'pl']) out[c][n] = p.table[c][n].map((e) => (e.endsWith('*') ? entry(stem + e.slice(0, -1), true) : entry(stem + e)));
   }
   return out;
+}
+
+/** Pronoun tables are named "pron:<word>:<n>" (the n-th table of that pronoun, one per gender). */
+function pronounTable(classId) {
+  if (!classId?.startsWith('pron:')) return null;
+  const [, word, i] = classId.split(':');
+  return PRONOUNS[word]?.tables[Number(i)]?.table || null;
 }
 
 /** @returns {{[case:string]: {sg: {form:string, archaic:boolean}[], pl: {form:string, archaic:boolean}[]}} | null} */
@@ -54,6 +66,9 @@ export function nounForms(lemma, gender = 'm', classId = classFor(lemma, gender)
  * (agent and relationship nouns in -u, Bhagavā …).
  */
 export function declensions(e) {
+  if (e.kind === 'pronoun' && PRONOUNS[e.lemma]) {
+    return PRONOUNS[e.lemma].tables.map((t, i) => ({ gender: t.gender, classId: `pron:${e.lemma}:${i}`, lemma: e.lemma }));
+  }
   if (e.pos !== 'noun' && e.pos !== 'adj') return [];
   if (e.decl) {
     const d = typeof e.decl === 'string' ? { class: e.decl } : e.decl;
@@ -304,15 +319,15 @@ const or = (words) => (words.length < 2 ? words.join('') : `${words.slice(0, -1)
 /**
  * The readings of one searched form, merged so they read as a sentence: the four readings of gatassa
  * (dative / genitive × masculine / neuter) become “Dative or genitive singular masculine or neuter of gata, the past participle”.
- * Rows that are not declined forms are described one by one.
+ * Nouns and pronouns merge the same way (narānaṃ: “Dative or genitive plural”). Verb forms are described one by one.
  */
 export function describeAll(rows) {
   const out = [];
   const groups = new Map();
   for (const r of rows) {
-    const declined = r.kind === 'participle' || (r.kind === 'noun' && r.showGender);
+    const declined = r.kind === 'participle' || r.kind === 'noun';
     if (!declined) { out.push(describe(r)); continue; }
-    const key = [r.kind, r.ptc, r.stem, r.causative, r.number].join('|');
+    const key = [r.kind, r.ptc, r.stem, r.causative, r.number, r.showGender || r.kind === 'participle' ? 'g' : ''].join('|');
     if (!groups.has(key)) { groups.set(key, { row: r, byCase: new Map() }); out.push(key); }
     const g = groups.get(key).byCase;
     if (!g.has(r.case)) g.set(r.case, new Set());
@@ -330,7 +345,8 @@ export function describeAll(rows) {
     }
     return [...bySet].map(([gs, cases]) => {
       const caseText = or(caseOrder.filter((c) => cases.includes(c)).map((c, i) => (i ? CASE_BY_ID[c].name.toLowerCase() : CASE_BY_ID[c].name)));
-      const text = `${caseText} ${NUMBER_NAME[g.row.number]} ${or(gs.split(',').map((x) => GENDER_NAME[x]))}`;
+      const withGender = g.row.kind === 'participle' || g.row.showGender;
+      const text = `${caseText} ${NUMBER_NAME[g.row.number]}${withGender ? ` ${or(gs.split(',').map((x) => GENDER_NAME[x]))}` : ''}`;
       if (g.row.kind !== 'participle') return text;
       return `${text} of ${g.row.stem}, the ${PTC_BY_ID[g.row.ptc].name}${g.row.causative ? ` of ${g.row.causative}, the causative` : ''}`;
     });

@@ -318,6 +318,52 @@
         "having relations"
       ],
       "lesson": 30
+    },
+    {
+      "lemma": "yo",
+      "pos": "pron",
+      "code": "pron",
+      "meaning": [
+        "who",
+        "which",
+        "he who"
+      ],
+      "lesson": 32
+    },
+    {
+      "lemma": "so",
+      "pos": "pron",
+      "code": "pron",
+      "meaning": [
+        "he",
+        "she",
+        "it",
+        "that"
+      ],
+      "lesson": 32
+    },
+    {
+      "lemma": "ko",
+      "pos": "pron",
+      "code": "pron",
+      "meaning": [
+        "who?",
+        "which?",
+        "what?"
+      ],
+      "lesson": 32
+    },
+    {
+      "lemma": "koci",
+      "pos": "pron",
+      "code": "pron",
+      "meaning": [
+        "someone",
+        "anyone",
+        "some",
+        "any"
+      ],
+      "lesson": 32
     }
   ],
   "lessons": {

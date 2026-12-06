@@ -6,7 +6,7 @@ import { icon } from '../ui/icons.js';
 import { speakBtn } from '../ui/blocks.js';
 import { attachPali } from '../keyboard/pali-input.js';
 import { stripMarks, canonical } from '../keyboard/map.js';
-import { CASES, CASE_BY_ID, NUMBER_NAME, GENDER_NAME, VERB_ROWS, TENSES, PERSONS, PRONOUN, CONJUGATIONS, PARADIGMS, decline, declensions, verbForms, buildIndex, search, describeAll, declinable, participleDeclensions } from '../engine/morph.js';
+import { PRONOUNS, CASES, CASE_BY_ID, NUMBER_NAME, GENDER_NAME, VERB_ROWS, TENSES, PERSONS, PRONOUN, CONJUGATIONS, PARADIGMS, decline, declensions, verbForms, buildIndex, search, describeAll, declinable, participleDeclensions } from '../engine/morph.js';
 
 const POS_LABEL = { noun: 'noun', verb: 'verb', adj: 'adjective', other: 'word' };
 const GENDER_LABEL = { m: 'masculine', f: 'feminine', n: 'neuter' };
@@ -157,12 +157,15 @@ export default async function vocab({ q = '' } = {}) {
     let shown = Math.max(0, tables.findIndex((x) => x.hit));          // open the table of the form that was searched
     const holder = h('div');
     const one = (x) => {
-      const p = PARADIGMS[x.classId];
-      const model = x.lemma.toLowerCase() === p.like.toLowerCase() ? 'the book’s model word' : `declined like ${p.like}`;
+      const pron = PRONOUNS[e.lemma] && x.classId.startsWith('pron:') ? PRONOUNS[e.lemma] : null;
+      const p = pron ? { like: e.lemma, lesson: pron.lesson, label: `${pron.label}, stem ${pron.stem}` } : PARADIGMS[x.classId];
+      const model = pron || x.lemma.toLowerCase() === p.like.toLowerCase() ? 'the book’s model word' : `declined like ${p.like}`;
+      const caption = pron ? `${e.lemma} — ${p.label} · written out in full, no vocative (Lesson ${roman[p.lesson]})`
+        : lemma ? `${x.lemma} · declined like ${p.like} (Lesson ${roman[p.lesson] || p.lesson})` : `${x.lemma} — ${e.meaning[0]} · ${p.label}, ${model} (Lesson ${roman[p.lesson] || p.lesson})`;
       return h('div.tbl-wrap', {}, h('table.tbl.forms', {},
-        h('caption', {}, lemma ? `${x.lemma} · declined like ${p.like} (Lesson ${roman[p.lesson] || p.lesson})` : `${x.lemma} — ${e.meaning[0]} · ${p.label}, ${model} (Lesson ${roman[p.lesson] || p.lesson})`),
+        h('caption', {}, caption),
         h('thead', {}, h('tr', {}, h('th', {}, 'Case'), h('th', {}, 'Singular'), h('th', {}, 'Plural'))),
-        h('tbody', {}, CASES.map((c) => h('tr', { class: r.focus.case === c.id ? 'focus-row' : '' },
+        h('tbody', {}, CASES.filter((c) => x.t[c.id].sg.length || x.t[c.id].pl.length).map((c) => h('tr', { class: r.focus.case === c.id ? 'focus-row' : '' },
           h('td', {}, h('strong', {}, c.name), h('small', {}, c.job)),
           ...['sg', 'pl'].map((n) => h('td', {}, x.t[c.id][n].map((f, i) => h('span', { class: 'form' + (x.isHit(c.id, n, f.form) ? ' hit' : '') + (f.archaic ? ' archaic' : ''), title: f.archaic ? 'older form' : '' }, f.form, i < x.t[c.id][n].length - 1 ? ' / ' : '')))))))));
     };
@@ -177,7 +180,8 @@ export default async function vocab({ q = '' } = {}) {
         return b;
       }));
       wrap.append(tabs);
-      if (e.pos === 'adj' || note) wrap.append(h('p.small.muted', {}, note || 'An adjective takes the gender, number and case of the noun it describes.'));
+      if (e.kind === 'pronoun') wrap.append(h('p.small.muted', {}, 'Used before a noun, it takes the noun’s gender, number and case, like an adjective (so puriso, sā itthī, taṃ phalaṃ).'));
+      else if (e.pos === 'adj' || note) wrap.append(h('p.small.muted', {}, note || 'An adjective takes the gender, number and case of the noun it describes.'));
     }
     paint();
     wrap.append(holder);
