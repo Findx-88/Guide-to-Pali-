@@ -49,12 +49,18 @@ Your original site files are kept for reference in `legacy/` (local only, not de
 
 ## Adding content (no code changes)
 
-1. **New lesson**: copy `content/lessons/lesson-11.json` to `lesson-12.json`, change `id` (`l12`), `number`, `chapter`, and the content. Block types: `heading, prose, callout, rule, table, list, mistakes, pairs`.
-2. **New chapter**: add `content/chapters/chapter-03.json` (copy chapter-02). Add `recap` and `mindmap` files (copy the Chapter 2 ones).
-3. Run `npm run content:build -- --strict` (validates everything and rewrites `content/manifest.json`), then commit and push.
-4. The Worker syncs the new lessons into D1 by itself on its first request after it is redeployed. Achievements live in `content/achievements.json` (data, not code).
+The plan for Lessons 12–32 is in `docs/plan-book-lessons.md`. One lesson at a time:
 
-Hide an unfinished lesson with `"published": false`.
+1. **Start from the book**: `node scripts/scaffold-lesson.mjs 18 primer.txt` writes a draft `content/lessons/lesson-18.json` (`"published": false`) with the title and chapter from `content/roadmap.json`, the words the book introduces in that lesson, and every exercise sentence of the book as an item with an empty answer (8 + 6 as Exercises A and B, the rest as “More practice” C and D). The book's explanation is kept in `_book` to rewrite into `teach`, then deleted.
+2. **Write it**: `teach` blocks are `heading, prose, callout, rule, table, list, mistakes, pairs`, plus two tables the engine draws, so they always match the Vocabulary page and the tests:
+   `{ "type": "paradigm", "word": "vanitā" }` (options: `gender`, `cases`, `participle: true`, `class`) and
+   `{ "type": "conjugation", "word": "pacati", "tense": "fut" }` (`pres`, `fut`, `opt`, `imp`, `aor`).
+   Give a `to_pali` exercise `"grammar": { "tense": "fut" }` (or `case`, `verbForm`, `ptc` …) and the tests check every answer uses that form.
+3. **Check it**: `npm test` runs `tests/lessons.test.mjs` on every lesson: every Pāli word in examples, sentences and answers must be understood by the engine (this catches typos), vocabulary must be in the lexicon, tables must draw. `node scripts/scaffold-lesson.mjs 18 primer.txt --check` lists which of the book's sentences the lesson uses.
+4. **Read it on localhost**: a draft opens from the path at http://localhost:5173 (marked “Draft”), never on the live site. Its words stay “soon” and out of Flashcards; the build counts its answers still to write.
+5. **Publish**: when a chapter's lessons are done, add its recap and mind map, set `"published": true` on the chapter (`content/chapters/chapter-0N.json`) and its lessons, run `npm run content:build -- --strict`, commit and push. The Worker syncs the new lessons into D1 on its first request after it is redeployed. Achievements live in `content/achievements.json`.
+
+**Answers.** Pāli answers are checked by `js/engine/checker.js`. Besides the listed answer and `alts`, it accepts another word order, another ending with the same grammar (`naramhā` for `narasmā`, `pacimha` for `apacimha`), a synonym the lesson's vocabulary lists in one entry (`"pali": ["kaññā", "kumārī"]`) and a dropped `ahaṃ`/`mayaṃ`/`tvaṃ`/`tumhe`, each with a note to the learner. So `alts` only need other wordings, not every ending.
 
 ## Local development
 

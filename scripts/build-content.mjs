@@ -34,11 +34,16 @@ for (const c of chapters) {
   for (const l of map.links || []) if (!nodeIds.has(l.from) || !nodeIds.has(l.to)) fail(`${c.id} mindmap: link ${l.from} → ${l.to} references a missing node`);
 }
 
+// A lesson is live when neither it nor its chapter is marked `published: false`. Drafts are built and validated like
+// any lesson, and can be opened on localhost, but stay out of the path, Flashcards and the Worker's counts.
+const isLive = (l) => l.published !== false && chapters.find((c) => c.number === l.chapter)?.published !== false;
+
 const manifestChapters = chapters.map((c) => ({
   id: c.id, number: c.number, title: c.title, subtitle: c.subtitle, blurb: c.blurb,
   published: c.published !== false, recap: c.recap || null, mindmap: c.mindmap || null, lessons: [],
 }));
 
+const todo = {};                                     // draft lessons: answers still to write
 for (const l of lessons) {
   unique(l.id, `lesson ${l.file}`);
   const ch = manifestChapters.find((c) => c.number === l.chapter);
@@ -46,13 +51,16 @@ for (const l of lessons) {
   const exercises = (l.exercises || []).map((e) => {
     const exId = `${l.id}.${e.id}`;
     unique(exId, 'exercise');
-    e.items.forEach((it, i) => { if (!it.prompt || !it.answer) fail(`${exId} item ${i + 1}: empty prompt/answer`); });
+    e.items.forEach((it, i) => {
+      if (!it.prompt) fail(`${exId} item ${i + 1}: empty prompt`);
+      if (!it.answer) { if (isLive(l)) fail(`${exId} item ${i + 1}: empty answer`); else (todo[l.id] ??= []).push(i + 1); }
+    });
     return { id: exId, kind: e.kind, items: e.items.length };
   });
   if (!l.teach?.length && !l.vocab?.length) fail(`${l.id}: no teaching content`);
   ch.lessons.push({
     id: l.id, number: l.number, title: l.title, subtitle: l.subtitle, summary: l.summary || l.subtitle, minutes: l.minutes || 10,
-    xp: l.xp || 50, published: l.published !== false, tags: l.tags || [], file: `content/lessons/${l.file}`,
+    xp: l.xp || 50, published: isLive(l), tags: l.tags || [], file: `content/lessons/${l.file}`,
     vocab: (l.vocab || []).length, exercises,
   });
 }
@@ -61,6 +69,7 @@ manifestChapters.forEach((c) => c.lessons.sort((a, b) => a.number - b.number));
 const achIds = new Set();
 achievements.forEach((a) => { if (achIds.has(a.id)) fail(`duplicate achievement ${a.id}`); achIds.add(a.id); });
 
+for (const [id, items] of Object.entries(todo)) console.warn(`draft ${id}: ${items.length} exercise answers still to write`);
 if (errors.length) { console.error('Content validation failed:\n - ' + errors.join('\n - ')); process.exit(1); }
 
 // ───────── Lexicon: one entry per dictionary word, derived from every lesson's vocabulary ─────────
@@ -75,12 +84,14 @@ for (const l of lessons.slice().sort((a, b) => a.number - b.number)) {
       const id = strip(lemma);
       const group = (v.group || '').toLowerCase();
       let pos = 'other';
-      if (group.includes('verb') || lemma.endsWith('ti')) pos = 'verb';
-      else if (group.includes('adjective')) pos = 'adj';
-      else if (lemma.endsWith('a')) pos = 'noun';
-      const cur = lex.get(id) || { id, lemma, pos, gender: pos === 'verb' || pos === 'other' ? null : (neuter.has(id) || group.includes('neuter') || l.id === 'l08' ? 'n' : 'm'), meaning: [], lessons: [], group: v.group };
+      if (/\bverbs?\b/.test(group) || (lemma.endsWith('ti') && !/\b(adverbs?|indeclinables?)\b/.test(group))) pos = 'verb';   // not “adverbs”
+      else if (/\badjectives?\b/.test(group)) pos = 'adj';
+      else if (/\bnouns?\b/.test(group) || lemma.endsWith('a')) pos = 'noun';
+      const gender = pos === 'verb' || pos === 'other' ? null
+        : group.includes('feminine') ? 'f' : neuter.has(id) || group.includes('neuter') || l.id === 'l08' ? 'n' : 'm';
+      const cur = lex.get(id) || { id, lemma, pos, gender, meaning: [], lessons: [], group: v.group };
       for (const m of v.english) if (!cur.meaning.includes(m)) cur.meaning.push(m);
-      if (!cur.lessons.includes(l.number)) cur.lessons.push(l.number);
+      if (isLive(l) && !cur.lessons.includes(l.number)) cur.lessons.push(l.number);   // a draft's words stay “soon”
       lex.set(id, cur);
     }
   }
@@ -101,7 +112,7 @@ const bare = (w) => strip(w).normalize('NFD').replace(/\p{M}/gu, '');
 const claimed = new Map();                                     // id → the book word that filled it
 for (const b of [...bookVerbs, ...bookWords]) {
   const spellings = [b.lemma, ...(b.variants || [])];
-  const ids = spellings.map(strip);
+  const ids = [...new Set(spellings.map(strip))];                 // gaṅgā and Gaṅgā are one id
   // A lesson may list the word under a variant (pibati / pivati), or list two variants as two words
   // (sahāya, sahāyaka): the book facts go to every entry that exists.
   let targets = ids.filter((x) => lex.has(x));

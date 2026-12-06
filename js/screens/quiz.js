@@ -6,7 +6,8 @@ import { go } from '../router.js';
 import { icon } from '../ui/icons.js';
 import { speakBtn } from '../ui/blocks.js';
 import { celebrate, floatXp, toast } from '../ui/fx.js';
-import { checkAnswer } from '../engine/checker.js';
+import { checkAnswer, formAnalyser, lessonSynonyms, forgivenNote } from '../engine/checker.js';
+import { lexiconIndex } from '../lexicon-index.js';
 import { attachPali } from '../keyboard/pali-input.js';
 import { buildLevel, createDrill, levelsAvailable } from '../engine/quiz.js';
 import { isGuest } from '../store.js';
@@ -19,6 +20,9 @@ export default async function quiz({ id, level }, ctx) {
   const info = levelsAvailable(lesson).find((l) => l.level === level);
   if (!info?.ok) { go(`/lesson/${id}`); return h('div'); }
   const drill = createDrill(buildLevel(lesson, level));
+  let analyse = null;                       // the grammar engine, once its index is ready (see checker.js)
+  const same = lessonSynonyms(lesson);
+  lexiconIndex().then((ix) => { analyse = formAnalyser(ix); }).catch(() => {});
   let checked = false, busy = false;
 
   const fill = h('i');
@@ -85,9 +89,9 @@ export default async function quiz({ id, level }, ctx) {
     if (q.mode === 'choice') return;
     if (!input.value.trim()) return;
     const lang = q.dir === 'p2e' ? 'english' : 'pali';
-    const r = checkAnswer(input.value, q.answers, lang, { strict: q.strict });
+    const r = checkAnswer(input.value, q.answers, lang, { strict: q.strict, analyse, same });
     input.disabled = true; input.classList.add(r.correct ? 'good' : 'bad');
-    verdict(r.correct, q.answers[0]);
+    verdict(r.correct, r.expected, r.exact ? null : h('span', {}, `${forgivenNote(r.notes)} `, h('span.pali', {}, r.expected)));
   }
   btn.addEventListener('click', onAction);
 

@@ -6,6 +6,7 @@ import { h, animate, clear } from '../dom.js';
 import { store, loadLexicon, applyProgress, refresh } from '../store.js';
 import { api, sendProgress } from '../api.js';
 import { icon } from '../ui/icons.js';
+import { ROMAN } from '../ui/numerals.js';
 import { speakBtn } from '../ui/blocks.js';
 import { celebrate } from '../ui/fx.js';
 import { shuffle } from '../engine/quiz.js';
@@ -13,7 +14,6 @@ import { getToken } from '../api.js';
 import { requireAccount } from '../session.js';
 
 const LEVELS = { new: '🌱 New', learning: '🌿 Learning', familiar: '🌳 Familiar', mastered: '💎 Mastered' };
-const ROMAN = ['', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII'];
 
 export default async function flashcards({ lesson: lessonParam } = {}, ctx) {
   const [fullLexicon, { words }] = await Promise.all([loadLexicon(), getToken() ? api('/api/vocab') : { words: [] }]);

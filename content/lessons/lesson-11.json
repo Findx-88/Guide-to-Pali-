@@ -592,6 +592,7 @@
     {
       "id": "b",
       "kind": "to_pali",
+      "grammar": { "ptc": "participle" },
       "instruction": "Translate into Pāli. Make the participle agree with the noun it describes.",
       "items": [
         {

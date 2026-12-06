@@ -2,11 +2,11 @@ import { h } from '../dom.js';
 import { store, findLesson, isDone } from '../store.js';
 import { api } from '../api.js';
 import { icon } from '../ui/icons.js';
+import { ROMAN } from '../ui/numerals.js';
 import { ring, weekStrip, greeting } from '../ui/widgets.js';
 import { sectionLabel } from './lesson-page.js';
 import { requireAccount } from '../session.js';
 
-const ROMAN = ['', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII', 'XIII', 'XIV', 'XV'];
 
 export default async function home() {
   const s = store.state;

@@ -607,6 +607,7 @@
     {
       "id": "b",
       "kind": "to_pali",
+      "grammar": { "verbForm": "gerund" },
       "instruction": "Translate into Pāli. Put the gerund before the main verb.",
       "items": [
         {

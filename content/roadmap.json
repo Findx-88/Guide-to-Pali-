@@ -1,5 +1,5 @@
 {
-  "note": "Planned lessons that are not written yet. They appear as Coming soon.",
+  "note": "The Primer’s lessons that are not written yet, by chapter. Shown as “Coming soon” until a lesson file exists; chapter titles match content/chapters.",
   "chapters": [
     {
       "number": 3,
@@ -7,198 +7,193 @@
       "range": "12–17",
       "lessons": [
         {
+          "number": 12,
           "title": "Conjugation of Verbs — I",
-          "summary": "Present tense · Active voice · All persons and numbers · Group I verbs",
+          "summary": "The present tense in all six persons · pacati: pacāmi, pacasi, pacāma …",
           "tags": [
             "Conjugation"
-          ],
-          "number": 12
+          ]
         },
         {
+          "number": 13,
           "title": "Conjugation of Verbs — II",
-          "summary": "Present tense continued · Further conjugation groups · Expanded vocabulary",
+          "summary": "Bases in -e / -aya (coreti), -nā (kiṇāti) and -o (karoti) · atthi",
           "tags": [
             "Conjugation"
-          ],
-          "number": 13
+          ]
         },
         {
-          "title": "The Further Tense",
-          "summary": "Future reference · -ssati and -ssanti endings · Volitional and predictive uses",
+          "number": 14,
+          "title": "The Future Tense",
+          "summary": "-ssati: pacissati, coressati · gamissati, dassati, ṭhassati",
           "tags": [
             "Tense"
-          ],
-          "number": 14
+          ]
         },
         {
-          "title": "The Optative / Potential Mood",
-          "summary": "Wish, suggestion, possibility · Should, would, may · -eyya endings",
+          "number": 15,
+          "title": "The Optative",
+          "summary": "Wish, advice and condition · -eyya: paceyya, paceyyuṃ · sace … ",
           "tags": [
             "Mood"
-          ],
-          "number": 15
+          ]
         },
         {
-          "title": "The Imperative Mood",
-          "summary": "Commands and requests · Second and third person imperatives · -a and -atu endings",
+          "number": 16,
+          "title": "The Imperative",
+          "summary": "Commands, requests and blessings · pacatu, paca / pacāhi · mā",
           "tags": [
             "Mood"
-          ],
-          "number": 16
+          ]
         },
         {
+          "number": 17,
           "title": "The Past Tense",
-          "summary": "Historical narrative · Aorist forms · Augment and reduplication patterns",
+          "summary": "The aorist: apaci / paci, apaciṃsu · the a- augment · ahosi, adāsi, akāsi",
           "tags": [
             "Tense"
-          ],
-          "number": 17
+          ]
         }
       ]
     },
     {
       "number": 4,
-      "title": "Feminine Declensions & Further Participles",
+      "title": "Feminine Nouns & Further Participles",
       "range": "18–24",
       "lessons": [
         {
+          "number": 18,
           "title": "Feminine Nouns in -ā",
-          "summary": "Full declension of the -ā stem · All eight cases singular and plural",
+          "summary": "vanitā in all eight cases · kaññā, gaṅgā, mālā …",
           "tags": [
             "Fem. -ā"
-          ],
-          "number": 18
+          ]
         },
         {
+          "number": 19,
           "title": "The Past Participle",
-          "summary": "Completed action as adjective · -ta and -ita endings · Passive constructions",
+          "summary": "-ta / -ita / -na: pacita, gata, chinna · passive and active meaning",
           "tags": [
-            "Verb form",
             "Participle"
-          ],
-          "number": 19
+          ]
         },
         {
+          "number": 20,
           "title": "Feminine Nouns in -i and -ī",
-          "summary": "Short and long -i stem feminine declensions · Comparison with -ā stems",
+          "summary": "bhūmi and nadī · itthī, nārī, rattī …",
           "tags": [
             "Fem. -i/-ī"
-          ],
-          "number": 20
+          ]
         },
         {
-          "title": "The Present Participle, Feminine",
-          "summary": "Feminine forms of the present participle · Declension patterns · Agreement in gender",
+          "number": 21,
+          "title": "The Present Participle (continued)",
+          "summary": "Bases in -e and -nā · the feminine: pacantī, pacamānā",
           "tags": [
-            "Participle",
-            "Fem."
-          ],
-          "number": 21
-        },
-        {
-          "title": "The Future Passive Participle",
-          "summary": "Obligation and necessity · Should be done · -tabba and -anīya endings",
-          "tags": [
-            "Verb form",
             "Participle"
-          ],
-          "number": 22
+          ]
         },
         {
+          "number": 22,
+          "title": "The Future Passive Participle",
+          "summary": "What must or should be done · -tabba / -anīya: pacitabba, karaṇīya",
+          "tags": [
+            "Participle"
+          ]
+        },
+        {
+          "number": 23,
           "title": "The Causative",
-          "summary": "Causing another to act · -āpeti formations · Double accusative constructions",
+          "summary": "Making someone act · -e / -āpe: pāceti, pacāpeti · the agent in the accusative or instrumental",
           "tags": [
             "Verb form"
-          ],
-          "number": 23
+          ]
         },
         {
+          "number": 24,
           "title": "Feminine Nouns in -u",
-          "summary": "The -u stem feminine declension · Rare but important forms in canonical texts",
+          "summary": "dhenu in all eight cases · vadhu, yāgu …",
           "tags": [
             "Fem. -u"
-          ],
-          "number": 24
+          ]
         }
       ]
     },
     {
       "number": 5,
-      "title": "Advanced Declensions & Adjectives",
-      "range": "25–31",
+      "title": "Masculine & Neuter Nouns, Adjectives",
+      "range": "25–30",
       "lessons": [
         {
+          "number": 25,
           "title": "Masculine Nouns in -i",
-          "summary": "Full -i stem masculine declension · Comparison with feminine -i patterns",
+          "summary": "aggi in all eight cases · muni, kapi, pati …",
           "tags": [
             "Masc. -i"
-          ],
-          "number": 25
+          ]
         },
         {
+          "number": 26,
           "title": "Masculine Nouns in -ī",
-          "summary": "Long -ī stem masculine forms · Agent nouns and common canonical vocabulary",
+          "summary": "pakkhī: like aggi, with -ino forms · hatthī, pāpakārī …",
           "tags": [
             "Masc. -ī"
-          ],
-          "number": 26
+          ]
         },
         {
+          "number": 27,
           "title": "Masculine Nouns in -u and -ū",
-          "summary": "Short and long -u stems · Irregular forms and special declension patterns",
+          "summary": "garu and vidū · bhikkhu, setu, sabbaññū …",
           "tags": [
             "Masc. -u/-ū"
-          ],
-          "number": 27
+          ]
         },
         {
-          "title": "Agent Nouns & Relationship Nouns",
-          "summary": "-ar stem nouns · Father, mother, brother · Kinship terms and doer-nouns",
+          "number": 28,
+          "title": "Agent & Relationship Nouns",
+          "summary": "satthu and pitu, mātu (-ar stems) · kattu, bhātu, dhītu …",
           "tags": [
             "-ar stems"
-          ],
-          "number": 28
+          ]
         },
         {
+          "number": 29,
           "title": "Neuter Nouns in -i and -u",
-          "summary": "Neuter -i and -u stem declensions · Water, eye, ear · High frequency vocabulary",
+          "summary": "aṭṭhi and cakkhu · akkhi, dadhi, madhu …",
           "tags": [
-            "Neuter -i/-u"
-          ],
-          "number": 29
+            "Neuter"
+          ]
         },
         {
+          "number": 30,
           "title": "Adjectives in -vantu and -mantu",
-          "summary": "Adjectives denoting possession of a quality · Guṇavā, paññavā and similar forms",
+          "summary": "“Having …”: guṇavantu, cakkhumantu in three genders",
           "tags": [
-            "Adjectives"
-          ],
-          "number": 30
-        },
-        {
-          "title": "Declension of Personal Pronouns",
-          "summary": "I, you, he, she · First and second person · Ahaṃ, tvaṃ and all case forms",
-          "tags": [
-            "Pronouns"
-          ],
-          "number": 31
+            "Adjective"
+          ]
         }
       ]
     },
     {
       "number": 6,
-      "title": "Relative, Demonstrative & Interrogative Pronouns",
-      "range": "32",
+      "title": "Pronouns",
+      "range": "31–32",
       "lessons": [
         {
-          "title": "Further Pronoun Declensions",
-          "summary": "Relative pronouns · Demonstratives (ta, eta, ima) · Interrogatives (ko, kiṃ)",
+          "number": 31,
+          "title": "Personal Pronouns",
+          "summary": "ahaṃ and tvaṃ in every case · mama, me, amhākaṃ, tumhe, vo …",
           "tags": [
-            "Pronouns",
-            "Relative",
-            "Interrogative"
-          ],
-          "number": 32
+            "Pronoun"
+          ]
+        },
+        {
+          "number": 32,
+          "title": "Relative, Demonstrative & Interrogative Pronouns",
+          "summary": "yo, so, ko in three genders · koci, kiñci · yattha / tattha / kattha …",
+          "tags": [
+            "Pronoun"
+          ]
         }
       ]
     }

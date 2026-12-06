@@ -5,15 +5,15 @@ import { h, animate, clear, haptic, centerInStrip } from '../dom.js';
 import { store, loadLesson, findLesson, applyProgress, refresh, isDone } from '../store.js';
 import { api, sendProgress } from '../api.js';
 import { icon } from '../ui/icons.js';
+import { ROMAN, WORD } from '../ui/numerals.js';
 import { renderBlocks, speakBtn } from '../ui/blocks.js';
 import { floatXp, celebrate, toast } from '../ui/fx.js';
-import { checkAnswer, answerLang, acceptedFor } from '../engine/checker.js';
+import { checkAnswer, answerLang, acceptedFor, formAnalyser, lessonSynonyms, forgivenNote } from '../engine/checker.js';
+import { lexiconIndex } from '../lexicon-index.js';
 import { attachPali } from '../keyboard/pali-input.js';
 import { levelsAvailable } from '../engine/quiz.js';
 import { requireAccount } from '../session.js';
 
-const WORD = ['', 'One', 'Two', 'Three', 'Four', 'Five', 'Six', 'Seven', 'Eight', 'Nine', 'Ten', 'Eleven', 'Twelve', 'Thirteen', 'Fourteen', 'Fifteen'];
-const ROMAN = ['', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII', 'XIII', 'XIV', 'XV'];
 
 export const sectionLabel = (id = '') => ({ revision: 'Revision', grammar: 'Grammar', vocabulary: 'Vocabulary', examples: 'Examples', 'exercise-a': 'Exercise A', 'exercise-b': 'Exercise B', practise: 'Practise' }[id] || (id.startsWith('grammar') ? 'Grammar' : id));
 
@@ -25,6 +25,11 @@ export default async function lessonPage({ id }, ctx) {
   const state = store.state;
   const mastery = state.lessons[id]?.mastery || 0;
   const levels = levelsAvailable(lesson);
+  // Pāli answers are checked with the grammar engine (another ending of the same form, another word order, a synonym).
+  // The index builds in the background; until it is ready, answers are checked word for word.
+  let analyse = null;
+  const same = lessonSynonyms(lesson);
+  if ((lesson.exercises || []).some((e) => answerLang(e.kind) === 'pali')) lexiconIndex().then((ix) => { analyse = formAnalyser(ix); }).catch(() => {});
 
   // ───────── sections (id → label → node) ─────────
   const sections = [];
@@ -50,6 +55,7 @@ export default async function lessonPage({ id }, ctx) {
     h('p.eyebrow', {}, `Lesson ${WORD[meta.number] || meta.number}`), h('h1', {}, lesson.title),
     h('p.muted.lsub', {}, lesson.subtitle),
     h('div.lmeta', {}, h('span.time', {}, icon('ring', 16), `~${lesson.minutes} minutes`), ...(lesson.tags || []).filter((t) => !['New', 'Start', 'Active'].includes(t)).map((t) => h('span.vtag', {}, t))),
+    meta.published === false ? h('p.draftnote', {}, 'Draft — not published yet. Only you can see it, on this computer.') : null,
     chapterDots, statusBox);
 
   // ───────── sidebar ─────────
@@ -173,11 +179,11 @@ export default async function lessonPage({ id }, ctx) {
       if (!requireAccount()) return;
       const { it, input, fb, row } = rows[i];
       if (!input.value.trim()) { animate(input, [{ transform: 'translateX(-4px)' }, { transform: 'translateX(4px)' }, { transform: 'none' }], { duration: 200 }); return; }
-      const res = checkAnswer(input.value, acceptedFor(it), lang, { strict: false });
+      const res = checkAnswer(input.value, acceptedFor(it), lang, { strict: false, analyse, same });
       results.set(i, res.correct);
       row.classList.remove('good', 'bad'); row.classList.add(res.correct ? 'good' : 'bad'); input.classList.add(res.correct ? 'good' : 'bad');
       clear(fb);
-      if (res.correct) fb.append(...[icon('check', 16), h('span', {}, res.exact ? 'Correct!' : 'Correct — mind the marks: '), res.exact ? null : h('strong.pali', {}, res.expected)].filter(Boolean));
+      if (res.correct) fb.append(...[icon('check', 16), h('span', {}, res.exact ? 'Correct!' : `${forgivenNote(res.notes)} `), res.exact ? null : h('strong.pali', {}, res.expected)].filter(Boolean));
       else { fb.append(icon('x', 16), h('span', {}, 'Answer: '), h('strong', { class: lang === 'pali' ? 'pali' : '' }, res.expected)); haptic([15, 30, 15]); }
       fb.className = 'ex-fb show ' + (res.correct ? 'good' : 'bad');
       animate(fb, [{ opacity: 0, transform: 'translateY(6px)' }, { opacity: 1, transform: 'none' }], { duration: 220 });

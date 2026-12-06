@@ -6,17 +6,13 @@ import { icon } from '../ui/icons.js';
 import { speakBtn } from '../ui/blocks.js';
 import { attachPali } from '../keyboard/pali-input.js';
 import { stripMarks, canonical } from '../keyboard/map.js';
-import { PRONOUNS, CASES, CASE_BY_ID, NUMBER_NAME, GENDER_NAME, VERB_ROWS, TENSES, PERSONS, PRONOUN, CONJUGATIONS, PARADIGMS, decline, declensions, verbForms, startIndex, search, describeAll, declinable, participleDeclensions, lessonOf, TENSE_BY_ID } from '../engine/morph.js';
+import { indexFor } from '../lexicon-index.js';
+import { ROMAN as roman } from '../ui/numerals.js';
+import { PRONOUNS, CASES, CASE_BY_ID, NUMBER_NAME, GENDER_NAME, VERB_ROWS, TENSES, PERSONS, PRONOUN, CONJUGATIONS, PARADIGMS, decline, declensions, verbForms, search, describeAll, declinable, participleDeclensions, lessonOf, TENSE_BY_ID } from '../engine/morph.js';
 
 const POS_LABEL = { noun: 'noun', verb: 'verb', adj: 'adjective', other: 'word' };
 const GENDER_LABEL = { m: 'masculine', f: 'feminine', n: 'neuter' };
 const MAX_RESULTS = 40;
-const roman = ['', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII', 'XIII', 'XIV', 'XV', 'XVI', 'XVII', 'XVIII', 'XIX', 'XX',
-  'XXI', 'XXII', 'XXIII', 'XXIV', 'XXV', 'XXVI', 'XXVII', 'XXVIII', 'XXIX', 'XXX', 'XXXI', 'XXXII'];
-
-// The form index (about 150,000 forms) is built once, in slices, and kept while the app is open.
-let cachedIndex = null;
-const indexFor = (lexicon) => (cachedIndex?.lexicon === lexicon ? cachedIndex : (cachedIndex = startIndex(lexicon)));
 
 export default async function vocab({ q = '' } = {}) {
   const [lexicon, lessons] = await Promise.all([loadLexicon(), loadAllLessons()]);

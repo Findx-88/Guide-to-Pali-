@@ -525,6 +525,7 @@
     {
       "id": "b",
       "kind": "to_pali",
+      "grammar": { "verbForm": "infinitive" },
       "instruction": "Translate into Pāli. Use the infinitive and keep the main verb last.",
       "items": [
         {

@@ -1,5 +1,5 @@
 {
-  "version": "e715f02b0407",
+  "version": "e7726dd2bea6",
   "chapters": [
     {
       "id": "ch1",
@@ -339,6 +339,50 @@
           ]
         }
       ]
+    },
+    {
+      "id": "ch3",
+      "number": 3,
+      "title": "Verb Conjugations, Tenses & Moods",
+      "subtitle": "Every person and number, in five tenses and moods",
+      "blurb": "Say I, you, he, we, you all and they, in the present, the future, wishes, commands and the past.",
+      "published": false,
+      "recap": null,
+      "mindmap": null,
+      "lessons": []
+    },
+    {
+      "id": "ch4",
+      "number": 4,
+      "title": "Feminine Nouns & Further Participles",
+      "subtitle": "Feminine nouns, three participles and the causative",
+      "blurb": "Meet the feminine nouns, describe with participles (“cooked”, “to be cooked”) and make others act.",
+      "published": false,
+      "recap": null,
+      "mindmap": null,
+      "lessons": []
+    },
+    {
+      "id": "ch5",
+      "number": 5,
+      "title": "Masculine & Neuter Nouns, Adjectives",
+      "subtitle": "The remaining noun patterns and the -vantu adjectives",
+      "blurb": "Decline every remaining noun pattern of the Primer, and adjectives that mean “having …”.",
+      "published": false,
+      "recap": null,
+      "mindmap": null,
+      "lessons": []
+    },
+    {
+      "id": "ch6",
+      "number": 6,
+      "title": "Pronouns",
+      "subtitle": "Personal, relative, demonstrative and interrogative pronouns",
+      "blurb": "I and you, he who, that, who? and whoever: the pronouns, and the adverbs built from them.",
+      "published": false,
+      "recap": null,
+      "mindmap": null,
+      "lessons": []
     }
   ],
   "achievements": [
