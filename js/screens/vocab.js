@@ -6,7 +6,7 @@ import { icon } from '../ui/icons.js';
 import { speakBtn } from '../ui/blocks.js';
 import { attachPali } from '../keyboard/pali-input.js';
 import { stripMarks, canonical } from '../keyboard/map.js';
-import { CASES, CASE_BY_ID, NUMBER_NAME, GENDER_NAME, VERB_ROWS, TENSES, PERSONS, PRONOUN, CONJUGATIONS, PARADIGMS, decline, declensions, verbForms, buildIndex, search, describe, declinable } from '../engine/morph.js';
+import { CASES, CASE_BY_ID, NUMBER_NAME, GENDER_NAME, VERB_ROWS, TENSES, PERSONS, PRONOUN, CONJUGATIONS, PARADIGMS, decline, declensions, verbForms, buildIndex, search, describeAll, declinable, participleDeclensions } from '../engine/morph.js';
 
 const POS_LABEL = { noun: 'noun', verb: 'verb', adj: 'adjective', other: 'word' };
 const GENDER_LABEL = { m: 'masculine', f: 'feminine', n: 'neuter' };
@@ -117,15 +117,14 @@ export default async function vocab({ q = '' } = {}) {
   /** “narasmiṃ — locative singular of nara (man)” */
   function matchBanner(e, hits) {
     const byForm = new Map();
-    for (const m of hits) { if (!byForm.has(m.row.form)) byForm.set(m.row.form, []); byForm.get(m.row.form).push(describe(m.row)); }
-    return h('div.vmatch', {}, [...byForm].map(([form, names]) => h('p', {}, icon('sparkle', 16), h('span.pali.big', {}, form), ' is the ', h('strong', {}, names.join(' · ')), ' of ', h('strong.pali', {}, e.lemma), ' — “', e.meaning[0], '”',
+    for (const m of hits) { if (!byForm.has(m.row.form)) byForm.set(m.row.form, []); byForm.get(m.row.form).push(m.row); }
+    return h('div.vmatch', {}, [...byForm].map(([form, rows]) => [form, describeAll(rows)]).map(([form, names]) => h('p', {}, icon('sparkle', 16), h('span.pali.big', {}, form), ' is the ', h('strong', {}, names.join(' · ')), ' of ', h('strong.pali', {}, e.lemma), ' — “', e.meaning[0], '”',
       names.length > 1 ? h('small.muted', {}, ' (several readings are possible; context decides)') : null)));
   }
 
   /** The word's tables (one per gender for adjectives), each with the forms the search matched. */
-  function tablesOf(r) {
-    const hits = r.matches.filter((m) => m.via === 'form');
-    return declensions(r.entry).map((d) => {
+  function tablesOf(r, decls = declensions(r.entry), hits = r.matches.filter((m) => m.via === 'form')) {
+    return decls.map((d) => {
       const t = decline(d.lemma, d.classId);
       const isHit = (c, n, form) => hits.some((m) => m.row.case === c && m.row.number === n && m.row.form === form && m.row.gender === d.gender && m.row.classId === d.classId);
       const hit = CASES.some((c) => ['sg', 'pl'].some((n) => t[c.id][n].some((f) => isHit(c.id, n, f.form))));
@@ -154,15 +153,14 @@ export default async function vocab({ q = '' } = {}) {
     return body;
   }
 
-  function nounTable(e, r) {
-    const tables = tablesOf(r);
+  function nounTable(e, r, tables = tablesOf(r), { lemma = null, note = null } = {}) {
     let shown = Math.max(0, tables.findIndex((x) => x.hit));          // open the table of the form that was searched
     const holder = h('div');
     const one = (x) => {
       const p = PARADIGMS[x.classId];
       const model = x.lemma.toLowerCase() === p.like.toLowerCase() ? 'the book’s model word' : `declined like ${p.like}`;
       return h('div.tbl-wrap', {}, h('table.tbl.forms', {},
-        h('caption', {}, `${x.lemma} — ${e.meaning[0]} · ${p.label}, ${model} (Lesson ${roman[p.lesson] || p.lesson})`),
+        h('caption', {}, lemma ? `${x.lemma} · declined like ${p.like} (Lesson ${roman[p.lesson] || p.lesson})` : `${x.lemma} — ${e.meaning[0]} · ${p.label}, ${model} (Lesson ${roman[p.lesson] || p.lesson})`),
         h('thead', {}, h('tr', {}, h('th', {}, 'Case'), h('th', {}, 'Singular'), h('th', {}, 'Plural'))),
         h('tbody', {}, CASES.map((c) => h('tr', { class: r.focus.case === c.id ? 'focus-row' : '' },
           h('td', {}, h('strong', {}, c.name), h('small', {}, c.job)),
@@ -179,16 +177,17 @@ export default async function vocab({ q = '' } = {}) {
         return b;
       }));
       wrap.append(tabs);
-      if (e.pos === 'adj') wrap.append(h('p.small.muted', {}, 'An adjective takes the gender, number and case of the noun it describes.'));
+      if (e.pos === 'adj' || note) wrap.append(h('p.small.muted', {}, note || 'An adjective takes the gender, number and case of the noun it describes.'));
     }
     paint();
     wrap.append(holder);
     return wrap;
   }
 
-  function verbTable(e, r) {
-    const v = verbForms(e.lemma, e.irregular || {}, { root: e.root });
-    const hits = r.matches.filter((m) => m.via === 'form' && m.row.kind === 'verb');
+  function verbTable(e, r, { causative = null } = {}) {
+    const v = causative ? verbForms(causative) : verbForms(e.lemma, e.irregular || {}, { root: e.root });
+    const allHits = r.matches.filter((m) => m.via === 'form' && (m.row.causative || null) === causative);
+    const hits = allHits.filter((m) => m.row.kind === 'verb');
     const isHit = (verbForm, person, form) => hits.some((m) => m.row.verbForm === verbForm && (m.row.person || null) === (person || null) && m.row.form === form);
     const formList = (forms, verbForm, person) => (forms.length
       ? forms.map((f, i) => h('span', { class: 'form' + (isHit(verbForm, person, f) ? ' hit' : '') }, f, i < forms.length - 1 ? ' / ' : ''))
@@ -199,7 +198,7 @@ export default async function vocab({ q = '' } = {}) {
     const grid = (t) => {
       const person = (n) => (num) => `${n}${num === 'sg' ? 'sg' : 'pl'}`;
       return h('div.tbl-wrap', {}, h('table.tbl.forms', {},
-        h('caption', {}, `${e.lemma} — ${t.name} (${t.hint}) · Lesson ${roman[t.lesson] || t.lesson}`),
+        h('caption', {}, `${causative || e.lemma} — ${t.name} (${t.hint}) · Lesson ${roman[t.lesson] || t.lesson}`),
         h('thead', {}, h('tr', {}, h('th', {}, 'Person'), h('th', {}, 'Singular'), h('th', {}, 'Plural'))),
         h('tbody', {}, ['3', '2', '1'].map((n) => h('tr', {},
           h('td', {}, h('strong', {}, `${n === '3' ? '3rd' : n === '2' ? '2nd' : '1st'} person`), h('small', {}, `${PRONOUN[person(n)('sg')]} / ${PRONOUN[person(n)('pl')]}`)),
@@ -216,10 +215,36 @@ export default async function vocab({ q = '' } = {}) {
       paint();
     }
     if (v.class) wrap.append(h('p.small.muted', {}, `Conjugated like ${CONJUGATIONS[v.class].like} (${CONJUGATIONS[v.class].label}).`));
-    wrap.append(h('div.tbl-wrap', {}, h('table.tbl.forms', {}, h('caption', {}, 'Other forms'),
+
+    // Participles and causatives open their own table below: a declension in three genders, or a conjugation.
+    const more = h('div.vmore');
+    const opened = { key: null };
+    const open = (key, btn, build) => {
+      wrap.querySelectorAll('.form-btn[aria-expanded="true"]').forEach((b) => b !== btn && b.setAttribute('aria-expanded', 'false'));
+      const show = opened.key !== key;
+      opened.key = show ? key : null;
+      btn.setAttribute('aria-expanded', String(show));
+      clear(more);
+      if (show) more.append(build());
+    };
+    const ptcTables = (id, stem) => tablesOf(r, participleDeclensions(stem), allHits.filter((m) => m.row.kind === 'participle' && m.row.ptc === id && m.row.stem === stem));
+    const buttons = (forms, kind) => (forms.length ? forms.map((f, i) => {
+      const hit = kind === 'causative' ? r.matches.some((m) => m.via === 'form' && m.row.causative === f) : allHits.some((m) => m.row.stem === f && m.row.ptc === kind) || isHit(kind, null, f);
+      const b = h('button.form-btn', { type: 'button', class: 'form-btn' + (hit ? ' hit' : ''), 'aria-expanded': 'false', title: kind === 'causative' ? 'Show its tenses' : 'Show it declined' }, f);
+      const build = kind === 'causative'
+        ? () => h('div', {}, h('p.small.muted', {}, h('strong.pali', {}, f), ` — the causative of ${e.lemma} (“${e.meaning[0]}”): to have it done, or make someone do it (Lesson ${roman[23]}). Conjugated like coreti.`), verbTable(e, r, { causative: f }))
+        : () => nounTable(e, r, ptcTables(kind, f), { lemma: f, note: `A participle takes the gender, number and case of the noun it describes (Lesson ${roman[VERB_ROWS.find((x) => x.id === kind).lesson]}).` });
+      b.addEventListener('click', () => open(`${kind}:${f}`, b, build));
+      if (hit && !opened.auto) { opened.auto = () => open(`${kind}:${f}`, b, build); }
+      return [i ? ' / ' : '', b];
+    }).flat() : h('span.muted', {}, '—'));
+    const rows = VERB_ROWS.filter((vr) => !causative || vr.id !== 'causative');
+    wrap.append(h('div.tbl-wrap', {}, h('table.tbl.forms', {}, h('caption', {}, causative ? `Other forms of ${causative}` : 'Other forms'),
       h('thead', {}, h('tr', {}, h('th', {}, 'Form'), h('th', {}, 'Pāli'))),
-      h('tbody', {}, VERB_ROWS.map((vr) => h('tr', {}, h('td', {}, h('strong', {}, vr.label), h('small', {}, `${vr.hint} · Lesson ${roman[vr.lesson]}`)),
-        h('td', {}, formList(v[vr.id], vr.id, null))))))));
+      h('tbody', {}, rows.map((vr) => h('tr', {}, h('td', {}, h('strong', {}, vr.label), h('small', {}, `${vr.hint} · Lesson ${roman[vr.lesson]}`)),
+        h('td', {}, ['gerund', 'infinitive'].includes(vr.id) ? formList(v[vr.id], vr.id, null) : buttons(v[vr.id], vr.id))))))));
+    wrap.append(more);
+    opened.auto?.();                                   // open the participle or causative the search found
     return wrap;
   }
 
@@ -241,7 +266,7 @@ export default async function vocab({ q = '' } = {}) {
     h('div.vsearch', {}, h('div.vsearch-box', {}, icon('book', 20), input, clearBtn)),
     h('div.vfilters', {}, posChips,
       h('div.vfilter-row', {}, h('span.small.muted', {}, 'Highlight case:'), caseChips), lessonSel,
-      h('p.vhint.small.muted', {}, 'Try: ', ...['narasmiṃ', 'gantvā', 'man', 'nara locative', 'kaññāyo', 'pitaraṃ', 'gamissati', 'ahosi'].flatMap((x, i) => [i ? ' · ' : '', h('button.link', { type: 'button', onclick: () => { input.value = x; state.text = x; clearBtn.hidden = false; run(); } }, x)]))),
+      h('p.vhint.small.muted', {}, 'Try: ', ...['narasmiṃ', 'gantvā', 'man', 'nara locative', 'kaññāyo', 'pitaraṃ', 'gamissati', 'ahosi', 'gatassa', 'bhojāpesi'].flatMap((x, i) => [i ? ' · ' : '', h('button.link', { type: 'button', onclick: () => { input.value = x; state.text = x; clearBtn.hidden = false; run(); } }, x)]))),
     summary, results, await alphabet());
   paintChips();
   run();

@@ -53,6 +53,12 @@
   "irregular": {
    "gerund": [
     "ādāya"
+   ],
+   "pp": [
+    "ādinna"
+   ],
+   "fpp": [
+    "ādātabba"
    ]
   }
  },
@@ -103,7 +109,14 @@
       "adhigamiss"
      ]
     }
-   }
+   },
+   "pp": [
+    "adhigata"
+   ],
+   "fpp": [
+    "adhigantabba",
+    "adhigamanīya"
+   ]
   }
  },
  {
@@ -172,7 +185,14 @@
       "āgamiṃsu"
      ]
     }
-   }
+   },
+   "pp": [
+    "āgata"
+   ],
+   "fpp": [
+    "āgantabba",
+    "āgamanīya"
+   ]
   }
  },
  {
@@ -249,7 +269,16 @@
    8
   ],
   "introduced": 2,
-  "source": "lesson"
+  "source": "lesson",
+  "irregular": {
+   "pp": [
+    "āhaṭa"
+   ],
+   "fpp": [
+    "āharitabba",
+    "āharaṇīya"
+   ]
+  }
  },
  {
   "id": "ahi",
@@ -519,7 +548,13 @@
    19
   ],
   "introduced": 11,
-  "source": "book"
+  "source": "book",
+  "irregular": {
+   "pp": [
+    "āmasita",
+    "āmaṭṭha"
+   ]
+  }
  },
  {
   "id": "ambu",
@@ -578,7 +613,15 @@
    13
   ],
   "introduced": 13,
-  "source": "book"
+  "source": "book",
+  "irregular": {
+   "pp": [
+    "ānīta"
+   ],
+   "fpp": [
+    "ānetabba"
+   ]
+  }
  },
  {
   "id": "aṅguli",
@@ -646,7 +689,12 @@
    18
   ],
   "introduced": 18,
-  "source": "book"
+  "source": "book",
+  "irregular": {
+   "pp": [
+    "anubaddha"
+   ]
+  }
  },
  {
   "id": "anugacchati",
@@ -663,7 +711,16 @@
    29
   ],
   "introduced": 29,
-  "source": "book"
+  "source": "book",
+  "irregular": {
+   "pp": [
+    "anugata"
+   ],
+   "fpp": [
+    "anugantabba",
+    "anugamanīya"
+   ]
+  }
  },
  {
   "id": "anukampati",
@@ -739,7 +796,12 @@
    19
   ],
   "introduced": 10,
-  "source": "lesson"
+  "source": "lesson",
+  "irregular": {
+   "pp": [
+    "āraddha"
+   ]
+  }
  },
  {
   "id": "arañña",
@@ -823,6 +885,9 @@
    ],
    "infinitive": [
     "āruhituṃ"
+   ],
+   "pp": [
+    "āruḷha"
    ]
   }
  },
@@ -909,7 +974,12 @@
    19
   ],
   "introduced": 8,
-  "source": "book"
+  "source": "book",
+  "irregular": {
+   "pp": [
+    "āsitta"
+   ]
+  }
  },
  {
   "id": "assa",
@@ -1052,7 +1122,10 @@
       "santu"
      ]
     }
-   }
+   },
+   "pp": [],
+   "fpp": [],
+   "causative": []
   }
  },
  {
@@ -1181,7 +1254,12 @@
    24
   ],
   "introduced": 24,
-  "source": "book"
+  "source": "book",
+  "irregular": {
+   "pp": [
+    "baddha"
+   ]
+  }
  },
  {
   "id": "bandhu",
@@ -1315,7 +1393,12 @@
    24
   ],
   "introduced": 24,
-  "source": "book"
+  "source": "book",
+  "irregular": {
+   "pp": [
+    "bhagga"
+   ]
+  }
  },
  {
   "id": "bhānumā",
@@ -1480,7 +1563,15 @@
    19
   ],
   "introduced": 19,
-  "source": "book"
+  "source": "book",
+  "irregular": {
+   "pp": [
+    "bhūta"
+   ],
+   "causative": [
+    "bhāveti"
+   ]
+  }
  },
  {
   "id": "bhāyati",
@@ -1501,7 +1592,12 @@
    12
   ],
   "introduced": 11,
-  "source": "lesson"
+  "source": "lesson",
+  "irregular": {
+   "pp": [
+    "bhīta"
+   ]
+  }
  },
  {
   "id": "bhikkhu",
@@ -1537,7 +1633,12 @@
    19
   ],
   "introduced": 8,
-  "source": "book"
+  "source": "book",
+  "irregular": {
+   "pp": [
+    "bhinna"
+   ]
+  }
  },
  {
   "id": "bhojana",
@@ -1623,6 +1724,18 @@
    ],
    "infinitive": [
     "bhuñjituṃ"
+   ],
+   "pp": [
+    "bhuñjita",
+    "bhutta"
+   ],
+   "fpp": [
+    "bhuñjitabba",
+    "bhojanīya"
+   ],
+   "causative": [
+    "bhojeti",
+    "bhojāpeti"
    ]
   }
  },
@@ -1955,7 +2068,12 @@
    19
   ],
   "introduced": 11,
-  "source": "book"
+  "source": "book",
+  "irregular": {
+   "pp": [
+    "cuta"
+   ]
+  }
  },
  {
   "id": "chaḍḍeti",
@@ -2029,7 +2147,16 @@
    19
   ],
   "introduced": 1,
-  "source": "lesson"
+  "source": "lesson",
+  "irregular": {
+   "pp": [
+    "chinna"
+   ],
+   "causative": [
+    "chindāpeti",
+    "chedāpeti"
+   ]
+  }
  },
  {
   "id": "cinteti",
@@ -2205,7 +2332,16 @@
       "adamha"
      ]
     }
-   }
+   },
+   "pp": [
+    "dinna"
+   ],
+   "fpp": [
+    "dātabba"
+   ],
+   "causative": [
+    "dāpeti"
+   ]
   }
  },
  {
@@ -2378,7 +2514,12 @@
    19
   ],
   "introduced": 4,
-  "source": "book"
+  "source": "book",
+  "irregular": {
+   "pp": [
+    "daṭṭha"
+   ]
+  }
  },
  {
   "id": "dassati",
@@ -2718,7 +2859,17 @@
    19
   ],
   "introduced": 4,
-  "source": "lesson"
+  "source": "lesson",
+  "irregular": {
+   "pp": [
+    "dhovita",
+    "dhota"
+   ],
+   "fpp": [
+    "dhovitabba",
+    "dhotabba"
+   ]
+  }
  },
  {
   "id": "dīghajīvī",
@@ -2982,7 +3133,17 @@
       "gamiṃsu"
      ]
     }
-   }
+   },
+   "pp": [
+    "gata"
+   ],
+   "fpp": [
+    "gantabba",
+    "gamanīya"
+   ],
+   "causative": [
+    "gacchāpeti"
+   ]
   }
  },
  {
@@ -3060,6 +3221,17 @@
    "infinitive": [
     "gahetuṃ",
     "gaṇhituṃ"
+   ],
+   "pp": [
+    "gahita"
+   ],
+   "fpp": [
+    "gahetabba",
+    "gaṇhitabba"
+   ],
+   "causative": [
+    "gāhāpeti",
+    "gaṇhāpeti"
    ]
   }
  },
@@ -3333,6 +3505,16 @@
    ],
    "infinitive": [
     "hantuṃ"
+   ],
+   "pp": [
+    "hata"
+   ],
+   "fpp": [
+    "hantabba"
+   ],
+   "causative": [
+    "hanāpeti",
+    "ghāteti"
    ]
   }
  },
@@ -3357,7 +3539,16 @@
    19
   ],
   "introduced": 2,
-  "source": "lesson"
+  "source": "lesson",
+  "irregular": {
+   "pp": [
+    "haṭa"
+   ],
+   "fpp": [
+    "haritabba",
+    "haraṇīya"
+   ]
+  }
  },
  {
   "id": "hasati",
@@ -3515,7 +3706,14 @@
       "ahumha"
      ]
     }
-   }
+   },
+   "pp": [
+    "bhūta"
+   ],
+   "fpp": [
+    "bhavitabba"
+   ],
+   "causative": []
   }
  },
  {
@@ -3657,6 +3855,17 @@
    "infinitive": [
     "ñātuṃ",
     "jānituṃ"
+   ],
+   "pp": [
+    "ñāta"
+   ],
+   "fpp": [
+    "ñātabba",
+    "jānitabba"
+   ],
+   "causative": [
+    "ñāpeti",
+    "jānāpeti"
    ]
   }
  },
@@ -3732,7 +3941,12 @@
    13
   ],
   "introduced": 13,
-  "source": "book"
+  "source": "book",
+  "irregular": {
+   "pp": [
+    "jita"
+   ]
+  }
  },
  {
   "id": "jīvati",
@@ -3986,7 +4200,19 @@
       "akamha"
      ]
     }
-   }
+   },
+   "pp": [
+    "kata"
+   ],
+   "fpp": [
+    "kātabba",
+    "kattabba",
+    "karaṇīya"
+   ],
+   "causative": [
+    "kāreti",
+    "kārāpeti"
+   ]
   }
  },
  {
@@ -4029,7 +4255,13 @@
    19
   ],
   "introduced": 1,
-  "source": "lesson"
+  "source": "lesson",
+  "irregular": {
+   "pp": [
+    "kasita",
+    "kaṭṭha"
+   ]
+  }
  },
  {
   "id": "kasmā",
@@ -4372,7 +4604,12 @@
    19
   ],
   "introduced": 11,
-  "source": "lesson"
+  "source": "lesson",
+  "irregular": {
+   "pp": [
+    "khitta"
+   ]
+  }
  },
  {
   "id": "khippaṃ",
@@ -4476,7 +4713,12 @@
    19
   ],
   "introduced": 19,
-  "source": "book"
+  "source": "book",
+  "irregular": {
+   "pp": [
+    "kīta"
+   ]
+  }
  },
  {
   "id": "kucchi",
@@ -4550,7 +4792,12 @@
    32
   ],
   "introduced": 18,
-  "source": "book"
+  "source": "book",
+  "irregular": {
+   "pp": [
+    "kuddha"
+   ]
+  }
  },
  {
   "id": "kukkura",
@@ -4766,6 +5013,14 @@
    "infinitive": [
     "laddhuṃ",
     "labhituṃ"
+   ],
+   "pp": [
+    "laddha",
+    "labhita"
+   ],
+   "fpp": [
+    "labhitabba",
+    "laddhabba"
    ]
   }
  },
@@ -5258,7 +5513,12 @@
    19
   ],
   "introduced": 13,
-  "source": "book"
+  "source": "book",
+  "irregular": {
+   "pp": [
+    "mita"
+   ]
+  }
  },
  {
   "id": "mitta",
@@ -5365,7 +5625,12 @@
    20
   ],
   "introduced": 19,
-  "source": "book"
+  "source": "book",
+  "irregular": {
+   "pp": [
+    "mutta"
+   ]
+  }
  },
  {
   "id": "muni",
@@ -5507,6 +5772,9 @@
    ],
    "infinitive": [
     "nahāyituṃ"
+   ],
+   "pp": [
+    "nahāta"
    ]
   }
  },
@@ -5744,7 +6012,16 @@
    19
   ],
   "introduced": 13,
-  "source": "book"
+  "source": "book",
+  "irregular": {
+   "pp": [
+    "nīta"
+   ],
+   "fpp": [
+    "netabba"
+   ],
+   "causative": []
+  }
  },
  {
   "id": "netu",
@@ -5833,6 +6110,9 @@
    ],
    "infinitive": [
     "nikkhamituṃ"
+   ],
+   "pp": [
+    "nikkhanta"
    ]
   }
  },
@@ -5852,7 +6132,12 @@
    8
   ],
   "introduced": 8,
-  "source": "book"
+  "source": "book",
+  "irregular": {
+   "pp": [
+    "nikkhitta"
+   ]
+  }
  },
  {
   "id": "nilīyati",
@@ -5913,7 +6198,12 @@
    26
   ],
   "introduced": 1,
-  "source": "lesson"
+  "source": "lesson",
+  "irregular": {
+   "pp": [
+    "nisinna"
+   ]
+  }
  },
  {
   "id": "nivāreti",
@@ -5983,7 +6273,12 @@
    13
   ],
   "introduced": 13,
-  "source": "book"
+  "source": "book",
+  "irregular": {
+   "pp": [
+    "ocita"
+   ]
+  }
  },
  {
   "id": "odana",
@@ -6067,6 +6362,9 @@
    "gerund": [
     "oruyha",
     "oruhitvā"
+   ],
+   "pp": [
+    "oruḷha"
    ]
   }
  },
@@ -6090,7 +6388,12 @@
    10
   ],
   "introduced": 4,
-  "source": "lesson"
+  "source": "lesson",
+  "irregular": {
+   "pp": [
+    "otiṇṇa"
+   ]
+  }
  },
  {
   "id": "ovāda",
@@ -6237,7 +6540,17 @@
    23
   ],
   "introduced": 1,
-  "source": "lesson"
+  "source": "lesson",
+  "irregular": {
+   "pp": [
+    "pacita",
+    "pakka"
+   ],
+   "causative": [
+    "pāceti",
+    "pacāpeti"
+   ]
+  }
  },
  {
   "id": "pāda",
@@ -6299,7 +6612,16 @@
    12
   ],
   "introduced": 2,
-  "source": "lesson"
+  "source": "lesson",
+  "irregular": {
+   "pp": [
+    "pahaṭa"
+   ],
+   "fpp": [
+    "paharitabba",
+    "paharaṇīya"
+   ]
+  }
  },
  {
   "id": "pahiṇāti",
@@ -6316,7 +6638,12 @@
    13
   ],
   "introduced": 13,
-  "source": "book"
+  "source": "book",
+  "irregular": {
+   "pp": [
+    "pahita"
+   ]
+  }
  },
  {
   "id": "pahūta",
@@ -6363,6 +6690,12 @@
    "gerund": [
     "pahāya",
     "pajahitvā"
+   ],
+   "pp": [
+    "pahīna"
+   ],
+   "fpp": [
+    "pahātabba"
    ]
   }
  },
@@ -6417,7 +6750,12 @@
    18
   ],
   "introduced": 18,
-  "source": "book"
+  "source": "book",
+  "irregular": {
+   "pp": [
+    "pakkhitta"
+   ]
+  }
  },
  {
   "id": "pakkosati",
@@ -6685,7 +7023,15 @@
    13
   ],
   "introduced": 13,
-  "source": "book"
+  "source": "book",
+  "irregular": {
+   "pp": [
+    "patta"
+   ],
+   "fpp": [
+    "pattabba"
+   ]
+  }
  },
  {
   "id": "pāpuṇāti",
@@ -6712,6 +7058,15 @@
    "infinitive": [
     "pāpuṇituṃ",
     "pappotuṃ"
+   ],
+   "pp": [
+    "patta"
+   ],
+   "fpp": [
+    "pattabba"
+   ],
+   "causative": [
+    "pāpeti"
    ]
   }
  },
@@ -6860,7 +7215,12 @@
    19
   ],
   "introduced": 7,
-  "source": "book"
+  "source": "book",
+  "irregular": {
+   "pp": [
+    "pasanna"
+   ]
+  }
  },
  {
   "id": "passati",
@@ -6895,6 +7255,17 @@
    "infinitive": [
     "daṭṭhuṃ",
     "passituṃ"
+   ],
+   "pp": [
+    "diṭṭha"
+   ],
+   "fpp": [
+    "daṭṭhabba",
+    "passitabba",
+    "dassanīya"
+   ],
+   "causative": [
+    "dasseti"
    ]
   }
  },
@@ -7149,7 +7520,13 @@
       "pāvisi"
      ]
     }
-   }
+   },
+   "pp": [
+    "paviṭṭha"
+   ],
+   "fpp": [
+    "pavisitabba"
+   ]
   }
  },
  {
@@ -7240,7 +7617,12 @@
    19
   ],
   "introduced": 8,
-  "source": "book"
+  "source": "book",
+  "irregular": {
+   "pp": [
+    "phuṭṭha"
+   ]
+  }
  },
  {
   "id": "pi",
@@ -7385,6 +7767,16 @@
    "infinitive": [
     "pātuṃ",
     "pivituṃ"
+   ],
+   "pp": [
+    "pīta"
+   ],
+   "fpp": [
+    "pātabba",
+    "pivitabba"
+   ],
+   "causative": [
+    "pāyeti"
    ]
   }
  },
@@ -7497,7 +7889,13 @@
    19
   ],
   "introduced": 4,
-  "source": "lesson"
+  "source": "lesson",
+  "irregular": {
+   "pp": [
+    "pucchita",
+    "puṭṭha"
+   ]
+  }
  },
  {
   "id": "pūjeti",
@@ -8348,7 +8746,10 @@
    "pres3pl": "sakkonti",
    "gerund": [],
    "infinitive": [],
-   "participle": null
+   "participle": null,
+   "pp": [],
+   "fpp": [],
+   "causative": []
   }
  },
  {
@@ -8455,7 +8856,16 @@
    8
   ],
   "introduced": 8,
-  "source": "book"
+  "source": "book",
+  "irregular": {
+   "pp": [
+    "saṃhaṭa"
+   ],
+   "fpp": [
+    "saṃharitabba",
+    "saṃharaṇīya"
+   ]
+  }
  },
  {
   "id": "sāmī",
@@ -8599,7 +9009,13 @@
    7
   ],
   "introduced": 7,
-  "source": "book"
+  "source": "book",
+  "irregular": {
+   "causative": [
+    "sannipāteti",
+    "sannipātāpeti"
+   ]
+  }
  },
  {
   "id": "sappa",
@@ -9290,6 +9706,17 @@
    "infinitive": [
     "sotuṃ",
     "suṇituṃ"
+   ],
+   "pp": [
+    "suta"
+   ],
+   "fpp": [
+    "sotabba",
+    "suṇitabba"
+   ],
+   "causative": [
+    "sāveti",
+    "suṇāpeti"
    ]
   }
  },
@@ -9461,7 +9888,12 @@
    19
   ],
   "introduced": 7,
-  "source": "lesson"
+  "source": "lesson",
+  "irregular": {
+   "pp": [
+    "tiṇṇa"
+   ]
+  }
  },
  {
   "id": "taru",
@@ -9758,7 +10190,16 @@
       "aṭṭhaṃsu"
      ]
     }
-   }
+   },
+   "pp": [
+    "ṭhita"
+   ],
+   "fpp": [
+    "ṭhātabba"
+   ],
+   "causative": [
+    "ṭhapeti"
+   ]
   }
  },
  {
@@ -9890,7 +10331,14 @@
    13
   ],
   "introduced": 13,
-  "source": "book"
+  "source": "book",
+  "irregular": {
+   "pp": [
+    "udita"
+   ],
+   "fpp": [],
+   "causative": []
+  }
  },
  {
   "id": "uggaṇhāti",
@@ -9907,7 +10355,16 @@
    13
   ],
   "introduced": 13,
-  "source": "book"
+  "source": "book",
+  "irregular": {
+   "pp": [
+    "uggahita"
+   ],
+   "fpp": [
+    "uggahetabba",
+    "uggaṇhitabba"
+   ]
+  }
  },
  {
   "id": "upalitta",
@@ -9990,6 +10447,9 @@
    ],
    "infinitive": [
     "upasaṅkamituṃ"
+   ],
+   "pp": [
+    "upasaṅkanta"
    ]
   }
  },
@@ -10009,7 +10469,12 @@
    14
   ],
   "introduced": 11,
-  "source": "book"
+  "source": "book",
+  "irregular": {
+   "pp": [
+    "uppanna"
+   ]
+  }
  },
  {
   "id": "uppatati",
@@ -10097,7 +10562,12 @@
    7
   ],
   "introduced": 7,
-  "source": "book"
+  "source": "book",
+  "irregular": {
+   "pp": [
+    "uttiṇṇa"
+   ]
+  }
  },
  {
   "id": "uṭṭhahati",
@@ -10127,6 +10597,9 @@
    ],
    "infinitive": [
     "uṭṭhahituṃ"
+   ],
+   "pp": [
+    "uṭṭhita"
    ]
   }
  },
@@ -10425,7 +10898,12 @@
    19
   ],
   "introduced": 11,
-  "source": "lesson"
+  "source": "lesson",
+  "irregular": {
+   "pp": [
+    "vutta"
+   ]
+  }
  },
  {
   "id": "vāpī",
@@ -10497,7 +10975,12 @@
    25
   ],
   "introduced": 1,
-  "source": "lesson"
+  "source": "lesson",
+  "irregular": {
+   "pp": [
+    "vuttha"
+   ]
+  }
  },
  {
   "id": "vasu",
@@ -10758,7 +11241,14 @@
    32
   ],
   "introduced": 7,
-  "source": "book"
+  "source": "book",
+  "irregular": {
+   "pp": [],
+   "fpp": [
+    "viharitabba",
+    "viharaṇīya"
+   ]
+  }
  },
  {
   "id": "viheṭheti",
@@ -10829,7 +11319,12 @@
    11
   ],
   "introduced": 2,
-  "source": "book"
+  "source": "book",
+  "irregular": {
+   "pp": [
+    "viddha"
+   ]
+  }
  },
  {
   "id": "vijju",
@@ -10862,7 +11357,12 @@
    13
   ],
   "introduced": 13,
-  "source": "book"
+  "source": "book",
+  "irregular": {
+   "pp": [
+    "vikkīta"
+   ]
+  }
  },
  {
   "id": "vindati",
@@ -11000,7 +11500,12 @@
    19
   ],
   "introduced": 8,
-  "source": "book"
+  "source": "book",
+  "irregular": {
+   "pp": [
+    "vivaṭa"
+   ]
+  }
  },
  {
   "id": "viya",
@@ -11058,6 +11563,14 @@
   "irregular": {
    "infinitive": [
     "vyākātuṃ"
+   ],
+   "pp": [
+    "vyākata"
+   ],
+   "fpp": [
+    "vyākātabba",
+    "vyākattabba",
+    "vyākaraṇīya"
    ]
   }
  },

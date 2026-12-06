@@ -129,10 +129,31 @@ for (const b of [...bookVerbs, ...bookWords]) {
 }
 for (const e of lex.values()) e.source = e.lessons.length ? 'lesson' : 'book';
 for (const id of Object.keys(overrides.nounClass || {})) if (!lex.has(id)) fail(`nounClass: ${id} is not in the lexicon`);
+const participles = overrides.participles || {};
+for (const id of Object.keys(participles)) if (lex.get(id)?.pos !== 'verb') fail(`participles: ${id} is not a verb in the lexicon`);
 if (errors.length) { console.error('Lexicon build failed:\n - ' + errors.join('\n - ')); process.exit(1); }
 
+/** The past and future passive participles of a prefixed verb come from its simple verb when the book gives only those:
+ *  āharati (ā + hṛ) ends in harati (hṛ) → āhaṭa from haṭa; vikkiṇāti → vikkīta from kīta. The roots must agree. */
+function inherited(e) {
+  const own = participles[e.id] || {};
+  if (!e.root || !e.root.includes('+')) return own;
+  const lastRoot = e.root.split('+').pop().trim();
+  const base = [...lex.values()]
+    .filter((b) => b.pos === 'verb' && b.id !== e.id && participles[b.id] && e.lemma.endsWith(b.lemma) && b.root === lastRoot)
+    .sort((a, b) => b.lemma.length - a.lemma.length)[0];
+  if (!base) return own;
+  const prefix = e.lemma.slice(0, -base.lemma.length);
+  const out = { ...own };
+  for (const k of ['pp', 'fpp']) if (participles[base.id][k] && !(k in out)) out[k] = participles[base.id][k].map((f) => prefix + f);
+  return out;
+}
+
 for (const e of lex.values()) {
-  if (e.pos === 'verb' && overrides.verbs[e.id]) e.irregular = overrides.verbs[e.id];
+  if (e.pos === 'verb') {
+    const extra = inherited(e);
+    if (overrides.verbs[e.id] || Object.keys(extra).length) e.irregular = { ...(overrides.verbs[e.id] || {}), ...extra };
+  }
   if (overrides.nounClass?.[e.id]) e.decl = overrides.nounClass[e.id];
   if (alsoNeuter.has(e.id)) e.note = 'In other Pāli texts this word can also be neuter.';
   e.lessons.sort((a, b) => a - b);

@@ -2,13 +2,15 @@
 //   • declensions()/decline(): all eight cases × singular/plural for every noun pattern of the Primer (Lessons 1–30),
 //     adjectives in all three genders
 //   • verbForms(): present, future, optative, imperative and past in all six persons (Lessons 12–17),
-//     gerund, infinitive, present participle
+//     gerund, infinitive, the three participles (Lessons 11, 19, 21, 22) and the causative (Lesson 23)
+//   • participleDeclensions(): a participle declined in three genders, like an adjective
 //   • buildIndex()/search(): find a word by lemma, English meaning, OR any inflected form
 import { stripMarks, canonical } from '../keyboard/map.js';
 import { PARADIGMS, classFor } from './paradigms.js';
-import { CONJUGATIONS, TENSES, TENSE_BY_ID, PERSONS, PERSON_NAME, PRONOUN, verbClass } from './conjugations.js';
+import { CONJUGATIONS, TENSES, TENSE_BY_ID, PERSONS, PERSON_NAME, PRONOUN, PARTICIPLES, verbClass } from './conjugations.js';
 
-export { PARADIGMS, classFor, CONJUGATIONS, TENSES, TENSE_BY_ID, PERSONS, PERSON_NAME, PRONOUN, verbClass };
+export { PARADIGMS, classFor, CONJUGATIONS, TENSES, TENSE_BY_ID, PERSONS, PERSON_NAME, PRONOUN, PARTICIPLES, verbClass };
+const PTC_BY_ID = Object.fromEntries(PARTICIPLES.map((p) => [p.id, p]));
 
 export const CASES = [
   { id: 'nom', name: 'Nominative',   abbr: 'Nom.', lesson: 1, job: 'subject — who does it' },
@@ -84,10 +86,11 @@ export function takesAugment(lemma, root) {
  * Every form of a verb, by the book's tables (js/engine/conjugations.js).
  * `irregular` (content/lexicon-overrides.json "verbs") changes what the pattern gives:
  *   pres3pl · gerund · infinitive · participle (null = none) — as before;
+ *   pp · fpp · causative: lists that replace what the pattern gives ([] = none);
  *   tenses: { fut: { base: ['gamiss'] } | { '3sg': [...], … , also?: true }, aor: {…}, pres: {…}, imp: {…}, opt: {…} }
  *     `base` replaces the future base (gam + iss → gamissati); a person list replaces that person's forms,
  *     or with also: true adds to them.
- * Returns { class, finite: { pres|fut|opt|imp|aor: { '3sg': string[], … } }, gerund, infinitive, participle,
+ * Returns { class, finite: { pres|fut|opt|imp|aor: { '3sg': string[], … } }, gerund, infinitive, participle, pp, fpp, causative,
  *           present: { sg, pl } (3rd person, kept for older callers) }.
  */
 export function verbForms(lemma, irregular = {}, { root = null } = {}) {
@@ -108,6 +111,7 @@ export function verbForms(lemma, irregular = {}, { root = null } = {}) {
     }
     finite[t.id] = table;
   }
+  const regular = (key) => (c ? c[key].map((e) => stem + e) : []);
   const participle = irregular.participle === null ? []
     : irregular.participle ? [irregular.participle, irregular.participle.replace(/nta$/, 'māna')]
       : c ? c.participle.map((e) => stem + e) : [];
@@ -118,7 +122,21 @@ export function verbForms(lemma, irregular = {}, { root = null } = {}) {
     gerund: uniq(irregular.gerund ?? (c ? c.gerund.map((e) => stem + e) : [])),
     infinitive: uniq(irregular.infinitive ?? (c ? c.infinitive.map((e) => stem + e) : [])),
     participle: uniq(participle),
+    pp: uniq(irregular.pp ?? regular('pp')),
+    fpp: uniq(irregular.fpp ?? regular('fpp')),
+    causative: uniq(irregular.causative ?? regular('causative')),
   };
+}
+
+/**
+ * A participle declined like an adjective (Lessons 11, 19, 21, 22): masculine and neuter like nara / phala;
+ * feminine in -ntī like nadī (pacantī), otherwise in -ā like vanitā (pacamānā, pacitā, pacitabbā).
+ * Returns [{ gender, classId, lemma }] as declensions() does.
+ */
+export function participleDeclensions(stem) {
+  if (!stem.endsWith('a')) return [];
+  const fem = stem.endsWith('nta') ? { classId: 'ī-f', lemma: `${stem.slice(0, -1)}ī` } : { classId: 'ā-f', lemma: `${stem.slice(0, -1)}ā` };
+  return [{ gender: 'm', classId: 'a-m', lemma: stem }, { gender: 'f', ...fem }, { gender: 'n', classId: 'a-n', lemma: stem }];
 }
 const FUT_TAIL = { '3sg': ['ati'], '2sg': ['asi'], '1sg': ['āmi'], '3pl': ['anti'], '2pl': ['atha'], '1pl': ['āma'] };
 
@@ -126,7 +144,8 @@ const FUT_TAIL = { '3sg': ['ati'], '2sg': ['asi'], '1sg': ['āmi'], '3pl': ['ant
 export const VERB_ROWS = [
   { id: 'gerund', label: 'Gerund', hint: 'having …ed', lesson: 9 },
   { id: 'infinitive', label: 'Infinitive', hint: 'to …', lesson: 10 },
-  { id: 'participle', label: 'Present participle', hint: '… -ing (agrees with its noun)', lesson: 11 },
+  ...PARTICIPLES,
+  { id: 'causative', label: 'Causative', hint: 'makes someone …, has it …ed', lesson: 23 },
 ];
 
 // ───────── searching ─────────
@@ -157,14 +176,37 @@ function inflections(e) {
   }
   if (e.pos === 'verb') {
     const v = verbForms(e.lemma, e.irregular || {}, { root: e.root });
-    const rows = [];
-    for (const t of TENSES) for (const p of PERSONS) for (const f of v.finite[t.id][p]) rows.push({ form: f, kind: 'verb', verbForm: t.id, person: p });
-    v.gerund.forEach((f) => rows.push({ form: f, kind: 'verb', verbForm: 'gerund' }));
-    v.infinitive.forEach((f) => rows.push({ form: f, kind: 'verb', verbForm: 'infinitive' }));
-    v.participle.forEach((f) => rows.push({ form: f, kind: 'verb', verbForm: 'participle' }));
+    const rows = [...verbRows(v), ...participleRows(v)];
+    // The causative is a verb of its own (pacāpeti, -e class): every tense and participle (kārāpita, bhojetabba).
+    for (const caus of v.causative) {
+      const cv = verbForms(caus);
+      for (const r of [...verbRows(cv), ...participleRows(cv)]) rows.push({ ...r, causative: caus });
+    }
     return rows;
   }
   return [{ form: e.lemma, kind: 'other' }];   // indeclinables, and nouns whose class is taught later (Phase 2)
+}
+
+function verbRows(v) {
+  const rows = [];
+  for (const t of TENSES) for (const p of PERSONS) for (const f of v.finite[t.id][p]) rows.push({ form: f, kind: 'verb', verbForm: t.id, person: p });
+  for (const k of ['gerund', 'infinitive', ...PARTICIPLES.map((p) => p.id)]) v[k].forEach((f) => rows.push({ form: f, kind: 'verb', verbForm: k }));
+  return rows;
+}
+
+/** Participles, declined: gatassa → genitive singular masculine of gata, the past participle of gacchati. */
+function participleRows(v) {
+  const rows = [];
+  for (const ptc of PARTICIPLES) for (const stem of v[ptc.id]) {
+    for (const d of participleDeclensions(stem)) {
+      const t = decline(d.lemma, d.classId);
+      for (const c of caseOrder) for (const n of ['sg', 'pl']) for (const f of t[c][n]) {
+        if (f.form === stem) continue;                  // the base form itself is its own row ("Past participle")
+        rows.push({ form: f.form, kind: 'participle', ptc: ptc.id, stem, case: c, number: n, gender: d.gender, classId: d.classId, archaic: f.archaic });
+      }
+    }
+  }
+  return rows;
 }
 
 export function buildIndex(lexicon) {
@@ -216,7 +258,7 @@ export function search(index, rawQuery, { pos = 'all', lesson = 'all', kase = nu
   const found = new Map();
   const add = (id, match, rank) => {
     const cur = found.get(id) || { entry: index.byId.get(id), matches: [], rank: 99 };
-    const same = (a, b) => a.via === b.via && ['form', 'case', 'number', 'gender', 'verbForm', 'person'].every((k) => a.row?.[k] === b.row?.[k]);
+    const same = (a, b) => a.via === b.via && ['form', 'case', 'number', 'gender', 'verbForm', 'person', 'ptc', 'stem', 'causative'].every((k) => a.row?.[k] === b.row?.[k]);
     if (match && !cur.matches.some((m) => same(m, match))) cur.matches.push(match);
     cur.rank = Math.min(cur.rank, rank);
     found.set(id, cur);
@@ -257,13 +299,54 @@ export function search(index, rawQuery, { pos = 'all', lesson = 'all', kase = nu
   return results.map((r) => ({ ...r, focus: { case: focusCase, number: qNumber } }));
 }
 
-/** Plain-language description of one analysis: “Locative singular”. */
+const or = (words) => (words.length < 2 ? words.join('') : `${words.slice(0, -1).join(', ')} or ${words.at(-1)}`);
+
+/**
+ * The readings of one searched form, merged so they read as a sentence: the four readings of gatassa
+ * (dative / genitive × masculine / neuter) become “Dative or genitive singular masculine or neuter of gata, the past participle”.
+ * Rows that are not declined forms are described one by one.
+ */
+export function describeAll(rows) {
+  const out = [];
+  const groups = new Map();
+  for (const r of rows) {
+    const declined = r.kind === 'participle' || (r.kind === 'noun' && r.showGender);
+    if (!declined) { out.push(describe(r)); continue; }
+    const key = [r.kind, r.ptc, r.stem, r.causative, r.number].join('|');
+    if (!groups.has(key)) { groups.set(key, { row: r, byCase: new Map() }); out.push(key); }
+    const g = groups.get(key).byCase;
+    if (!g.has(r.case)) g.set(r.case, new Set());
+    g.get(r.case).add(r.gender);
+  }
+  return [...new Set(out.flatMap((item) => {
+    const g = groups.get(item);
+    if (!g) return [item];
+    // cases that share the same genders go together: "Nominative or accusative plural neuter"
+    const bySet = new Map();
+    for (const [c, genders] of g.byCase) {
+      const gs = ['m', 'f', 'n'].filter((x) => genders.has(x)).join(',');
+      if (!bySet.has(gs)) bySet.set(gs, []);
+      bySet.get(gs).push(c);
+    }
+    return [...bySet].map(([gs, cases]) => {
+      const caseText = or(caseOrder.filter((c) => cases.includes(c)).map((c, i) => (i ? CASE_BY_ID[c].name.toLowerCase() : CASE_BY_ID[c].name)));
+      const text = `${caseText} ${NUMBER_NAME[g.row.number]} ${or(gs.split(',').map((x) => GENDER_NAME[x]))}`;
+      if (g.row.kind !== 'participle') return text;
+      return `${text} of ${g.row.stem}, the ${PTC_BY_ID[g.row.ptc].name}${g.row.causative ? ` of ${g.row.causative}, the causative` : ''}`;
+    });
+  }))];
+}
+
+/** Plain-language description of one analysis: “Locative singular”; for a participle or a causative form, what
+ *  it is built on: “Genitive singular masculine of gata, the past participle” (the screen adds “of gacchati”). */
 export function describe(row) {
   if (!row) return '';
   if (row.kind === 'noun') return `${CASE_BY_ID[row.case].name} ${NUMBER_NAME[row.number]}${row.showGender ? ` ${GENDER_NAME[row.gender]}` : ''}`;
+  const caus = row.causative ? ` of ${row.causative}, the causative` : '';
+  if (row.kind === 'participle') return `${CASE_BY_ID[row.case].name} ${NUMBER_NAME[row.number]} ${GENDER_NAME[row.gender]} of ${row.stem}, the ${PTC_BY_ID[row.ptc].name}${caus}`;
   if (row.kind === 'verb') {
-    if (TENSE_BY_ID[row.verbForm]) return `${TENSE_BY_ID[row.verbForm].name}, ${PERSON_NAME[row.person]}`;
-    return VERB_ROWS.find((v) => v.id === row.verbForm)?.label || '';
+    const what = TENSE_BY_ID[row.verbForm] ? `${TENSE_BY_ID[row.verbForm].name}, ${PERSON_NAME[row.person]}` : VERB_ROWS.find((v) => v.id === row.verbForm)?.label || '';
+    return what + caus;
   }
   return '';
 }

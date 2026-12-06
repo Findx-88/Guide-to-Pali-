@@ -1,4 +1,5 @@
-// Verb conjugations, copied from the tables of Lily de Silva's Pāli Primer (Lessons 12–17).
+// Verb conjugations, copied from the tables of Lily de Silva's Pāli Primer (Lessons 12–17), with the regular endings of the
+// participles (Lessons 11, 19, 21, 22) and the causative (Lesson 23).
 // A verb's class comes from its present-tense ending; `cut` is removed from the dictionary form and the endings
 // are added to what is left: pacati → pac + issati. Persons run in the book's order: 3rd, 2nd, 1st.
 // Checked against the book in tests/verbs.test.mjs.
@@ -19,6 +20,13 @@ export const TENSES = [
 ];
 export const TENSE_BY_ID = Object.fromEntries(TENSES.map((t) => [t.id, t]));
 
+// The participles (Lessons 11, 19, 21, 22): each is declined like an adjective in three genders.
+export const PARTICIPLES = [
+  { id: 'participle', name: 'present participle', label: 'Present participle', hint: '… -ing (agrees with its noun)', lesson: 11 },
+  { id: 'pp', name: 'past participle', label: 'Past participle', hint: '…ed, has …ed', lesson: 19 },
+  { id: 'fpp', name: 'future passive participle', label: 'Future passive participle', hint: 'to be …ed, should be …ed', lesson: 22 },
+];
+
 const P = (a) => Object.fromEntries(PERSONS.map((p, i) => [p, a[i]]));
 
 // The optative and the 1st / 2nd person future endings are the same for every class (Lessons 14–15).
@@ -36,6 +44,7 @@ export const CONJUGATIONS = {
     imp: P([['atu'], ['a', 'āhi'], ['āmi'], ['antu'], ['atha'], ['āma']]),
     aor: AOR_A,
     gerund: ['itvā'], infinitive: ['ituṃ'], participle: ['anta', 'amāna'],
+    pp: ['ita'], fpp: ['itabba', 'anīya'], causative: ['āpeti'],                            // pacita, pacitabba / pacanīya, pacāpeti
   },
   // coreti / corayati (Lesson 13): two bases, core- and coraya-
   e: {
@@ -47,6 +56,7 @@ export const CONJUGATIONS = {
     // Lesson 17 prints the 2nd plural "corayitha"; its own examples use pūjayittha, so -ayittha is used.
     aor: P([['esi', 'ayi'], ['esi'], ['esiṃ', 'ayiṃ'], ['esuṃ', 'ayiṃsu'], ['ayittha'], ['ayimha']]),
     gerund: ['etvā'], infinitive: ['etuṃ'], participle: ['enta', 'ayamāna'],                  // "retaining the -e" (Lesson 13)
+    pp: ['ita'], fpp: ['etabba', 'anīya'], causative: ['āpeti'],                            // desita, kathetabba / pūjanīya, corāpeti
   },
   // kiṇāti (Lesson 13): the 3rd plural shortens the ā (kiṇanti)
   ā: {
@@ -56,6 +66,8 @@ export const CONJUGATIONS = {
     imp: P([['ātu'], ['āhi'], ['āmi'], ['antu'], ['ātha'], ['āma']]),
     aor: AOR_A,                                                                                // "conjugated in the past tense as above"
     gerund: ['itvā'], infinitive: ['ituṃ'], participle: ['anta', 'amāna'],
+    // The past participles of -nā verbs are all irregular (kīta, ñāta, suta …): they come from the overrides.
+    pp: [], fpp: ['itabba'], causative: ['āpeti'],                                          // vikkiṇitabba, kiṇāpeti
   },
   // karoti (Lesson 13)
   o: {
@@ -65,6 +77,7 @@ export const CONJUGATIONS = {
     imp: P([['otu'], ['ohi'], ['omi'], ['ontu'], ['otha'], ['oma']]),
     aor: AOR_A,
     gerund: ['itvā'], infinitive: ['ituṃ'], participle: ['onta'],                              // karonta (karonte in Lesson 13)
+    pp: [], fpp: [], causative: [],                                                          // kata, kātabba, kāreti: overrides
   },
 };
 
