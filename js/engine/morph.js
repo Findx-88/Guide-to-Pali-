@@ -9,6 +9,7 @@
 import { stripMarks, canonical } from '../keyboard/map.js';
 import { PARADIGMS, classFor } from './paradigms.js';
 import { PRONOUNS } from './pronouns.js';
+import { englishBases, meaningWords } from './english.js';
 import { CONJUGATIONS, TENSES, TENSE_BY_ID, PERSONS, PERSON_NAME, PRONOUN, PARTICIPLES, verbClass } from './conjugations.js';
 
 export { PRONOUNS, PARADIGMS, classFor, CONJUGATIONS, TENSES, TENSE_BY_ID, PERSONS, PERSON_NAME, PRONOUN, PARTICIPLES, verbClass };
@@ -245,20 +246,62 @@ const CASE_WORDS = {
   genitive: 'gen', gen: 'gen', locative: 'loc', loc: 'loc',
 };
 const NUMBER_WORDS = { singular: 'sg', sg: 'sg', plural: 'pl', pl: 'pl' };
+const TENSE_WORDS = { present: 'pres', pres: 'pres', future: 'fut', fut: 'fut', optative: 'opt', opt: 'opt', imperative: 'imp', imp: 'imp',
+  past: 'aor', aorist: 'aor', aor: 'aor' };
+const PERSON_WORDS = { '1st': '1', first: '1', '2nd': '2', second: '2', '3rd': '3', third: '3' };
+const GENDER_WORDS = { masculine: 'm', masc: 'm', feminine: 'f', fem: 'f', neuter: 'n', neut: 'n' };
+const FORM_WORDS = { gerund: 'gerund', infinitive: 'infinitive', inf: 'infinitive', causative: 'causative' };
 
-/** Pull grammar words ("locative", "pl") out of a query: "nara locative" → { text: 'nara', case: 'loc' }. */
+/**
+ * Pull grammar words out of a query: "nara locative" → { text: 'nara', case: 'loc' };
+ * "gacchati future 3rd plural" → { text: 'gacchati', tense: 'fut', person: '3', number: 'pl' };
+ * "past participle", "present participle", "future passive participle" (or "fpp") name a participle; "participle" alone, any.
+ * A lone word is never read as grammar ("past" is searched as English).
+ */
 export function parseQuery(q) {
   const words = canonical(q).trim().split(/\s+/).filter(Boolean);
-  let kase = null, number = null;
+  const out = { text: '', case: null, number: null, tense: null, person: null, gender: null, ptc: null, verbForm: null, causative: false };
+  if (words.length < 2) return { ...out, text: words.join(' ') };
+  const lw = words.map((w) => w.toLowerCase().replace(/[.,]$/, ''));
   const rest = [];
-  for (const w of words) {
-    const lw = w.toLowerCase().replace(/[.,]$/, '');
-    if (CASE_WORDS[lw] && words.length > 1) kase = CASE_WORDS[lw];
-    else if (NUMBER_WORDS[lw] && words.length > 1) number = NUMBER_WORDS[lw];
-    else rest.push(w);
+  for (let i = 0; i < lw.length; i++) {
+    const w = lw[i], next = lw[i + 1], next2 = lw[i + 2];
+    if (w === 'fpp') out.ptc = 'fpp';
+    else if (w === 'participle') out.ptc ??= 'any';
+    else if (w === 'past' && next === 'participle') { out.ptc = 'pp'; i++; }
+    else if (w === 'present' && next === 'participle') { out.ptc = 'participle'; i++; }
+    else if (w === 'future' && next === 'passive' && next2 === 'participle') { out.ptc = 'fpp'; i += 2; }
+    else if (CASE_WORDS[w]) out.case = CASE_WORDS[w];
+    else if (NUMBER_WORDS[w]) out.number = NUMBER_WORDS[w];
+    else if (TENSE_WORDS[w]) out.tense = TENSE_WORDS[w];
+    else if (PERSON_WORDS[w]) { out.person = PERSON_WORDS[w]; if (next === 'person') i++; }
+    else if (GENDER_WORDS[w]) out.gender = GENDER_WORDS[w];
+    else if (FORM_WORDS[w] === 'causative') out.causative = true;
+    else if (FORM_WORDS[w]) out.verbForm = FORM_WORDS[w];
+    else rest.push(words[i]);
   }
-  return { text: rest.join(' '), case: kase, number };
+  if (!rest.length) return { ...out, text: words.join(' '), case: null, number: null, tense: null, person: null, gender: null, ptc: null, verbForm: null, causative: false };
+  return { ...out, text: rest.join(' ') };
 }
+
+const PTC_IDS = new Set(PARTICIPLES.map((p) => p.id));
+/** Does an analysis row fit the grammar words of a query? Only the words given are checked. */
+export function rowFits(row, f) {
+  if (!row || row.kind === 'variant' || row.kind === 'other') return false;
+  if (f.case && row.case !== f.case) return false;
+  if (f.number && (row.number || row.person?.slice(1)) !== f.number) return false;
+  if (f.tense && row.verbForm !== f.tense) return false;
+  if (f.person && row.person?.[0] !== f.person) return false;
+  if (f.gender && row.gender && row.gender !== f.gender) return false;
+  if (f.gender && row.kind === 'verb') return false;
+  if (f.ptc === 'any' && !(row.kind === 'participle' || PTC_IDS.has(row.verbForm))) return false;
+  if (f.ptc && f.ptc !== 'any' && row.ptc !== f.ptc && row.verbForm !== f.ptc) return false;
+  if (f.verbForm && row.verbForm !== f.verbForm) return false;
+  if (f.causative && !row.causative) return false;
+  if (!f.causative && row.causative && (f.tense || f.verbForm || f.ptc)) return false;   // "gacchati future" means gacchati itself
+  return true;
+}
+const hasGrammar = (f) => Boolean(f.case || f.number || f.tense || f.person || f.gender || f.ptc || f.verbForm || f.causative);
 
 /**
  * Returns [{ entry, matches: [{row, via}], rank }] sorted best first.
@@ -267,7 +310,8 @@ export function parseQuery(q) {
  *        'meaning' — the query is found in the English meaning
  */
 export function search(index, rawQuery, { pos = 'all', lesson = 'all', kase = null } = {}) {
-  const { text, case: qCase, number: qNumber } = parseQuery(rawQuery);
+  const parsed = parseQuery(rawQuery);
+  const { text, case: qCase, number: qNumber } = parsed;
   const q = stripMarks(text);
   const focusCase = kase || qCase;
   const found = new Map();
@@ -279,6 +323,7 @@ export function search(index, rawQuery, { pos = 'all', lesson = 'all', kase = nu
     found.set(id, cur);
   };
 
+  const english = /^[a-z]+$/.test(q) && q.length > 2 ? englishBases(q) : new Set();   // went → go, cooked → cook
   if (q) {
     // Exact-diacritic matches win ("narā" = a form); if the learner typed no marks, fall back to loose matching.
     const qExact = canonical(text).toLowerCase();
@@ -297,6 +342,12 @@ export function search(index, rawQuery, { pos = 'all', lesson = 'all', kase = nu
       if (spellings.includes(q)) add(e.id, { via: 'lemma' }, 1);
       else if (spellings.some((s) => s.startsWith(q))) add(e.id, { via: 'lemma' }, 2);
       else if (e.meaning.some((m) => new RegExp(`(^|[^a-z])${q.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}`).test(m.toLowerCase()))) add(e.id, { via: 'meaning' }, 3);
+      else if (english.size) {
+        for (const w of e.meaning.flatMap(meaningWords)) {
+          const base = [...englishBases(w)].find((b) => english.has(b));
+          if (base) { add(e.id, { via: 'english', word: w, base }, 3); break; }
+        }
+      }
       else if (lem.includes(q) && q.length > 2) add(e.id, { via: 'lemma' }, 4);
     }
   } else if (focusCase) {
@@ -309,9 +360,39 @@ export function search(index, rawQuery, { pos = 'all', lesson = 'all', kase = nu
   if (pos !== 'all') results = results.filter((r) => r.entry.pos === pos);
   if (lesson === 'book') results = results.filter((r) => !r.entry.lessons.length);
   else if (lesson !== 'all') results = results.filter((r) => r.entry.lessons.includes(Number(lesson)));
-  if (qCase && q) results = results.filter((r) => declinable(r.entry) || r.matches.some((m) => m.via === 'form'));
+  if (q && hasGrammar(parsed)) results = results.flatMap((r) => narrow(index, r, parsed));
   results.sort((a, b) => a.rank - b.rank || a.entry.lemma.localeCompare(b.entry.lemma, 'pi'));
-  return results.map((r) => ({ ...r, focus: { case: focusCase, number: qNumber } }));
+  const focus = { case: focusCase, number: qNumber, tense: parsed.tense, person: parsed.person, gender: parsed.gender, ptc: parsed.ptc, verbForm: parsed.verbForm, causative: parsed.causative };
+  return results.map((r) => ({ ...r, focus }));
+}
+
+/**
+ * Apply the grammar words of a query to one result. "gata genitive": the participle gata becomes its genitive forms;
+ * "gacchati future 3rd plural": the dictionary word becomes the one form asked for (gamissanti). A word with no form
+ * that fits ("nara future") is dropped. [] = drop, [r] = keep.
+ */
+function narrow(index, r, f) {
+  const rows = index.rowsById.get(r.entry.id) || [];
+  if (!rows.some((row) => rowFits(row, f))) return [];
+  const formHits = r.matches.filter((m) => m.via === 'form');
+  const others = r.matches.filter((m) => m.via !== 'form');
+  // a participle searched by its base form (gata) stands for all its declined forms
+  const expanded = formHits.flatMap((m) => (PTC_IDS.has(m.row.verbForm) && (f.case || f.gender || f.number)
+    ? rows.filter((x) => x.kind === 'participle' && x.stem === m.row.form && (x.causative || null) === (m.row.causative || null)).map((row) => ({ row, via: 'form' }))
+    : [m]));
+  let fitting = expanded.filter((m) => rowFits(m.row, f));
+  if (formHits.length && !fitting.length && !others.length) return [];
+  // the dictionary word plus grammar words: show the forms asked for when they are few (a whole table is shown below anyway)
+  const narrowEnough = f.tense || f.person || f.ptc || f.verbForm || f.causative || f.gender;
+  if (!formHits.length && narrowEnough && r.rank <= 1) {
+    const declinedAsked = f.case || f.gender || f.number;
+    const derived = rows.filter((row) => rowFits(row, f)
+      && (!f.ptc || declinedAsked || row.kind === 'verb')                                     // "pacati past participle": pacita, pakka
+      && (!f.causative || f.tense || f.person || f.verbForm || f.ptc || (row.form === row.causative && row.verbForm === 'pres')));  // pāceti, pacāpeti
+    const distinct = new Set(derived.map((row) => row.form));
+    if (distinct.size <= 4) fitting = derived.map((row) => ({ row, via: 'form', derived: true }));
+  }
+  return [{ ...r, matches: [...fitting, ...others] }];
 }
 
 const or = (words) => (words.length < 2 ? words.join('') : `${words.slice(0, -1).join(', ')} or ${words.at(-1)}`);
@@ -353,6 +434,29 @@ export function describeAll(rows) {
   }))];
 }
 
+/**
+ * The lesson of the Primer that teaches a form: the later of the lesson of its case and of its pattern
+ * (narānaṃ: Lesson 6, the genitive; aggīnaṃ: Lesson 25, the -i nouns), or of its tense / participle / causative.
+ */
+export function lessonOf(row) {
+  if (!row) return null;
+  const caseLesson = row.case ? CASE_BY_ID[row.case].lesson : 0;
+  const caus = row.causative ? 23 : 0;
+  if (row.kind === 'noun') {
+    const pron = row.classId?.startsWith('pron:') ? PRONOUNS[row.classId.split(':')[1]]?.lesson : null;
+    return Math.max(caseLesson, pron ?? PARADIGMS[row.classId]?.lesson ?? 0);
+  }
+  if (row.kind === 'participle') {
+    const ptc = row.ptc === 'participle' && row.gender === 'f' ? 21 : PTC_BY_ID[row.ptc].lesson;   // the feminine: Lesson 21
+    return Math.max(caseLesson, ptc, caus);
+  }
+  if (row.kind === 'verb') {
+    const l = TENSE_BY_ID[row.verbForm]?.lesson ?? VERB_ROWS.find((v) => v.id === row.verbForm)?.lesson ?? 0;
+    return Math.max(l, caus);
+  }
+  return null;
+}
+
 /** Plain-language description of one analysis: “Locative singular”; for a participle or a causative form, what
  *  it is built on: “Genitive singular masculine of gata, the past participle” (the screen adds “of gacchati”). */
 export function describe(row) {
@@ -360,6 +464,7 @@ export function describe(row) {
   if (row.kind === 'noun') return `${CASE_BY_ID[row.case].name} ${NUMBER_NAME[row.number]}${row.showGender ? ` ${GENDER_NAME[row.gender]}` : ''}`;
   const caus = row.causative ? ` of ${row.causative}, the causative` : '';
   if (row.kind === 'participle') return `${CASE_BY_ID[row.case].name} ${NUMBER_NAME[row.number]} ${GENDER_NAME[row.gender]} of ${row.stem}, the ${PTC_BY_ID[row.ptc].name}${caus}`;
+  if (row.kind === 'verb' && row.causative && row.form === row.causative && row.verbForm === 'pres') return 'Causative';   // bhojāpeti
   if (row.kind === 'verb') {
     const what = TENSE_BY_ID[row.verbForm] ? `${TENSE_BY_ID[row.verbForm].name}, ${PERSON_NAME[row.person]}` : VERB_ROWS.find((v) => v.id === row.verbForm)?.label || '';
     return what + caus;

@@ -6,7 +6,7 @@ import { icon } from '../ui/icons.js';
 import { speakBtn } from '../ui/blocks.js';
 import { attachPali } from '../keyboard/pali-input.js';
 import { stripMarks, canonical } from '../keyboard/map.js';
-import { PRONOUNS, CASES, CASE_BY_ID, NUMBER_NAME, GENDER_NAME, VERB_ROWS, TENSES, PERSONS, PRONOUN, CONJUGATIONS, PARADIGMS, decline, declensions, verbForms, buildIndex, search, describeAll, declinable, participleDeclensions } from '../engine/morph.js';
+import { PRONOUNS, CASES, CASE_BY_ID, NUMBER_NAME, GENDER_NAME, VERB_ROWS, TENSES, PERSONS, PRONOUN, CONJUGATIONS, PARADIGMS, decline, declensions, verbForms, buildIndex, search, describeAll, declinable, participleDeclensions, lessonOf, TENSE_BY_ID } from '../engine/morph.js';
 
 const POS_LABEL = { noun: 'noun', verb: 'verb', adj: 'adjective', other: 'word' };
 const GENDER_LABEL = { m: 'masculine', f: 'feminine', n: 'neuter' };
@@ -92,6 +92,8 @@ export default async function vocab({ q = '' } = {}) {
       h('span.vmeaning', {}, e.meaning.join(', ')), icon('chevron', 18, 'vchev'));
     el.append(head);
     if (formHits.length) el.append(matchBanner(e, formHits));
+    const eng = r.matches.find((m) => m.via === 'english');
+    if (eng && !formHits.length) el.append(h('p.vmatch-english.small.muted', {}, icon('sparkle', 14), ` “${state.text.trim()}” is a form of “${eng.base}”, found in the meaning “${eng.word}”.`));
     if (r.focus.case && declinable(e)) el.append(focusLine(e, r.focus));
     if (open) el.append(detail(r));
     if (animateIn) animate(el, [{ opacity: 0, transform: 'translateY(10px)' }, { opacity: 1, transform: 'none' }], { duration: 300 });
@@ -118,8 +120,16 @@ export default async function vocab({ q = '' } = {}) {
   function matchBanner(e, hits) {
     const byForm = new Map();
     for (const m of hits) { if (!byForm.has(m.row.form)) byForm.set(m.row.form, []); byForm.get(m.row.form).push(m.row); }
-    return h('div.vmatch', {}, [...byForm].map(([form, rows]) => [form, describeAll(rows)]).map(([form, names]) => h('p', {}, icon('sparkle', 16), h('span.pali.big', {}, form), ' is the ', h('strong', {}, names.join(' · ')), ' of ', h('strong.pali', {}, e.lemma), ' — “', e.meaning[0], '”',
-      names.length > 1 ? h('small.muted', {}, ' (several readings are possible; context decides)') : null)));
+    return h('div.vmatch', {}, [...byForm].map(([form, rows]) => [form, describeAll(rows), rows]).map(([form, names, rows]) => h('p', {}, icon('sparkle', 16), h('span.pali.big', {}, form), ' is the ', h('strong', {}, names.join(' · ')), ' of ', h('strong.pali', {}, e.lemma), ' — “', e.meaning[0], '”',
+      names.length > 1 ? h('small.muted', {}, ' (several readings are possible; context decides)') : null, ' ', ...formLessonTags(rows))));
+  }
+
+  /** "taught in Lesson XIV": one tag per lesson that explains this form (dashed when the lesson is not in the app yet). */
+  function formLessonTags(rows) {
+    const ns = [...new Set(rows.map(lessonOf).filter(Boolean))].sort((a, b) => a - b);
+    return ns.map((n) => (lessonInfo(n)
+      ? h('a.vtag.lesson', { href: `#/lesson/${lessonInfo(n).id}`, title: `Taught in Lesson ${roman[n]}` }, `L${n}`)
+      : h('span.vtag.lesson.soon', { title: `Taught in Lesson ${roman[n]} of the Primer, coming soon` }, `L${n} · soon`)));
   }
 
   /** The word's tables (one per gender for adjectives), each with the forms the search matched. */
@@ -154,7 +164,9 @@ export default async function vocab({ q = '' } = {}) {
   }
 
   function nounTable(e, r, tables = tablesOf(r), { lemma = null, note = null } = {}) {
-    let shown = Math.max(0, tables.findIndex((x) => x.hit));          // open the table of the form that was searched
+    let shown = tables.findIndex((x) => x.hit);                         // open the table of the form that was searched,
+    if (shown < 0) shown = tables.findIndex((x) => x.gender === r.focus.gender);   // or the gender asked for ("sabba feminine")
+    shown = Math.max(0, shown);
     const holder = h('div');
     const one = (x) => {
       const pron = PRONOUNS[e.lemma] && x.classId.startsWith('pron:') ? PRONOUNS[e.lemma] : null;
@@ -197,14 +209,16 @@ export default async function vocab({ q = '' } = {}) {
       ? forms.map((f, i) => h('span', { class: 'form' + (isHit(verbForm, person, f) ? ' hit' : '') }, f, i < forms.length - 1 ? ' / ' : ''))
       : h('span.muted', {}, '—'));
     const tenses = TENSES.filter((t) => PERSONS.some((p) => v.finite[t.id][p].length));
-    let shown = Math.max(0, tenses.findIndex((t) => hits.some((m) => m.row.verbForm === t.id)));
+    let shown = tenses.findIndex((t) => hits.some((m) => m.row.verbForm === t.id));
+    if (shown < 0 && (!r.focus.causative || causative)) shown = tenses.findIndex((t) => t.id === r.focus.tense);   // "gacchati future"
+    shown = Math.max(0, shown);
     const holder = h('div');
     const grid = (t) => {
       const person = (n) => (num) => `${n}${num === 'sg' ? 'sg' : 'pl'}`;
       return h('div.tbl-wrap', {}, h('table.tbl.forms', {},
         h('caption', {}, `${causative || e.lemma} — ${t.name} (${t.hint}) · Lesson ${roman[t.lesson] || t.lesson}`),
         h('thead', {}, h('tr', {}, h('th', {}, 'Person'), h('th', {}, 'Singular'), h('th', {}, 'Plural'))),
-        h('tbody', {}, ['3', '2', '1'].map((n) => h('tr', {},
+        h('tbody', {}, ['3', '2', '1'].map((n) => h('tr', { class: r.focus.person === n ? 'focus-row' : '' },
           h('td', {}, h('strong', {}, `${n === '3' ? '3rd' : n === '2' ? '2nd' : '1st'} person`), h('small', {}, `${PRONOUN[person(n)('sg')]} / ${PRONOUN[person(n)('pl')]}`)),
           ...['sg', 'pl'].map((num) => h('td', {}, formList(v.finite[t.id][person(n)(num)], t.id, person(n)(num)))))))));
     };
@@ -213,6 +227,7 @@ export default async function vocab({ q = '' } = {}) {
     if (tenses.length) {
       const tabs = h('div.fchips.vtense', { role: 'tablist', 'aria-label': 'Tense' }, tenses.map((t, i) => h('button.fchip', {
         type: 'button', role: 'tab', 'aria-selected': String(i === shown), 'aria-pressed': String(i === shown),
+        class: lessonInfo(t.lesson) ? '' : 'soon', title: lessonInfo(t.lesson) ? `Lesson ${roman[t.lesson]}` : `Lesson ${roman[t.lesson]} of the Primer, coming soon`,
         onclick: () => { shown = i; [...tabs.children].forEach((c, j) => { c.setAttribute('aria-pressed', String(j === i)); c.setAttribute('aria-selected', String(j === i)); }); paint(); },
       }, t.name)));
       wrap.append(tabs, holder);
@@ -239,7 +254,8 @@ export default async function vocab({ q = '' } = {}) {
         ? () => h('div', {}, h('p.small.muted', {}, h('strong.pali', {}, f), ` — the causative of ${e.lemma} (“${e.meaning[0]}”): to have it done, or make someone do it (Lesson ${roman[23]}). Conjugated like coreti.`), verbTable(e, r, { causative: f }))
         : () => nounTable(e, r, ptcTables(kind, f), { lemma: f, note: `A participle takes the gender, number and case of the noun it describes (Lesson ${roman[VERB_ROWS.find((x) => x.id === kind).lesson]}).` });
       b.addEventListener('click', () => open(`${kind}:${f}`, b, build));
-      if (hit && !opened.auto) { opened.auto = () => open(`${kind}:${f}`, b, build); }
+      const asked = !causative && (kind === 'causative' ? r.focus.causative : r.focus.ptc === kind || (r.focus.ptc === 'any' && kind === 'pp'));
+      if ((hit || asked) && !(opened.auto && opened.autoHit)) { opened.auto = () => open(`${kind}:${f}`, b, build); opened.autoHit = hit; }
       return [i ? ' / ' : '', b];
     }).flat() : h('span.muted', {}, '—'));
     const rows = VERB_ROWS.filter((vr) => !causative || vr.id !== 'causative');
