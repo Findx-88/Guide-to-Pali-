@@ -38,14 +38,17 @@ function bookLesson(text, number) {
   const body = lines.slice(start + 1, stop).map((l) => l.trim()).filter((l) => l && !noise(l));
 
   const explanation = [], toEnglish = [], toPali = [];
-  let mode = 'text';
+  let mode = 'text', aside = false;
   for (const l of body) {
-    if (/Translate into English/i.test(l)) { mode = 'en'; continue; }
-    if (/Translate into P[āa]li/i.test(l)) { mode = 'pali'; continue; }
+    if (/Translate into English/i.test(l)) { mode = 'en'; aside = false; continue; }
+    if (/Translate into P[āa]li/i.test(l)) { mode = 'pali'; aside = false; continue; }
     if (mode === 'text') { explanation.push(l); continue; }
     const list = mode === 'en' ? toEnglish : toPali;
     const item = l.match(/^(\d+)\.\s*(.*)$/);
-    if (item && Number(item[1]) === list.length + 1) list.push(item[2]);
+    if (item && Number(item[1]) === list.length + 1) { list.push(item[2]); aside = false; }
+    // A numbered line out of sequence is a section of the book's explanation printed in the middle of the exercise
+    // (Lesson 13's "7. The two verbs bhavati / hoti …"): it is explanation until the exercise's next item number.
+    else if (item || aside) { explanation.push(l); aside = true; }
     else if (list.length) list[list.length - 1] += ` ${l}`;       // a sentence wrapped onto the next line
   }
   const tidy = (s) => s.replace(/\s+/g, ' ').replace(/\s+([.,?!])/g, '$1').trim();

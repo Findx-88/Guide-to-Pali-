@@ -1,0 +1,249 @@
+{
+  "id": "l13",
+  "number": 13,
+  "chapter": 3,
+  "title": "Conjugation of Verbs — II",
+  "subtitle": "Bases in -e / -aya (coreti), -nā (kiṇāti) · atthi, hoti, karoti",
+  "tags": ["Conjugation", "Present tense", "Special verbs"],
+  "minutes": 25,
+  "published": false,
+  "revision": {
+    "title": "Quick Revision — Lesson XII",
+    "summaryHtml": "The present tense has six endings: <em>pac<strong>ati</strong>, pac<strong>asi</strong>, pac<strong>āmi</strong></em> (he, you, I) and <em>pac<strong>anti</strong>, pac<strong>atha</strong>, pac<strong>āma</strong></em> (they, you all, we). The ending says who acts, so the pronoun can be left out.",
+    "connectionHtml": "<strong>Connection:</strong> Not every verb ends in <em>-ati</em>. Verbs in <em>-eti</em> (coreti) and <em>-āti</em> (kiṇāti) take the same six endings on a different base. And three everyday verbs — <em>atthi</em> “is”, <em>hoti</em> “is, becomes”, <em>karoti</em> “does” — need learning on their own.",
+    "questions": [
+      { "q": "“We cook” in Pāli?", "a": "<strong>(Mayaṃ) pacāma</strong>" },
+      { "q": "Which ending goes with <em>tumhe</em>?", "a": "<strong>-atha</strong>: tumhe gacchatha." },
+      { "q": "What does <em>gacchāmi</em> mean on its own?", "a": "<strong>I go</strong>: the ending <em>-āmi</em> already says “I”." }
+    ]
+  },
+  "teach": [
+    {
+      "id": "bases",
+      "title": "Bases in -e and -nā",
+      "blocks": [
+        { "type": "heading", "level": 2, "eyebrow": "Grammar — Part A", "html": "Verbs in <em>-eti</em>" },
+        { "type": "prose", "html": "The part of a verb before its ending is its <strong>base</strong>. In <em>pacati</em> the base is <em>paca-</em>. Many verbs have a base in <strong>-e</strong>: <em>core-ti</em> “steals”, <em>dese-ti</em> “preaches”. They can also take a second base in <strong>-aya</strong>: <em>coraya-ti</em>. Both are correct." },
+        { "type": "rule", "title": "Two bases, the same endings", "formulas": [
+          "core + <em>ti, si, mi</em> = coreti, coresi, coremi <span style='opacity:.4'>|</span> core + <em>nti, tha, ma</em> = corenti, coretha, corema",
+          "coraya + <em>ti</em> = corayati … like pacati: corayāmi, corayanti"
+        ] },
+        { "type": "conjugation", "word": "coreti", "tense": "pres" },
+        { "type": "callout", "html": "The <strong>gerund</strong> and <strong>infinitive</strong> keep the <em>-e</em>: <em>desetvā</em> “having preached”, <em>desetuṃ</em> “to preach”; <em>cintetvā, cintetuṃ</em>; <em>pūjetvā, pūjetuṃ</em>." },
+        { "type": "table", "caption": "Some verbs in -eti", "head": ["Verb", "Meaning", "Gerund", "Infinitive"], "rows": [
+          ["<span class=\"pali\">deseti</span>", "preaches", "<span class=\"pali\">desetvā</span>", "<span class=\"pali\">desetuṃ</span>"],
+          ["<span class=\"pali\">cinteti</span>", "thinks", "<span class=\"pali\">cintetvā</span>", "<span class=\"pali\">cintetuṃ</span>"],
+          ["<span class=\"pali\">pūjeti</span>", "honours, offers", "<span class=\"pali\">pūjetvā</span>", "<span class=\"pali\">pūjetuṃ</span>"],
+          ["<span class=\"pali\">ropeti</span>", "plants", "<span class=\"pali\">ropetvā</span>", "<span class=\"pali\">ropetuṃ</span>"],
+          ["<span class=\"pali\">jāleti</span>", "kindles, lights", "<span class=\"pali\">jāletvā</span>", "<span class=\"pali\">jāletuṃ</span>"],
+          ["<span class=\"pali\">neti</span>", "leads, takes away", "<span class=\"pali\">netvā</span>", "<span class=\"pali\">netuṃ</span>"]
+        ] },
+        { "type": "heading", "level": 2, "eyebrow": "Grammar — Part B", "html": "Verbs in <em>-nāti</em>" },
+        { "type": "prose", "html": "Another group has a base in <strong>-nā</strong> (or <em>-ṇā</em>): <em>kiṇā-ti</em> “buys”. The long <em>ā</em> stays before every ending except one: the 3rd person plural is <em>kiṇ<strong>a</strong>nti</em>." },
+        { "type": "conjugation", "word": "kiṇāti", "tense": "pres" },
+        { "type": "callout", "html": "The endings themselves never change: <em>-ti, -si, -mi, -nti, -tha, -ma</em>. Only the sign between the root and the ending changes (<em>-a-</em>, <em>-e-</em>, <em>-nā-</em>). The grammarians call it the <em>vikaraṇa</em>, the “conjugational sign”." },
+        { "type": "table", "caption": "Learn these gerunds and infinitives (the short forms are the more common)", "head": ["Verb", "Gerund", "Infinitive"], "rows": [
+          ["<span class=\"pali\">jānāti</span> knows", "<span class=\"pali\">ñatvā / jānitvā</span>", "<span class=\"pali\">ñātuṃ</span>"],
+          ["<span class=\"pali\">suṇāti</span> hears", "<span class=\"pali\">sutvā / suṇitvā</span>", "<span class=\"pali\">sotuṃ / suṇituṃ</span>"],
+          ["<span class=\"pali\">pāpuṇāti / pappoti</span> reaches", "<span class=\"pali\">patvā / pāpuṇitvā</span>", "<span class=\"pali\">pāpuṇituṃ / pappotuṃ</span>"],
+          ["<span class=\"pali\">gaṇhāti</span> takes", "<span class=\"pali\">gahetvā / gaṇhitvā</span>", "<span class=\"pali\">gahetuṃ / gaṇhituṃ</span>"]
+        ] }
+      ]
+    },
+    {
+      "id": "special",
+      "title": "atthi, hoti, karoti",
+      "blocks": [
+        { "type": "heading", "level": 2, "eyebrow": "Grammar — Part C", "html": "Three <em>special</em> verbs" },
+        { "type": "prose", "html": "Two verbs mean “to be”. <strong>atthi</strong> says that something <em>exists</em> or <em>is there</em>: <em>Loke sappurisā santi</em> “There are good men in the world”. <strong>hoti</strong> (also <em>bhavati</em>) says what someone <em>is</em> or <em>becomes</em>: <em>Ahaṃ ācariyo homi</em> “I am a teacher”. Both can also say “I am a teacher”: <em>ācariyo asmi</em>." },
+        { "type": "conjugation", "word": "atthi", "tense": "pres" },
+        { "type": "conjugation", "word": "hoti", "tense": "pres" },
+        { "type": "prose", "html": "<strong>karoti</strong> “does, makes” has a base in <em>-o</em>, like <em>pappoti</em>:" },
+        { "type": "conjugation", "word": "karoti", "tense": "pres" },
+        { "type": "table", "caption": "Their gerunds and infinitives", "head": ["Verb", "Gerund", "Infinitive"], "rows": [
+          ["<span class=\"pali\">bhavati / hoti</span> is, becomes", "<span class=\"pali\">bhavitvā / hutvā</span>", "<span class=\"pali\">bhavituṃ / hotuṃ</span>"],
+          ["<span class=\"pali\">karoti</span> does", "<span class=\"pali\">katvā</span>", "<span class=\"pali\">kātuṃ</span>"]
+        ] },
+        { "type": "heading", "level": 3, "html": "Common mistakes" },
+        { "type": "mistakes", "items": [
+          { "wrong": "Ahaṃ rukkhe ropāmi.", "right": "Ahaṃ rukkhe ropemi.", "why": "A base in <em>-e</em> keeps its <em>e</em>: rope + mi." },
+          { "wrong": "Te bhaṇḍāni kiṇānti.", "right": "Te bhaṇḍāni kiṇanti.", "why": "Before <em>-nti</em> the <em>ā</em> of <em>kiṇā-</em> is short." },
+          { "wrong": "Dhammaṃ desitvā …", "right": "Dhammaṃ desetvā …", "why": "The gerund of a verb in <em>-eti</em> keeps the <em>-e</em>." },
+          { "wrong": "Mayaṃ sappurisā asmi.", "right": "Mayaṃ sappurisā asma.", "why": "<em>Mayaṃ</em> is plural: <em>asma</em> or <em>amha</em> (or <em>homa</em>)." }
+        ] }
+      ]
+    }
+  ],
+  "vocab": [
+    { "group": "Verbs in -e", "pali": ["coreti"], "english": ["steals"] },
+    { "group": "Verbs in -e", "pali": ["deseti"], "english": ["preaches", "points out"] },
+    { "group": "Verbs in -e", "pali": ["cinteti"], "english": ["thinks"] },
+    { "group": "Verbs in -e", "pali": ["pūjeti"], "english": ["honours", "offers"] },
+    { "group": "Verbs in -e", "pali": ["pūreti"], "english": ["fills"] },
+    { "group": "Verbs in -e", "pali": ["pīḷeti"], "english": ["oppresses"] },
+    { "group": "Verbs in -e", "pali": ["katheti"], "english": ["speaks"] },
+    { "group": "Verbs in -e", "pali": ["uḍḍeti"], "english": ["flies"] },
+    { "group": "Verbs in -e", "pali": ["udeti"], "english": ["rises (sun or moon)"] },
+    { "group": "Verbs in -e", "pali": ["ropeti"], "english": ["plants"] },
+    { "group": "Verbs in -e", "pali": ["manteti"], "english": ["discusses", "takes counsel"] },
+    { "group": "Verbs in -e", "pali": ["āmanteti"], "english": ["addresses"] },
+    { "group": "Verbs in -e", "pali": ["nimanteti"], "english": ["invites"] },
+    { "group": "Verbs in -e", "pali": ["oloketi"], "english": ["looks at"] },
+    { "group": "Verbs in -e", "pali": ["jāleti"], "english": ["kindles", "lights"] },
+    { "group": "Verbs in -e", "pali": ["chādeti"], "english": ["covers"] },
+    { "group": "Verbs in -e", "pali": ["māreti"], "english": ["kills"] },
+    { "group": "Verbs in -e", "pali": ["neti"], "english": ["leads", "takes away"] },
+    { "group": "Verbs in -e", "pali": ["āneti"], "english": ["brings"] },
+    { "group": "Verbs in -e", "pali": ["ṭhapeti"], "english": ["keeps", "places"] },
+    { "group": "Verbs in -e", "pali": ["pāteti"], "english": ["fells"] },
+    { "group": "Verbs in -e", "pali": ["pāleti"], "english": ["rules", "governs"] },
+    { "group": "Verbs in -e", "pali": ["parivajjeti"], "english": ["avoids"] },
+    { "group": "Verbs in -e", "pali": ["obhāseti"], "english": ["illuminates"] },
+    { "group": "Verbs in -nā", "pali": ["kiṇāti"], "english": ["buys"] },
+    { "group": "Verbs in -nā", "pali": ["vikkiṇāti"], "english": ["sells"] },
+    { "group": "Verbs in -nā", "pali": ["suṇāti"], "english": ["hears", "listens"] },
+    { "group": "Verbs in -nā", "pali": ["mināti"], "english": ["measures"] },
+    { "group": "Verbs in -nā", "pali": ["gaṇhāti"], "english": ["takes"] },
+    { "group": "Verbs in -nā", "pali": ["uggaṇhāti"], "english": ["learns"] },
+    { "group": "Verbs in -nā", "pali": ["jānāti"], "english": ["knows"] },
+    { "group": "Verbs in -nā", "pali": ["jināti"], "english": ["wins"] },
+    { "group": "Verbs in -nā", "pali": ["pappoti"], "english": ["reaches", "attains"] },
+    { "group": "Verbs in -nā", "pali": ["ocināti"], "english": ["picks", "collects"] },
+    { "group": "Verbs in -nā", "pali": ["pahiṇāti"], "english": ["sends"] },
+    { "group": "Special verbs", "pali": ["atthi"], "english": ["is", "there is"] },
+    { "group": "Special verbs", "pali": ["hoti"], "english": ["is", "becomes"] },
+    { "group": "Special verbs", "pali": ["bhavati"], "english": ["is", "becomes"] },
+    { "group": "Special verbs", "pali": ["karoti"], "english": ["does", "makes"] },
+    { "group": "Masculine nouns", "pali": ["gilāna"], "english": ["sick man"] },
+    { "group": "Masculine nouns", "pali": ["māra"], "english": ["the evil one"] },
+    { "group": "Neuter nouns", "pali": ["naraka"], "english": ["hell", "purgatory"] },
+    { "group": "Neuter nouns", "pali": ["manta"], "english": ["magic spell"] },
+    { "group": "Neuter nouns", "pali": ["sīsa"], "english": ["head"] },
+    { "group": "Neuter nouns", "pali": ["sota"], "english": ["ear"] }
+  ],
+  "examples": [
+    { "pali": "Buddho dhammaṃ des<span class=\"decl-ending\">eti</span>.", "english": "The Buddha preaches the doctrine." },
+    { "pali": "Ahaṃ uyyāne rukkhe rop<span class=\"decl-ending\">emi</span>.", "english": "I plant trees in the park." },
+    { "pali": "Mayaṃ āpaṇamhā bhaṇḍāni kiṇ<span class=\"decl-ending\">āma</span>.", "english": "We buy goods from the shop." },
+    { "pali": "Te dhaññaṃ vikkiṇ<span class=\"decl-ending\">anti</span>.", "english": "They sell grain. (Short <em>a</em> before <em>-nti</em>.)" },
+    { "pali": "Tumhe saccaṃ jān<span class=\"decl-ending\">ātha</span>.", "english": "You (pl.) know the truth." },
+    { "pali": "Loke sappurisā <span class=\"decl-ending\">santi</span>.", "english": "There are good men in the world." },
+    { "pali": "Ahaṃ ācariyo <span class=\"decl-ending\">homi</span>, tvaṃ vejjo <span class=\"decl-ending\">hosi</span>.", "english": "I am a teacher, you are a doctor." },
+    { "pali": "Corā pāpakammāni kar<span class=\"decl-ending\">onti</span>.", "english": "Thieves do evil deeds." }
+  ],
+  "sentences": [
+    { "type": "sentence", "dir": "p2e", "pali": ["Ahaṃ dīpaṃ jālemi."], "english": ["I light the lamp.", "I kindle the lamp.", "I light a lamp."] },
+    { "type": "sentence", "dir": "p2e", "pali": ["Tvaṃ maggaṃ olokesi."], "english": ["You look at the road.", "You look at the path."] },
+    { "type": "sentence", "dir": "p2e", "pali": ["Te saccaṃ jānanti."], "english": ["They know the truth."] },
+    { "type": "sentence", "dir": "p2e", "pali": ["Tumhe puññaṃ karotha."], "english": ["You do merit.", "You make merit.", "You do good deeds."] },
+    { "type": "sentence", "dir": "p2e", "pali": ["So vejjo hoti."], "english": ["He is a doctor.", "He becomes a doctor."] },
+    { "type": "sentence", "dir": "e2p", "pali": ["Mayaṃ rukkhe ropema."], "english": ["We plant trees."] },
+    { "type": "sentence", "dir": "e2p", "pali": ["Ahaṃ khīraṃ kiṇāmi."], "english": ["I buy milk."] },
+    { "type": "sentence", "dir": "e2p", "pali": ["Tumhe sappurisā attha.", "Tumhe sappurisā hotha."], "english": ["You (pl.) are good men."] },
+    { "type": "sentence", "dir": "e2p", "pali": ["Te bhaṇḍāni vikkiṇanti."], "english": ["They sell goods."] },
+    { "type": "sentence", "dir": "e2p", "pali": ["Ahaṃ samaṇe nimantemi."], "english": ["I invite the monks."] }
+  ],
+  "exercises": [
+    {
+      "id": "a",
+      "kind": "to_english",
+      "instruction": "Translate into English. Find the verb’s base: -a, -e or -nā.",
+      "items": [
+        { "prompt": "Buddho vihārasmiṃ sannipatantānaṃ manussānaṃ dhammaṃ deseti.", "answer": "The Buddha preaches the doctrine to the people who assemble in the monastery.", "alts": ["The Buddha preaches the doctrine to the people assembling in the monastery.", "The Buddha teaches the dhamma to the people who assemble in the monastery.", "The Buddha preaches the dhamma to the people assembling in the monastery."] },
+        { "prompt": "Buddhassa pūjetuṃ cintento upāsako pupphāni ocināti.", "answer": "Thinking of offering them to the Buddha, the lay devotee picks flowers.", "alts": ["Thinking to honour the Buddha the lay devotee picks flowers.", "Thinking of offering to the Buddha the lay devotee collects flowers.", "Intending to offer them to the Buddha, the lay devotee picks flowers."] },
+        { "prompt": "Te patte udakena pūrentā gītaṃ gāyanti.", "answer": "Filling the bowls with water, they sing a song.", "alts": ["They sing a song filling the bowls with water.", "Filling the bowls with water they sing songs."] },
+        { "prompt": "Tumhe araññe vasante mige pīḷetvā asappurisā hotha.", "answer": "Having oppressed the deer living in the forest, you become wicked men.", "alts": ["Having harmed the deer living in the forest you become wicked men.", "Oppressing the deer living in the forest you become wicked men.", "Having oppressed the deer living in the forest, you are wicked men."] },
+        { "prompt": "Mayaṃ āpaṇaṃ gantvā vāṇijehi saddhiṃ kathetvā dhaññaṃ vikkiṇāma.", "answer": "Having gone to the market and spoken with the merchants, we sell grain.", "alts": ["Having gone to the market and talked with the merchants, we sell corn.", "We go to the market, speak with the merchants and sell grain.", "Having gone to the shop and spoken with the merchants we sell grain."] },
+        { "prompt": "Tvaṃ uḍḍentaṃ sukaṃ disvā gaṇhituṃ icchasi.", "answer": "Seeing the parrot flying, you wish to catch it.", "alts": ["Having seen the flying parrot you wish to catch it.", "Seeing a flying parrot you want to catch it.", "Seeing the flying parrot you wish to take it."] },
+        { "prompt": "Pabbatamhā udentaṃ candaṃ passituṃ kumāro gharamhā dhāvati.", "answer": "The boy runs from the house to see the moon rising from the mountain.", "alts": ["To see the moon rising from the mountain the boy runs from the house.", "The boy runs out of the house to see the moon rising over the mountain."] },
+        { "prompt": "Ahaṃ kassakehi saha khettasmiṃ rukkhe ropemi.", "answer": "I plant trees in the field with the farmers.", "alts": ["With the farmers I plant trees in the field.", "I plant trees in the field together with the farmers."] }
+      ]
+    },
+    {
+      "id": "b",
+      "kind": "to_pali",
+      "grammar": { "tense": "pres" },
+      "instruction": "Translate into Pāli. Keep the base of each verb: rope-mi, kiṇā-mi, karo-mi.",
+      "items": [
+        { "prompt": "Having picked fruits from the trees you (sg.) send (them) to the market.", "answer": "Tvaṃ rukkhehi phalāni ocinitvā āpaṇaṃ pahiṇāsi.", "alts": [] },
+        { "prompt": "Having heard the Buddha preach the doctrine I become glad.", "answer": "Buddhena desentaṃ dhammaṃ sutvā ahaṃ pasīdāmi.", "alts": ["Buddhena desentaṃ dhammaṃ suṇitvā ahaṃ pasīdāmi."] },
+        { "prompt": "Thinking of collecting corn I go to the field with the farmer.", "answer": "Dhaññaṃ ocinituṃ cintento ahaṃ kassakena saha khettaṃ gacchāmi.", "alts": ["Dhaññaṃ saṃharituṃ cintento ahaṃ kassakena saha khettaṃ gacchāmi."] },
+        { "prompt": "Singing songs you (pl.) look at the birds flying in the sky.", "answer": "Gītāni gāyantā tumhe ākāse uḍḍente sakuṇe oloketha.", "alts": [] },
+        { "prompt": "I advise the wicked man who oppresses the farmers in the village.", "answer": "Ahaṃ gāme kassake pīḷentaṃ asappurisaṃ ovadāmi.", "alts": ["Ahaṃ gāme kassake pīḷentaṃ asappurisaṃ anusāsāmi."] },
+        { "prompt": "We dig pits to plant trees in the park.", "answer": "Mayaṃ uyyāne rukkhe ropetuṃ āvāṭe khaṇāma.", "alts": [] }
+      ]
+    },
+    {
+      "id": "c",
+      "kind": "to_english",
+      "optional": true,
+      "instruction": "More practice: translate into English.",
+      "items": [
+        { "prompt": "Mayaṃ amaccehi saha mantentā pāsādasmiṃ āsanesu nisīdāma.", "answer": "Taking counsel with the ministers, we sit on seats in the palace.", "alts": ["Discussing with the ministers we sit on the seats in the palace.", "We sit on seats in the palace taking counsel with the ministers."] },
+        { "prompt": "Tumhe Tathāgatassa sāvake nimantetvā dānaṃ detha.", "answer": "Having invited the disciples of the Tathāgata, you give alms.", "alts": ["Having invited the disciples of the Tathagata you give alms.", "Having invited the disciples of the Buddha you give alms.", "You invite the disciples of the Buddha and give alms."] },
+        { "prompt": "Upāsakā vihāraṃ gantvā dīpe jāletvā dhammaṃ sotuṃ nisīdanti.", "answer": "Having gone to the monastery and lit lamps, the lay devotees sit down to listen to the dhamma.", "alts": ["Having gone to the monastery and lit lamps the lay devotees sit to hear the doctrine.", "The lay devotees go to the monastery, light lamps and sit down to listen to the dhamma."] },
+        { "prompt": "Luddako sīsaṃ (head) dussena chādetvā nisīditvā sakuṇe māretuṃ ussahati.", "answer": "Having covered his head with a cloth and sat down, the hunter tries to kill the birds.", "alts": ["Covering his head with a cloth and sitting down the hunter tries to kill birds.", "Having covered his head with a cloth and sat down the hunter tries to kill birds."] },
+        { "prompt": "So vane āhiṇḍante goṇe gāmaṃ ānetvā vāṇijānaṃ vikkiṇāti.", "answer": "Having brought the oxen roaming in the forest to the village, he sells them to the merchants.", "alts": ["He brings the oxen roaming in the forest to the village and sells them to the merchants.", "Having brought to the village the oxen wandering in the forest he sells them to the merchants."] },
+        { "prompt": "Tvaṃ āpaṇehi bhaṇḍāni kiṇitvā sakaṭena ānetvā gehe ṭhapesi.", "answer": "Having bought goods from the shops and brought them by cart, you keep them in the house.", "alts": ["You buy goods from the shops, bring them by cart and keep them in the house.", "Having bought goods from the shops and brought them by cart you keep them at home."] },
+        { "prompt": "Tumhe kakacehi rukkhe chinditvā pabbatamhā pātetha.", "answer": "Having cut the trees with saws, you fell them from the mountain.", "alts": ["Cutting the trees with saws you fell them from the mountain.", "Having cut trees with saws you throw them down from the mountain."] },
+        { "prompt": "Dhammena manusse pālentā bhūpālā akusalaṃ parivajjenti.", "answer": "Kings who rule the people righteously avoid evil.", "alts": ["Ruling the people righteously the kings avoid evil.", "Governing the people righteously, kings avoid evil.", "Kings governing men righteously avoid evil."] },
+        { "prompt": "Saccaṃ ñātuṃ icchanto ahaṃ samaṇehi pañhe pucchāmi.", "answer": "Wishing to know the truth, I ask the monks questions.", "alts": ["Wishing to know the truth I ask questions from the monks.", "Wanting to know the truth I ask the monks questions."] },
+        { "prompt": "Dānaṃ datvā sīlaṃ rakkhantā sappurisā saggalokaṃ pāpuṇanti.", "answer": "Giving alms and observing the precepts, good men reach the heavenly world.", "alts": ["Having given alms and observing the precepts, good men reach the heavenly world.", "Good men who give alms and keep the precepts reach the world of heaven.", "Having given alms and observing virtue good men reach heaven."] },
+        { "prompt": "Dhaññaṃ minanto kassako āpaṇaṃ netvā dhaññaṃ vikkiṇituṃ cinteti.", "answer": "Measuring the grain, the farmer thinks of taking it to the market and selling it.", "alts": ["Measuring the corn the farmer thinks of taking the corn to the market to sell it.", "While measuring the grain the farmer thinks of taking it to the market to sell."] },
+        { "prompt": "Ahaṃ pattena pānīyaṃ pivanto dvārasmiṃ ṭhatvā maggaṃ olokemi.", "answer": "Drinking water from a bowl, I stand at the door and look at the road.", "alts": ["Drinking water from the bowl I stand in the doorway and look at the road.", "Drinking water with a bowl, standing at the door, I look at the road."] },
+        { "prompt": "So āpaṇamhā khīraṃ kiṇituṃ puttaṃ pahiṇāti.", "answer": "He sends his son to buy milk from the shop.", "alts": ["He sends the son to buy milk from the shop.", "He sends his son to buy milk from the market."] },
+        { "prompt": "Mayaṃ dhammaṃ uggaṇhituṃ ussahantā paṇḍitena saha mantema.", "answer": "Trying to learn the dhamma, we take counsel with the wise man.", "alts": ["Trying to learn the doctrine we discuss with the wise man.", "Trying to learn the dhamma we consult the wise man."] },
+        { "prompt": "Corehi saddhiṃ gehe bhinditvā manusse pīḷentā tumhe asappurisā hotha.", "answer": "Breaking into houses with thieves and oppressing people, you are wicked men.", "alts": ["Breaking into houses with thieves and oppressing people you become wicked men.", "Having broken into houses with thieves, oppressing people, you are wicked men."] },
+        { "prompt": "Ahaṃ suvaṇṇaṃ pariyesamāne dīpamhā āgacchante vāṇije jānāmi.", "answer": "I know the merchants who come from the island searching for gold.", "alts": ["I know the merchants searching for gold who come from the island.", "I know the merchants coming from the island in search of gold."] },
+        { "prompt": "Ahaṃ ācariyo homi, tvaṃ vejjo hosi.", "answer": "I am a teacher, you are a doctor.", "alts": ["I am the teacher, you are the doctor."] },
+        { "prompt": "Tvaṃ asappurisa, Buddhena desentaṃ dhammaṃ sutvā sappuriso bhavituṃ ussahasi.", "answer": "You, wicked man, having heard the dhamma preached by the Buddha, try to become a good man.", "alts": ["O wicked man, having heard the doctrine preached by the Buddha, you try to become a good man.", "Wicked man, having heard the dhamma the Buddha preaches, you try to become a good man."] },
+        { "prompt": "Ahaṃ paṇḍitehi saddhiṃ mantento dhammena dīpaṃ pālento bhūpālo asmi.", "answer": "I am a king who rules the island righteously, taking counsel with wise men.", "alts": ["Taking counsel with wise men, I am a king who rules the island righteously.", "I am the king governing the island righteously, consulting with the wise men."] },
+        { "prompt": "Varāhe mārentā corā kassake pīḷentā pāpakammāni karonti.", "answer": "Killing pigs and oppressing farmers, thieves do evil deeds.", "alts": ["Thieves who kill pigs and oppress farmers do evil deeds.", "Killing the pigs and oppressing the farmers the thieves commit evil deeds."] },
+        { "prompt": "Sīlaṃ rakkhantā puññakammāni karontā manussā saggaṃ pappotuṃ ākaṅkhanti.", "answer": "Observing the precepts and doing meritorious deeds, people hope to reach heaven.", "alts": ["Men who observe the precepts and do meritorious deeds hope to reach heaven.", "Keeping the precepts and doing good deeds people wish to attain heaven."] },
+        { "prompt": "Akusalaṃ pahāya pāpaṃ parivajjetvā viharantā narā sappurisā bhavanti.", "answer": "Having given up demerit and avoided evil, men who live so become good men.", "alts": ["Men who live having given up demerit and avoided evil become good men.", "Having abandoned demerit and avoided evil, men living thus become good men."] }
+      ]
+    },
+    {
+      "id": "d",
+      "kind": "to_pali",
+      "optional": true,
+      "grammar": { "tense": "pres" },
+      "instruction": "More practice: translate into Pāli.",
+      "items": [
+        { "prompt": "We know the man who is lighting lamps in the monastery.", "answer": "Mayaṃ vihāre dīpe jālentaṃ naraṃ jānāma.", "alts": ["Mayaṃ vihāre dīpe jālentaṃ manussaṃ jānāma.", "Mayaṃ vihāre dīpe jālentaṃ purisaṃ jānāma."] },
+        { "prompt": "You (pl.) cross the sea with sailors to reach the island.", "answer": "Tumhe dīpaṃ pāpuṇituṃ nāvikehi saddhiṃ samuddaṃ taratha.", "alts": ["Tumhe dīpaṃ pappotuṃ nāvikehi saddhiṃ samuddaṃ taratha."] },
+        { "prompt": "The king governing the island wins.", "answer": "Dīpaṃ pālento bhūpālo jināti.", "alts": [] },
+        { "prompt": "We begin to learn the dhamma from recluses living in the village.", "answer": "Mayaṃ gāme vasantehi samaṇehi dhammaṃ uggaṇhituṃ ārabhāma.", "alts": [] },
+        { "prompt": "Searching for the truth the wise man goes from city to city.", "answer": "Saccaṃ pariyesanto paṇḍito nagaramhā nagaraṃ gacchati.", "alts": [] },
+        { "prompt": "Avoiding the sleeping dog with his foot the child runs home.", "answer": "Sayantaṃ sunakhaṃ pādena parivajjento dārako gehaṃ dhāvati.", "alts": ["Sayantaṃ kukkuraṃ pādena parivajjento dārako gehaṃ dhāvati."] },
+        { "prompt": "Wishing to be born in heaven wise men fear to do evil.", "answer": "Sagge uppajjituṃ icchantā paṇḍitā pāpaṃ kātuṃ bhāyanti.", "alts": ["Sagge uppajjituṃ ākaṅkhamānā paṇḍitā pāpaṃ kātuṃ bhāyanti."] },
+        { "prompt": "Departing from the human world wicked men are born in hell (narake).", "answer": "Manussalokamhā cavitvā asappurisā narake uppajjanti.", "alts": ["Manussalokamhā cavantā asappurisā narake uppajjanti."] },
+        { "prompt": "Having invited the hermit from the mountain the king gives him a robe.", "answer": "Pabbatamhā tāpasaṃ nimantetvā bhūpālo tāpasassa cīvaraṃ deti.", "alts": ["Pabbatamhā tāpasaṃ nimantetvā bhūpālo tāpasassa cīvaraṃ dadāti."] },
+        { "prompt": "Trying to understand the truth lay devotees become recluses.", "answer": "Saccaṃ adhigantuṃ ussahantā upāsakā samaṇā bhavanti.", "alts": ["Saccaṃ adhigantuṃ ussahantā upāsakā samaṇā honti."] },
+        { "prompt": "Expecting to hear the monk preaching the dhamma lay devotees assemble in the monastery.", "answer": "Dhammaṃ desentaṃ samaṇaṃ sotuṃ ākaṅkhamānā upāsakā vihāre sannipatanti.", "alts": [] },
+        { "prompt": "We see with our eyes, hear with our ears (sotehi), touch with our bodies.", "answer": "Mayaṃ nayanehi passāma, sotehi suṇāma, kāyehi phusāma.", "alts": [] },
+        { "prompt": "I am the king governing the islands.", "answer": "Ahaṃ dīpe pālento bhūpālo asmi.", "alts": ["Ahaṃ dīpe pālento bhūpālo homi."] },
+        { "prompt": "You (pl.) are wicked men who take counsel with thieves.", "answer": "Tumhe corehi saddhiṃ mantentā asappurisā attha.", "alts": ["Tumhe corehi saddhiṃ mantentā asappurisā hotha."] },
+        { "prompt": "Good men begin to plant trees to protect the world.", "answer": "Sappurisā lokaṃ rakkhituṃ rukkhe ropetuṃ ārabhanti.", "alts": [] },
+        { "prompt": "Having heard the dhamma, the thief wishes to avoid evil.", "answer": "Dhammaṃ sutvā coro pāpaṃ parivajjetuṃ icchati.", "alts": [] },
+        { "prompt": "Merchants keep clothes in shops to sell (them) to farmers coming from the villages.", "answer": "Vāṇijā gāmehi āgacchantānaṃ kassakānaṃ vikkiṇituṃ āpaṇesu vatthāni ṭhapenti.", "alts": [] },
+        { "prompt": "The sick man (gilāna) is a messenger of the gods in the human world.", "answer": "Gilāno manussaloke devānaṃ dūto hoti.", "alts": ["Gilāno manussaloke devānaṃ dūto atthi."] },
+        { "prompt": "There are good men in the world who admonish wicked men.", "answer": "Loke asappurise ovadantā sappurisā santi.", "alts": ["Loke asappurise anusāsantā sappurisā santi."] },
+        { "prompt": "Having picked lotuses from the water, the doctor goes to the monastery to listen to the dhamma.", "answer": "Udakamhā padumāni ocinitvā vejjo dhammaṃ sotuṃ vihāraṃ gacchati.", "alts": [] },
+        { "prompt": "Seeing the Buddha and being pleased the thief throws away the arrows.", "answer": "Buddhaṃ disvā pasīditvā coro sare chaḍḍeti.", "alts": ["Buddhaṃ disvā pasīditvā coro sare nikkhipati."] },
+        { "prompt": "Wishing to avoid evil I practise virtue.", "answer": "Pāpaṃ parivajjetuṃ icchanto ahaṃ sīlaṃ rakkhāmi.", "alts": ["Pāpaṃ parivajjetuṃ icchanto ahaṃ sīlaṃ pūremi."] },
+        { "prompt": "We cook rice to give alms to the monks coming from the monastery.", "answer": "Mayaṃ vihāramhā āgacchantānaṃ samaṇānaṃ dānaṃ dātuṃ bhattaṃ pacāma.", "alts": [] },
+        { "prompt": "You (pl.) go from island to island searching for gold with merchants.", "answer": "Tumhe vāṇijehi saddhiṃ suvaṇṇaṃ pariyesantā dīpamhā dīpaṃ gacchatha.", "alts": [] }
+      ]
+    }
+  ],
+  "reference": [
+    { "label": "Base in -e", "ending": "-eti / -enti", "example": "coreti, coremi" },
+    { "label": "Base in -aya", "ending": "-ayati", "example": "corayati" },
+    { "label": "Base in -nā", "ending": "-nāti / -nanti", "example": "kiṇāti, kiṇanti" },
+    { "label": "atthi (is)", "ending": "atthi / santi", "example": "asmi, asi" },
+    { "label": "hoti (is, becomes)", "ending": "hoti / honti", "example": "homi, hosi" },
+    { "label": "karoti (does)", "ending": "karoti / karonti", "example": "karomi" }
+  ],
+  "summary": "Bases in -e / -aya, -nā and -o · gerunds that keep the -e · atthi, hoti and karoti"
+}

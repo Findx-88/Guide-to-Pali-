@@ -1,5 +1,5 @@
 {
-  "version": "30d0ec403ab2",
+  "version": "70ba99ede9a1",
   "chapters": [
     {
       "id": "ch1",
@@ -387,6 +387,47 @@
               "id": "l12.d",
               "kind": "to_pali",
               "items": 19,
+              "optional": true
+            }
+          ]
+        },
+        {
+          "id": "l13",
+          "number": 13,
+          "title": "Conjugation of Verbs — II",
+          "subtitle": "Bases in -e / -aya (coreti), -nā (kiṇāti) · atthi, hoti, karoti",
+          "summary": "Bases in -e / -aya, -nā and -o · gerunds that keep the -e · atthi, hoti and karoti",
+          "minutes": 25,
+          "xp": 50,
+          "published": false,
+          "tags": [
+            "Conjugation",
+            "Present tense",
+            "Special verbs"
+          ],
+          "file": "content/lessons/lesson-13.json",
+          "vocab": 45,
+          "exercises": [
+            {
+              "id": "l13.a",
+              "kind": "to_english",
+              "items": 8
+            },
+            {
+              "id": "l13.b",
+              "kind": "to_pali",
+              "items": 6
+            },
+            {
+              "id": "l13.c",
+              "kind": "to_english",
+              "items": 22,
+              "optional": true
+            },
+            {
+              "id": "l13.d",
+              "kind": "to_pali",
+              "items": 24,
               "optional": true
             }
           ]

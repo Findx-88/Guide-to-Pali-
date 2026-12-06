@@ -59,6 +59,7 @@ export function paradigmTable(lexicon, block) {
   };
 }
 
+const BASE_NAME = { a: '-a', e: '-e / -aya', ā: '-nā', o: '-o' };
 const PERSON_ROWS = [['3', '3rd person', 'so', 'te'], ['2', '2nd person', 'tvaṃ', 'tumhe'], ['1', '1st person', 'ahaṃ', 'mayaṃ']];
 
 /**
@@ -76,8 +77,12 @@ export function conjugationTable(lexicon, block) {
   const table = v.finite[t.id];
   if (PERSON_ROWS.every(([p]) => !table[`${p}sg`].length && !table[`${p}pl`].length)) return null;
   const pali = (forms, pron) => `<span class="pali">${block.pronouns === false ? '' : `${pron} `}${forms.join(' / ') || '—'}</span>`;
+  // The present tense of verbs in -a is Lesson 12; bases in -e, -nā, -o and the special verbs are Lesson 13.
+  const irregular = Boolean(e?.irregular?.tenses?.[t.id]) || !v.class;
+  const base = irregular ? 'irregular' : `base in ${BASE_NAME[v.class]}`;
+  const lesson = t.id === 'pres' && (irregular || v.class !== 'a') ? 13 : t.lesson;
   return {
-    caption: block.caption ?? `<span class="pali">${lemma}</span> — ${t.name.toLowerCase()} tense (${t.hint}) · Lesson ${t.lesson}`,
+    caption: block.caption ?? `<span class="pali">${lemma}</span> — ${t.name.toLowerCase()} tense (${t.hint}), ${base} · Lesson ${lesson}`,
     head: ['', 'Singular', 'Plural'],
     rows: PERSON_ROWS.map(([p, name, sg, pl]) => [name, pali(table[`${p}sg`], sg), pali(table[`${p}pl`], pl)]),
   };
