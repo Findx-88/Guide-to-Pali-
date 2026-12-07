@@ -41,8 +41,7 @@ export default function typing(_params, ctx) {
   ctx?.onLeave(() => { window.removeEventListener('keydown', down); window.removeEventListener('keyup', up); window.removeEventListener('blur', blur); });
 
   return h('div.page.typing', {},
-    h('a.back', { href: '#/profile' }, icon('back', 18), 'Settings'),
-    h('p.eyebrow', {}, 'Typing guide'), h('h1', {}, 'Typing ', h('em', {}, 'Pāli')),
+    h('p.eyebrow', {}, 'Keyboard'), h('h1', {}, 'Typing ', h('em', {}, 'Pāli')),
     h('p.muted', {}, `Hold ${mod} (${os === 'win' ? 'Alt' : os === 'mac' ? 'Option' : 'Option on Mac, Alt on Windows'}) and press a letter to insert the marked character. Highlighted keys show what each one types. Add Shift for a capital.`),
     h('div.card.kbv-card', {}, h('div.modbar', {}, dot, label), kb, field),
     h('div.card', {}, h('h3', {}, 'No Alt key? Two other ways'),

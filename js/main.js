@@ -39,7 +39,7 @@ function buildShell() {
       h('div.chip.chip-xp', { title: 'Total XP' }, icon('star', 18), xpN),
       isGuest() ? h('button.btn.btn-primary.btn-sm.signin-btn', { type: 'button', onclick: () => requireAccount('Sign in to save your progress, streak and XP on every device.') }, 'Sign in') : bell,
     ));
-  const tabs = [['home', 'Home', 'home'], ['learn', 'Lessons', 'path'], ['vocab', 'Vocabulary', 'book'], ['review', 'Flashcards', 'cards'], ['profile', 'Me', 'user']];
+  const tabs = [['home', 'Home', 'home'], ['learn', 'Lessons', 'path'], ['vocab', 'Vocabulary', 'book'], ['review', 'Flashcards', 'cards'], ['typing', 'Keyboard', 'keyboard'], ['profile', 'Me', 'user']];
   const tabbar = h('nav.tabbar', { 'aria-label': 'Main' }, tabs.map(([key, label, ic]) =>
     h('a.tab', { href: `#/${key}`, dataset: { tab: key } }, icon(ic, 24), h('span', {}, label))));
   const view = h('main#view.view', { tabindex: '-1' });
@@ -97,7 +97,8 @@ function startApp() {
   r('/vocab/:q', 'vocab', { tab: 'vocab', typing: true });
   r('/profile', 'profile', { tab: 'profile' });
   r('/notifications', 'notifications', { tab: 'home' });
-  r('/typing', 'typing', { tab: 'profile', typing: true });
+  r('/typing', 'typing', { tab: 'typing' });     // the full keyboard is the page itself, so no floating panel here
+  r('/keyboard', 'typing', { tab: 'typing' });
   r('/chapter/:id', 'chapter', { tab: 'learn' });
   r('/chapter/:id/:view', 'chapter', { tab: 'learn' });
   r('/lesson/:id', 'lesson', { tab: 'learn', typing: true });
