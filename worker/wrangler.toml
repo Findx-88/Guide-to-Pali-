@@ -11,8 +11,8 @@ GOOGLE_CLIENT_ID = "REPLACE_WITH_YOUR_GOOGLE_CLIENT_ID.apps.googleusercontent.co
 [[d1_databases]]
 binding = "DB"
 database_name = "guide-to-pali"
-# Filled in after `wrangler d1 create guide-to-pali` (local dev works with the placeholder).
-database_id = "d9ad39ac-788c-4f37-b960-cf9c4a5021fa"
+# Created with `wrangler d1 create guide-to-pali`.
+database_id = "17262c6b-3328-4176-87ad-4c35cc4ff710"
 migrations_dir = "migrations"
 
 # Hourly: create gentle, de-duplicated reminder notifications.
