@@ -115,7 +115,7 @@ test('every word of the book lists is in the lexicon (Lessons 1–32)', () => {
 test('book-only words: found by lemma and English, tagged with the lesson that teaches them', () => {
   assert.equal(top('kaññā').id, 'kaññā');
   assert.equal(top('kaññā').introduced, 18);
-  assert.deepEqual(top('kaññā').lessons, [], 'not in an app lesson yet, so kept out of flashcards');
+  assert.deepEqual(top('kaññā').lessons, [18], 'listed under the app lesson that teaches it');
   assert.equal(top('aggi').introduced, 25);
   assert.ok(search(index, 'elephant').some((r) => r.entry.id === 'hatthī'));
   assert.equal(top('satthu').gender, 'm');

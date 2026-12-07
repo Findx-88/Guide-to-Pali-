@@ -25,13 +25,15 @@
   "meaning": [
    "flame"
   ],
-  "lessons": [],
+  "lessons": [
+   29
+  ],
   "group": "Neuter nouns",
   "bookLessons": [
    29
   ],
   "introduced": 29,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "ādadāti",
@@ -71,14 +73,16 @@
    "certainly",
    "indeed"
   ],
-  "lessons": [],
+  "lessons": [
+   15
+  ],
   "group": "Particles",
   "kind": "indeclinable",
   "bookLessons": [
    15
   ],
   "introduced": 15,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "adhamma",
@@ -88,13 +92,15 @@
   "meaning": [
    "unrighteousness"
   ],
-  "lessons": [],
+  "lessons": [
+   19
+  ],
   "group": "Masculine nouns",
   "bookLessons": [
    19
   ],
   "introduced": 19,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "adhigacchati",
@@ -105,14 +111,16 @@
    "understands",
    "attains"
   ],
-  "lessons": [],
+  "lessons": [
+   14
+  ],
   "group": "Verbs from the exercises",
   "root": "adhi + gam",
   "bookLessons": [
    11
   ],
   "introduced": 11,
-  "source": "book",
+  "source": "lesson",
   "irregular": {
    "gerund": [
     "adhigantvā"
@@ -144,13 +152,15 @@
   "meaning": [
    "chief"
   ],
-  "lessons": [],
+  "lessons": [
+   25
+  ],
   "group": "Masculine nouns",
   "bookLessons": [
    25
   ],
   "introduced": 25,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "āgacchati",
@@ -220,7 +230,9 @@
   "meaning": [
    "fire"
   ],
-  "lessons": [],
+  "lessons": [
+   25
+  ],
   "group": "Masculine nouns",
   "bookLessons": [
    25,
@@ -228,7 +240,7 @@
    29
   ],
   "introduced": 25,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "ahaṃ",
@@ -238,7 +250,9 @@
   "meaning": [
    "I"
   ],
-  "lessons": [],
+  "lessons": [
+   12
+  ],
   "group": "Pronouns",
   "kind": "pronoun",
   "bookLessons": [
@@ -262,7 +276,7 @@
    32
   ],
   "introduced": 11,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "āharati",
@@ -305,13 +319,15 @@
   "meaning": [
    "serpent"
   ],
-  "lessons": [],
+  "lessons": [
+   25
+  ],
   "group": "Masculine nouns",
   "bookLessons": [
    25
   ],
   "introduced": 25,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "āhiṇḍati",
@@ -358,14 +374,16 @@
   "meaning": [
    "today"
   ],
-  "lessons": [],
+  "lessons": [
+   32
+  ],
   "group": "Indeclinables",
   "kind": "indeclinable",
   "bookLessons": [
    32
   ],
   "introduced": 32,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "ākaḍḍhati",
@@ -431,13 +449,15 @@
   "meaning": [
    "mouse"
   ],
-  "lessons": [],
+  "lessons": [
+   27
+  ],
   "group": "Masculine nouns",
   "bookLessons": [
    27
   ],
   "introduced": 27,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "akkhi",
@@ -447,13 +467,15 @@
   "meaning": [
    "eye"
   ],
-  "lessons": [],
+  "lessons": [
+   29
+  ],
   "group": "Neuter nouns",
   "bookLessons": [
    29
   ],
   "introduced": 29,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "akkosati",
@@ -463,14 +485,16 @@
   "meaning": [
    "scolds"
   ],
-  "lessons": [],
+  "lessons": [
+   14
+  ],
   "group": "Verbs from the exercises",
   "root": "a + kṛś",
   "bookLessons": [
    8
   ],
   "introduced": 8,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "akusala",
@@ -539,14 +563,16 @@
   "meaning": [
    "addresses"
   ],
-  "lessons": [],
+  "lessons": [
+   13
+  ],
   "group": "Verbs in -e",
   "root": "ā + denom. mantra",
   "bookLessons": [
    13
   ],
   "introduced": 13,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "āmasati",
@@ -557,7 +583,9 @@
    "touches",
    "strokes"
   ],
-  "lessons": [],
+  "lessons": [
+   14
+  ],
   "group": "Verbs from the exercises",
   "root": "ā + mṛś",
   "bookLessons": [
@@ -565,7 +593,7 @@
    19
   ],
   "introduced": 11,
-  "source": "book",
+  "source": "lesson",
   "irregular": {
    "pp": [
     "āmasita",
@@ -581,13 +609,15 @@
   "meaning": [
    "water"
   ],
-  "lessons": [],
+  "lessons": [
+   29
+  ],
   "group": "Neuter nouns",
   "bookLessons": [
    29
   ],
   "introduced": 29,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "ammā",
@@ -597,7 +627,9 @@
   "meaning": [
    "mother"
   ],
-  "lessons": [],
+  "lessons": [
+   18
+  ],
   "group": "Feminine nouns",
   "bookLessons": [
    18,
@@ -612,7 +644,7 @@
    27
   ],
   "introduced": 18,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "āneti",
@@ -623,14 +655,16 @@
    "brings",
    "leads"
   ],
-  "lessons": [],
+  "lessons": [
+   13
+  ],
   "group": "Verbs in -e",
   "root": "ā + nī",
   "bookLessons": [
    13
   ],
   "introduced": 13,
-  "source": "book",
+  "source": "lesson",
   "irregular": {
    "pp": [
     "ānīta"
@@ -648,13 +682,15 @@
   "meaning": [
    "finger"
   ],
-  "lessons": [],
+  "lessons": [
+   20
+  ],
   "group": "Feminine nouns",
   "bookLessons": [
    20
   ],
   "introduced": 20,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "anicca",
@@ -699,14 +735,16 @@
    "follows",
    "chases after"
   ],
-  "lessons": [],
+  "lessons": [
+   18
+  ],
   "group": "Verbs",
   "root": "anu + badh",
   "bookLessons": [
    18
   ],
   "introduced": 18,
-  "source": "book",
+  "source": "lesson",
   "irregular": {
    "pp": [
     "anubaddha",
@@ -722,14 +760,16 @@
   "meaning": [
    "follows"
   ],
-  "lessons": [],
+  "lessons": [
+   29
+  ],
   "group": "Verbs",
   "root": "anu + gam",
   "bookLessons": [
    29
   ],
   "introduced": 29,
-  "source": "book",
+  "source": "lesson",
   "irregular": {
    "pp": [
     "anugata"
@@ -748,14 +788,16 @@
   "meaning": [
    "feels compassionate"
   ],
-  "lessons": [],
+  "lessons": [
+   29
+  ],
   "group": "Verbs",
   "root": "anu + kamp",
   "bookLessons": [
    29
   ],
   "introduced": 29,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "anusāsati",
@@ -766,7 +808,9 @@
    "admonishes",
    "instructs"
   ],
-  "lessons": [],
+  "lessons": [
+   14
+  ],
   "group": "Verbs from the exercises",
   "root": "anu + śās",
   "bookLessons": [
@@ -774,7 +818,7 @@
    27
   ],
   "introduced": 8,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "āpaṇa",
@@ -806,7 +850,8 @@
    "commences"
   ],
   "lessons": [
-   10
+   10,
+   19
   ],
   "group": "Verbs",
   "root": "ā + rabh",
@@ -848,14 +893,16 @@
   "meaning": [
    "enemy"
   ],
-  "lessons": [],
+  "lessons": [
+   25
+  ],
   "group": "Masculine nouns",
   "bookLessons": [
    25,
    26
   ],
   "introduced": 25,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "āroceti",
@@ -865,14 +912,16 @@
   "meaning": [
    "informs"
   ],
-  "lessons": [],
+  "lessons": [
+   20
+  ],
   "group": "Verbs",
   "root": "ā + ruc",
   "bookLessons": [
    20
   ],
   "introduced": 20,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "āruhati",
@@ -938,13 +987,15 @@
   "meaning": [
    "thunder"
   ],
-  "lessons": [],
+  "lessons": [
+   20
+  ],
   "group": "Feminine nouns",
   "bookLessons": [
    20
   ],
   "introduced": 20,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "asappurisa",
@@ -971,7 +1022,9 @@
   "meaning": [
    "sword"
   ],
-  "lessons": [],
+  "lessons": [
+   25
+  ],
   "group": "Masculine nouns",
   "bookLessons": [
    13,
@@ -979,7 +1032,7 @@
    32
   ],
   "introduced": 25,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "āsiñcati",
@@ -1030,13 +1083,15 @@
   "meaning": [
    "tear"
   ],
-  "lessons": [],
+  "lessons": [
+   29
+  ],
   "group": "Neuter nouns",
   "bookLessons": [
    29
   ],
   "introduced": 29,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "aṭavi",
@@ -1046,13 +1101,15 @@
   "meaning": [
    "forest"
   ],
-  "lessons": [],
+  "lessons": [
+   20
+  ],
   "group": "Feminine nouns",
   "bookLessons": [
    20
   ],
   "introduced": 20,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "atithi",
@@ -1062,14 +1119,16 @@
   "meaning": [
    "guest"
   ],
-  "lessons": [],
+  "lessons": [
+   25
+  ],
   "group": "Masculine nouns",
   "bookLessons": [
    25,
    30
   ],
   "introduced": 25,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "attha",
@@ -1081,14 +1140,16 @@
    "welfare",
    "purpose"
   ],
-  "lessons": [],
+  "lessons": [
+   29
+  ],
   "group": "Masculine nouns",
   "bookLessons": [
    13,
    29
   ],
   "introduced": 29,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "atthaññū",
@@ -1098,14 +1159,16 @@
   "meaning": [
    "benevolent person"
   ],
-  "lessons": [],
+  "lessons": [
+   27
+  ],
   "group": "Masculine nouns",
   "bookLessons": [
    27,
    28
   ],
   "introduced": 27,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "atthi",
@@ -1116,7 +1179,9 @@
    "is",
    "there is"
   ],
-  "lessons": [],
+  "lessons": [
+   13
+  ],
   "group": "Special verbs",
   "root": "as",
   "bookLessons": [
@@ -1129,7 +1194,7 @@
    32
   ],
   "introduced": 13,
-  "source": "book",
+  "source": "lesson",
   "irregular": {
    "gerund": [],
    "infinitive": [],
@@ -1179,13 +1244,15 @@
   "meaning": [
    "bone"
   ],
-  "lessons": [],
+  "lessons": [
+   29
+  ],
   "group": "Neuter nouns",
   "bookLessons": [
    29
   ],
   "introduced": 29,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "āvahati",
@@ -1195,14 +1262,16 @@
   "meaning": [
    "brings forth"
   ],
-  "lessons": [],
+  "lessons": [
+   32
+  ],
   "group": "Verbs",
   "root": "ā + vah",
   "bookLessons": [
    32
   ],
   "introduced": 32,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "āvāṭa",
@@ -1231,7 +1300,9 @@
   "meaning": [
    "many"
   ],
-  "lessons": [],
+  "lessons": [
+   27
+  ],
   "group": "Adjectives",
   "genders": [
    "m",
@@ -1242,7 +1313,7 @@
    27
   ],
   "introduced": 27,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "balavantu",
@@ -1252,7 +1323,9 @@
   "meaning": [
    "powerful"
   ],
-  "lessons": [],
+  "lessons": [
+   30
+  ],
   "group": "Adjectives",
   "genders": [
    "m",
@@ -1263,7 +1336,7 @@
    30
   ],
   "introduced": 30,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "balī",
@@ -1273,13 +1346,15 @@
   "meaning": [
    "powerful one"
   ],
-  "lessons": [],
+  "lessons": [
+   26
+  ],
   "group": "Masculine nouns",
   "bookLessons": [
    26
   ],
   "introduced": 26,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "bandhati",
@@ -1290,14 +1365,16 @@
    "binds",
    "ties"
   ],
-  "lessons": [],
+  "lessons": [
+   24
+  ],
   "group": "Verbs",
   "root": "badh",
   "bookLessons": [
    24
   ],
   "introduced": 24,
-  "source": "book",
+  "source": "lesson",
   "irregular": {
    "pp": [
     "baddha",
@@ -1313,14 +1390,16 @@
   "meaning": [
    "relative"
   ],
-  "lessons": [],
+  "lessons": [
+   27
+  ],
   "group": "Masculine nouns",
   "bookLessons": [
    27,
    30
   ],
   "introduced": 27,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "bandhumantu",
@@ -1330,7 +1409,9 @@
   "meaning": [
    "having relations"
   ],
-  "lessons": [],
+  "lessons": [
+   30
+  ],
   "group": "Adjectives",
   "genders": [
    "m",
@@ -1341,7 +1422,7 @@
    30
   ],
   "introduced": 30,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "bhagavā",
@@ -1351,7 +1432,9 @@
   "meaning": [
    "the Buddha"
   ],
-  "lessons": [],
+  "lessons": [
+   30
+  ],
   "group": "Masculine nouns",
   "variants": [
    "bhagavantu"
@@ -1361,7 +1444,7 @@
    32
   ],
   "introduced": 30,
-  "source": "book",
+  "source": "lesson",
   "decl": {
    "class": "vantu-m",
    "base": "Bhagavantu"
@@ -1375,7 +1458,9 @@
   "meaning": [
    "sister"
   ],
-  "lessons": [],
+  "lessons": [
+   20
+  ],
   "group": "Feminine nouns",
   "bookLessons": [
    20,
@@ -1384,7 +1469,7 @@
    31
   ],
   "introduced": 20,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "bhajati",
@@ -1394,14 +1479,16 @@
   "meaning": [
    "keeps company"
   ],
-  "lessons": [],
+  "lessons": [
+   24
+  ],
   "group": "Verbs",
   "root": "bhaj",
   "bookLessons": [
    24
   ],
   "introduced": 24,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "bhaṇḍa",
@@ -1430,14 +1517,16 @@
   "meaning": [
    "breaks"
   ],
-  "lessons": [],
+  "lessons": [
+   24
+  ],
   "group": "Verbs",
   "root": "bhañj",
   "bookLessons": [
    24
   ],
   "introduced": 24,
-  "source": "book",
+  "source": "lesson",
   "irregular": {
    "pp": [
     "bhagga"
@@ -1452,14 +1541,16 @@
   "meaning": [
    "sun"
   ],
-  "lessons": [],
+  "lessons": [
+   30
+  ],
   "group": "Masculine nouns",
   "bookLessons": [
    30,
    32
   ],
   "introduced": 30,
-  "source": "book",
+  "source": "lesson",
   "decl": {
    "class": "vantu-m",
    "base": "bhānumantu"
@@ -1474,7 +1565,9 @@
    "sun",
    "radiant"
   ],
-  "lessons": [],
+  "lessons": [
+   30
+  ],
   "group": "Adjectives",
   "genders": [
    "m",
@@ -1485,7 +1578,7 @@
    30
   ],
   "introduced": 30,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "bhariyā",
@@ -1495,7 +1588,9 @@
   "meaning": [
    "wife"
   ],
-  "lessons": [],
+  "lessons": [
+   18
+  ],
   "group": "Feminine nouns",
   "bookLessons": [
    18,
@@ -1506,7 +1601,7 @@
    32
   ],
   "introduced": 18,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "bhāsati",
@@ -1565,13 +1660,15 @@
   "meaning": [
    "husband"
   ],
-  "lessons": [],
+  "lessons": [
+   28
+  ],
   "group": "Masculine nouns",
   "bookLessons": [
    28
   ],
   "introduced": 28,
-  "source": "book",
+  "source": "lesson",
   "decl": "agent"
  },
  {
@@ -1582,13 +1679,15 @@
   "meaning": [
    "brother"
   ],
-  "lessons": [],
+  "lessons": [
+   28
+  ],
   "group": "Masculine nouns",
   "bookLessons": [
    28
   ],
   "introduced": 28,
-  "source": "book",
+  "source": "lesson",
   "decl": "rel-m"
  },
  {
@@ -1600,15 +1699,18 @@
    "is",
    "becomes"
   ],
-  "lessons": [],
+  "lessons": [
+   13,
+   19
+  ],
   "group": "Special verbs",
   "root": "bhū",
   "bookLessons": [
    13,
    19
   ],
-  "introduced": 19,
-  "source": "book",
+  "introduced": 13,
+  "source": "lesson",
   "irregular": {
    "pp": [
     "bhūta"
@@ -1652,7 +1754,9 @@
   "meaning": [
    "monk"
   ],
-  "lessons": [],
+  "lessons": [
+   27
+  ],
   "group": "Masculine nouns",
   "bookLessons": [
    27,
@@ -1660,7 +1764,7 @@
    32
   ],
   "introduced": 27,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "bhindati",
@@ -1694,7 +1798,9 @@
    "food",
    "meal"
   ],
-  "lessons": [],
+  "lessons": [
+   26
+  ],
   "group": "Neuter nouns",
   "bookLessons": [
    26,
@@ -1703,7 +1809,7 @@
    31
   ],
   "introduced": 26,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "bhojanīya",
@@ -1713,13 +1819,15 @@
   "meaning": [
    "soft food"
   ],
-  "lessons": [],
+  "lessons": [
+   22
+  ],
   "group": "Neuter nouns",
   "bookLessons": [
    22
   ],
   "introduced": 22,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "bhūmi",
@@ -1729,13 +1837,15 @@
   "meaning": [
    "ground"
   ],
-  "lessons": [],
+  "lessons": [
+   20
+  ],
   "group": "Feminine nouns",
   "bookLessons": [
    20
   ],
   "introduced": 20,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "bhuñjati",
@@ -1810,7 +1920,9 @@
   "meaning": [
    "king"
   ],
-  "lessons": [],
+  "lessons": [
+   25
+  ],
   "group": "Masculine nouns",
   "bookLessons": [
    25,
@@ -1820,7 +1932,7 @@
    32
   ],
   "introduced": 25,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "bīja",
@@ -1849,13 +1961,15 @@
    "the Bodhisatta",
    "Buddha-to-be"
   ],
-  "lessons": [],
+  "lessons": [
+   29
+  ],
   "group": "Masculine nouns",
   "bookLessons": [
    29
   ],
   "introduced": 29,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "brāhmaṇa",
@@ -1883,13 +1997,15 @@
   "meaning": [
    "brahmin woman"
   ],
-  "lessons": [],
+  "lessons": [
+   20
+  ],
   "group": "Feminine nouns",
   "bookLessons": [
    20
   ],
   "introduced": 20,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "buddha",
@@ -1978,7 +2094,9 @@
   "meaning": [
    "intelligent"
   ],
-  "lessons": [],
+  "lessons": [
+   30
+  ],
   "group": "Adjectives",
   "genders": [
    "m",
@@ -1989,7 +2107,7 @@
    30
   ],
   "introduced": 30,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "ca",
@@ -1999,7 +2117,9 @@
   "meaning": [
    "and"
   ],
-  "lessons": [],
+  "lessons": [
+   15
+  ],
   "group": "Particles",
   "kind": "indeclinable",
   "bookLessons": [
@@ -2022,7 +2142,7 @@
    32
   ],
   "introduced": 15,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "cakkhu",
@@ -2032,13 +2152,15 @@
   "meaning": [
    "eye"
   ],
-  "lessons": [],
+  "lessons": [
+   29
+  ],
   "group": "Neuter nouns",
   "bookLessons": [
    29
   ],
   "introduced": 29,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "cakkhumantu",
@@ -2048,7 +2170,9 @@
   "meaning": [
    "having eyes"
   ],
-  "lessons": [],
+  "lessons": [
+   30
+  ],
   "group": "Adjectives",
   "genders": [
    "m",
@@ -2059,7 +2183,7 @@
    30
   ],
   "introduced": 30,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "canda",
@@ -2069,13 +2193,15 @@
   "meaning": [
    "moon"
   ],
-  "lessons": [],
+  "lessons": [
+   14
+  ],
   "group": "Masculine nouns from the exercises",
   "bookLessons": [
    2
   ],
   "introduced": 2,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "caṇḍāla",
@@ -2085,13 +2211,15 @@
   "meaning": [
    "outcast"
   ],
-  "lessons": [],
+  "lessons": [
+   31
+  ],
   "group": "Masculine nouns",
   "bookLessons": [
    31
   ],
   "introduced": 31,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "carati",
@@ -2145,14 +2273,16 @@
   "meaning": [
    "throws away"
   ],
-  "lessons": [],
+  "lessons": [
+   24
+  ],
   "group": "Verbs",
   "root": "chaḍḍ",
   "bookLessons": [
    24
   ],
   "introduced": 24,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "chādeti",
@@ -2163,14 +2293,16 @@
    "covers",
    "conceals"
   ],
-  "lessons": [],
+  "lessons": [
+   13
+  ],
   "group": "Verbs in -e",
   "root": "chad",
   "bookLessons": [
    13
   ],
   "introduced": 13,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "chāyā",
@@ -2181,13 +2313,15 @@
    "shade",
    "shadow"
   ],
-  "lessons": [],
+  "lessons": [
+   18
+  ],
   "group": "Feminine nouns",
   "bookLessons": [
    18
   ],
   "introduced": 18,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "chindati",
@@ -2229,14 +2363,16 @@
   "meaning": [
    "thinks"
   ],
-  "lessons": [],
+  "lessons": [
+   13
+  ],
   "group": "Verbs in -e",
   "root": "cit",
   "bookLessons": [
    13
   ],
   "introduced": 13,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "citta",
@@ -2298,15 +2434,18 @@
   "meaning": [
    "steals"
   ],
-  "lessons": [],
+  "lessons": [
+   13,
+   23
+  ],
   "group": "Verbs in -e",
   "root": "cur",
   "bookLessons": [
    13,
    23
   ],
-  "introduced": 23,
-  "source": "book"
+  "introduced": 13,
+  "source": "lesson"
  },
  {
   "id": "cumbati",
@@ -2316,14 +2455,16 @@
   "meaning": [
    "kisses"
   ],
-  "lessons": [],
+  "lessons": [
+   28
+  ],
   "group": "Verbs",
   "root": "cumb",
   "bookLessons": [
    28
   ],
   "introduced": 28,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "dadāti",
@@ -2455,7 +2596,9 @@
   "meaning": [
    "eczema"
   ],
-  "lessons": [],
+  "lessons": [
+   24
+  ],
   "group": "Feminine nouns",
   "genders": [
    "f",
@@ -2467,7 +2610,7 @@
    32
   ],
   "introduced": 24,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "dadhi",
@@ -2477,14 +2620,16 @@
   "meaning": [
    "curd"
   ],
-  "lessons": [],
+  "lessons": [
+   29
+  ],
   "group": "Neuter nouns",
   "bookLessons": [
    29,
    31
   ],
   "introduced": 29,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "dakkha",
@@ -2494,7 +2639,9 @@
   "meaning": [
    "clever"
   ],
-  "lessons": [],
+  "lessons": [
+   21
+  ],
   "group": "Adjectives",
   "genders": [
    "m",
@@ -2505,7 +2652,7 @@
    21
   ],
   "introduced": 21,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "dāna",
@@ -2554,7 +2701,9 @@
   "meaning": [
    "girl"
   ],
-  "lessons": [],
+  "lessons": [
+   18
+  ],
   "group": "Feminine nouns",
   "bookLessons": [
    18,
@@ -2564,7 +2713,7 @@
    25
   ],
   "introduced": 18,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "dāru",
@@ -2574,13 +2723,15 @@
   "meaning": [
    "firewood"
   ],
-  "lessons": [],
+  "lessons": [
+   29
+  ],
   "group": "Neuter nouns",
   "bookLessons": [
    29
   ],
   "introduced": 29,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "dāsa",
@@ -2590,13 +2741,15 @@
   "meaning": [
    "servant"
   ],
-  "lessons": [],
+  "lessons": [
+   31
+  ],
   "group": "Masculine nouns",
   "bookLessons": [
    31
   ],
   "introduced": 31,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "ḍasati",
@@ -2649,13 +2802,15 @@
   "meaning": [
    "tusker"
   ],
-  "lessons": [],
+  "lessons": [
+   26
+  ],
   "group": "Masculine nouns",
   "bookLessons": [
    26
   ],
   "introduced": 26,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "dātu",
@@ -2665,13 +2820,15 @@
   "meaning": [
    "giver"
   ],
-  "lessons": [],
+  "lessons": [
+   28
+  ],
   "group": "Masculine nouns",
   "bookLessons": [
    28
   ],
   "introduced": 28,
-  "source": "book",
+  "source": "lesson",
   "decl": "agent"
  },
  {
@@ -2684,7 +2841,9 @@
    "points out",
    "instructs"
   ],
-  "lessons": [],
+  "lessons": [
+   13
+  ],
   "group": "Verbs in -e",
   "root": "diś",
   "bookLessons": [
@@ -2694,7 +2853,7 @@
    32
   ],
   "introduced": 13,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "deva",
@@ -2705,13 +2864,15 @@
    "deity",
    "god"
   ],
-  "lessons": [],
+  "lessons": [
+   14
+  ],
   "group": "Masculine nouns from the exercises",
   "bookLessons": [
    7
   ],
   "introduced": 7,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "devatā",
@@ -2721,13 +2882,15 @@
   "meaning": [
    "deity"
   ],
-  "lessons": [],
+  "lessons": [
+   18
+  ],
   "group": "Feminine nouns",
   "bookLessons": [
    18
   ],
   "introduced": 18,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "devī",
@@ -2737,7 +2900,9 @@
   "meaning": [
    "queen"
   ],
-  "lessons": [],
+  "lessons": [
+   20
+  ],
   "group": "Feminine nouns",
   "variants": [
    "devi"
@@ -2747,7 +2912,7 @@
    25
   ],
   "introduced": 20,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "dhamma",
@@ -2786,7 +2951,9 @@
   "meaning": [
    "righteous"
   ],
-  "lessons": [],
+  "lessons": [
+   32
+  ],
   "group": "Adjectives",
   "genders": [
    "m",
@@ -2797,7 +2964,7 @@
    32
   ],
   "introduced": 32,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "dhana",
@@ -2825,7 +2992,9 @@
   "meaning": [
    "rich"
   ],
-  "lessons": [],
+  "lessons": [
+   30
+  ],
   "group": "Adjectives",
   "genders": [
    "m",
@@ -2836,7 +3005,7 @@
    30
   ],
   "introduced": 30,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "dhañña",
@@ -2865,13 +3034,15 @@
   "meaning": [
    "bow"
   ],
-  "lessons": [],
+  "lessons": [
+   29
+  ],
   "group": "Neuter nouns",
   "bookLessons": [
    29
   ],
   "introduced": 29,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "dhātu",
@@ -2882,13 +3053,15 @@
    "relics",
    "elements"
   ],
-  "lessons": [],
+  "lessons": [
+   24
+  ],
   "group": "Feminine nouns",
   "bookLessons": [
    24
   ],
   "introduced": 24,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "dhāvati",
@@ -2921,14 +3094,16 @@
   "meaning": [
    "cow"
   ],
-  "lessons": [],
+  "lessons": [
+   24
+  ],
   "group": "Feminine nouns",
   "bookLessons": [
    24,
    32
   ],
   "introduced": 24,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "dhītu",
@@ -2938,13 +3113,15 @@
   "meaning": [
    "daughter"
   ],
-  "lessons": [],
+  "lessons": [
+   28
+  ],
   "group": "Feminine nouns",
   "bookLessons": [
    28
   ],
   "introduced": 28,
-  "source": "book",
+  "source": "lesson",
   "decl": "rel-f"
  },
  {
@@ -3004,13 +3181,15 @@
   "meaning": [
    "one with long life"
   ],
-  "lessons": [],
+  "lessons": [
+   26
+  ],
   "group": "Masculine nouns",
   "bookLessons": [
    26
   ],
   "introduced": 26,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "dīpa",
@@ -3040,7 +3219,9 @@
   "meaning": [
    "leopard"
   ],
-  "lessons": [],
+  "lessons": [
+   25
+  ],
   "group": "Masculine nouns",
   "variants": [
    "dīpī"
@@ -3049,7 +3230,7 @@
    25
   ],
   "introduced": 25,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "doṇi",
@@ -3059,14 +3240,16 @@
   "meaning": [
    "boat"
   ],
-  "lessons": [],
+  "lessons": [
+   20
+  ],
   "group": "Feminine nouns",
   "bookLessons": [
    20,
    21
   ],
   "introduced": 20,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "dubbala",
@@ -3076,7 +3259,9 @@
   "meaning": [
    "weak"
   ],
-  "lessons": [],
+  "lessons": [
+   30
+  ],
   "group": "Adjectives",
   "genders": [
    "m",
@@ -3087,7 +3272,7 @@
    30
   ],
   "introduced": 30,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "duhati",
@@ -3097,7 +3282,9 @@
   "meaning": [
    "milks"
   ],
-  "lessons": [],
+  "lessons": [
+   25
+  ],
   "group": "Verbs",
   "root": "duh",
   "bookLessons": [
@@ -3105,7 +3292,7 @@
    31
   ],
   "introduced": 25,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "duhitu",
@@ -3115,13 +3302,15 @@
   "meaning": [
    "daughter"
   ],
-  "lessons": [],
+  "lessons": [
+   28
+  ],
   "group": "Feminine nouns",
   "bookLessons": [
    28
   ],
   "introduced": 28,
-  "source": "book",
+  "source": "lesson",
   "decl": "rel-f"
  },
  {
@@ -3132,7 +3321,9 @@
   "meaning": [
    "suffering"
   ],
-  "lessons": [],
+  "lessons": [
+   18
+  ],
   "group": "Adverbs",
   "kind": "adverb",
   "bookLessons": [
@@ -3140,7 +3331,7 @@
    21
   ],
   "introduced": 18,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "dūseti",
@@ -3182,13 +3373,15 @@
   "meaning": [
    "messenger"
   ],
-  "lessons": [],
+  "lessons": [
+   14
+  ],
   "group": "Masculine nouns from the exercises",
   "bookLessons": [
    7
   ],
   "introduced": 7,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "dvāra",
@@ -3287,13 +3480,15 @@
   "meaning": [
    "householder"
   ],
-  "lessons": [],
+  "lessons": [
+   25
+  ],
   "group": "Masculine nouns",
   "bookLessons": [
    25
   ],
   "introduced": 25,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "gāma",
@@ -3321,13 +3516,15 @@
   "meaning": [
    "Ganges river"
   ],
-  "lessons": [],
+  "lessons": [
+   18
+  ],
   "group": "Feminine nouns",
   "bookLessons": [
    18
   ],
   "introduced": 18,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "gaṇhāti",
@@ -3337,7 +3534,9 @@
   "meaning": [
    "takes"
   ],
-  "lessons": [],
+  "lessons": [
+   13
+  ],
   "group": "Verbs in -nā",
   "root": "gṛh",
   "bookLessons": [
@@ -3345,7 +3544,7 @@
    19
   ],
   "introduced": 13,
-  "source": "book",
+  "source": "lesson",
   "irregular": {
    "gerund": [
     "gahetvā",
@@ -3376,13 +3575,15 @@
   "meaning": [
    "one who goes"
   ],
-  "lessons": [],
+  "lessons": [
+   28
+  ],
   "group": "Masculine nouns",
   "bookLessons": [
    28
   ],
   "introduced": 28,
-  "source": "book",
+  "source": "lesson",
   "decl": "agent"
  },
  {
@@ -3393,14 +3594,16 @@
   "meaning": [
    "teacher"
   ],
-  "lessons": [],
+  "lessons": [
+   27
+  ],
   "group": "Masculine nouns",
   "bookLessons": [
    27,
    29
   ],
   "introduced": 27,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "gāvī",
@@ -3410,14 +3613,16 @@
   "meaning": [
    "cow"
   ],
-  "lessons": [],
+  "lessons": [
+   20
+  ],
   "group": "Feminine nouns",
   "bookLessons": [
    20,
    25
   ],
   "introduced": 20,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "gāyati",
@@ -3482,13 +3687,15 @@
   "meaning": [
    "pot"
   ],
-  "lessons": [],
+  "lessons": [
+   21
+  ],
   "group": "Neuter nouns",
   "bookLessons": [
    21
   ],
   "introduced": 21,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "gilāna",
@@ -3498,13 +3705,15 @@
   "meaning": [
    "sick man"
   ],
-  "lessons": [],
+  "lessons": [
+   13
+  ],
   "group": "Masculine nouns",
   "bookLessons": [
    13
   ],
   "introduced": 13,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "giri",
@@ -3514,13 +3723,15 @@
   "meaning": [
    "mountain"
   ],
-  "lessons": [],
+  "lessons": [
+   25
+  ],
   "group": "Masculine nouns",
   "bookLessons": [
    25
   ],
   "introduced": 25,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "gīta",
@@ -3548,13 +3759,15 @@
   "meaning": [
    "neck"
   ],
-  "lessons": [],
+  "lessons": [
+   18
+  ],
   "group": "Feminine nouns",
   "bookLessons": [
    18
   ],
   "introduced": 18,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "goṇa",
@@ -3580,13 +3793,15 @@
   "meaning": [
    "cave"
   ],
-  "lessons": [],
+  "lessons": [
+   18
+  ],
   "group": "Feminine nouns",
   "bookLessons": [
    18
   ],
   "introduced": 18,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "guṇavantu",
@@ -3596,7 +3811,9 @@
   "meaning": [
    "virtuous"
   ],
-  "lessons": [],
+  "lessons": [
+   30
+  ],
   "group": "Adjectives",
   "genders": [
    "m",
@@ -3607,7 +3824,7 @@
    30
   ],
   "introduced": 30,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "hanati",
@@ -3732,13 +3949,15 @@
   "meaning": [
    "elephant"
   ],
-  "lessons": [],
+  "lessons": [
+   26
+  ],
   "group": "Masculine nouns",
   "bookLessons": [
    26
   ],
   "introduced": 26,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "himavantu",
@@ -3748,7 +3967,9 @@
   "meaning": [
    "Himalaya"
   ],
-  "lessons": [],
+  "lessons": [
+   30
+  ],
   "group": "Adjectives",
   "genders": [
    "m",
@@ -3759,7 +3980,7 @@
    30
   ],
   "introduced": 30,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "hirañña",
@@ -3785,13 +4006,15 @@
   "meaning": [
    "welfare"
   ],
-  "lessons": [],
+  "lessons": [
+   31
+  ],
   "group": "Neuter nouns",
   "bookLessons": [
    31
   ],
   "introduced": 31,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "hoti",
@@ -3802,7 +4025,9 @@
    "is",
    "becomes"
   ],
-  "lessons": [],
+  "lessons": [
+   13
+  ],
   "group": "Special verbs",
   "root": "bhū",
   "bookLessons": [
@@ -3820,7 +4045,7 @@
    32
   ],
   "introduced": 13,
-  "source": "book",
+  "source": "lesson",
   "irregular": {
    "gerund": [
     "hutvā"
@@ -3897,13 +4122,15 @@
   "meaning": [
    "psychic power"
   ],
-  "lessons": [],
+  "lessons": [
+   20
+  ],
   "group": "Feminine nouns",
   "bookLessons": [
    20
   ],
   "introduced": 20,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "isi",
@@ -3913,14 +4140,16 @@
   "meaning": [
    "sage"
   ],
-  "lessons": [],
+  "lessons": [
+   25
+  ],
   "group": "Masculine nouns",
   "bookLessons": [
    25,
    30
   ],
   "introduced": 25,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "itthī",
@@ -3930,7 +4159,9 @@
   "meaning": [
    "woman"
   ],
-  "lessons": [],
+  "lessons": [
+   20
+  ],
   "group": "Feminine nouns",
   "variants": [
    "itthi"
@@ -3942,7 +4173,7 @@
    32
   ],
   "introduced": 20,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "jala",
@@ -3969,14 +4200,16 @@
    "kindles",
    "lights"
   ],
-  "lessons": [],
+  "lessons": [
+   13
+  ],
   "group": "Verbs in -e",
   "root": "jval",
   "bookLessons": [
    13
   ],
   "introduced": 13,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "jānāti",
@@ -3986,7 +4219,9 @@
   "meaning": [
    "knows"
   ],
-  "lessons": [],
+  "lessons": [
+   13
+  ],
   "group": "Verbs in -nā",
   "root": "jñā",
   "bookLessons": [
@@ -3995,7 +4230,7 @@
    19
   ],
   "introduced": 13,
-  "source": "book",
+  "source": "lesson",
   "irregular": {
    "gerund": [
     "ñatvā",
@@ -4026,7 +4261,9 @@
   "meaning": [
    "knee"
   ],
-  "lessons": [],
+  "lessons": [
+   29
+  ],
   "group": "Neuter nouns",
   "variants": [
    "jaṇṇu"
@@ -4035,7 +4272,7 @@
    29
   ],
   "introduced": 29,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "jāta",
@@ -4045,7 +4282,9 @@
   "meaning": [
    "born"
   ],
-  "lessons": [],
+  "lessons": [
+   31
+  ],
   "group": "Adjectives",
   "genders": [
    "m",
@@ -4056,7 +4295,7 @@
    31
   ],
   "introduced": 31,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "jetu",
@@ -4066,13 +4305,15 @@
   "meaning": [
    "victor"
   ],
-  "lessons": [],
+  "lessons": [
+   28
+  ],
   "group": "Masculine nouns",
   "bookLessons": [
    28
   ],
   "introduced": 28,
-  "source": "book",
+  "source": "lesson",
   "decl": "agent"
  },
  {
@@ -4083,14 +4324,16 @@
   "meaning": [
    "wins"
   ],
-  "lessons": [],
+  "lessons": [
+   13
+  ],
   "group": "Verbs in -nā",
   "root": "ji",
   "bookLessons": [
    13
   ],
   "introduced": 13,
-  "source": "book",
+  "source": "lesson",
   "irregular": {
    "pp": [
     "jita"
@@ -4122,13 +4365,15 @@
   "meaning": [
    "tongue"
   ],
-  "lessons": [],
+  "lessons": [
+   18
+  ],
   "group": "Feminine nouns",
   "bookLessons": [
    18
   ],
   "introduced": 18,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "kadā",
@@ -4138,14 +4383,16 @@
   "meaning": [
    "when"
   ],
-  "lessons": [],
+  "lessons": [
+   32
+  ],
   "group": "Adverbs",
   "kind": "adverb",
   "bookLessons": [
    32
   ],
   "introduced": 32,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "kadāci",
@@ -4155,7 +4402,9 @@
   "meaning": [
    "sometimes"
   ],
-  "lessons": [],
+  "lessons": [
+   30
+  ],
   "group": "Adverbs",
   "kind": "adverb",
   "variants": [
@@ -4166,7 +4415,7 @@
    30
   ],
   "introduced": 30,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "kadalī",
@@ -4177,13 +4426,15 @@
    "banana",
    "plantain"
   ],
-  "lessons": [],
+  "lessons": [
+   20
+  ],
   "group": "Feminine nouns",
   "bookLessons": [
    20
   ],
   "introduced": 20,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "kāka",
@@ -4245,13 +4496,15 @@
    "cow elephant",
    "female elephant"
   ],
-  "lessons": [],
+  "lessons": [
+   24
+  ],
   "group": "Feminine nouns",
   "bookLessons": [
    24
   ],
   "introduced": 24,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "kaññā",
@@ -4261,7 +4514,9 @@
   "meaning": [
    "girl"
   ],
-  "lessons": [],
+  "lessons": [
+   18
+  ],
   "group": "Feminine nouns",
   "bookLessons": [
    18,
@@ -4270,7 +4525,7 @@
    29
   ],
   "introduced": 18,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "kapi",
@@ -4280,13 +4535,15 @@
   "meaning": [
    "monkey"
   ],
-  "lessons": [],
+  "lessons": [
+   25
+  ],
   "group": "Masculine nouns",
   "bookLessons": [
    25
   ],
   "introduced": 25,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "karī",
@@ -4296,13 +4553,15 @@
   "meaning": [
    "elephant"
   ],
-  "lessons": [],
+  "lessons": [
+   26
+  ],
   "group": "Masculine nouns",
   "bookLessons": [
    26
   ],
   "introduced": 26,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "karoti",
@@ -4314,7 +4573,9 @@
    "makes",
    "commits"
   ],
-  "lessons": [],
+  "lessons": [
+   13
+  ],
   "group": "Special verbs",
   "root": "kṛ",
   "bookLessons": [
@@ -4324,8 +4585,8 @@
    22,
    23
   ],
-  "introduced": 14,
-  "source": "book",
+  "introduced": 13,
+  "source": "lesson",
   "irregular": {
    "gerund": [
     "katvā",
@@ -4379,7 +4640,9 @@
   "meaning": [
    "compassionate"
   ],
-  "lessons": [],
+  "lessons": [
+   28
+  ],
   "group": "Adjectives",
   "genders": [
    "m",
@@ -4391,7 +4654,7 @@
    31
   ],
   "introduced": 28,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "kasati",
@@ -4427,14 +4690,16 @@
   "meaning": [
    "why"
   ],
-  "lessons": [],
+  "lessons": [
+   32
+  ],
   "group": "Adverbs",
   "kind": "adverb",
   "bookLessons": [
    32
   ],
   "introduced": 32,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "kassaka",
@@ -4469,14 +4734,16 @@
   "meaning": [
    "pit"
   ],
-  "lessons": [],
+  "lessons": [
+   24
+  ],
   "group": "Feminine nouns",
   "bookLessons": [
    24,
    32
   ],
   "introduced": 24,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "kaṭacchu",
@@ -4486,13 +4753,15 @@
   "meaning": [
    "spoon"
   ],
-  "lessons": [],
+  "lessons": [
+   27
+  ],
   "group": "Masculine nouns",
   "bookLessons": [
    27
   ],
   "introduced": 27,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "kathā",
@@ -4502,13 +4771,15 @@
   "meaning": [
    "speech"
   ],
-  "lessons": [],
+  "lessons": [
+   18
+  ],
   "group": "Feminine nouns",
   "bookLessons": [
    18
   ],
   "introduced": 18,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "kathaṃ",
@@ -4518,7 +4789,9 @@
   "meaning": [
    "how"
   ],
-  "lessons": [],
+  "lessons": [
+   18
+  ],
   "group": "Adverbs",
   "kind": "adverb",
   "bookLessons": [
@@ -4529,7 +4802,7 @@
    32
   ],
   "introduced": 18,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "katheti",
@@ -4539,7 +4812,9 @@
   "meaning": [
    "speaks"
   ],
-  "lessons": [],
+  "lessons": [
+   13
+  ],
   "group": "Verbs in -e",
   "root": "kath",
   "bookLessons": [
@@ -4548,7 +4823,7 @@
    21
   ],
   "introduced": 13,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "kattha",
@@ -4558,14 +4833,16 @@
   "meaning": [
    "where"
   ],
-  "lessons": [],
+  "lessons": [
+   32
+  ],
   "group": "Adverbs",
   "kind": "adverb",
   "bookLessons": [
    32
   ],
   "introduced": 32,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "kattu",
@@ -4575,13 +4852,15 @@
   "meaning": [
    "doer"
   ],
-  "lessons": [],
+  "lessons": [
+   28
+  ],
   "group": "Masculine nouns",
   "bookLessons": [
    28
   ],
   "introduced": 28,
-  "source": "book",
+  "source": "lesson",
   "decl": "agent"
  },
  {
@@ -4592,14 +4871,16 @@
   "meaning": [
    "poet"
   ],
-  "lessons": [],
+  "lessons": [
+   25
+  ],
   "group": "Masculine nouns",
   "bookLessons": [
    25,
    26
   ],
   "introduced": 25,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "kāya",
@@ -4609,14 +4890,16 @@
   "meaning": [
    "body"
   ],
-  "lessons": [],
+  "lessons": [
+   14
+  ],
   "group": "Masculine nouns from the exercises",
   "bookLessons": [
    7,
    32
   ],
   "introduced": 7,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "ketu",
@@ -4626,13 +4909,15 @@
   "meaning": [
    "flag"
   ],
-  "lessons": [],
+  "lessons": [
+   27
+  ],
   "group": "Masculine nouns",
   "bookLessons": [
    27
   ],
   "introduced": 27,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "khādanīya",
@@ -4642,14 +4927,16 @@
   "meaning": [
    "food"
   ],
-  "lessons": [],
+  "lessons": [
+   22
+  ],
   "group": "Neuter nouns",
   "bookLessons": [
    22,
    25
   ],
   "introduced": 22,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "khādati",
@@ -4716,13 +5003,15 @@
   "meaning": [
    "piece"
   ],
-  "lessons": [],
+  "lessons": [
+   23
+  ],
   "group": "Neuter nouns",
   "bookLessons": [
    23
   ],
   "introduced": 23,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "khetta",
@@ -4775,14 +5064,16 @@
   "meaning": [
    "soon"
   ],
-  "lessons": [],
+  "lessons": [
+   29
+  ],
   "group": "Adverbs",
   "kind": "adverb",
   "bookLessons": [
    29
   ],
   "introduced": 29,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "khīra",
@@ -4808,13 +5099,15 @@
   "meaning": [
    "hunger"
   ],
-  "lessons": [],
+  "lessons": [
+   18
+  ],
   "group": "Feminine nouns",
   "bookLessons": [
    18
   ],
   "introduced": 18,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "kilañjā",
@@ -4824,7 +5117,9 @@
   "meaning": [
    "mat"
   ],
-  "lessons": [],
+  "lessons": [
+   25
+  ],
   "group": "Feminine nouns",
   "bookLessons": [
    25,
@@ -4832,7 +5127,7 @@
    32
   ],
   "introduced": 25,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "kīḷati",
@@ -4861,15 +5156,18 @@
   "meaning": [
    "buys"
   ],
-  "lessons": [],
+  "lessons": [
+   13,
+   19
+  ],
   "group": "Verbs in -nā",
   "root": "krī",
   "bookLessons": [
    13,
    19
   ],
-  "introduced": 19,
-  "source": "book",
+  "introduced": 13,
+  "source": "lesson",
   "irregular": {
    "pp": [
     "kīta"
@@ -4886,14 +5184,16 @@
    "which?",
    "what?"
   ],
-  "lessons": [],
+  "lessons": [
+   32
+  ],
   "group": "Pronouns",
   "kind": "pronoun",
   "bookLessons": [
    32
   ],
   "introduced": 32,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "koci",
@@ -4906,14 +5206,16 @@
    "some",
    "any"
   ],
-  "lessons": [],
+  "lessons": [
+   32
+  ],
   "group": "Pronouns",
   "kind": "pronoun",
   "bookLessons": [
    32
   ],
   "introduced": 32,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "kucchi",
@@ -4923,7 +5225,9 @@
   "meaning": [
    "belly"
   ],
-  "lessons": [],
+  "lessons": [
+   25
+  ],
   "group": "Masculine nouns",
   "genders": [
    "m",
@@ -4933,7 +5237,7 @@
    25
   ],
   "introduced": 25,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "kuddāla",
@@ -4961,14 +5265,16 @@
   "meaning": [
    "where"
   ],
-  "lessons": [],
+  "lessons": [
+   31
+  ],
   "group": "Adverbs",
   "kind": "adverb",
   "bookLessons": [
    31
   ],
   "introduced": 31,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "kujjhati",
@@ -4978,7 +5284,9 @@
   "meaning": [
    "gets angry"
   ],
-  "lessons": [],
+  "lessons": [
+   18
+  ],
   "group": "Verbs",
   "root": "krudh",
   "bookLessons": [
@@ -4987,7 +5295,7 @@
    32
   ],
   "introduced": 18,
-  "source": "book",
+  "source": "lesson",
   "irregular": {
    "pp": [
     "kuddha"
@@ -5020,13 +5328,15 @@
   "meaning": [
    "nest"
   ],
-  "lessons": [],
+  "lessons": [
+   25
+  ],
   "group": "Neuter nouns",
   "bookLessons": [
    25
   ],
   "introduced": 25,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "kulavantu",
@@ -5036,7 +5346,9 @@
   "meaning": [
    "man of good family"
   ],
-  "lessons": [],
+  "lessons": [
+   30
+  ],
   "group": "Adjectives",
   "genders": [
    "m",
@@ -5047,7 +5359,7 @@
    30
   ],
   "introduced": 30,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "kumāra",
@@ -5075,7 +5387,9 @@
   "meaning": [
    "girl"
   ],
-  "lessons": [],
+  "lessons": [
+   20
+  ],
   "group": "Feminine nouns",
   "bookLessons": [
    20,
@@ -5083,7 +5397,7 @@
    30
   ],
   "introduced": 20,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "kusala",
@@ -5134,14 +5448,16 @@
   "meaning": [
    "whence"
   ],
-  "lessons": [],
+  "lessons": [
+   32
+  ],
   "group": "Adverbs",
   "kind": "adverb",
   "bookLessons": [
    32
   ],
   "introduced": 32,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "kutra",
@@ -5151,14 +5467,16 @@
   "meaning": [
    "where"
   ],
-  "lessons": [],
+  "lessons": [
+   32
+  ],
   "group": "Adverbs",
   "kind": "adverb",
   "bookLessons": [
    32
   ],
   "introduced": 32,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "kuṭṭhī",
@@ -5168,13 +5486,15 @@
   "meaning": [
    "leper"
   ],
-  "lessons": [],
+  "lessons": [
+   26
+  ],
   "group": "Masculine nouns",
   "bookLessons": [
    26
   ],
   "introduced": 26,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "lābha",
@@ -5243,13 +5563,15 @@
   "meaning": [
    "creeper"
   ],
-  "lessons": [],
+  "lessons": [
+   18
+  ],
   "group": "Feminine nouns",
   "bookLessons": [
    18
   ],
   "introduced": 18,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "likhati",
@@ -5259,14 +5581,16 @@
   "meaning": [
    "writes"
   ],
-  "lessons": [],
+  "lessons": [
+   31
+  ],
   "group": "Verbs",
   "root": "likh",
   "bookLessons": [
    31
   ],
   "introduced": 31,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "locana",
@@ -5292,13 +5616,15 @@
   "meaning": [
    "world"
   ],
-  "lessons": [],
+  "lessons": [
+   14
+  ],
   "group": "Masculine nouns from the exercises",
   "bookLessons": [
    7
   ],
   "introduced": 7,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "luddaka",
@@ -5327,7 +5653,9 @@
    "do not",
    "let not"
   ],
-  "lessons": [],
+  "lessons": [
+   16
+  ],
   "group": "Indeclinables",
   "kind": "indeclinable",
   "bookLessons": [
@@ -5344,7 +5672,7 @@
    28
   ],
   "introduced": 16,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "maccha",
@@ -5372,13 +5700,15 @@
   "meaning": [
    "honey"
   ],
-  "lessons": [],
+  "lessons": [
+   29
+  ],
   "group": "Neuter nouns",
   "bookLessons": [
    29
   ],
   "introduced": 29,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "madhukara",
@@ -5388,14 +5718,16 @@
   "meaning": [
    "bee"
   ],
-  "lessons": [],
+  "lessons": [
+   29
+  ],
   "group": "Masculine nouns",
   "bookLessons": [
    29,
    31
   ],
   "introduced": 29,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "magga",
@@ -5425,7 +5757,9 @@
    "great",
    "big"
   ],
-  "lessons": [],
+  "lessons": [
+   26
+  ],
   "group": "Adjectives",
   "genders": [
    "m",
@@ -5436,7 +5770,7 @@
    26
   ],
   "introduced": 26,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "makkaṭa",
@@ -5462,13 +5796,15 @@
   "meaning": [
    "garland"
   ],
-  "lessons": [],
+  "lessons": [
+   18
+  ],
   "group": "Feminine nouns",
   "bookLessons": [
    18
   ],
   "introduced": 18,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "mañca",
@@ -5496,13 +5832,15 @@
   "meaning": [
    "gem"
   ],
-  "lessons": [],
+  "lessons": [
+   25
+  ],
   "group": "Masculine nouns",
   "bookLessons": [
    25
   ],
   "introduced": 25,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "mañjūsā",
@@ -5512,13 +5850,15 @@
   "meaning": [
    "box"
   ],
-  "lessons": [],
+  "lessons": [
+   18
+  ],
   "group": "Feminine nouns",
   "bookLessons": [
    18
   ],
   "introduced": 18,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "manta",
@@ -5528,7 +5868,9 @@
   "meaning": [
    "magic spell"
   ],
-  "lessons": [],
+  "lessons": [
+   13
+  ],
   "group": "Neuter nouns",
   "bookLessons": [
    13,
@@ -5541,7 +5883,7 @@
    30
   ],
   "introduced": 13,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "manteti",
@@ -5552,14 +5894,16 @@
    "discusses",
    "takes counsel"
   ],
-  "lessons": [],
+  "lessons": [
+   13
+  ],
   "group": "Verbs in -e",
   "root": "denom. mantra",
   "bookLessons": [
    13
   ],
   "introduced": 13,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "mantī",
@@ -5569,13 +5913,15 @@
   "meaning": [
    "minister"
   ],
-  "lessons": [],
+  "lessons": [
+   26
+  ],
   "group": "Masculine nouns",
   "bookLessons": [
    26
   ],
   "introduced": 26,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "manussa",
@@ -5605,14 +5951,16 @@
    "creates",
    "builds"
   ],
-  "lessons": [],
+  "lessons": [
+   24
+  ],
   "group": "Verbs",
   "root": "mā",
   "bookLessons": [
    24
   ],
   "introduced": 24,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "māra",
@@ -5622,7 +5970,9 @@
   "meaning": [
    "the evil one"
   ],
-  "lessons": [],
+  "lessons": [
+   13
+  ],
   "group": "Masculine nouns",
   "bookLessons": [
    13,
@@ -5634,7 +5984,7 @@
    29
   ],
   "introduced": 13,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "māreti",
@@ -5644,14 +5994,16 @@
   "meaning": [
    "kills"
   ],
-  "lessons": [],
+  "lessons": [
+   13
+  ],
   "group": "Verbs in -e",
   "root": "mṛ",
   "bookLessons": [
    13
   ],
   "introduced": 13,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "mattaññū",
@@ -5662,14 +6014,16 @@
    "moderate",
    "abstemious one"
   ],
-  "lessons": [],
+  "lessons": [
+   27
+  ],
   "group": "Masculine nouns",
   "bookLessons": [
    27,
    28
   ],
   "introduced": 27,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "mātu",
@@ -5679,13 +6033,15 @@
   "meaning": [
    "mother"
   ],
-  "lessons": [],
+  "lessons": [
+   28
+  ],
   "group": "Feminine nouns",
   "bookLessons": [
    28
   ],
   "introduced": 28,
-  "source": "book",
+  "source": "lesson",
   "decl": "rel-f"
  },
  {
@@ -5739,7 +6095,9 @@
   "meaning": [
    "measures"
   ],
-  "lessons": [],
+  "lessons": [
+   13
+  ],
   "group": "Verbs in -nā",
   "root": "mā",
   "bookLessons": [
@@ -5747,7 +6105,7 @@
    19
   ],
   "introduced": 13,
-  "source": "book",
+  "source": "lesson",
   "irregular": {
    "pp": [
     "mita"
@@ -5784,13 +6142,15 @@
   "meaning": [
    "sweetmeat"
   ],
-  "lessons": [],
+  "lessons": [
+   28
+  ],
   "group": "Neuter nouns",
   "bookLessons": [
    28
   ],
   "introduced": 28,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "modati",
@@ -5800,14 +6160,16 @@
   "meaning": [
    "takes delight"
   ],
-  "lessons": [],
+  "lessons": [
+   18
+  ],
   "group": "Verbs",
   "root": "mud",
   "bookLessons": [
    18
   ],
   "introduced": 18,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "mukha",
@@ -5818,13 +6180,15 @@
    "face",
    "mouth"
   ],
-  "lessons": [],
+  "lessons": [
+   29
+  ],
   "group": "Neuter nouns",
   "bookLessons": [
    29
   ],
   "introduced": 29,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "mūla",
@@ -5851,7 +6215,9 @@
    "releases",
    "frees"
   ],
-  "lessons": [],
+  "lessons": [
+   19
+  ],
   "group": "Verbs",
   "root": "muc",
   "bookLessons": [
@@ -5859,7 +6225,7 @@
    20
   ],
   "introduced": 19,
-  "source": "book",
+  "source": "lesson",
   "irregular": {
    "pp": [
     "mutta"
@@ -5874,14 +6240,16 @@
   "meaning": [
    "sage"
   ],
-  "lessons": [],
+  "lessons": [
+   25
+  ],
   "group": "Masculine nouns",
   "bookLessons": [
    25,
    26
   ],
   "introduced": 25,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "muṭṭhi",
@@ -5891,13 +6259,15 @@
   "meaning": [
    "fist"
   ],
-  "lessons": [],
+  "lessons": [
+   25
+  ],
   "group": "Masculine nouns",
   "bookLessons": [
    25
   ],
   "introduced": 25,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "na",
@@ -5907,7 +6277,9 @@
   "meaning": [
    "not"
   ],
-  "lessons": [],
+  "lessons": [
+   15
+  ],
   "group": "Particles",
   "kind": "indeclinable",
   "bookLessons": [
@@ -5926,7 +6298,7 @@
    32
   ],
   "introduced": 15,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "naccati",
@@ -5936,14 +6308,16 @@
   "meaning": [
    "dances"
   ],
-  "lessons": [],
+  "lessons": [
+   14
+  ],
   "group": "Verbs from the exercises",
   "root": "nṛt",
   "bookLessons": [
    8
   ],
   "introduced": 8,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "nadī",
@@ -5953,13 +6327,15 @@
   "meaning": [
    "river"
   ],
-  "lessons": [],
+  "lessons": [
+   20
+  ],
   "group": "Feminine nouns",
   "bookLessons": [
    20
   ],
   "introduced": 20,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "nagara",
@@ -6023,14 +6399,16 @@
   "meaning": [
    "a unit of measure"
   ],
-  "lessons": [],
+  "lessons": [
+   20
+  ],
   "group": "Feminine nouns",
   "bookLessons": [
    20,
    25
   ],
   "introduced": 20,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "namassati",
@@ -6041,14 +6419,16 @@
    "worships",
    "salutes"
   ],
-  "lessons": [],
+  "lessons": [
+   18
+  ],
   "group": "Verbs",
   "root": "denom, namas",
   "bookLessons": [
    18
   ],
   "introduced": 18,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "nānā",
@@ -6058,14 +6438,16 @@
   "meaning": [
    "various"
   ],
-  "lessons": [],
+  "lessons": [
+   31
+  ],
   "group": "Indeclinables",
   "kind": "indeclinable",
   "bookLessons": [
    31
   ],
   "introduced": 31,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "nara",
@@ -6102,14 +6484,16 @@
    "hell",
    "purgatory"
   ],
-  "lessons": [],
+  "lessons": [
+   13
+  ],
   "group": "Neuter nouns",
   "bookLessons": [
    13,
    16
   ],
   "introduced": 13,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "nārī",
@@ -6119,13 +6503,15 @@
   "meaning": [
    "woman"
   ],
-  "lessons": [],
+  "lessons": [
+   20
+  ],
   "group": "Feminine nouns",
   "bookLessons": [
    20
   ],
   "introduced": 20,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "nāseti",
@@ -6135,14 +6521,16 @@
   "meaning": [
    "destroys"
   ],
-  "lessons": [],
+  "lessons": [
+   24
+  ],
   "group": "Verbs",
   "root": "naś",
   "bookLessons": [
    24
   ],
   "introduced": 24,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "natthi",
@@ -6153,7 +6541,9 @@
    "is not",
    "there is not"
   ],
-  "lessons": [],
+  "lessons": [
+   24
+  ],
   "group": "Indeclinables",
   "kind": "indeclinable",
   "bookLessons": [
@@ -6162,7 +6552,7 @@
    32
   ],
   "introduced": 24,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "nattu",
@@ -6172,13 +6562,15 @@
   "meaning": [
    "grandson"
   ],
-  "lessons": [],
+  "lessons": [
+   28
+  ],
   "group": "Masculine nouns",
   "bookLessons": [
    28
   ],
   "introduced": 28,
-  "source": "book",
+  "source": "lesson",
   "decl": "agent"
  },
  {
@@ -6189,7 +6581,9 @@
   "meaning": [
    "new"
   ],
-  "lessons": [],
+  "lessons": [
+   32
+  ],
   "group": "Adjectives",
   "genders": [
    "m",
@@ -6200,7 +6594,7 @@
    32
   ],
   "introduced": 32,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "nāvā",
@@ -6210,13 +6604,15 @@
   "meaning": [
    "ship"
   ],
-  "lessons": [],
+  "lessons": [
+   18
+  ],
   "group": "Feminine nouns",
   "bookLessons": [
    18
   ],
   "introduced": 18,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "nāvika",
@@ -6263,7 +6659,9 @@
    "leads",
    "takes away"
   ],
-  "lessons": [],
+  "lessons": [
+   13
+  ],
   "group": "Verbs in -e",
   "root": "nī",
   "bookLessons": [
@@ -6271,7 +6669,7 @@
    19
   ],
   "introduced": 13,
-  "source": "book",
+  "source": "lesson",
   "irregular": {
    "pp": [
     "nīta"
@@ -6290,13 +6688,15 @@
   "meaning": [
    "leader"
   ],
-  "lessons": [],
+  "lessons": [
+   28
+  ],
   "group": "Masculine nouns",
   "bookLessons": [
    28
   ],
   "introduced": 28,
-  "source": "book",
+  "source": "lesson",
   "decl": "agent"
  },
  {
@@ -6307,13 +6707,15 @@
   "meaning": [
    "treasure"
   ],
-  "lessons": [],
+  "lessons": [
+   25
+  ],
   "group": "Masculine nouns",
   "bookLessons": [
    25
   ],
   "introduced": 25,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "nīhareti",
@@ -6323,14 +6725,16 @@
   "meaning": [
    "takes out"
   ],
-  "lessons": [],
+  "lessons": [
+   20
+  ],
   "group": "Verbs",
   "root": "ni + hṛ",
   "bookLessons": [
    20
   ],
   "introduced": 20,
-  "source": "book",
+  "source": "lesson",
   "irregular": {
    "gerund": [
     "nīharetvā",
@@ -6406,14 +6810,16 @@
   "meaning": [
    "hides"
   ],
-  "lessons": [],
+  "lessons": [
+   18
+  ],
   "group": "Verbs",
   "root": "ni+ lī",
   "bookLessons": [
    18
   ],
   "introduced": 18,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "nimanteti",
@@ -6423,7 +6829,9 @@
   "meaning": [
    "invites"
   ],
-  "lessons": [],
+  "lessons": [
+   13
+  ],
   "group": "Verbs in -e",
   "root": "ni + denom. mantra",
   "bookLessons": [
@@ -6431,7 +6839,7 @@
    19
   ],
   "introduced": 13,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "niraya",
@@ -6441,13 +6849,15 @@
   "meaning": [
    "hell"
   ],
-  "lessons": [],
+  "lessons": [
+   21
+  ],
   "group": "Masculine nouns",
   "bookLessons": [
    21
   ],
   "introduced": 21,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "nisīdati",
@@ -6488,14 +6898,16 @@
   "meaning": [
    "prevents"
   ],
-  "lessons": [],
+  "lessons": [
+   18
+  ],
   "group": "Verbs",
   "root": "ni + vṛ",
   "bookLessons": [
    18
   ],
   "introduced": 18,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "nivāsa",
@@ -6521,7 +6933,9 @@
   "meaning": [
    "illuminates"
   ],
-  "lessons": [],
+  "lessons": [
+   13
+  ],
   "group": "Verbs in -e",
   "root": "ava + bhāṣ",
   "bookLessons": [
@@ -6530,7 +6944,7 @@
    32
   ],
   "introduced": 13,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "ocināti",
@@ -6541,14 +6955,16 @@
    "picks",
    "collects"
   ],
-  "lessons": [],
+  "lessons": [
+   13
+  ],
   "group": "Verbs in -nā",
   "root": "ava + ci",
   "bookLessons": [
    13
   ],
   "introduced": 13,
-  "source": "book",
+  "source": "lesson",
   "irregular": {
    "pp": [
     "ocita"
@@ -6583,7 +6999,9 @@
   "meaning": [
    "luscious"
   ],
-  "lessons": [],
+  "lessons": [
+   30
+  ],
   "group": "Adjectives",
   "genders": [
    "m",
@@ -6594,7 +7012,7 @@
    30
   ],
   "introduced": 30,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "oloketi",
@@ -6604,14 +7022,16 @@
   "meaning": [
    "looks at"
   ],
-  "lessons": [],
+  "lessons": [
+   13
+  ],
   "group": "Verbs in -e",
   "root": "ava + lok",
   "bookLessons": [
    13
   ],
   "introduced": 13,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "oruhati",
@@ -6678,7 +7098,9 @@
   "meaning": [
    "advice"
   ],
-  "lessons": [],
+  "lessons": [
+   28
+  ],
   "group": "Neuter nouns",
   "bookLessons": [
    28,
@@ -6686,7 +7108,7 @@
    32
   ],
   "introduced": 28,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "ovadati",
@@ -6696,7 +7118,9 @@
   "meaning": [
    "advises"
   ],
-  "lessons": [],
+  "lessons": [
+   14
+  ],
   "group": "Verbs from the exercises",
   "root": "ava + vad",
   "bookLessons": [
@@ -6704,7 +7128,7 @@
    10
   ],
   "introduced": 8,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "ovaraka",
@@ -6714,13 +7138,15 @@
   "meaning": [
    "bed room"
   ],
-  "lessons": [],
+  "lessons": [
+   21
+  ],
   "group": "Masculine nouns",
   "bookLessons": [
    21
   ],
   "introduced": 21,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "pabbajati",
@@ -6732,14 +7158,16 @@
    "renounces the world",
    "gets ordained"
   ],
-  "lessons": [],
+  "lessons": [
+   29
+  ],
   "group": "Verbs",
   "root": "pra + vraj",
   "bookLessons": [
    29
   ],
   "introduced": 29,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "pabbata",
@@ -6767,13 +7195,15 @@
   "meaning": [
    "early morning"
   ],
-  "lessons": [],
+  "lessons": [
+   21
+  ],
   "group": "Adverbs",
   "bookLessons": [
    21
   ],
   "introduced": 21,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "pabhū",
@@ -6783,13 +7213,15 @@
   "meaning": [
    "eminent person"
   ],
-  "lessons": [],
+  "lessons": [
+   27
+  ],
   "group": "Masculine nouns",
   "bookLessons": [
    27
   ],
   "introduced": 27,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "pacati",
@@ -6854,13 +7286,15 @@
    "region",
    "place"
   ],
-  "lessons": [],
+  "lessons": [
+   32
+  ],
   "group": "Masculine nouns",
   "bookLessons": [
    32
   ],
   "introduced": 32,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "paduma",
@@ -6924,14 +7358,16 @@
    "sends",
    "dispatches"
   ],
-  "lessons": [],
+  "lessons": [
+   13
+  ],
   "group": "Verbs in -nā",
   "root": "pra + hi",
   "bookLessons": [
    13
   ],
   "introduced": 13,
-  "source": "book",
+  "source": "lesson",
   "irregular": {
    "pp": [
     "pahita"
@@ -6946,7 +7382,9 @@
   "meaning": [
    "much"
   ],
-  "lessons": [],
+  "lessons": [
+   28
+  ],
   "group": "Adjectives",
   "genders": [
    "m",
@@ -6957,7 +7395,7 @@
    28
   ],
   "introduced": 28,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "pajahati",
@@ -7000,14 +7438,16 @@
   "meaning": [
    "drives"
   ],
-  "lessons": [],
+  "lessons": [
+   21
+  ],
   "group": "Verbs",
   "root": "pra + aj",
   "bookLessons": [
    21
   ],
   "introduced": 21,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "pakkhī",
@@ -7017,14 +7457,16 @@
   "meaning": [
    "bird"
   ],
-  "lessons": [],
+  "lessons": [
+   26
+  ],
   "group": "Masculine nouns",
   "bookLessons": [
    26,
    30
   ],
   "introduced": 26,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "pakkhipati",
@@ -7036,14 +7478,16 @@
    "places",
    "deposits"
   ],
-  "lessons": [],
+  "lessons": [
+   18
+  ],
   "group": "Verbs",
   "root": "pra + kṣip",
   "bookLessons": [
    18
   ],
   "introduced": 18,
-  "source": "book",
+  "source": "lesson",
   "irregular": {
    "pp": [
     "pakkhitta"
@@ -7082,7 +7526,9 @@
    "rules",
    "governs"
   ],
-  "lessons": [],
+  "lessons": [
+   13
+  ],
   "group": "Verbs in -e",
   "root": "pāl",
   "bookLessons": [
@@ -7090,7 +7536,7 @@
    32
   ],
   "introduced": 13,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "palobheti",
@@ -7100,14 +7546,16 @@
   "meaning": [
    "tempts"
   ],
-  "lessons": [],
+  "lessons": [
+   29
+  ],
   "group": "Verbs",
   "root": "pra + lubh",
   "bookLessons": [
    29
   ],
   "introduced": 29,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "paṇḍita",
@@ -7118,13 +7566,15 @@
    "wise man",
    "sage"
   ],
-  "lessons": [],
+  "lessons": [
+   14
+  ],
   "group": "Masculine nouns from the exercises",
   "bookLessons": [
    3
   ],
   "introduced": 3,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "pañha",
@@ -7153,13 +7603,15 @@
    "palm",
    "hand"
   ],
-  "lessons": [],
+  "lessons": [
+   25
+  ],
   "group": "Masculine nouns",
   "bookLessons": [
    25
   ],
   "introduced": 25,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "pāṇī",
@@ -7169,13 +7621,15 @@
   "meaning": [
    "living being"
   ],
-  "lessons": [],
+  "lessons": [
+   26
+  ],
   "group": "Masculine nouns",
   "bookLessons": [
    26
   ],
   "introduced": 26,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "pānīya",
@@ -7185,13 +7639,15 @@
   "meaning": [
    "drinking water"
   ],
-  "lessons": [],
+  "lessons": [
+   14
+  ],
   "group": "Neuter nouns from the exercises",
   "bookLessons": [
    11
   ],
   "introduced": 11,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "pañjara",
@@ -7201,7 +7657,9 @@
   "meaning": [
    "cage"
   ],
-  "lessons": [],
+  "lessons": [
+   21
+  ],
   "group": "Masculine nouns",
   "genders": [
    "m",
@@ -7211,7 +7669,7 @@
    21
   ],
   "introduced": 21,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "paññā",
@@ -7221,13 +7679,15 @@
   "meaning": [
    "wisdom"
   ],
-  "lessons": [],
+  "lessons": [
+   18
+  ],
   "group": "Feminine nouns",
   "bookLessons": [
    18
   ],
   "introduced": 18,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "paṇṇa",
@@ -7253,7 +7713,9 @@
   "meaning": [
    "wise"
   ],
-  "lessons": [],
+  "lessons": [
+   30
+  ],
   "group": "Adjectives",
   "genders": [
    "m",
@@ -7264,7 +7726,7 @@
    30
   ],
   "introduced": 30,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "pāpa",
@@ -7293,13 +7755,15 @@
   "meaning": [
    "evil doer"
   ],
-  "lessons": [],
+  "lessons": [
+   26
+  ],
   "group": "Masculine nouns",
   "bookLessons": [
    26
   ],
   "introduced": 26,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "pappoti",
@@ -7310,14 +7774,16 @@
    "reaches",
    "attains"
   ],
-  "lessons": [],
+  "lessons": [
+   13
+  ],
   "group": "Verbs in -nā",
   "root": "pa + āp (see pāpuṇāti)",
   "bookLessons": [
    13
   ],
   "introduced": 13,
-  "source": "book",
+  "source": "lesson",
   "irregular": {
    "pp": [
     "patta"
@@ -7336,15 +7802,18 @@
    "reaches",
    "attains"
   ],
-  "lessons": [],
+  "lessons": [
+   13,
+   19
+  ],
   "group": "Verbs in -nā",
   "root": "pra + āp",
   "bookLessons": [
    13,
    19
   ],
-  "introduced": 19,
-  "source": "book",
+  "introduced": 13,
+  "source": "lesson",
   "irregular": {
    "gerund": [
     "patvā",
@@ -7373,14 +7842,16 @@
   "meaning": [
    "defeats"
   ],
-  "lessons": [],
+  "lessons": [
+   29
+  ],
   "group": "Verbs",
   "root": "parā + ji",
   "bookLessons": [
    29
   ],
   "introduced": 29,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "parisā",
@@ -7390,13 +7861,15 @@
   "meaning": [
    "retinue"
   ],
-  "lessons": [],
+  "lessons": [
+   18
+  ],
   "group": "Feminine nouns",
   "bookLessons": [
    18
   ],
   "introduced": 18,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "parivajjeti",
@@ -7406,14 +7879,16 @@
   "meaning": [
    "avoids"
   ],
-  "lessons": [],
+  "lessons": [
+   13
+  ],
   "group": "Verbs in -e",
   "root": "pari + vṛj",
   "bookLessons": [
    13
   ],
   "introduced": 13,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "parivāreti",
@@ -7423,14 +7898,16 @@
   "meaning": [
    "accompanies"
   ],
-  "lessons": [],
+  "lessons": [
+   18
+  ],
   "group": "Verbs",
   "root": "pari + vṛ",
   "bookLessons": [
    18
   ],
   "introduced": 18,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "pariyesati",
@@ -7500,7 +7977,9 @@
   "meaning": [
    "is pleased"
   ],
-  "lessons": [],
+  "lessons": [
+   14
+  ],
   "group": "Verbs from the exercises",
   "root": "pra + sad",
   "bookLessons": [
@@ -7510,7 +7989,7 @@
    19
   ],
   "introduced": 7,
-  "source": "book",
+  "source": "lesson",
   "irregular": {
    "pp": [
     "pasanna"
@@ -7572,13 +8051,15 @@
   "meaning": [
    "animal"
   ],
-  "lessons": [],
+  "lessons": [
+   27
+  ],
   "group": "Masculine nouns",
   "bookLessons": [
    27
   ],
   "introduced": 27,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "patati",
@@ -7612,14 +8093,16 @@
   "meaning": [
    "fells"
   ],
-  "lessons": [],
+  "lessons": [
+   13
+  ],
   "group": "Verbs in -e",
   "root": "pat",
   "bookLessons": [
    13
   ],
   "introduced": 13,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "pati",
@@ -7629,13 +8112,15 @@
   "meaning": [
    "husband"
   ],
-  "lessons": [],
+  "lessons": [
+   25
+  ],
   "group": "Masculine nouns",
   "bookLessons": [
    25
   ],
   "introduced": 25,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "paṭicchādeti",
@@ -7646,7 +8131,9 @@
    "conceals",
    "hides"
   ],
-  "lessons": [],
+  "lessons": [
+   20
+  ],
   "group": "Verbs",
   "root": "prati + chad",
   "bookLessons": [
@@ -7655,7 +8142,7 @@
    26
   ],
   "introduced": 20,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "paṭiyādeti",
@@ -7665,14 +8152,16 @@
   "meaning": [
    "prepares"
   ],
-  "lessons": [],
+  "lessons": [
+   18
+  ],
   "group": "Verbs",
   "root": "prati + yat",
   "bookLessons": [
    18
   ],
   "introduced": 18,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "patta",
@@ -7703,14 +8192,16 @@
    "hope",
    "expectation"
   ],
-  "lessons": [],
+  "lessons": [
+   29
+  ],
   "group": "Feminine nouns",
   "bookLessons": [
    29,
    32
   ],
   "introduced": 29,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "pattharati",
@@ -7720,14 +8211,16 @@
   "meaning": [
    "spread"
   ],
-  "lessons": [],
+  "lessons": [
+   24
+  ],
   "group": "Verbs",
   "root": "pra + stṛ",
   "bookLessons": [
    24
   ],
   "introduced": 24,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "pattheti",
@@ -7738,7 +8231,9 @@
    "wishes",
    "aspires"
   ],
-  "lessons": [],
+  "lessons": [
+   20
+  ],
   "group": "Verbs",
   "root": "pra + arth",
   "bookLessons": [
@@ -7746,7 +8241,7 @@
    29
   ],
   "introduced": 20,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "pavatteti",
@@ -7756,14 +8251,16 @@
   "meaning": [
    "sets in motion"
   ],
-  "lessons": [],
+  "lessons": [
+   29
+  ],
   "group": "Verbs",
   "root": "pra + vṛt",
   "bookLessons": [
    29
   ],
   "introduced": 29,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "pavattu",
@@ -7773,14 +8270,16 @@
   "meaning": [
    "reciter"
   ],
-  "lessons": [],
+  "lessons": [
+   29
+  ],
   "group": "Masculine nouns",
   "bookLessons": [
    29,
    32
   ],
   "introduced": 29,
-  "source": "book",
+  "source": "lesson",
   "decl": "agent"
  },
  {
@@ -7832,14 +8331,16 @@
   "meaning": [
    "sends"
   ],
-  "lessons": [],
+  "lessons": [
+   20
+  ],
   "group": "Verbs",
   "root": "pra + iṣ",
   "bookLessons": [
    20
   ],
   "introduced": 20,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "phala",
@@ -7867,7 +8368,9 @@
   "meaning": [
    "fruitful"
   ],
-  "lessons": [],
+  "lessons": [
+   30
+  ],
   "group": "Adjectives",
   "genders": [
    "m",
@@ -7878,7 +8381,7 @@
    30
   ],
   "introduced": 30,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "pharasu",
@@ -7888,13 +8391,15 @@
   "meaning": [
    "axe"
   ],
-  "lessons": [],
+  "lessons": [
+   27
+  ],
   "group": "Masculine nouns",
   "bookLessons": [
    27
   ],
   "introduced": 27,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "phusati",
@@ -7928,7 +8433,9 @@
    "too",
    "also"
   ],
-  "lessons": [],
+  "lessons": [
+   15
+  ],
   "group": "Particles",
   "kind": "indeclinable",
   "bookLessons": [
@@ -7941,7 +8448,7 @@
    32
   ],
   "introduced": 15,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "pīḷeti",
@@ -7951,14 +8458,16 @@
   "meaning": [
    "oppresses"
   ],
-  "lessons": [],
+  "lessons": [
+   13
+  ],
   "group": "Verbs in -e",
   "root": "pīḍ",
   "bookLessons": [
    13
   ],
   "introduced": 13,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "pipāsā",
@@ -7968,13 +8477,15 @@
   "meaning": [
    "thirst"
   ],
-  "lessons": [],
+  "lessons": [
+   18
+  ],
   "group": "Feminine nouns",
   "bookLessons": [
    18
   ],
   "introduced": 18,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "pipāsita",
@@ -7984,7 +8495,9 @@
   "meaning": [
    "thirsty"
   ],
-  "lessons": [],
+  "lessons": [
+   15
+  ],
   "group": "Adjectives",
   "genders": [
    "m",
@@ -7995,7 +8508,7 @@
    15
   ],
   "introduced": 15,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "piṭaka",
@@ -8024,13 +8537,15 @@
   "meaning": [
    "father"
   ],
-  "lessons": [],
+  "lessons": [
+   28
+  ],
   "group": "Masculine nouns",
   "bookLessons": [
    28
   ],
   "introduced": 28,
-  "source": "book",
+  "source": "lesson",
   "decl": "rel-m"
  },
  {
@@ -8083,14 +8598,16 @@
   "meaning": [
    "is dear"
   ],
-  "lessons": [],
+  "lessons": [
+   32
+  ],
   "group": "Verbs",
   "root": "denom. piya",
   "bookLessons": [
    32
   ],
   "introduced": 32,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "pokkharaṇī",
@@ -8100,13 +8617,15 @@
   "meaning": [
    "pond"
   ],
-  "lessons": [],
+  "lessons": [
+   20
+  ],
   "group": "Feminine nouns",
   "bookLessons": [
    20
   ],
   "introduced": 20,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "poseti",
@@ -8117,14 +8636,16 @@
    "nourishes",
    "looks after"
   ],
-  "lessons": [],
+  "lessons": [
+   18
+  ],
   "group": "Verbs",
   "root": "puṣ",
   "bookLessons": [
    18
   ],
   "introduced": 18,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "potthaka",
@@ -8134,13 +8655,15 @@
   "meaning": [
    "book"
   ],
-  "lessons": [],
+  "lessons": [
+   31
+  ],
   "group": "Neuter nouns",
   "bookLessons": [
    31
   ],
   "introduced": 31,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "pubbaka",
@@ -8150,7 +8673,9 @@
   "meaning": [
    "ancient"
   ],
-  "lessons": [],
+  "lessons": [
+   28
+  ],
   "group": "Adjectives",
   "genders": [
    "m",
@@ -8161,7 +8686,7 @@
    28
   ],
   "introduced": 28,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "pucchati",
@@ -8202,7 +8727,9 @@
    "offers",
    "worships"
   ],
-  "lessons": [],
+  "lessons": [
+   13
+  ],
   "group": "Verbs in -e",
   "root": "pūj",
   "bookLessons": [
@@ -8210,7 +8737,7 @@
    19
   ],
   "introduced": 13,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "puna",
@@ -8220,14 +8747,16 @@
   "meaning": [
    "again"
   ],
-  "lessons": [],
+  "lessons": [
+   20
+  ],
   "group": "Indeclinables",
   "kind": "indeclinable",
   "bookLessons": [
    20
   ],
   "introduced": 20,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "puñña",
@@ -8255,7 +8784,9 @@
   "meaning": [
    "fortunate"
   ],
-  "lessons": [],
+  "lessons": [
+   30
+  ],
   "group": "Adjectives",
   "genders": [
    "m",
@@ -8266,7 +8797,7 @@
    30
   ],
   "introduced": 30,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "puppha",
@@ -8310,14 +8841,16 @@
   "meaning": [
    "fills"
   ],
-  "lessons": [],
+  "lessons": [
+   13
+  ],
   "group": "Verbs in -e",
   "root": "pṛ",
   "bookLessons": [
    13
   ],
   "introduced": 13,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "purisa",
@@ -8365,13 +8898,15 @@
   "meaning": [
    "children and wife"
   ],
-  "lessons": [],
+  "lessons": [
+   29
+  ],
   "group": "Masculine nouns",
   "bookLessons": [
    29
   ],
   "introduced": 29,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "rajaka",
@@ -8399,7 +8934,9 @@
   "meaning": [
    "queen"
   ],
-  "lessons": [],
+  "lessons": [
+   20
+  ],
   "group": "Feminine nouns",
   "bookLessons": [
    20,
@@ -8407,7 +8944,7 @@
    30
   ],
   "introduced": 20,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "rajju",
@@ -8417,13 +8954,15 @@
   "meaning": [
    "rope"
   ],
-  "lessons": [],
+  "lessons": [
+   24
+  ],
   "group": "Feminine nouns",
   "bookLessons": [
    24
   ],
   "introduced": 24,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "rakkhati",
@@ -8456,14 +8995,16 @@
   "meaning": [
    "taste"
   ],
-  "lessons": [],
+  "lessons": [
+   22
+  ],
   "group": "Neuter nouns",
   "bookLessons": [
    22,
    25
   ],
   "introduced": 22,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "rāsi",
@@ -8473,13 +9014,15 @@
   "meaning": [
    "heap"
   ],
-  "lessons": [],
+  "lessons": [
+   25
+  ],
   "group": "Masculine nouns",
   "bookLessons": [
    25
   ],
   "introduced": 25,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "rasmi",
@@ -8489,13 +9032,15 @@
   "meaning": [
    "ray"
   ],
-  "lessons": [],
+  "lessons": [
+   20
+  ],
   "group": "Feminine nouns",
   "bookLessons": [
    20
   ],
   "introduced": 20,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "ratha",
@@ -8524,13 +9069,15 @@
   "meaning": [
    "night"
   ],
-  "lessons": [],
+  "lessons": [
+   20
+  ],
   "group": "Feminine nouns",
   "bookLessons": [
    20
   ],
   "introduced": 20,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "ravi",
@@ -8540,14 +9087,16 @@
   "meaning": [
    "sun"
   ],
-  "lessons": [],
+  "lessons": [
+   25
+  ],
   "group": "Masculine nouns",
   "bookLessons": [
    25,
    32
   ],
   "introduced": 25,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "rodati",
@@ -8580,14 +9129,16 @@
   "meaning": [
    "plants"
   ],
-  "lessons": [],
+  "lessons": [
+   13
+  ],
   "group": "Verbs in -e",
   "root": "rup",
   "bookLessons": [
    13
   ],
   "introduced": 13,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "rukkha",
@@ -8616,14 +9167,16 @@
    "foot of a tree",
    "foot of tree"
   ],
-  "lessons": [],
+  "lessons": [
+   14
+  ],
   "group": "Neuter nouns from the exercises",
   "bookLessons": [
    8,
    11
   ],
   "introduced": 11,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "rūpa",
@@ -8650,7 +9203,9 @@
   "meaning": [
    "all"
   ],
-  "lessons": [],
+  "lessons": [
+   26
+  ],
   "group": "Adjectives",
   "genders": [
    "m",
@@ -8663,7 +9218,7 @@
    32
   ],
   "introduced": 26,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "sabbaññū",
@@ -8673,7 +9228,9 @@
   "meaning": [
    "all knowing one"
   ],
-  "lessons": [],
+  "lessons": [
+   27
+  ],
   "group": "Masculine nouns",
   "variants": [
    "sabaññū"
@@ -8682,7 +9239,7 @@
    27
   ],
   "introduced": 27,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "sabhā",
@@ -8692,13 +9249,15 @@
   "meaning": [
    "assembly"
   ],
-  "lessons": [],
+  "lessons": [
+   18
+  ],
   "group": "Feminine nouns",
   "bookLessons": [
    18
   ],
   "introduced": 18,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "sacca",
@@ -8726,7 +9285,9 @@
   "meaning": [
    "if"
   ],
-  "lessons": [],
+  "lessons": [
+   15
+  ],
   "group": "Particles",
   "kind": "indeclinable",
   "bookLessons": [
@@ -8746,7 +9307,7 @@
    32
   ],
   "introduced": 15,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "sadda",
@@ -8756,13 +9317,15 @@
   "meaning": [
    "sound"
   ],
-  "lessons": [],
+  "lessons": [
+   25
+  ],
   "group": "Masculine nouns",
   "bookLessons": [
    25
   ],
   "introduced": 25,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "saddhā",
@@ -8772,13 +9335,15 @@
   "meaning": [
    "faith"
   ],
-  "lessons": [],
+  "lessons": [
+   18
+  ],
   "group": "Feminine nouns",
   "bookLessons": [
    18
   ],
   "introduced": 18,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "saddhāvantu",
@@ -8788,7 +9353,9 @@
   "meaning": [
    "devoted"
   ],
-  "lessons": [],
+  "lessons": [
+   30
+  ],
   "group": "Adjectives",
   "genders": [
    "m",
@@ -8799,7 +9366,7 @@
    30
   ],
   "introduced": 30,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "saddhiṃ",
@@ -8851,14 +9418,16 @@
   "meaning": [
    "enjoys"
   ],
-  "lessons": [],
+  "lessons": [
+   25
+  ],
   "group": "Verbs",
   "root": "svad",
   "bookLessons": [
    25
   ],
   "introduced": 25,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "sagga",
@@ -8886,7 +9455,9 @@
   "meaning": [
    "with"
   ],
-  "lessons": [],
+  "lessons": [
+   14
+  ],
   "group": "Indeclinables from the exercises",
   "kind": "indeclinable",
   "bookLessons": [
@@ -8909,7 +9480,7 @@
    30
   ],
   "introduced": 3,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "sahāya",
@@ -8955,7 +9526,9 @@
   "meaning": [
    "entire"
   ],
-  "lessons": [],
+  "lessons": [
+   24
+  ],
   "group": "Adjectives",
   "genders": [
    "m",
@@ -8966,7 +9539,7 @@
    24
   ],
   "introduced": 24,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "sakaṭa",
@@ -8995,13 +9568,15 @@
   "meaning": [
    "branch"
   ],
-  "lessons": [],
+  "lessons": [
+   18
+  ],
   "group": "Feminine nouns",
   "bookLessons": [
    18
   ],
   "introduced": 18,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "sakhī",
@@ -9011,13 +9586,15 @@
   "meaning": [
    "female friend"
   ],
-  "lessons": [],
+  "lessons": [
+   31
+  ],
   "group": "Feminine nouns",
   "bookLessons": [
    31
   ],
   "introduced": 31,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "sakkoti",
@@ -9029,7 +9606,8 @@
    "can"
   ],
   "lessons": [
-   10
+   10,
+   18
   ],
   "group": "Verbs",
   "root": "śak",
@@ -9077,13 +9655,15 @@
   "meaning": [
    "hall"
   ],
-  "lessons": [],
+  "lessons": [
+   18
+  ],
   "group": "Feminine nouns",
   "bookLessons": [
    18
   ],
   "introduced": 18,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "sallapati",
@@ -9093,14 +9673,16 @@
   "meaning": [
    "converses"
   ],
-  "lessons": [],
+  "lessons": [
+   18
+  ],
   "group": "Verbs",
   "root": "saṃ + lap",
   "bookLessons": [
    18
   ],
   "introduced": 18,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "samaṇa",
@@ -9130,7 +9712,9 @@
    "consoles",
    "comforts"
   ],
-  "lessons": [],
+  "lessons": [
+   25
+  ],
   "group": "Verbs",
   "root": "saṃ + ā + śvas",
   "bookLessons": [
@@ -9138,7 +9722,7 @@
    28
   ],
   "introduced": 25,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "saṃharati",
@@ -9174,13 +9758,15 @@
   "meaning": [
    "husband"
   ],
-  "lessons": [],
+  "lessons": [
+   26
+  ],
   "group": "Masculine nouns",
   "bookLessons": [
    26
   ],
   "introduced": 26,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "samijjhati",
@@ -9191,7 +9777,9 @@
    "fulfils",
    "succeeds"
   ],
-  "lessons": [],
+  "lessons": [
+   29
+  ],
   "group": "Verbs",
   "root": "saṃ + ṛdh",
   "bookLessons": [
@@ -9199,7 +9787,7 @@
    32
   ],
   "introduced": 29,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "sammā",
@@ -9210,7 +9798,9 @@
    "well",
    "right"
   ],
-  "lessons": [],
+  "lessons": [
+   22
+  ],
   "group": "Indeclinables",
   "kind": "indeclinable",
   "bookLessons": [
@@ -9218,7 +9808,7 @@
    29
   ],
   "introduced": 22,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "sammajjanī",
@@ -9228,7 +9818,9 @@
   "meaning": [
    "broom"
   ],
-  "lessons": [],
+  "lessons": [
+   20
+  ],
   "group": "Feminine nouns",
   "variants": [
    "sammajjani"
@@ -9237,7 +9829,7 @@
    20
   ],
   "introduced": 20,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "sammajjati",
@@ -9247,14 +9839,16 @@
   "meaning": [
    "sweeps"
   ],
-  "lessons": [],
+  "lessons": [
+   24
+  ],
   "group": "Verbs",
   "root": "saṃ + mṛj",
   "bookLessons": [
    24
   ],
   "introduced": 24,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "sammisseti",
@@ -9264,14 +9858,16 @@
   "meaning": [
    "mixes"
   ],
-  "lessons": [],
+  "lessons": [
+   29
+  ],
   "group": "Verbs",
   "root": "saṃ + denom. miśra",
   "bookLessons": [
    29
   ],
   "introduced": 29,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "samudda",
@@ -9300,13 +9896,15 @@
   "meaning": [
    "perception"
   ],
-  "lessons": [],
+  "lessons": [
+   29
+  ],
   "group": "Feminine nouns",
   "bookLessons": [
    29
   ],
   "introduced": 29,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "sannipatati",
@@ -9358,13 +9956,15 @@
   "meaning": [
    "ghee"
   ],
-  "lessons": [],
+  "lessons": [
+   29
+  ],
   "group": "Neuter nouns",
   "bookLessons": [
    29
   ],
   "introduced": 29,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "sappurisa",
@@ -9408,13 +10008,15 @@
   "meaning": [
    "charioteer"
   ],
-  "lessons": [],
+  "lessons": [
+   26
+  ],
   "group": "Masculine nouns",
   "bookLessons": [
    26
   ],
   "introduced": 26,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "sassu",
@@ -9424,14 +10026,16 @@
   "meaning": [
    "mother-in-law"
   ],
-  "lessons": [],
+  "lessons": [
+   24
+  ],
   "group": "Feminine nouns",
   "bookLessons": [
    24,
    27
   ],
   "introduced": 24,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "sāṭaka",
@@ -9457,7 +10061,9 @@
   "meaning": [
    "mindful"
   ],
-  "lessons": [],
+  "lessons": [
+   30
+  ],
   "group": "Adjectives",
   "genders": [
    "m",
@@ -9468,7 +10074,7 @@
    30
   ],
   "introduced": 30,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "satthi",
@@ -9478,13 +10084,15 @@
   "meaning": [
    "thigh"
   ],
-  "lessons": [],
+  "lessons": [
+   29
+  ],
   "group": "Neuter nouns",
   "bookLessons": [
    29
   ],
   "introduced": 29,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "satthu",
@@ -9494,13 +10102,15 @@
   "meaning": [
    "teacher"
   ],
-  "lessons": [],
+  "lessons": [
+   28
+  ],
   "group": "Masculine nouns",
   "bookLessons": [
    28
   ],
   "introduced": 28,
-  "source": "book",
+  "source": "lesson",
   "decl": "agent"
  },
  {
@@ -9511,14 +10121,16 @@
   "meaning": [
    "enemy"
   ],
-  "lessons": [],
+  "lessons": [
+   27
+  ],
   "group": "Masculine nouns",
   "bookLessons": [
    27,
    29
   ],
   "introduced": 27,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "sāvaka",
@@ -9569,7 +10181,9 @@
   "meaning": [
    "banker"
   ],
-  "lessons": [],
+  "lessons": [
+   26
+  ],
   "group": "Masculine nouns",
   "variants": [
    "seṭṭhi"
@@ -9578,7 +10192,7 @@
    26
   ],
   "introduced": 26,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "setu",
@@ -9588,13 +10202,15 @@
   "meaning": [
    "bridge"
   ],
-  "lessons": [],
+  "lessons": [
+   27
+  ],
   "group": "Masculine nouns",
   "bookLessons": [
    27
   ],
   "introduced": 27,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "sibbati",
@@ -9641,14 +10257,16 @@
   "meaning": [
    "fast"
   ],
-  "lessons": [],
+  "lessons": [
+   19
+  ],
   "group": "Adverbs",
   "kind": "adverb",
   "bookLessons": [
    19
   ],
   "introduced": 19,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "sīha",
@@ -9676,13 +10294,15 @@
   "meaning": [
    "peacock"
   ],
-  "lessons": [],
+  "lessons": [
+   26
+  ],
   "group": "Masculine nouns",
   "bookLessons": [
    26
   ],
   "introduced": 26,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "sīla",
@@ -9711,7 +10331,9 @@
   "meaning": [
    "virtuous"
   ],
-  "lessons": [],
+  "lessons": [
+   30
+  ],
   "group": "Adjectives",
   "genders": [
    "m",
@@ -9722,7 +10344,7 @@
    30
   ],
   "introduced": 30,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "sindhu",
@@ -9733,14 +10355,16 @@
    "sea",
    "ocean"
   ],
-  "lessons": [],
+  "lessons": [
+   27
+  ],
   "group": "Masculine nouns",
   "bookLessons": [
    27,
    28
   ],
   "introduced": 27,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "sippa",
@@ -9750,7 +10374,9 @@
   "meaning": [
    "arts and science"
   ],
-  "lessons": [],
+  "lessons": [
+   23
+  ],
   "group": "Neuter nouns",
   "bookLessons": [
    23,
@@ -9758,7 +10384,7 @@
    31
   ],
   "introduced": 23,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "sīsa",
@@ -9768,7 +10394,9 @@
   "meaning": [
    "head"
   ],
-  "lessons": [],
+  "lessons": [
+   13
+  ],
   "group": "Neuter nouns",
   "bookLessons": [
    13,
@@ -9776,7 +10404,7 @@
    31
   ],
   "introduced": 13,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "sissa",
@@ -9786,13 +10414,15 @@
   "meaning": [
    "pupil"
   ],
-  "lessons": [],
+  "lessons": [
+   29
+  ],
   "group": "Masculine nouns",
   "bookLessons": [
    29
   ],
   "introduced": 29,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "so",
@@ -9805,7 +10435,10 @@
    "it",
    "that"
   ],
-  "lessons": [],
+  "lessons": [
+   12,
+   32
+  ],
   "group": "Pronouns",
   "kind": "pronoun",
   "bookLessons": [
@@ -9820,8 +10453,8 @@
    21,
    32
   ],
-  "introduced": 32,
-  "source": "book"
+  "introduced": 12,
+  "source": "lesson"
  },
  {
   "id": "soṇa",
@@ -9865,7 +10498,9 @@
   "meaning": [
    "ear"
   ],
-  "lessons": [],
+  "lessons": [
+   13
+  ],
   "group": "Neuter nouns",
   "bookLessons": [
    13,
@@ -9875,7 +10510,7 @@
    29
   ],
   "introduced": 13,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "sotavantu",
@@ -9885,7 +10520,9 @@
   "meaning": [
    "attentive"
   ],
-  "lessons": [],
+  "lessons": [
+   30
+  ],
   "group": "Adjectives",
   "genders": [
    "m",
@@ -9896,7 +10533,7 @@
    30
   ],
   "introduced": 30,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "sotu",
@@ -9906,13 +10543,15 @@
   "meaning": [
    "listener"
   ],
-  "lessons": [],
+  "lessons": [
+   28
+  ],
   "group": "Masculine nouns",
   "bookLessons": [
    28
   ],
   "introduced": 28,
-  "source": "book",
+  "source": "lesson",
   "decl": "agent"
  },
  {
@@ -9976,13 +10615,15 @@
   "meaning": [
    "happiness"
   ],
-  "lessons": [],
+  "lessons": [
+   31
+  ],
   "group": "Neuter nouns",
   "bookLessons": [
    31
   ],
   "introduced": 31,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "sukhaṃ",
@@ -9992,7 +10633,9 @@
   "meaning": [
    "happily"
   ],
-  "lessons": [],
+  "lessons": [
+   18
+  ],
   "group": "Adverbs",
   "kind": "adverb",
   "bookLessons": [
@@ -10004,7 +10647,7 @@
    32
   ],
   "introduced": 18,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "sukhī",
@@ -10014,13 +10657,15 @@
   "meaning": [
    "happy person"
   ],
-  "lessons": [],
+  "lessons": [
+   26
+  ],
   "group": "Masculine nouns",
   "bookLessons": [
    26
   ],
   "introduced": 26,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "sunakha",
@@ -10049,7 +10694,9 @@
    "hears",
    "listens"
   ],
-  "lessons": [],
+  "lessons": [
+   13
+  ],
   "group": "Verbs in -nā",
   "root": "śru",
   "bookLessons": [
@@ -10057,7 +10704,7 @@
    19
   ],
   "introduced": 13,
-  "source": "book",
+  "source": "lesson",
   "irregular": {
    "gerund": [
     "sutvā",
@@ -10104,14 +10751,16 @@
   "meaning": [
    "liquor"
   ],
-  "lessons": [],
+  "lessons": [
+   18
+  ],
   "group": "Feminine nouns",
   "bookLessons": [
    18,
    22
   ],
   "introduced": 18,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "suriya",
@@ -10121,13 +10770,15 @@
   "meaning": [
    "sun"
   ],
-  "lessons": [],
+  "lessons": [
+   14
+  ],
   "group": "Masculine nouns from the exercises",
   "bookLessons": [
    2
   ],
   "introduced": 2,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "susu",
@@ -10137,13 +10788,15 @@
   "meaning": [
    "young one"
   ],
-  "lessons": [],
+  "lessons": [
+   27
+  ],
   "group": "Masculine nouns",
   "bookLessons": [
    27
   ],
   "introduced": 27,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "suva",
@@ -10187,14 +10840,16 @@
   "meaning": [
    "then"
   ],
-  "lessons": [],
+  "lessons": [
+   32
+  ],
   "group": "Adverbs",
   "kind": "adverb",
   "bookLessons": [
    32
   ],
   "introduced": 32,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "taṇḍula",
@@ -10204,13 +10859,15 @@
   "meaning": [
    "raw rice"
   ],
-  "lessons": [],
+  "lessons": [
+   22
+  ],
   "group": "Neuter nouns",
   "bookLessons": [
    22
   ],
   "introduced": 22,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "tāpasa",
@@ -10263,13 +10920,15 @@
   "meaning": [
    "tree"
   ],
-  "lessons": [],
+  "lessons": [
+   27
+  ],
   "group": "Masculine nouns",
   "bookLessons": [
    27
   ],
   "introduced": 27,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "taruṇī",
@@ -10279,7 +10938,9 @@
   "meaning": [
    "young woman"
   ],
-  "lessons": [],
+  "lessons": [
+   20
+  ],
   "group": "Feminine nouns",
   "variants": [
    "taruṇi"
@@ -10288,7 +10949,7 @@
    20
   ],
   "introduced": 20,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "tasmā",
@@ -10298,14 +10959,16 @@
   "meaning": [
    "therefore"
   ],
-  "lessons": [],
+  "lessons": [
+   32
+  ],
   "group": "Adverbs",
   "kind": "adverb",
   "bookLessons": [
    32
   ],
   "introduced": 32,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "tathā",
@@ -10315,7 +10978,9 @@
   "meaning": [
    "thus"
   ],
-  "lessons": [],
+  "lessons": [
+   22
+  ],
   "group": "Adverbs",
   "kind": "adverb",
   "bookLessons": [
@@ -10323,7 +10988,7 @@
    32
   ],
   "introduced": 22,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "tathāgata",
@@ -10353,14 +11018,16 @@
   "meaning": [
    "therefore"
   ],
-  "lessons": [],
+  "lessons": [
+   32
+  ],
   "group": "Adverbs",
   "kind": "adverb",
   "bookLessons": [
    32
   ],
   "introduced": 32,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "tatra",
@@ -10370,14 +11037,16 @@
   "meaning": [
    "there"
   ],
-  "lessons": [],
+  "lessons": [
+   32
+  ],
   "group": "Adverbs",
   "kind": "adverb",
   "bookLessons": [
    32
   ],
   "introduced": 32,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "tattha",
@@ -10387,7 +11056,9 @@
   "meaning": [
    "there"
   ],
-  "lessons": [],
+  "lessons": [
+   25
+  ],
   "group": "Adverbs",
   "kind": "adverb",
   "bookLessons": [
@@ -10396,7 +11067,7 @@
    32
   ],
   "introduced": 25,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "tāva",
@@ -10407,14 +11078,16 @@
    "so far",
    "until"
   ],
-  "lessons": [],
+  "lessons": [
+   32
+  ],
   "group": "Adverbs",
   "kind": "adverb",
   "bookLessons": [
    32
   ],
   "introduced": 32,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "tela",
@@ -10424,13 +11097,15 @@
   "meaning": [
    "oil"
   ],
-  "lessons": [],
+  "lessons": [
+   21
+  ],
   "group": "Neuter nouns",
   "bookLessons": [
    21
   ],
   "introduced": 21,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "thaketi",
@@ -10441,14 +11116,16 @@
    "closes",
    "shuts"
   ],
-  "lessons": [],
+  "lessons": [
+   24
+  ],
   "group": "Verbs",
   "root": "sthag",
   "bookLessons": [
    24
   ],
   "introduced": 24,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "ṭhapeti",
@@ -10459,14 +11136,16 @@
    "keeps",
    "places"
   ],
-  "lessons": [],
+  "lessons": [
+   13
+  ],
   "group": "Verbs in -e",
   "root": "sthā",
   "bookLessons": [
    13
   ],
   "introduced": 13,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "thoka",
@@ -10477,7 +11156,9 @@
    "little",
    "a little"
   ],
-  "lessons": [],
+  "lessons": [
+   19
+  ],
   "group": "Adjectives",
   "genders": [
    "m",
@@ -10488,7 +11169,7 @@
    19
   ],
   "introduced": 19,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "tiṇa",
@@ -10516,7 +11197,9 @@
   "meaning": [
    "bank"
   ],
-  "lessons": [],
+  "lessons": [
+   20
+  ],
   "group": "Neuter nouns",
   "bookLessons": [
    20,
@@ -10525,7 +11208,7 @@
    28
   ],
   "introduced": 20,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "tiṭṭhati",
@@ -10608,7 +11291,9 @@
   "meaning": [
    "you"
   ],
-  "lessons": [],
+  "lessons": [
+   12
+  ],
   "group": "Pronouns",
   "kind": "pronoun",
   "bookLessons": [
@@ -10628,7 +11313,7 @@
    32
   ],
   "introduced": 11,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "ucchu",
@@ -10638,13 +11323,15 @@
   "meaning": [
    "sugar cane"
   ],
-  "lessons": [],
+  "lessons": [
+   27
+  ],
   "group": "Masculine nouns",
   "bookLessons": [
    27
   ],
   "introduced": 27,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "udadhi",
@@ -10655,13 +11342,15 @@
    "ocean",
    "sea"
   ],
-  "lessons": [],
+  "lessons": [
+   25
+  ],
   "group": "Masculine nouns",
   "bookLessons": [
    25
   ],
   "introduced": 25,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "udaka",
@@ -10689,14 +11378,16 @@
   "meaning": [
    "flies"
   ],
-  "lessons": [],
+  "lessons": [
+   13
+  ],
   "group": "Verbs in -e",
   "root": "ud + ḍī",
   "bookLessons": [
    13
   ],
   "introduced": 13,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "udeti",
@@ -10707,14 +11398,16 @@
    "rises (sun or moon)",
    "rises"
   ],
-  "lessons": [],
+  "lessons": [
+   13
+  ],
   "group": "Verbs in -e",
   "root": "ud + i",
   "bookLessons": [
    13
   ],
   "introduced": 13,
-  "source": "book",
+  "source": "lesson",
   "irregular": {
    "pp": [
     "udita"
@@ -10731,14 +11424,16 @@
   "meaning": [
    "learns"
   ],
-  "lessons": [],
+  "lessons": [
+   13
+  ],
   "group": "Verbs in -nā",
   "root": "ud + gṛh",
   "bookLessons": [
    13
   ],
   "introduced": 13,
-  "source": "book",
+  "source": "lesson",
   "irregular": {
    "pp": [
     "uggahita"
@@ -10757,7 +11452,9 @@
   "meaning": [
    "smeared"
   ],
-  "lessons": [],
+  "lessons": [
+   29
+  ],
   "group": "Adjectives",
   "genders": [
    "m",
@@ -10768,7 +11465,7 @@
    29
   ],
   "introduced": 29,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "upamā",
@@ -10778,13 +11475,15 @@
   "meaning": [
    "simile"
   ],
-  "lessons": [],
+  "lessons": [
+   29
+  ],
   "group": "Feminine nouns",
   "bookLessons": [
    29
   ],
   "introduced": 29,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "upāsaka",
@@ -10845,7 +11544,9 @@
    "is born",
    "arises"
   ],
-  "lessons": [],
+  "lessons": [
+   14
+  ],
   "group": "Verbs from the exercises",
   "root": "ud + pad",
   "bookLessons": [
@@ -10853,7 +11554,7 @@
    14
   ],
   "introduced": 11,
-  "source": "book",
+  "source": "lesson",
   "irregular": {
    "pp": [
     "uppanna"
@@ -10887,13 +11588,15 @@
   "meaning": [
    "reptile"
   ],
-  "lessons": [],
+  "lessons": [
+   30
+  ],
   "group": "Masculine nouns",
   "bookLessons": [
    30
   ],
   "introduced": 30,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "ussahati",
@@ -11013,7 +11716,9 @@
   "meaning": [
    "or"
   ],
-  "lessons": [],
+  "lessons": [
+   20
+  ],
   "group": "Indeclinables",
   "kind": "indeclinable",
   "bookLessons": [
@@ -11021,7 +11726,7 @@
    22
   ],
   "introduced": 20,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "vāceti",
@@ -11031,14 +11736,16 @@
   "meaning": [
    "teaches"
   ],
-  "lessons": [],
+  "lessons": [
+   29
+  ],
   "group": "Verbs",
   "root": "vac",
   "bookLessons": [
    29
   ],
   "introduced": 29,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "vadaññū",
@@ -11048,14 +11755,16 @@
   "meaning": [
    "generous one"
   ],
-  "lessons": [],
+  "lessons": [
+   27
+  ],
   "group": "Masculine nouns",
   "bookLessons": [
    27,
    28
   ],
   "introduced": 27,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "vaḍḍhakī",
@@ -11065,14 +11774,16 @@
   "meaning": [
    "carpenter"
   ],
-  "lessons": [],
+  "lessons": [
+   26
+  ],
   "group": "Masculine nouns",
   "bookLessons": [
    26,
    28
   ],
   "introduced": 26,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "vaḍḍheti",
@@ -11083,14 +11794,16 @@
    "developes",
    "increases"
   ],
-  "lessons": [],
+  "lessons": [
+   29
+  ],
   "group": "Verbs",
   "root": "vṛdh",
   "bookLessons": [
    29
   ],
   "introduced": 29,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "vadhu",
@@ -11101,7 +11814,9 @@
    "wife",
    "daughter-in-law"
   ],
-  "lessons": [],
+  "lessons": [
+   24
+  ],
   "group": "Feminine nouns",
   "variants": [
    "vadhū"
@@ -11110,7 +11825,7 @@
    24
   ],
   "introduced": 24,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "vālukā",
@@ -11120,13 +11835,15 @@
   "meaning": [
    "sand"
   ],
-  "lessons": [],
+  "lessons": [
+   18
+  ],
   "group": "Feminine nouns",
   "bookLessons": [
    18
   ],
   "introduced": 18,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "vammika",
@@ -11136,7 +11853,9 @@
   "meaning": [
    "anthill"
   ],
-  "lessons": [],
+  "lessons": [
+   27
+  ],
   "group": "Masculine nouns",
   "genders": [
    "m",
@@ -11146,7 +11865,7 @@
    27
   ],
   "introduced": 27,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "vana",
@@ -11232,7 +11951,9 @@
   "meaning": [
    "woman"
   ],
-  "lessons": [],
+  "lessons": [
+   18
+  ],
   "group": "Feminine nouns",
   "bookLessons": [
    18,
@@ -11241,7 +11962,7 @@
    28
   ],
   "introduced": 18,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "vaṇṇavantu",
@@ -11251,7 +11972,9 @@
   "meaning": [
    "colourful"
   ],
-  "lessons": [],
+  "lessons": [
+   30
+  ],
   "group": "Adjectives",
   "genders": [
    "m",
@@ -11262,7 +11985,7 @@
    30
   ],
   "introduced": 30,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "vapati",
@@ -11297,14 +12020,16 @@
   "meaning": [
    "tank"
   ],
-  "lessons": [],
+  "lessons": [
+   20
+  ],
   "group": "Feminine nouns",
   "bookLessons": [
    20,
    32
   ],
   "introduced": 20,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "varāha",
@@ -11330,13 +12055,15 @@
   "meaning": [
    "river"
   ],
-  "lessons": [],
+  "lessons": [
+   29
+  ],
   "group": "Neuter nouns",
   "bookLessons": [
    29
   ],
   "introduced": 29,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "vasati",
@@ -11374,13 +12101,15 @@
   "meaning": [
    "wealth"
   ],
-  "lessons": [],
+  "lessons": [
+   29
+  ],
   "group": "Neuter nouns",
   "bookLessons": [
    29
   ],
   "introduced": 29,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "vāta",
@@ -11390,13 +12119,15 @@
   "meaning": [
    "wind"
   ],
-  "lessons": [],
+  "lessons": [
+   29
+  ],
   "group": "Masculine nouns",
   "bookLessons": [
    29
   ],
   "introduced": 29,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "vattha",
@@ -11425,13 +12156,15 @@
   "meaning": [
    "estate"
   ],
-  "lessons": [],
+  "lessons": [
+   29
+  ],
   "group": "Neuter nouns",
   "bookLessons": [
    29
   ],
   "introduced": 29,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "vattu",
@@ -11441,13 +12174,15 @@
   "meaning": [
    "speaker"
   ],
-  "lessons": [],
+  "lessons": [
+   28
+  ],
   "group": "Masculine nouns",
   "bookLessons": [
    28
   ],
   "introduced": 28,
-  "source": "book",
+  "source": "lesson",
   "decl": "agent"
  },
  {
@@ -11459,14 +12194,16 @@
    "exerts",
    "tries"
   ],
-  "lessons": [],
+  "lessons": [
+   18
+  ],
   "group": "Verbs",
   "root": "vi + ā + yam",
   "bookLessons": [
    18
   ],
   "introduced": 18,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "vega",
@@ -11476,7 +12213,9 @@
   "meaning": [
    "speed"
   ],
-  "lessons": [],
+  "lessons": [
+   29
+  ],
   "group": "Adjectives",
   "genders": [
    "m",
@@ -11487,7 +12226,7 @@
    29
   ],
   "introduced": 29,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "vejja",
@@ -11515,13 +12254,15 @@
   "meaning": [
    "bamboo"
   ],
-  "lessons": [],
+  "lessons": [
+   27
+  ],
   "group": "Masculine nouns",
   "bookLessons": [
    27
   ],
   "introduced": 27,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "veḷuvana",
@@ -11531,13 +12272,15 @@
   "meaning": [
    "the Bamboo Grove (a monastery)"
   ],
-  "lessons": [],
+  "lessons": [
+   31
+  ],
   "group": "Neuter nouns",
   "bookLessons": [
    31
   ],
   "introduced": 31,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "vetana",
@@ -11564,14 +12307,16 @@
   "meaning": [
    "wraps"
   ],
-  "lessons": [],
+  "lessons": [
+   20
+  ],
   "group": "Verbs",
   "root": "veṣṭ",
   "bookLessons": [
    20
   ],
   "introduced": 20,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "vibhajati",
@@ -11581,7 +12326,9 @@
   "meaning": [
    "distributes"
   ],
-  "lessons": [],
+  "lessons": [
+   24
+  ],
   "group": "Verbs",
   "root": "vi + bhaj",
   "bookLessons": [
@@ -11589,7 +12336,7 @@
    29
   ],
   "introduced": 24,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "vidū",
@@ -11599,13 +12346,15 @@
   "meaning": [
    "wise man"
   ],
-  "lessons": [],
+  "lessons": [
+   27
+  ],
   "group": "Masculine nouns",
   "bookLessons": [
    27
   ],
   "introduced": 27,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "vihāra",
@@ -11634,7 +12383,9 @@
    "dwells",
    "lives"
   ],
-  "lessons": [],
+  "lessons": [
+   14
+  ],
   "group": "Verbs from the exercises",
   "root": "vi + hṛ",
   "bookLessons": [
@@ -11642,7 +12393,7 @@
    32
   ],
   "introduced": 7,
-  "source": "book",
+  "source": "lesson",
   "irregular": {
    "pp": [],
    "fpp": [
@@ -11659,14 +12410,16 @@
   "meaning": [
    "harasses"
   ],
-  "lessons": [],
+  "lessons": [
+   20
+  ],
   "group": "Verbs",
   "root": "vi + hīḍ",
   "bookLessons": [
    20
   ],
   "introduced": 20,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "vīhi",
@@ -11676,13 +12429,15 @@
   "meaning": [
    "paddy"
   ],
-  "lessons": [],
+  "lessons": [
+   25
+  ],
   "group": "Masculine nouns",
   "bookLessons": [
    25
   ],
   "introduced": 25,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "vihiṃsati",
@@ -11693,14 +12448,16 @@
    "hurts",
    "harms"
   ],
-  "lessons": [],
+  "lessons": [
+   24
+  ],
   "group": "Verbs",
   "root": "vi + hiṃs",
   "bookLessons": [
    24
   ],
   "introduced": 24,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "vijjhati",
@@ -11735,13 +12492,15 @@
   "meaning": [
    "lightning"
   ],
-  "lessons": [],
+  "lessons": [
+   24
+  ],
   "group": "Feminine nouns",
   "bookLessons": [
    24
   ],
   "introduced": 24,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "vikkiṇāti",
@@ -11751,14 +12510,16 @@
   "meaning": [
    "sells"
   ],
-  "lessons": [],
+  "lessons": [
+   13
+  ],
   "group": "Verbs in -nā",
   "root": "vi + krī",
   "bookLessons": [
    13
   ],
   "introduced": 13,
-  "source": "book",
+  "source": "lesson",
   "irregular": {
    "pp": [
     "vikkīta"
@@ -11774,14 +12535,16 @@
    "feels",
    "experiences"
   ],
-  "lessons": [],
+  "lessons": [
+   18
+  ],
   "group": "Verbs",
   "root": "vid",
   "bookLessons": [
    18
   ],
   "introduced": 18,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "vinetu",
@@ -11791,13 +12554,15 @@
   "meaning": [
    "disciplinarian"
   ],
-  "lessons": [],
+  "lessons": [
+   28
+  ],
   "group": "Masculine nouns",
   "bookLessons": [
    28
   ],
   "introduced": 28,
-  "source": "book",
+  "source": "lesson",
   "decl": "agent"
  },
  {
@@ -11808,13 +12573,15 @@
   "meaning": [
    "knowledgeable man"
   ],
-  "lessons": [],
+  "lessons": [
+   28
+  ],
   "group": "Masculine nouns",
   "bookLessons": [
    28
   ],
   "introduced": 28,
-  "source": "book",
+  "source": "lesson",
   "decl": "agent"
  },
  {
@@ -11825,14 +12592,16 @@
   "meaning": [
    "wise man"
   ],
-  "lessons": [],
+  "lessons": [
+   27
+  ],
   "group": "Masculine nouns",
   "bookLessons": [
    27,
    31
   ],
   "introduced": 27,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "vippakirati",
@@ -11842,14 +12611,16 @@
   "meaning": [
    "scatters"
   ],
-  "lessons": [],
+  "lessons": [
+   29
+  ],
   "group": "Verbs",
   "root": "vi + pra + kṛ",
   "bookLessons": [
    29
   ],
   "introduced": 29,
-  "source": "book",
+  "source": "lesson",
   "irregular": {
    "pp": [
     "vippakiṇṇa"
@@ -11864,14 +12635,16 @@
   "meaning": [
    "twenty"
   ],
-  "lessons": [],
+  "lessons": [
+   21
+  ],
   "group": "Numbers",
   "kind": "numeral",
   "bookLessons": [
    21
   ],
   "introduced": 21,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "vissajjeti",
@@ -11881,14 +12654,16 @@
   "meaning": [
    "spends"
   ],
-  "lessons": [],
+  "lessons": [
+   20
+  ],
   "group": "Verbs",
   "root": "vi + sṛj",
   "bookLessons": [
    20
   ],
   "introduced": 20,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "vivarati",
@@ -11922,7 +12697,9 @@
    "like",
    "similar"
   ],
-  "lessons": [],
+  "lessons": [
+   15
+  ],
   "group": "Particles",
   "kind": "indeclinable",
   "bookLessons": [
@@ -11932,7 +12709,7 @@
    32
   ],
   "introduced": 15,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "vyādhi",
@@ -11942,13 +12719,15 @@
   "meaning": [
    "sickness"
   ],
-  "lessons": [],
+  "lessons": [
+   25
+  ],
   "group": "Masculine nouns",
   "bookLessons": [
    25
   ],
   "introduced": 25,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "vyākaroti",
@@ -11958,14 +12737,16 @@
   "meaning": [
    "explains"
   ],
-  "lessons": [],
+  "lessons": [
+   20
+  ],
   "group": "Verbs",
   "root": "vi + ā + kṛ",
   "bookLessons": [
    20
   ],
   "introduced": 20,
-  "source": "book",
+  "source": "lesson",
   "irregular": {
    "infinitive": [
     "vyākātuṃ"
@@ -12044,14 +12825,16 @@
   "meaning": [
    "when"
   ],
-  "lessons": [],
+  "lessons": [
+   32
+  ],
   "group": "Adverbs",
   "kind": "adverb",
   "bookLessons": [
    32
   ],
   "introduced": 32,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "yadi",
@@ -12061,7 +12844,9 @@
   "meaning": [
    "if"
   ],
-  "lessons": [],
+  "lessons": [
+   15
+  ],
   "group": "Particles",
   "kind": "indeclinable",
   "bookLessons": [
@@ -12069,7 +12854,7 @@
    25
   ],
   "introduced": 15,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "yāgu",
@@ -12079,14 +12864,16 @@
   "meaning": [
    "gruel"
   ],
-  "lessons": [],
+  "lessons": [
+   24
+  ],
   "group": "Feminine nouns",
   "bookLessons": [
    24,
    32
   ],
   "introduced": 24,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "yasavantu",
@@ -12096,7 +12883,9 @@
   "meaning": [
    "famous"
   ],
-  "lessons": [],
+  "lessons": [
+   30
+  ],
   "group": "Adjectives",
   "genders": [
    "m",
@@ -12107,7 +12896,7 @@
    30
   ],
   "introduced": 30,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "yasmā",
@@ -12117,14 +12906,16 @@
   "meaning": [
    "because"
   ],
-  "lessons": [],
+  "lessons": [
+   32
+  ],
   "group": "Adverbs",
   "kind": "adverb",
   "bookLessons": [
    32
   ],
   "introduced": 32,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "yathā",
@@ -12134,14 +12925,16 @@
   "meaning": [
    "in which manner"
   ],
-  "lessons": [],
+  "lessons": [
+   32
+  ],
   "group": "Adverbs",
   "kind": "adverb",
   "bookLessons": [
    32
   ],
   "introduced": 32,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "yato",
@@ -12151,14 +12944,16 @@
   "meaning": [
    "since"
   ],
-  "lessons": [],
+  "lessons": [
+   32
+  ],
   "group": "Adverbs",
   "kind": "adverb",
   "bookLessons": [
    32
   ],
   "introduced": 32,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "yatra",
@@ -12168,14 +12963,16 @@
   "meaning": [
    "where"
   ],
-  "lessons": [],
+  "lessons": [
+   32
+  ],
   "group": "Adverbs",
   "kind": "adverb",
   "bookLessons": [
    32
   ],
   "introduced": 32,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "yattha",
@@ -12185,14 +12982,16 @@
   "meaning": [
    "where"
   ],
-  "lessons": [],
+  "lessons": [
+   32
+  ],
   "group": "Adverbs",
   "kind": "adverb",
   "bookLessons": [
    32
   ],
   "introduced": 32,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "yaṭṭhi",
@@ -12202,13 +13001,15 @@
   "meaning": [
    "walking stick"
   ],
-  "lessons": [],
+  "lessons": [
+   20
+  ],
   "group": "Feminine nouns",
   "bookLessons": [
    20
   ],
   "introduced": 20,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "yāva",
@@ -12218,14 +13019,16 @@
   "meaning": [
    "how far"
   ],
-  "lessons": [],
+  "lessons": [
+   32
+  ],
   "group": "Adverbs",
   "kind": "adverb",
   "bookLessons": [
    32
   ],
   "introduced": 32,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "yo",
@@ -12237,14 +13040,16 @@
    "which",
    "he who"
   ],
-  "lessons": [],
+  "lessons": [
+   32
+  ],
   "group": "Pronouns",
   "kind": "pronoun",
   "bookLessons": [
    32
   ],
   "introduced": 32,
-  "source": "book"
+  "source": "lesson"
  },
  {
   "id": "yuvati",
@@ -12254,7 +13059,9 @@
   "meaning": [
    "young woman"
   ],
-  "lessons": [],
+  "lessons": [
+   20
+  ],
   "group": "Feminine nouns",
   "bookLessons": [
    20,
@@ -12264,6 +13071,6 @@
    30
   ],
   "introduced": 20,
-  "source": "book"
+  "source": "lesson"
  }
 ]

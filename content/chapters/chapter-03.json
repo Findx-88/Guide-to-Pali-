@@ -4,7 +4,7 @@
   "title": "Verb Conjugations, Tenses & Moods",
   "subtitle": "Every person and number, in five tenses and moods",
   "blurb": "Say I, you, he, we, you all and they, in the present, the future, wishes, commands and the past.",
-  "published": false,
+  "published": true,
   "recap": "content/recap/chapter-03.json",
   "mindmap": "content/mindmaps/chapter-03.json"
 }

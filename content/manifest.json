@@ -1,5 +1,5 @@
 {
-  "version": "cc9d60d03b42",
+  "version": "66e2af3e2a22",
   "chapters": [
     {
       "id": "ch1",
@@ -346,7 +346,7 @@
       "title": "Verb Conjugations, Tenses & Moods",
       "subtitle": "Every person and number, in five tenses and moods",
       "blurb": "Say I, you, he, we, you all and they, in the present, the future, wishes, commands and the past.",
-      "published": false,
+      "published": true,
       "recap": "content/recap/chapter-03.json",
       "mindmap": "content/mindmaps/chapter-03.json",
       "lessons": [
@@ -358,7 +358,7 @@
           "summary": "The present tense in all six persons · pacāmi, pacasi, pacati · ahaṃ, tvaṃ, so and their plurals",
           "minutes": 20,
           "xp": 50,
-          "published": false,
+          "published": true,
           "tags": [
             "Conjugation",
             "Present tense",
@@ -399,7 +399,7 @@
           "summary": "Bases in -e / -aya, -nā and -o · gerunds that keep the -e · atthi, hoti and karoti",
           "minutes": 25,
           "xp": 50,
-          "published": false,
+          "published": true,
           "tags": [
             "Conjugation",
             "Present tense",
@@ -440,7 +440,7 @@
           "summary": "-ssa- with the present endings · pacissati, coressati, kiṇissati · gamissati, dassati, ṭhassati, karissati, bhavissati",
           "minutes": 20,
           "xp": 50,
-          "published": false,
+          "published": true,
           "tags": [
             "Conjugation",
             "Future tense",
@@ -481,7 +481,7 @@
           "summary": "If, would, should, might · -eyya on every base: paceyya, coreyya, kiṇeyya, kareyya · sace, yadi, ca, pi, na, viya",
           "minutes": 20,
           "xp": 50,
-          "published": false,
+          "published": true,
           "tags": [
             "Conjugation",
             "Optative",
@@ -522,7 +522,7 @@
           "summary": "Commands, requests, blessings · pacatu, paca / pacāhi, pacantu · corehi, karohi · mā “do not”",
           "minutes": 20,
           "xp": 50,
-          "published": false,
+          "published": true,
           "tags": [
             "Conjugation",
             "Imperative",
@@ -563,7 +563,7 @@
           "summary": "What happened · (a)paci, (a)paciṃsu, (a)paciṃ · coresi / corayi, coresuṃ / corayiṃsu · ahosi, akāsi, adāsi, aṭṭhāsi",
           "minutes": 25,
           "xp": 50,
-          "published": false,
+          "published": true,
           "tags": [
             "Conjugation",
             "Past tense",
@@ -604,7 +604,7 @@
       "title": "Feminine Nouns & Further Participles",
       "subtitle": "Feminine nouns, three participles and the causative",
       "blurb": "Meet the feminine nouns, describe with participles (“cooked”, “to be cooked”) and make others act.",
-      "published": false,
+      "published": true,
       "recap": "content/recap/chapter-04.json",
       "mindmap": "content/mindmaps/chapter-04.json",
       "lessons": [
@@ -616,7 +616,7 @@
           "summary": "Feminine nouns in -ā · vanitā · -āya serves five cases · vocative -e · plural -ā / -āyo, -āhi, -ānaṃ, -āsu",
           "minutes": 25,
           "xp": 50,
-          "published": false,
+          "published": true,
           "tags": [
             "Nouns",
             "Feminine",
@@ -657,7 +657,7 @@
           "summary": "-ta / -na participles · passive from transitive, active from intransitive · declined in three genders · the doer in the instrumental · gata, kata, diṭṭha, dinna, ñāta …",
           "minutes": 30,
           "xp": 50,
-          "published": false,
+          "published": true,
           "tags": [
             "Participles",
             "Past participle",
@@ -698,7 +698,7 @@
           "summary": "Feminine nouns in -i (bhūmi) and -ī (nadī) · -iyā for five cases · plural -ī/-iyo, -īhi, -īnaṃ, -īsu · only nom./voc. sg. differ",
           "minutes": 25,
           "xp": 50,
-          "published": false,
+          "published": true,
           "tags": [
             "Nouns",
             "Feminine",
@@ -739,7 +739,7 @@
           "summary": "Present participle on every base · feminine -ntī (like nadī) and -mānā (like vanitā) · agrees in gender, number and case",
           "minutes": 25,
           "xp": 50,
-          "published": false,
+          "published": true,
           "tags": [
             "Participles",
             "Present participle",
@@ -780,7 +780,7 @@
           "summary": "-tabba / -anīya: must be, should be, fit to be done · agrees with its noun · the doer in the instrumental · kātabba, dātabba, daṭṭhabba, pātabba",
           "minutes": 25,
           "xp": 50,
-          "published": false,
+          "published": true,
           "tags": [
             "Participles",
             "Future passive participle",
@@ -821,7 +821,7 @@
           "summary": "-e / -āpe: the subject gets someone to act · the agent in the accusative or instrumental · pāceti, pacāpeti, bhojeti, kāreti, dāpeti · coreti → corāpeti",
           "minutes": 25,
           "xp": 50,
-          "published": false,
+          "published": true,
           "tags": [
             "Verb form",
             "Causative"
@@ -861,7 +861,7 @@
           "summary": "Feminine nouns in -u: dhenu, vadhu, rajju, yāgu, kāsu, dhātu, sassu · singular -uyā, plural -ū / -uyo · like bhūmi",
           "minutes": 20,
           "xp": 50,
-          "published": false,
+          "published": true,
           "tags": [
             "Nouns",
             "Feminine",
@@ -902,7 +902,7 @@
       "title": "Masculine & Neuter Nouns, Adjectives",
       "subtitle": "The remaining noun patterns and the -vantu adjectives",
       "blurb": "Decline every remaining noun pattern of the Primer, and adjectives that mean “having …”.",
-      "published": false,
+      "published": true,
       "recap": "content/recap/chapter-05.json",
       "mindmap": "content/mindmaps/chapter-05.json",
       "lessons": [
@@ -914,7 +914,7 @@
           "summary": "Masculine nouns in -i: aggi, muni, isi, kavi, pati, gahapati, atithi, giri, maṇi · singular -inā, -ino / -issa, -imhi · plural -ī / -ayo, -īhi, -īnaṃ, -īsu",
           "minutes": 30,
           "xp": 50,
-          "published": false,
+          "published": true,
           "tags": [
             "Nouns",
             "Masculine",
@@ -955,7 +955,7 @@
           "summary": "Masculine nouns in -ī: pakkhī, hatthī, seṭṭhī, mantī, balī, sāmī · like aggi except nom. -ī, acc. -inaṃ / -iṃ, loc. -ini · plural -ī / -ino",
           "minutes": 25,
           "xp": 50,
-          "published": false,
+          "published": true,
           "tags": [
             "Nouns",
             "Masculine",
@@ -996,7 +996,7 @@
           "summary": "Masculine nouns in -u (garu, bhikkhu, setu, ketu, sattu) and -ū (vidū, pabhū, viññū, sabbaññū) · like aggi with -u / -ū · plural -ū / -avo, or -ū / -uno",
           "minutes": 25,
           "xp": 50,
-          "published": false,
+          "published": true,
           "tags": [
             "Nouns",
             "Masculine",
@@ -1038,7 +1038,7 @@
           "summary": "Agent nouns (satthā, kattā, dātā, netā, jetā) and relatives (pitā, bhātā, mātā, dhītā, bhattā, nattā) · bases in -u / -ar · nom. -ā, acc. -araṃ, plural -āro / -aro",
           "minutes": 30,
           "xp": 50,
-          "published": false,
+          "published": true,
           "tags": [
             "Nouns",
             "Agent nouns",
@@ -1079,7 +1079,7 @@
           "summary": "Neuter nouns in -i (aṭṭhi, akkhi, acci, vāri, sappi, dadhi, satthi) and -u (cakkhu, madhu, assu, dāru, dhanu, vasu, vatthu) · like aggi and garu · nom./acc. plural -ī / -īni, -ū / -ūni",
           "minutes": 30,
           "xp": 50,
-          "published": false,
+          "published": true,
           "tags": [
             "Nouns",
             "Neuter",
@@ -1121,7 +1121,7 @@
           "summary": "-vantu / -mantu: “having …” · guṇavā, cakkhumā · three genders: masc. like the participle in -nta, neuter -vantaṃ / -vantāni, fem. -vatī like nadī",
           "minutes": 30,
           "xp": 50,
-          "published": false,
+          "published": true,
           "tags": [
             "Adjectives",
             "-vantu",
@@ -1162,7 +1162,7 @@
       "title": "Pronouns",
       "subtitle": "Personal, relative, demonstrative and interrogative pronouns",
       "blurb": "I and you, he who, that, who? and whoever: the pronouns, and the adverbs built from them.",
-      "published": false,
+      "published": true,
       "recap": "content/recap/chapter-06.json",
       "mindmap": "content/mindmaps/chapter-06.json",
       "lessons": [
@@ -1174,7 +1174,7 @@
           "summary": "ahaṃ / mayaṃ and tvaṃ / tumhe in every case · long forms mama, tava, amhākaṃ, tumhākaṃ · short forms me, te, no, vo never start a sentence",
           "minutes": 35,
           "xp": 50,
-          "published": false,
+          "published": true,
           "tags": [
             "Pronouns",
             "Personal pronouns"
@@ -1214,7 +1214,7 @@
           "summary": "yo / so / ko in three genders · relative clause first, then so · -ci = some, any · adverbs: yattha-tattha-kattha, yadā-tadā-kadā, yathā-tathā, yasmā-tasmā",
           "minutes": 40,
           "xp": 50,
-          "published": false,
+          "published": true,
           "tags": [
             "Pronouns",
             "Relative",
